@@ -1,0 +1,244 @@
+"""Exercise rendered Hub workflows; requires Playwright, Chromium and axe-core 4.10.3."""
+import argparse
+import asyncio
+import hashlib
+import json
+import os
+from datetime import datetime, timezone
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from threading import Thread
+from urllib.parse import urlparse
+
+from playwright.async_api import async_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+SIZES = [(390, 844), (768, 1024), (1440, 900)]
+TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+async def exercise(browser, base, size, axe):
+    context = await browser.new_context(viewport=dict(zip(("width", "height"), size)),
+                                        reduced_motion="reduce", ignore_https_errors=True)
+    page = await context.new_page()
+    page.set_default_timeout(5000)
+    errors, network, checks, scans = [], set(), [], []
+    page.on("pageerror", lambda e: errors.append(str(e)[:500]))
+    def network_issue(request, result):
+        path = urlparse(request.url)
+        if path.scheme in ("http", "https"):
+            network.add((path.netloc + path.path, str(result)))
+    page.on("requestfailed", lambda r: network_issue(r, r.failure))
+    page.on("response", lambda r: network_issue(r.request, r.status) if r.status >= 400 else None)
+    def loc(css):
+        return page.locator(css).first
+    async def click(css):
+        await loc(css).click()
+    async def visible(css):
+        await loc(css).wait_for(state="visible")
+    async def scan(label):
+        await page.wait_for_timeout(700)  # Let navigation transitions settle before measuring colours.
+        if not await page.evaluate("typeof axe !== 'undefined'"):
+            await page.add_script_tag(path=axe)
+        result = await page.evaluate("""async tags => {
+            const r = await axe.run(document, {runOnly: {type:'tag', values:tags},
+                resultTypes:['violations','incomplete']});
+            return {violations:r.violations.map(v=>({rule:v.id,impact:v.impact,
+                targets:v.nodes.map(n=>[n.target.join(' '),n.failureSummary])})),
+                needs_manual_review:r.incomplete.map(v=>v.id),
+                overflow:Math.max(document.body.scrollWidth,document.documentElement.scrollWidth)-innerWidth};
+            }""", TAGS)
+        scans.append(dict(view=label, **result))
+    async def trial(name, fun):
+        try:
+            detail = await fun()
+            checks.append(dict(check=name, passed=True, detail=detail))
+        except Exception as e:
+            checks.append(dict(check=name, passed=False, error=str(e).split('Call log:')[0][:400]))
+    async def home():
+        resp = await page.goto(base, wait_until="commit", timeout=100000)
+        assert resp.status == 200, resp.status
+        await loc("#ad-home").wait_for(timeout=100000)
+        return dict(http=resp.status, version=browser.version,
+                    video_paused=await loc("#gia-inline-video").evaluate("v=>v.paused"),
+                    video_autoplay=await loc("#gia-inline-video").evaluate("v=>v.autoplay"))
+    async def goto(name):
+        # Use the real visible home link, then the selected homepage tile.
+        if not await loc("#ad-home").is_visible():
+            await click("#ad-header .ad-brand")
+        await click('#ad-home [data-ad-nav="'+name+'"]')
+        await visible("#view-"+name+".active")
+    async def menu():
+        if not await loc(".ad-menu-button").is_visible():
+            assert await page.locator(".ad-desktop-nav button:visible").count() == 5
+            await click('.ad-desktop-nav [data-ad-nav="about"]')
+            return "desktop navigation"
+        await click(".ad-menu-button")
+        assert await page.locator("#ad-menu button:visible").count()==5
+        await click('#ad-menu [data-ad-nav="about"]')
+        assert not await loc("#ad-menu").is_visible()
+    async def feedback():
+        await click('#ad-action-dock [data-ad-action="feedback"]')
+        await visible("#guideMessageDialog[open]")
+        await page.keyboard.press("Escape")
+        assert not await loc("#guideMessageDialog").is_visible()
+    async def share():
+        await click('#ad-action-dock [data-ad-action="share"]')
+        await visible("#guideShareDialog[open]")
+        target = await loc("#guideShareUrl").inner_text()
+        await page.keyboard.press("Escape")
+        return target
+    async def gia():
+        await click("#gia-floating-global")
+        await visible("#gia2Dialog[open]")
+        await page.keyboard.press("Escape")
+        assert not await loc("#gia2Dialog").is_visible()
+    async def access():
+        await click("#ad-header .ad-access")
+        await visible("#p2-access-dialog[open]")
+        await click('[data-ax-pref="size"][data-ax-value="large"]')
+        assert await loc('[data-ax-pref="size"][data-ax-value="large"]').get_attribute('aria-pressed')=='true'
+        await click('[data-ax-pref="size"][data-ax-value="normal"]')
+        await loc('#ax-tab-display').focus()
+        await page.keyboard.press('ArrowRight')
+        assert await loc('#ax-tab-listen').get_attribute('aria-selected')=='true'
+        await page.keyboard.press('ArrowRight')
+        assert await loc('#ax-tab-support').get_attribute('aria-selected')=='true'
+        await scan("accessibility-support")
+        await click(".asl-launch")
+        await visible("#asl-dictionary-modal[open] iframe")
+        frame = page.frame_locator("#asl-dictionary-modal iframe")
+        try:
+            await frame.get_by_role("heading",name="ASL Dictionary",exact=False).first.wait_for(timeout=40000)
+            checks.append(dict(check="embedded dictionary content",passed=True))
+        except Exception:
+            checks.append(dict(check="embedded dictionary content",passed=False,error="Dictionary heading unavailable within 40 seconds"))
+        await click('.asl-modal-close')
+        assert await loc('.asl-launch').evaluate('e=>e===document.activeElement')
+        await click('.ax-board summary')
+        await click('[data-deaf-phrase="1"]')
+        await click('#deaf-show')
+        await visible('#deaf-message-dialog[open]')
+        assert "writing" in (await loc('#deaf-message-dialog p').inner_text()).lower()
+        await page.keyboard.press('Escape')
+        await click('#p2-access-dialog .ax-close')
+    async def parishes():
+        await loc("#ad-parish option").first.wait_for(state="attached")
+        options=await loc("#ad-parish").locator("option").evaluate_all("els=>els.map(e=>e.value).filter(v=>v!=='all')")
+        assert len(options)==14, options
+        for parish in options:
+            await loc("#ad-parish").select_option(parish)
+            assert await loc("#ad-parish").input_value()==parish
+        await loc("#ad-search").fill("zz-no-such-office")
+        assert not await page.locator("#ad-office-list .ad-office").count()
+        await loc("#ad-search").fill("")
+        await loc("#ad-parish").select_option("all")
+        await click('[data-ad-map-mode="list"]')
+        assert not await loc("#ad-map-panel").is_visible()
+        await click('[data-ad-map-mode="map"]')
+        await visible("#ad-map-panel")
+        return options
+    async def map_button():
+        await click(".leaflet-control-zoom-in")
+        await visible(".leaflet-marker-icon")
+        await click(".leaflet-marker-icon")
+        return (await loc("#ad-parish").input_value())
+    async def directory():
+        await click('#cr-tabs [data-cr-tab="programmes"]')
+        await visible("#programmeSearch")
+        await loc("#programmeSearch").fill("PATH")
+        await visible("#programmeCards article")
+        await scan("programme-search")
+        await loc("#programmeSearch").fill("")
+        await click('#cr-internal-tabs [data-cr-browse="categories"]')
+        await visible("#categoryCards article")
+        await click('#cr-tabs [data-cr-tab="contacts"]')
+        await visible("#contactCards article")
+        await scan("contacts")
+    async def referral():
+        await goto("referrals")
+        await scan("referrals")
+        for step in range(6):
+            await click('.flagship-stage-map [data-cr-step="'+str(step)+'"]')
+            assert str(step+1) in await loc('#cr-ref-counter').inner_text()
+    async def decision():
+        await goto("decision")
+        await scan("decision")
+        await visible("#dc-query")
+        await loc("#dc-query").fill("disability")
+        await click("#dc-list button")
+        await click("[data-dc-route]")
+        await visible("#dc-referral")
+        await click("#dc-referral")
+        await visible("#view-referrals.active")
+    async def manual():
+        await goto("manual")
+        await loc("#manual-book canvas").wait_for(timeout=65000)
+        before=await loc("#manual-count").inner_text()
+        await click('#manual-next')
+        await page.wait_for_function("old=>document.querySelector('#manual-count').innerText!==old",arg=before)
+        await click('#manual-options summary')
+        await click('#manual-sound')
+        assert await loc('#manual-sound').get_attribute('aria-pressed')=='false'
+        await click('#manual-sound')
+        await click('#manual-plus')
+        await click('#manual-fit')
+        async with page.expect_download(timeout=12000) as item:
+            await click("#manual-download")
+        download=await item.value
+        path=await download.path()
+        assert path.read_bytes().startswith(b'%PDF-')
+        return dict(filename=download.suggested_filename,bytes=path.stat().st_size)
+    await trial("home",home)
+    if checks[0]["passed"]:
+        for label,fun in [("home accessibility",lambda:scan("home")),("main menu",menu),
+                ("feedback dialog",feedback),("share dialog",share),("Gia dialog",gia),
+                ("accessibility settings, keyboard, board",access)]:
+            await trial(label,fun)
+            for _ in range(3):
+                if await page.locator("dialog[open]").count(): await page.keyboard.press("Escape")
+        await trial("service navigation",lambda:goto("services"))
+        await trial("office accessibility",lambda:scan("offices"))
+        await trial("14 parish choices, search and map/list",parishes)
+        await trial("map zoom and parish marker",map_button)
+        await trial("programmes, categories, contacts",directory)
+        await trial("six referral steps",referral)
+        await trial("decision search and referral navigation",decision)
+        await trial("manual reader and PDF download",manual)
+    await context.close()
+    return dict(viewport=size,checks=checks,scans=scans,page_errors=errors,network=sorted(network))
+
+
+async def run(args):
+    base=args.url
+    server=None
+    if not base:
+        server=ThreadingHTTPServer(("127.0.0.1",0),partial(Handler,directory=ROOT))
+        Thread(target=server.serve_forever,daemon=True).start()
+        base="http://127.0.0.1:"+str(server.server_port)+"/"
+    async with async_playwright() as p:
+        launch = dict(executable_path=args.browser, args=["--no-sandbox"])
+        if os.getenv("HTTPS_PROXY"):
+            launch["proxy"] = dict(server=os.environ["HTTPS_PROXY"], bypass="127.0.0.1,localhost")
+        b=await p.chromium.launch(**launch)
+        results=await asyncio.gather(*(exercise(b,base,s,args.axe) for s in SIZES))
+        await b.close()
+    if server: server.shutdown()
+    report=dict(time_utc=datetime.now(timezone.utc).isoformat(), target=args.url or "local checkout",
+                axe_sha256=hashlib.sha256(Path(args.axe).read_bytes()).hexdigest(), results=results)
+    Path(args.output).write_text(json.dumps(report,indent=2)+"\n")
+
+
+if __name__=="__main__":
+    ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--browser",required=True)
+    ap.add_argument("--axe",required=True)
+    ap.add_argument("--url",help="Omit to start a local server")
+    ap.add_argument("--output",required=True)
+    asyncio.run(run(ap.parse_args()))

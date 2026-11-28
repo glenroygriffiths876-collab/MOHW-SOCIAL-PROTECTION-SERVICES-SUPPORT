@@ -1,0 +1,101 @@
+[
+  {
+    "id": "police",
+    "label": "Police emergency",
+    "number": "119",
+    "kind": "emergency",
+    "sourceUrl": "https://jcf.gov.jm/contact/",
+    "locator": "Police Emergency section",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "fire",
+    "label": "Fire emergency",
+    "number": "110",
+    "kind": "emergency",
+    "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2025/11/CHDP-Passport-Book-V15-SAMPLE-WEB.pdf",
+    "locator": "Emergency Contacts & Resources, Fire row",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "ambulance",
+    "label": "Ambulance emergency",
+    "number": "110",
+    "kind": "emergency",
+    "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2025/11/CHDP-Passport-Book-V15-SAMPLE-WEB.pdf",
+    "locator": "Emergency Contacts & Resources, Ambulance row",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "child-report",
+    "label": "Report child abuse to CPFSA",
+    "number": "211",
+    "kind": "child-report",
+    "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2025/11/CHDP-Passport-Book-V15-SAMPLE-WEB.pdf",
+    "locator": "Emergency Contacts & Resources, Child Abuse Hotline row",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "domestic-violence",
+    "label": "Domestic violence support for women",
+    "number": "876-553-0372",
+    "kind": "crisis",
+    "sourceUrl": "https://jis.gov.jm/authorities-urge-citizens-to-take-action-against-domestic-violence/",
+    "locator": "JIS, 17 July 2026, BGA women’s helplines",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "victim-services",
+    "label": "Victim Services for people affected by crime",
+    "number": "888-842-8467",
+    "kind": "support",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/Sectoral%20Presentations/MOJ%20Sectoral%20Presentation%202025.pdf",
+    "locator": "Victim Services poster, Contact Us Today",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mental-health",
+    "label": "Mental health helpline",
+    "number": "888-639-5433",
+    "kind": "crisis",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "locator": "Head Office, Mental Health Helpline",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "substance-use",
+    "label": "National Council on Drug Abuse help line",
+    "number": "876-564-4357",
+    "kind": "support",
+    "sourceUrl": "https://ncda.org.jm/contact/",
+    "locator": "Need Help section",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "safespot",
+    "label": "SafeSpot child and youth counselling",
+    "number": "888-723-3776",
+    "kind": "support",
+    "sourceUrl": "https://jis.gov.jm/oca-improves-24-hour-helpline-initiative/",
+    "locator": "OCA helpline; provider confirms the mnemonic on https://safespotja.com/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-02-26",
+    "operationallyConfirmed": false
+  }
+]

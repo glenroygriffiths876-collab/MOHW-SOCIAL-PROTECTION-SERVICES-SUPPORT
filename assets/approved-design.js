@@ -6,7 +6,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const views=['about','services','referrals','decision','manual','programmes','categories','contacts'];
 const names={about:'Home',services:'Find services',referrals:'Referrals',decision:'Decision guide',manual:'Digital manual',programmes:'Programmes',categories:'Categories',contacts:'Contacts'};
 const coords={'Hanover':[18.44,-78.15],'St. James':[18.47,-77.92],'Westmoreland':[18.22,-78.13],'Trelawny':[18.49,-77.65],'St. Elizabeth':[18.04,-77.83],'Manchester':[18.04,-77.50],'Clarendon':[17.97,-77.24],'St. Ann':[18.43,-77.20],'St. Mary':[18.36,-76.89],'Portland':[18.18,-76.45],'St. Thomas':[17.88,-76.41],'St. Catherine':[17.99,-76.96],'St. Andrew':[18.02,-76.80],'Kingston':[17.97,-76.79]};
-const kindNames={mlss:'Benefits & NIS',nht:'Housing',drugServ:'Medication',healthDept:'Health department'};
+const kindNames={mlss:'NIS offices',nht:'Housing',drugServ:'Medication',healthDept:'Health department'};
 let offices=[],map=null,markers=null,parish='all',kind='all',search='',expanded=false;
 const path={
  accessibility:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="6" r="1.2"/><path d="M5 10h14m-7 0v7m0 0-4 4m4-4 4 4"/>',
@@ -32,7 +32,7 @@ const threeD={
  decision:'<svg viewBox="0 0 180 150" class="ad-3d-icon" aria-hidden="true"><defs><linearGradient id="poleD" x1="0" x2="1"><stop stop-color="#92989b"/><stop offset=".5" stop-color="#fafafa"/><stop offset="1" stop-color="#7f868c"/></linearGradient><linearGradient id="grnD" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a7ffa4"/><stop offset=".45" stop-color="#1dcf58"/><stop offset="1" stop-color="#0c8b33"/></linearGradient><linearGradient id="ylwD" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff5a1"/><stop offset=".5" stop-color="#ffd01d"/><stop offset="1" stop-color="#d48b00"/></linearGradient><linearGradient id="prpD" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e5bcff"/><stop offset=".5" stop-color="#b563f9"/><stop offset="1" stop-color="#8738ba"/></linearGradient><filter id="dd"><feDropShadow dx="0" dy="6" stdDeviation="4" flood-opacity=".26"/></filter></defs><g filter="url(#dd)"><rect x="85" y="8" width="18" height="137" rx="6" fill="url(#poleD)"/><path d="M30 28h100l25 18-25 19H30q-8 0-8-8V36q0-8 8-8Z" fill="url(#grnD)" stroke="#128c39" stroke-width="2"/><path d="M52 70h92q8 0 8 8v16q0 7-8 8H52L17 86Z" fill="url(#ylwD)" stroke="#cf9000" stroke-width="2"/><path d="M31 105h103l26 19-26 19H31q-7 0-7-9v-20q0-9 7-9Z" fill="url(#prpD)" stroke="#7b2ab2" stroke-width="2"/></g></svg>',
  manual:'<svg viewBox="0 0 180 150" class="ad-3d-icon" aria-hidden="true"><defs><linearGradient id="pageM" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#bcbeca"/></linearGradient><linearGradient id="coverM" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ff67b5"/><stop offset=".6" stop-color="#e50078"/><stop offset="1" stop-color="#990058"/></linearGradient><filter id="dm"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-opacity=".3"/></filter></defs><g filter="url(#dm)"><path d="M12 44Q53 30 90 46q41-17 78-2v88q-41-15-78 3-37-19-78-3Z" fill="url(#coverM)" stroke="#ba0068" stroke-width="3"/><path d="M18 35q38-12 72 6 35-19 72-6v82q-35-13-72 6-35-20-72-6Z" fill="url(#pageM)" stroke="#d9d6e2" stroke-width="2"/><path d="M90 40v83" stroke="#b2b4be" stroke-width="3"/><g stroke="#aaaebd" stroke-width="5" stroke-linecap="round"><path d="M34 55q20-6 41 5M34 71q20-6 41 5M34 87q20-6 41 5M34 103q20-6 41 5M105 59q19-11 39-5M105 76q19-11 39-5M105 92q19-11 39-5M105 108q19-11 39-5"/></g></g></svg>'
 };
-function nav(view){if(!views.includes(view))return;const b=$('#mainNav button[data-nav="'+view+'"]');if(b)b.click();else if(typeof window.showView==='function')window.showView(view);else{$('.view').forEach(x=>x.classList.toggle('active',x.id==='view-'+view));location.hash=view;}$('#ad-menu').hidden=true;window.scrollTo({top:0,behavior:'instant'});state();if(view==='services')setTimeout(loadMap,140);}
+function nav(view){if(!views.includes(view))return;const b=$('#mainNav button[data-nav="'+view+'"]');if(b)b.click();else if(typeof window.showView==='function')window.showView(view);else{$('.view').forEach(x=>x.classList.toggle('active',x.id==='view-'+view));location.hash=view;}setMenuOpen(false);window.scrollTo({top:0,behavior:'instant'});state();if(view==='services')setTimeout(loadMap,140);}
 function action(type){if(type==='gia'){if(window.MOHWGIA?.open)window.MOHWGIA.open();else $('#gia2Launcher')?.click();return;}
  if(type==='access'){$('[data-p2="access"]')?.click();return;}
  if(type==='video'){const v=$('#gia-inline-video');v?.scrollIntoView({block:'center'});v?.play()?.catch(()=>{});return;}
@@ -88,7 +88,7 @@ function mountMap(){
  const e=document.createElement('section');e.className='ad-directory';e.id='ad-directory';
  e.innerHTML='<div class="ad-map-heading"><span>Explore Jamaica</span><h2>Find support across the island.</h2><p>Browse listed offices by parish or service type. Open directions for a specific address.</p></div>'+
  '<div class="ad-map-tabs" role="group" aria-label="List or map"><button class="selected" data-ad-map-mode="map" aria-pressed="true" type="button">'+svg('map')+' Map</button><button type="button" data-ad-map-mode="list" aria-pressed="false">'+svg('list')+' List</button></div>'+
- '<div class="ad-filters"><label>Parish<select id="ad-parish"><option value="all">All parishes</option></select></label><label>Service<select id="ad-kind"><option value="all">All services</option><option value="mlss">Benefits & NIS</option><option value="nht">Housing</option><option value="drugServ">Medication</option><option value="healthDept">Health department</option></select></label></div>'+
+ '<div class="ad-filters"><label>Parish<select id="ad-parish"><option value="all">All parishes</option></select></label><label>Service<select id="ad-kind"><option value="all">All services</option><option value="mlss">NIS offices</option><option value="nht">Housing</option><option value="drugServ">Medication</option><option value="healthDept">Health department</option></select></label></div>'+
  '<label class="ad-filter-search">'+svg('search')+'<input id="ad-search" type="search" placeholder="Search agency, parish or address" aria-label="Search office directory"></label>'+
  '<div id="ad-map-panel"><div id="ad-map" aria-label="Interactive Jamaica parish map"></div><div id="ad-map-fallback" hidden>Map tiles are unavailable. Please use the searchable office list. <a href="https://www.openstreetmap.org/#map=8/18.13/-77.30" target="_blank" rel="noopener noreferrer">Open OpenStreetMap</a></div><p>Map markers show approximate parish areas, not verified office entrances. © OpenStreetMap contributors.</p></div>'+
  '<div class="ad-offices-header"><h3 id="ad-offices-title">Listed offices</h3><span role="status" aria-live="polite" id="ad-office-count">Loading…</span></div>'+
@@ -96,25 +96,27 @@ function mountMap(){
  '<div class="ad-directory-links"><button data-ad-nav="programmes" type="button">Programmes →</button><button data-ad-nav="categories" type="button">Categories →</button><button data-ad-nav="contacts" type="button">Contacts →</button></div>'+
  '<p class="ad-directory-note">The working guide does not confirm office GPS coordinates, availability or opening hours. Check contact details and location directly with the agency before travelling.</p>';
  main.prepend(e);
- fetch('data/gia-parishes.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
-  Object.keys(data.parishes||{}).sort().forEach(p=>{if(!coords[p])return;$('#ad-parish').add(new Option(p,p));const entry=data.parishes[p];for(const k of Object.keys(kindNames)){const v=entry[k];if(v?.name&&v?.address)offices.push({parish:p,kind:k,name:v.name,address:v.address,phone:v.phone||''});}});
+ fetch('data/guide-content.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+  const today=new Date().toISOString().slice(0,10);
+  offices=(data.parishOffices||[]).filter(o=>o.reviewedOn<=today && o.expiresOn>=today && /^https:\/\//.test(o.sourceUrl));
+  Object.keys(coords).sort().forEach(p=>$('#ad-parish').add(new Option(p,p)));
   renderOffices();if($('#view-services').classList.contains('active'))loadMap();
  }).catch(()=>{$('#ad-office-count').textContent='Office directory unavailable';$('#ad-office-list').innerHTML='<p>Try the Agency Contacts directory or reload the page.</p>';});
 }
-const filtered=()=>offices.filter(o=>(parish==='all'||parish===o.parish)&&(kind==='all'||kind===o.kind)&&(!search||[o.parish,o.name,o.address,kindNames[o.kind]].join(' ').toLowerCase().includes(search.toLowerCase())));
-const mapUrl=o=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(o.address);
+const filtered=()=>offices.filter(o=>(parish==='all'||o.parishes.includes(parish))&&(kind==='all'||kind===o.kind)&&(!search||[...o.parishes,o.name,o.address,kindNames[o.kind]].join(' ').toLowerCase().includes(search.toLowerCase())));
+const mapUrl=o=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(o.address+', Jamaica');
 function renderOffices(){
  const list=filtered();$('#ad-office-count').textContent=list.length+' '+(list.length===1?'office':'offices');
  $('#ad-offices-title').textContent=parish==='all'?'Offices across Jamaica':parish+' office listings';
- $('#ad-office-list').innerHTML=list.length?list.slice(0,expanded?list.length:4).map(o=>'<article class="ad-office"><span class="ad-office-type">'+esc(o.parish)+' • '+esc(kindNames[o.kind])+'</span><h4>'+esc(o.name)+'</h4><p>'+svg('pin')+esc(o.address)+'</p><div class="ad-office-buttons">'+(o.phone?'<a href="tel:'+esc(o.phone.replace(/[^\d+]/g,''))+'">'+esc(o.phone)+'</a>':'')+'<a target="_blank" rel="noopener noreferrer" href="'+esc(mapUrl(o))+'">Directions ↗</a><button type="button" data-ad-zoom="'+esc(o.parish)+'">View parish</button></div><small>Confirm office services and hours directly.</small></article>').join(''):'<p class="ad-empty">No matching offices. Clear a filter or search another parish.</p>';
+ $('#ad-office-list').innerHTML=list.length?list.slice(0,expanded?list.length:4).map(o=>'<article class="ad-office"><span class="ad-office-type">'+esc(o.parishes.join(' / '))+' • '+esc(kindNames[o.kind])+'</span><h4>'+esc(o.name)+'</h4><p>'+svg('pin')+esc(o.address)+'</p><div class="ad-office-buttons">'+(o.phone?'<a href="tel:'+esc(o.phone.replace(/[^\d+]/g,''))+'">'+esc(o.phone)+'</a>':'')+'<a target="_blank" rel="noopener noreferrer" href="'+esc(mapUrl(o))+'">Directions ↗</a><button type="button" data-ad-zoom="'+esc(parish==='all'?o.parishes[0]:parish)+'">View parish</button></div><small><a href="'+esc(o.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Published agency listing ↗</a> · Confirm local intake and hours before travelling.</small></article>').join(''):'<p class="ad-empty">No matching offices. Clear a filter or search another parish.</p>';
  $('#ad-more-offices').hidden=expanded||list.length<=4;$('#ad-more-offices').textContent='Show all '+list.length+' offices ↓';
  refreshPins(list);
 }
 function refreshPins(list){
  if(!map||!markers)return;markers.clearLayers();
- const counts={};list.forEach(o=>{counts[o.parish]=(counts[o.parish]||0)+1});
+ const counts={};list.forEach(o=>o.parishes.forEach(p=>{if(parish==='all'||p===parish)counts[p]=(counts[p]||0)+1}));
  for(const p of Object.keys(counts)){const point=coords[p];if(!point)continue;
-  const marker=L.marker(point,{icon:L.divIcon({className:'ad-pin-marker',html:'<span>'+svg('pin')+'</span>',iconAnchor:[22,46],iconSize:[44,50]})});
+  const marker=L.marker(point,{title:'View '+p+' office listings',icon:L.divIcon({className:'ad-pin-marker',html:'<span>'+svg('pin')+'</span>',iconAnchor:[22,46],iconSize:[44,50]})});
   marker.bindPopup('<div class="ad-map-popup"><b>'+esc(p)+'</b><span>'+counts[p]+' listed offices</span><p>Approximate parish area</p><button type="button" data-ad-pop-parish="'+esc(p)+'">View listings →</button></div>');marker.addTo(markers);
  }
 }
@@ -133,11 +135,28 @@ function decisionSelect(){
  const wrap=document.createElement('label');wrap.className='ad-decision-chooser';wrap.innerHTML='<span>Select a situation</span><select id="ad-decision-select" aria-label="Select a situation"><option value="">Choose a situation</option>'+b.map((v,i)=>'<option value="'+i+'">'+esc(v.textContent.trim().replace(/\s+/g,' '))+'</option>').join('')+'</select>';native.before(wrap);native.classList.add('ad-hide-decision');
  $('#ad-decision-select').addEventListener('change',e=>{const n=Number(e.target.value);if(e.target.value!==''&&b[n])b[n].click();});
 }
+let menuTrigger;
+function setMenuOpen(open,trigger){
+ const menu=$('#ad-menu');
+ if(!menu)return;
+ menu.hidden=!open;
+ $$('[data-ad-menu]').forEach(button=>{
+  button.setAttribute('aria-controls','ad-menu');
+  button.setAttribute('aria-expanded',String(open));
+ });
+ if(open){menuTrigger=trigger;menu.querySelector('button')?.focus();}
+}
 function listen(){
+ setMenuOpen(false);
+ document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&!$('#ad-menu').hidden&&!document.querySelector('dialog[open]')){
+   setMenuOpen(false);menuTrigger?.focus();
+  }
+ });
  document.addEventListener('click',e=>{
   const b=e.target.closest('[data-ad-nav]');if(b){e.preventDefault();nav(b.dataset.adNav);return;}
   const a=e.target.closest('[data-ad-action]');if(a){e.preventDefault();action(a.dataset.adAction);return;}
-  const m=e.target.closest('[data-ad-menu]');if(m){$('#ad-menu').hidden=!$('#ad-menu').hidden;$$('[data-ad-menu]').forEach(z=>z.setAttribute('aria-expanded',String(!$('#ad-menu').hidden)));return;}
+  const m=e.target.closest('[data-ad-menu]');if(m){setMenuOpen($('#ad-menu').hidden,m);return;}
   const mode=e.target.closest('[data-ad-map-mode]');if(mode){let show=mode.dataset.adMapMode==='map';$('#ad-map-panel').hidden=!show;$$('[data-ad-map-mode]').forEach(b=>{b.classList.toggle('selected',b===mode);b.setAttribute('aria-pressed',String(b===mode));});if(show)loadMap();return;}
   const pin=e.target.closest('[data-ad-pop-parish]');if(pin){focusParish(pin.dataset.adPopParish);$('#ad-offices-title')?.scrollIntoView({block:'nearest'});return;}
   const zoom=e.target.closest('[data-ad-zoom]');if(zoom){$('#ad-map-panel').hidden=false;$$('[data-ad-map-mode]').forEach(b=>b.classList.toggle('selected',b.dataset.adMapMode==='map'));loadMap();focusParish(zoom.dataset.adZoom);$('#ad-map-panel').scrollIntoView({block:'start',behavior:'smooth'});return;}

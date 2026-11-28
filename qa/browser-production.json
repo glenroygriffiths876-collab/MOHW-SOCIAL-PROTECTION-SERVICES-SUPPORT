@@ -1,0 +1,1698 @@
+{
+  "time_utc": "2026-11-28T17:31:26.562590+00:00",
+  "target": "https://socialsupport.beginningconcepts.org/",
+  "axe_sha256": "880970c081707360e64f34cea25ff91892f5bc95675b0776925b9709dd8a68bb",
+  "results": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": [
+        {
+          "check": "home",
+          "passed": true,
+          "detail": {
+            "http": 200,
+            "version": "133.0.6943.0"
+          }
+        },
+        {
+          "check": "home accessibility",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "main menu",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "feedback dialog",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "share dialog",
+          "passed": true,
+          "detail": "https://socialsupport.beginningconcepts.org/"
+        },
+        {
+          "check": "Gia dialog",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "embedded dictionary content",
+          "passed": true
+        },
+        {
+          "check": "accessibility settings, keyboard, board",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "service navigation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "office accessibility",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "14 parish choices, search and map/list",
+          "passed": true,
+          "detail": [
+            "Clarendon",
+            "Hanover",
+            "Kingston",
+            "Manchester",
+            "Portland",
+            "St. Andrew",
+            "St. Ann",
+            "St. Catherine",
+            "St. Elizabeth",
+            "St. James",
+            "St. Mary",
+            "St. Thomas",
+            "Trelawny",
+            "Westmoreland"
+          ]
+        },
+        {
+          "check": "map zoom and parish marker",
+          "passed": true,
+          "detail": "all"
+        },
+        {
+          "check": "programmes, categories, contacts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "six referral steps",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "decision search and referral navigation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "manual reader and PDF download",
+          "passed": true,
+          "detail": {
+            "filename": "MOHW_Social_Protection_Guide_Concept_Full.pdf",
+            "bytes": 12706418
+          }
+        }
+      ],
+      "scans": [
+        {
+          "view": "home",
+          "violations": [],
+          "needs_manual_review": [
+            "color-contrast",
+            "video-caption"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "accessibility-support",
+          "violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".ax-footer > small",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #60758a, background color: #f5f8fc, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "aria-valid-attr-value",
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "offices",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ]
+              ]
+            },
+            {
+              "rule": "aria-command-name",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(1)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(2)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(3)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(4)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(5)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(6)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(7)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(8)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(9)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(10)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(11)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(12)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(13)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(14)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ]
+              ]
+            },
+            {
+              "rule": "link-in-text-block",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[href$=\"leafletjs.com\"]",
+                  "Fix any of the following:\n  The link has insufficient color contrast of 2.55:1 with the surrounding text. (Minimum contrast is 3:1, link text: #0078a8, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "aria-prohibited-attr",
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "programme-search",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "contacts",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ]
+              ]
+            },
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".contact-card:nth-child(1) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(2) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(3) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(4) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(5) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(6) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(7) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "referrals",
+          "violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".refgen-directory-heading > span",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.89 (foreground color: #6c7f95, background color: #f5f9ff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "decision",
+          "violations": [],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        }
+      ],
+      "page_errors": [],
+      "network": [
+        [
+          "cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js",
+          "net::ERR_BLOCKED_BY_ORB"
+        ],
+        [
+          "socialsupport.beginningconcepts.org/assets/gia-introduction.mp4",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "socialsupport.beginningconcepts.org/assets/referral-safety.webp",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "socialsupport.beginningconcepts.org/assets/referral-warmhandoff.webp",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/72/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/72/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/73/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/73/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+          "mixed-content"
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "checks": [
+        {
+          "check": "home",
+          "passed": true,
+          "detail": {
+            "http": 200,
+            "version": "133.0.6943.0"
+          }
+        },
+        {
+          "check": "home accessibility",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "main menu",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "feedback dialog",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "share dialog",
+          "passed": true,
+          "detail": "https://socialsupport.beginningconcepts.org/"
+        },
+        {
+          "check": "Gia dialog",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "embedded dictionary content",
+          "passed": true
+        },
+        {
+          "check": "accessibility settings, keyboard, board",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "service navigation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "office accessibility",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "14 parish choices, search and map/list",
+          "passed": true,
+          "detail": [
+            "Clarendon",
+            "Hanover",
+            "Kingston",
+            "Manchester",
+            "Portland",
+            "St. Andrew",
+            "St. Ann",
+            "St. Catherine",
+            "St. Elizabeth",
+            "St. James",
+            "St. Mary",
+            "St. Thomas",
+            "Trelawny",
+            "Westmoreland"
+          ]
+        },
+        {
+          "check": "map zoom and parish marker",
+          "passed": true,
+          "detail": "all"
+        },
+        {
+          "check": "programmes, categories, contacts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "six referral steps",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "decision search and referral navigation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "manual reader and PDF download",
+          "passed": true,
+          "detail": {
+            "filename": "MOHW_Social_Protection_Guide_Concept_Full.pdf",
+            "bytes": 12706418
+          }
+        }
+      ],
+      "scans": [
+        {
+          "view": "home",
+          "violations": [],
+          "needs_manual_review": [
+            "color-contrast",
+            "video-caption"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "accessibility-support",
+          "violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".ax-footer > small",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #60758a, background color: #f5f8fc, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "aria-valid-attr-value",
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "offices",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ]
+              ]
+            },
+            {
+              "rule": "aria-command-name",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(1)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(2)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(3)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(4)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(5)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(6)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(7)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(8)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(9)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(10)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(11)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(12)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(13)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(14)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ]
+              ]
+            },
+            {
+              "rule": "link-in-text-block",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[href$=\"leafletjs.com\"]",
+                  "Fix any of the following:\n  The link has insufficient color contrast of 2.55:1 with the surrounding text. (Minimum contrast is 3:1, link text: #0078a8, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "aria-prohibited-attr",
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "programme-search",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "contacts",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ]
+              ]
+            },
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".contact-card:nth-child(1) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(2) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(3) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(4) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(5) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(6) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(7) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "referrals",
+          "violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".refgen-directory-heading > span",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.89 (foreground color: #6c7f95, background color: #f5f9ff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "decision",
+          "violations": [],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        }
+      ],
+      "page_errors": [],
+      "network": [
+        [
+          "cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js",
+          "net::ERR_BLOCKED_BY_ORB"
+        ],
+        [
+          "socialsupport.beginningconcepts.org/assets/gia-introduction.mp4",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "socialsupport.beginningconcepts.org/assets/referral-safety.webp",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/71/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/71/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/72/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/72/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/73/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/73/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/74/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/74/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/143/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/143/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/143/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/144/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/144/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/144/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/145/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/145/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/145/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/146/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/146/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/146/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/147/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/147/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/147/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+          "mixed-content"
+        ]
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": [
+        {
+          "check": "home",
+          "passed": true,
+          "detail": {
+            "http": 200,
+            "version": "133.0.6943.0"
+          }
+        },
+        {
+          "check": "home accessibility",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "main menu",
+          "passed": false,
+          "error": "Locator.click: Timeout 5000ms exceeded.\n"
+        },
+        {
+          "check": "feedback dialog",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "share dialog",
+          "passed": true,
+          "detail": "https://socialsupport.beginningconcepts.org/"
+        },
+        {
+          "check": "Gia dialog",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "embedded dictionary content",
+          "passed": true
+        },
+        {
+          "check": "accessibility settings, keyboard, board",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "service navigation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "office accessibility",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "14 parish choices, search and map/list",
+          "passed": true,
+          "detail": [
+            "Clarendon",
+            "Hanover",
+            "Kingston",
+            "Manchester",
+            "Portland",
+            "St. Andrew",
+            "St. Ann",
+            "St. Catherine",
+            "St. Elizabeth",
+            "St. James",
+            "St. Mary",
+            "St. Thomas",
+            "Trelawny",
+            "Westmoreland"
+          ]
+        },
+        {
+          "check": "map zoom and parish marker",
+          "passed": true,
+          "detail": "all"
+        },
+        {
+          "check": "programmes, categories, contacts",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "six referral steps",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "decision search and referral navigation",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "check": "manual reader and PDF download",
+          "passed": true,
+          "detail": {
+            "filename": "MOHW_Social_Protection_Guide_Concept_Full.pdf",
+            "bytes": 12706418
+          }
+        }
+      ],
+      "scans": [
+        {
+          "view": "home",
+          "violations": [],
+          "needs_manual_review": [
+            "color-contrast",
+            "video-caption"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "accessibility-support",
+          "violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".ax-footer > small",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #60758a, background color: #f5f8fc, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "aria-valid-attr-value",
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "offices",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ]
+              ]
+            },
+            {
+              "rule": "aria-command-name",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(1)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(2)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(3)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(4)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(5)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(6)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(7)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(8)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(9)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(10)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(11)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(12)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(13)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ],
+                [
+                  ".leaflet-marker-icon.ad-pin-marker.leaflet-interactive:nth-child(14)",
+                  "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+                ]
+              ]
+            },
+            {
+              "rule": "link-in-text-block",
+              "impact": "serious",
+              "targets": [
+                [
+                  "a[href$=\"leafletjs.com\"]",
+                  "Fix any of the following:\n  The link has insufficient color contrast of 2.55:1 with the surrounding text. (Minimum contrast is 3:1, link text: #0078a8, surrounding text: #333333)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "aria-prohibited-attr",
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "programme-search",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "contacts",
+          "violations": [
+            {
+              "rule": "aria-allowed-attr",
+              "impact": "critical",
+              "targets": [
+                [
+                  "button[data-cr-tab=\"locations\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"programmes\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"false\""
+                ],
+                [
+                  "button[data-cr-tab=\"contacts\"]",
+                  "Fix all of the following:\n  ARIA attribute is not allowed: aria-selected=\"true\""
+                ]
+              ]
+            },
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".contact-card:nth-child(1) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(2) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(3) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(4) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(5) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(6) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ],
+                [
+                  ".contact-card:nth-child(7) > .verify-label",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.72 (foreground color: #757b94, background color: #fff0d5, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "referrals",
+          "violations": [
+            {
+              "rule": "color-contrast",
+              "impact": "serious",
+              "targets": [
+                [
+                  ".refgen-directory-heading > span",
+                  "Fix any of the following:\n  Element has insufficient color contrast of 3.89 (foreground color: #6c7f95, background color: #f5f9ff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+                ]
+              ]
+            }
+          ],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        },
+        {
+          "view": "decision",
+          "violations": [],
+          "needs_manual_review": [
+            "color-contrast"
+          ],
+          "overflow": 0
+        }
+      ],
+      "page_errors": [],
+      "network": [
+        [
+          "cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js",
+          "net::ERR_BLOCKED_BY_ORB"
+        ],
+        [
+          "socialsupport.beginningconcepts.org/assets/gia-introduction.mp4",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/71/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/71/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/72/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/72/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/73/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/73/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/74/114.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/8/74/115.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/144/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/144/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/144/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/145/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/145/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/145/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/146/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/146/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/146/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/147/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/147/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/147/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/148/228.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/148/229.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "tile.openstreetmap.org/9/148/230.png",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l0uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l1uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l2uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l3uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l5uum.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l6uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc53fwrk3iltcvneqg7ca725jhhknnqk6l9uumjng.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia0zl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1pl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia1zl7.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia25l7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2jl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2pl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/inter-ucc73fwrk3iltehus_nvmrmxcp50sjia2zl7suc.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+          "mixed-content"
+        ],
+        [
+          "www.startasl.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+          "mixed-content"
+        ]
+      ]
+    }
+  ]
+}

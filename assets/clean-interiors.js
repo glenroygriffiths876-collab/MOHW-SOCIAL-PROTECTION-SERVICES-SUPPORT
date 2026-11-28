@@ -95,42 +95,106 @@ function paintReferral(){
  $$('#cr-progress button').forEach((b,i)=>{b.classList.toggle('completed',i<=activeStep);b.setAttribute('aria-current',i===activeStep?'step':'false')});
  $('#cr-ref-prev').disabled=activeStep===0;$('#cr-ref-next').innerHTML=activeStep===5?'Find services '+icon('arrow'):'Next step '+icon('arrow');
 }
+const topics = [
+ ['Immediate danger', null],
+ ['Food or financial hardship', /food|feeding|cash|poverty|poor relief|financial assistance|PATH\b/i],
+ ['Housing or homelessness', /homeless|housing|drop.in|shelter/i],
+ ['Health or treatment costs', /health|medical|medicine|pharmac|diagnos|treatment|dialysis/i],
+ ['Disability or caregiving', /disabil|assistive|caregiv|hearing|autism|rehabilitation/i],
+ ['Family or child support', /child|parent|family|maternal|school|adolescen/i],
+ ['Work, training or income', /employ|training|entrepreneur|farmer|agricultur|livelihood/i],
+ ['Older person or pension', /elderly|senior|pension|older (?:person|people)/i],
+ ['Violence, abuse or victim support', /violence|victim|abuse|trafficking|protection order/i],
+ ['Mental health or substance use', /mental health|psychosocial|substance|drug abuse/i],
+ ['Disaster or fire recovery', /disaster|hurricane|fire relief/i],
+ ['Identity documents or registration', /birth certificate|civil registration|identification|registrar/i]
+];
+const choices = new Set(), barriers = new Set();
+let dcStage=1, dcRoute=null, dcQuery='', dcParish='';
+const today = () => new Date().toISOString().slice(0,10);
+function fresh(row){return row.reviewedOn && row.reviewedOn<=today() && row.expiresOn>=today() && /^https:\/\//.test(row.sourceUrl);}
+function currentClaims(name){
+ const meta=guide.serviceMetadata?.[name]||{};
+ if(['conflicting','historical','unverified','discontinued','suspended'].includes(meta.verification?.status))return [];
+ const claims=(meta.publishedClaims||[]).filter(fresh);
+ if(claims.some(c=>c.field==='status' && /closed|suspended|discontinued|historical/i.test(c.value)))return [];
+ return claims;
+}
+function routesFor(index){
+ if(!topics[index][1])return [];
+ return guide.programmes.filter(p=>{
+  const claims=currentClaims(p.name).filter(c=>['scope','existence'].includes(c.field));
+  return claims.length && topics[index][1].test([p.name,...claims.map(c=>c.value)].join(' '));
+ });
+}
+function safetyMarkup(kinds){
+ const routes=(guide?.emergencyRoutes||[]).filter(r=>fresh(r)&&kinds.includes(r.kind));
+ return routes.map(r=>'<p><strong>'+E(r.label)+'</strong> <a href="tel:'+E(r.number.replace(/[^0-9+]/g,''))+'">'+E(r.number)+'</a> · <a href="'+E(r.sourceUrl)+'" target="_blank" rel="noopener">Source</a></p>').join('') || '<p>Contact local emergency services for immediate danger or a medical emergency.</p>';
+}
 function buildDecision(){
  const v=$('#view-decision');if(!v)return;
  const host=document.createElement('div');host.id='cr-decision';host.className='cr-page cr-decision';
  host.innerHTML=hero('Help me choose','assets/decision-options.webp','Community members exploring support options','')+
- '<div class="cr-decision-body dc-workspace"><div class="dc-top"><small>GUIDED DECISION SUPPORT</small><h2>Find the right starting point.</h2><p>Explore the guide without entering personal client information.</p></div><nav class="dc-progress" aria-label="Decision stages"><button data-dc-stage="1" type="button">1 · Situation</button><button data-dc-stage="2" type="button" disabled>2 · Support</button><button data-dc-stage="3" type="button" disabled>3 · Next steps</button></nav><div id="dc-content" aria-live="polite"><p>Loading guide…</p></div><aside class="cr-danger"><span>'+icon('alert')+'</span><div><strong>Immediate danger or medical emergency?</strong><p>Follow approved emergency and safeguarding procedures first.</p></div></aside></div>';
+ '<div class="cr-decision-body dc-workspace"><div class="dc-top"><h2>Find a starting point</h2><p>Select the needs that matter to you. You can explore without entering personal details.</p></div><details class="cr-disclosure" id="dc-safety"><summary>Immediate danger or medical emergency</summary><div id="dc-safety-lines"></div></details><nav class="dc-progress" aria-label="Decision stages"><button data-dc-stage="1" type="button">1 · Needs</button><button data-dc-stage="2" type="button" disabled>2 · Support</button><button data-dc-stage="3" type="button" disabled>3 · Next steps</button></nav><div id="dc-content"><p>Loading guide…</p></div></div>';
  v.prepend(host);v.classList.add('cr-ready');
  host.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return;
- if(b.dataset.dcStage){dcStage=Number(b.dataset.dcStage);paintDecisionResults();return;}
- if(b.dataset.dcSituation!==undefined){activeDecision=b.dataset.dcSituation;dcRoute=null;dcStage=2;paintDecisionResults();return;}
- if(b.dataset.dcRoute!==undefined){dcRoute=Number(b.dataset.dcRoute);dcStage=3;paintDecisionResults();return;}
- if(b.id==='dc-referral'){openNative('referrals');return;}
- if(b.id==='dc-services'){goServices('locations');return;}
- if(b.id==='dc-reset'){activeDecision=null;dcRoute=null;dcStage=1;dcQuery='';paintDecisionResults();}
- if(b.id==='dc-retry')location.reload();
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.dcSituation!==undefined){
+   const i=Number(b.dataset.dcSituation);
+   choices.has(i)?choices.delete(i):choices.add(i);dcRoute=null;
+   b.setAttribute('aria-pressed',String(choices.has(i)));
+   $('#dc-safety').open=choices.has(0);
+   updateStages();return;
+  }
+  if(b.dataset.dcStage){dcStage=Number(b.dataset.dcStage);}
+  else if(b.dataset.dcRoute!==undefined){dcRoute=guide.programmes.find(p=>p.name===b.dataset.dcRoute);dcStage=3;}
+  else if(b.id==='dc-services'){
+   goServices('locations');const select=$('#ad-parish');
+   if(select){select.value=dcParish||'all';select.dispatchEvent(new Event('change',{bubbles:true}));}
+   return;
+  }
+  else if(b.id==='dc-directory'){goServices('programmes','programmes');return;}
+  else if(b.id==='dc-referral'){openNative('referrals');const select=$('#rgService');if(select && dcRoute){const o=[...select.options].find(o=>o.value===dcRoute.name || o.text===dcRoute.name);if(o){select.value=o.value;select.dispatchEvent(new Event('change',{bubbles:true}));}}return;}
+  else if(b.id==='dc-reset'){choices.clear();barriers.clear();dcStage=1;dcRoute=null;dcQuery='';dcParish='';$('#dc-safety').open=false;}
+  else if(b.id==='dc-retry'){location.reload();return;}else return;
+  paintDecisionResults();$('#dc-heading')?.focus();
  });
  host.addEventListener('input',e=>{if(e.target.id==='dc-query'){dcQuery=e.target.value;paintDecisionList();}});
+ host.addEventListener('change',e=>{
+  if(e.target.id==='dc-parish')dcParish=e.target.value;
+  if(e.target.name==='dc-barrier'){if(e.target.checked)barriers.add(e.target.value);else barriers.delete(e.target.value);}
+ });
 }
-let dcStage=1,dcRoute=null,dcQuery='';
-const dcIcons=['♡','⌂','☀','↗','♿','!','✿','✚','✚','♡','!','⌂','♡'];
-function dcRoutes(){return (guide?.decision||[]).filter(r=>r.situation===activeDecision);}
+function updateStages(){
+ $$('#cr-decision [data-dc-stage]').forEach(b=>{const n=Number(b.dataset.dcStage);b.disabled=n===2&&!choices.size||n===3&&!dcRoute;b.setAttribute('aria-current',n===dcStage?'step':'false');});
+}
 function paintDecisionList(){
  const list=$('#dc-list');if(!list)return;
- const all=guide?.decision||[],groups=[...new Set(all.map(r=>r.situation))];
- const q=dcQuery.toLowerCase().trim().split(/\s+/).filter(Boolean);
- const matches=groups.filter(s=>{const hay=[s,decisionLabels[s],...all.filter(r=>r.situation===s).flatMap(r=>[r.options,r.provider]),/Disability/.test(s)?'blind blindness deaf hearing vision wheelchair impairment':''].join(' ').toLowerCase();return q.every(t=>hay.includes(t));});
- list.innerHTML=matches.length?matches.map(s=>'<button type="button" data-dc-situation="'+E(s)+'"><i aria-hidden="true">'+dcIcons[groups.indexOf(s)%dcIcons.length]+'</i><strong>'+E(decisionLabels[s]||s)+'</strong><small>'+all.filter(r=>r.situation===s).length+' support options →</small></button>').join(''):'<p>No matching situations. Try another term or browse the full directory.</p>';
+ list.innerHTML=topics.map(([label],i)=>label.toLowerCase().includes(dcQuery.trim().toLowerCase())?'<button type="button" data-dc-situation="'+i+'" aria-pressed="'+choices.has(i)+'"><strong>'+E(label)+'</strong></button>':'').join('') || '<p>No matching needs. Try a broader term.</p>';
 }
 function paintDecisionResults(){
  const root=$('#dc-content');if(!root||!guide)return;
- $$('#cr-decision [data-dc-stage]').forEach(b=>{const n=Number(b.dataset.dcStage);b.disabled=n===2&&!activeDecision||n===3&&dcRoute===null;b.setAttribute('aria-current',n===dcStage?'step':'false');});
- if(dcStage===1){root.innerHTML='<h3>What is the main situation?</h3><label class="cr-decision-search">'+icon('search')+'<input id="dc-query" type="search" placeholder="Search needs, services or agencies" value="'+E(dcQuery)+'"></label><div id="dc-list"></div>';paintDecisionList();return;}
- const routes=dcRoutes(),label=decisionLabels[activeDecision]||activeDecision;
- if(dcStage===2){root.innerHTML='<h3>'+E(label)+'</h3><p>Which support option best matches the person’s needs? Select one to explore the next step.</p><div class="dc-routes">'+routes.map((r,i)=>'<button type="button" data-dc-route="'+i+'"><small>OPTION '+(i+1)+'</small><strong>'+E(r.options)+'</strong><span>'+E(r.provider)+'</span><b>Explore this option →</b></button>').join('')+'</div>';return;}
- const r=routes[dcRoute];if(!r){dcStage=2;paintDecisionResults();return;}
- root.innerHTML='<h3>Your selected pathway</h3><div class="dc-summary"><small>'+E(label)+'</small><h3>'+E(r.options)+'</h3><p><strong>Provider:</strong> '+E(r.provider)+'</p><p>Confirm eligibility, documents and availability directly with the provider. Obtain consent before making a referral.</p></div><div class="dc-actions"><button id="dc-services" type="button">Find agency contacts</button><button id="dc-referral" type="button">Open referral guide →</button><button id="dc-reset" type="button">Start again</button></div><p>Selected pathway is displayed here for reference; no client data is saved or transferred.</p>';
+ $('#dc-safety-lines').innerHTML=safetyMarkup(['emergency','child-report']);
+ const next='<button data-dc-stage="2" type="button">View support options →</button>';
+ if(dcStage===1){
+  const parishes=[...new Set((guide.parishOffices||[]).flatMap(o=>o.parishes))].sort();
+  root.innerHTML='<h3 id="dc-heading" tabindex="-1">What do you need help with?</h3><label class="cr-decision-search">Filter needs <input id="dc-query" type="search" value="'+E(dcQuery)+'"></label><div id="dc-list"></div><label>Parish (optional) <select id="dc-parish"><option value="">Any parish</option>'+parishes.map(p=>'<option '+(p===dcParish?'selected':'')+'>'+E(p)+'</option>').join('')+'</select></label><fieldset><legend>Anything that makes access difficult?</legend>'+['Transport','Missing documents','Accessible communication'].map(v=>'<label><input type="checkbox" name="dc-barrier" value="'+v+'" '+(barriers.has(v)?'checked':'')+'> '+v+'</label>').join(' ')+'</fieldset><div class="dc-actions">'+next+'</div>';
+  paintDecisionList();
+ }else if(dcStage===2){
+  root.innerHTML='<h3 id="dc-heading" tabindex="-1">Support for your selected needs</h3>'+([...choices].sort((a,b)=>a-b).map(i=>{
+   if(i===0)return '<section><h4>Immediate safety</h4>'+safetyMarkup(['emergency','child-report'])+'</section>';
+   const routes=routesFor(i);
+   const help=i===8?safetyMarkup(['child-report','crisis','support']):'';
+   return '<section><h4>'+E(topics[i][0])+'</h4>'+help+(routes.length?'<div class="dc-routes">'+routes.map(p=>'<button type="button" data-dc-route="'+E(p.name)+'">'+E(p.name)+'</button>').join('')+'</div>':'<p>A programme match with current published evidence is still under review. Use the directory to ask the provider about options.</p>')+'</section>';
+  }).join(''))+'<div class="dc-actions"><button id="dc-services" type="button">Find offices'+(dcParish?' serving '+E(dcParish):' by parish')+'</button><button id="dc-directory" type="button">Browse all profiles</button></div>';
+ }else if(dcRoute){
+  const items=currentClaims(dcRoute.name);root.innerHTML='<h3 id="dc-heading" tabindex="-1">'+E(dcRoute.name)+'</h3>'+items.map(c=>'<p>'+E(c.value)+' · <a href="'+E(c.sourceUrl)+'" target="_blank" rel="noopener">Published source</a></p>').join('')+'<p>The agency confirms eligibility, current intake and local availability.</p>';
+ }
+ if(dcStage>1){
+  const advice={'Transport':'Ask whether telephone intake or a closer office is available before travelling.','Missing documents':'Ask which alternative documents the provider accepts.','Accessible communication':'Ask the provider which communication support it can arrange.'};
+  root.insertAdjacentHTML('beforeend',[...barriers].map(v=>'<p>'+E(advice[v])+'</p>').join('')+'<div class="dc-actions">'+(dcStage===3?'<button id="dc-services" type="button">Find parish offices</button><button id="dc-referral" type="button">Prepare a referral</button>':'')+'<button id="dc-reset" type="button">Start again</button></div>');
+ }
+ updateStages();
 }
 function moveNode(selector,where){
  const src=$(selector),target=$(where);if(src&&target)target.append(src);
@@ -141,9 +205,9 @@ function buildServices(){
  shell.innerHTML=hero('Find services','assets/services-explore.webp','Jamaican community navigators exploring services together','')+
  '<div class="cr-service-body"><h2>What are you looking for?</h2>'+
  '<nav id="cr-tabs" class="cr-tabs" aria-label="Ways to find support">'+
- '<button type="button" data-cr-tab="locations" class="selected" aria-selected="true">'+icon('pin')+'Offices & map</button>'+
- '<button type="button" data-cr-tab="programmes" aria-selected="false">'+icon('book')+'Programmes & needs</button>'+
- '<button type="button" data-cr-tab="contacts" aria-selected="false">Agency contacts</button>'+
+ '<button type="button" data-cr-tab="locations" class="selected" aria-pressed="true">'+icon('pin')+'Offices & map</button>'+
+ '<button type="button" data-cr-tab="programmes" aria-pressed="false">'+icon('book')+'Programmes & needs</button>'+
+ '<button type="button" data-cr-tab="contacts" aria-pressed="false">Agency contacts</button>'+
  '</nav>'+
  '<div class="cr-tabpanel" id="cr-panel-locations"></div>'+
  '<div class="cr-tabpanel" id="cr-panel-programmes" hidden><div class="cr-subtabs" id="cr-internal-tabs"><button type="button" class="selected" data-cr-browse="programmes">Programmes</button><button type="button" data-cr-browse="categories">By type of support</button></div>'+
@@ -170,7 +234,7 @@ function buildServices(){
   const b=e.target.closest('[data-cr-tab]');if(b){switchService(b.dataset.crTab);return;}
   const sub=e.target.closest('[data-cr-browse]');if(sub){switchBrowse(sub.dataset.crBrowse);return;}
   const more=e.target.closest('[data-cr-show]');if(more){
-   const key=more.dataset.crShow,area=$('#cr-'+key+'-native')||$('#cr-contacts-native');
+   const key=more.dataset.crShow,area=$('#cr-'+({programmes:'programme',categories:'category',contacts:'contacts'}[key])+'-native');
    area?.classList.add('cr-expanded');more.hidden=true;return;
   }
  });
@@ -189,7 +253,7 @@ function buildServices(){
  syncDropdown('programmeFilters','cr-programme-filter','data-prog-filter');
  syncDropdown('categoryFilters','cr-category-filter','data-cat-filter');
  for(const [key,selector] of [['programmes','#programmeCards'],['categories','#categoryCards'],['contacts','#contactCards']]){
-  const list=$(selector),btn=$('[data-cr-show="'+key+'"]'),area=$('#cr-'+(key==='programmes'?'programme':'category')+'-native')||$('#cr-contacts-native');
+  const list=$(selector),btn=$('[data-cr-show="'+key+'"]'),area=$('#cr-'+({programmes:'programme',categories:'category',contacts:'contacts'}[key])+'-native');
   if(!list||!btn)return;
   const check=()=>{if(!area?.classList.contains('cr-expanded'))btn.hidden=$$('article',list).length<=7;else btn.hidden=true;};
   new MutationObserver(check).observe(list,{childList:true});
@@ -201,7 +265,7 @@ function buildServices(){
 function switchService(id){
  if(!['locations','programmes','contacts'].includes(id))id='locations';
  serviceTab=id;
- $$('#cr-tabs button').forEach(b=>{const a=b.dataset.crTab===id;b.classList.toggle('selected',a);b.setAttribute('aria-selected',String(a));});
+ $$('#cr-tabs button').forEach(b=>{const a=b.dataset.crTab===id;b.classList.toggle('selected',a);b.setAttribute('aria-pressed',String(a));});
  $$('.cr-tabpanel').forEach(p=>p.hidden=p.id!=='cr-panel-'+id);
  if(id==='locations')setTimeout(()=>{if(typeof L!=='undefined'){$('#ad-map-panel')?.hidden===false&&window.dispatchEvent(new Event('resize'));}},100);
 }

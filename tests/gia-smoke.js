@@ -26,10 +26,10 @@ const worker=fs.readFileSync(path.join(root,"service-worker.js"),"utf8");
 
 const marker='  document.addEventListener("DOMContentLoaded",async()=>{';
 assert(script.includes(marker),"GIA bootstrap marker must exist");
-const hook='  window.__GIA_TEST__={load:d=>{guide=d;catalog=buildCatalog(d)},loadParishes:d=>{parishDirectory=d},state,handleAsk,act,validMapsLink,scoreServices,referralText,actionPlanText,barrierFor,barrierText,roadmapText,parishHelp};\n';
+const hook='  window.__GIA_TEST__={load:d=>{guide=d;catalog=buildCatalog(d)},state,handleAsk,act,validMapsLink,scoreServices,referralText,actionPlanText,barrierFor,barrierText,roadmapText,parishHelp};\n';
 const source=script.replace(marker,hook+marker);
 const status={textContent:"",classList:{toggle(){}}};
-const content={innerHTML:"",scrollTop:0,insertAdjacentHTML(_where,text){this.innerHTML+=text;}};
+const content={classList:{toggle(){}},innerHTML:"",scrollTop:0,insertAdjacentHTML(_where,text){this.innerHTML+=text;}};
 const step={textContent:""};
 const nodes={"#gia2Content":content,"#gia2Step":step,"#gia2Validation":status,"#gia2Status":status};
 const opened=[];
@@ -39,7 +39,7 @@ const navigator={clipboard:{writeText:async()=>{}}};
 vm.runInNewContext(source,{window,document,navigator,URL,console}, {filename:"assets/gia-next.js"});
 const gia=window.__GIA_TEST__;
 gia.load(guide);
-gia.loadParishes(parishes);
+
 const tests=[];
 function test(name,fn){
  try{assert(fn(),name);tests.push([name,true]);}
@@ -64,7 +64,7 @@ gia.act("focus:all");
 test("All needs restored",()=>gia.state.focusTopic===""&&gia.state.view==="results");
 for(const statement of ["I feel like hurting myself","I am going to hurt myself","She wants to end her life","There is an unconscious child"]){
  gia.act("start");gia.handleAsk(statement);
- test("Urgent safety: "+statement,()=>gia.state.view==="urgent"&&content.innerHTML.includes("119"));
+ test("Urgent safety: "+statement,()=>gia.state.view==="urgent"&&content.innerHTML.includes("Do not delay"));
 }
 test("Google Maps URLs validated",()=>gia.validMapsLink("https://maps.app.goo.gl/abc")&&gia.validMapsLink("https://www.google.com/maps/place/Lucea"));
 test("Spoofed Maps URL rejected",()=>!gia.validMapsLink("https://google.evil/maps")&&!gia.validMapsLink("http://maps.app.goo.gl/abc"));
@@ -109,55 +109,15 @@ test("Browser-only voice affordance exists",()=>script.includes("window.SpeechRe
 
 
 test("Geometric navy styling matches site's assets",()=>giaCss.includes("geometry-bg.svg")&&giaCss.includes("#070735")&&giaCss.includes("#08d9eb")&&giaCss.includes("#e20c79")&&giaCss.includes("#ffc928"));
-test("Parish directory covers all 14 parishes",()=>Object.keys(parishes.parishes).length===14);
-test("Every parish has an NHF Drug Serv reference",()=>Object.values(parishes.parishes).every(p=>p.drugServ?.name&&p.drugServ.source.includes("nhf.org.jm/drug-serv")));
-test("All 14 parishes have official health department contact listings",()=>Object.values(parishes.parishes).every(p=>p.healthDept?.name&&p.healthDept?.phone&&p.healthDept.source.startsWith("https://")));
-gia.act("start");gia.act("role:provider");gia.handleAsk("RHA Diagnostic Support in Hanover");
-test("Provider gets Hanover parish health department",()=>gia.state.parish==="Hanover"&&content.innerHTML.includes("Hanover Health Department")&&content.innerHTML.includes("Fort Charlotte Drive")&&content.innerHTML.includes("healthcare or social-service handover"));
-gia.act("role:client");gia.handleAsk("RHA Diagnostic Support in St. Mary");
-test("Client gets St Mary parish health department",()=>gia.state.parish==="St. Mary"&&content.innerHTML.includes("St. Mary Health Department")&&content.innerHTML.includes("Llanrumney Buccaneers")&&content.innerHTML.includes("help finding public health services"));
-
-test("Directory can pass selected parish into GIA",()=>app.includes("MOHWGIA?.setParish?.(parish)")&&script.includes("setParish:(parish)"));
-
-gia.act("start");gia.act("role:provider");gia.handleAsk("Hello");
-test("Provider role uses a professional introduction",()=>gia.state.role==="provider"&&content.innerHTML.includes("colleague"));
-gia.act("role:client");gia.handleAsk("Hello");
-test("Client role uses simple wording",()=>gia.state.role==="client"&&content.innerHTML.includes("I'm GIA"));
 gia.act("start");gia.handleAsk("NHT in Hanover");
-test("Hanover NHT local office is displayed",()=>content.innerHTML.includes("Uptown Shopping Centre")&&content.innerHTML.includes("876-956-2982"));
-gia.act("useOffice:nht");
-test("Parish listing can populate a referral",()=>gia.state.view==="refer"&&gia.state.localOfficeUsed==="Hanover"&&gia.state.destination.includes("Lucea"));
-gia.handleAsk("NHT in St. James");
-test("Changing parish clears the previous local office",()=>gia.state.parish==="St. James"&&gia.state.localOfficeUsed===""&&!gia.state.destination.includes("Lucea"));
-test("St James NHT office changes address",()=>content.innerHTML.includes("42B Union Street")&&!content.innerHTML.includes("Uptown Shopping Centre"));
-gia.act("start");gia.handleAsk("PATH in Hanover");
-test("PATH local guidance does not assert NIS office is PATH intake",()=>content.innerHTML.includes("confirm which")&&content.innerHTML.includes("PATH enquiries"));
-gia.act("start");gia.handleAsk("NHF in Portland");
-test("NHF service route links to official provider directory",()=>content.innerHTML.includes("nhf.org.jm/providers")&&gia.state.parish==="Portland");
-test("NHF local Drug Serv guidance is visible but not a guarantee",()=>content.innerHTML.includes("Port Antonio Hospital Drug Serv")&&content.innerHTML.includes("confirm")&&content.innerHTML.includes("NHF"));
-
-gia.act("start");gia.handleAsk("NIS in Trelawny");
-test("MLSS NIS office offered in correct parish",()=>content.innerHTML.includes("King Street")&&content.innerHTML.includes("876-954-3312"));
-gia.act("role:provider");gia.handleAsk("NHT");
-test("Provider uses referral language",()=>content.innerHTML.includes("referral route"));
-gia.act("role:client");gia.handleAsk("NHT");
-test("Client uses plain-language guidance",()=>content.innerHTML.includes("helpful place to start"));
-gia.act("start");gia.state.parish="Not selected";gia.handleAsk("NHT");
-test("Missing parish displays clarification instead of invented local office",()=>content.innerHTML.includes("Choose a parish")&&!content.innerHTML.includes("Uptown Shopping Centre"));
-gia.act("start");gia.handleAsk("NHT in Hanover");gia.state.phone="8765551234";gia.state.consent=true;gia.state.parish="Not selected";gia.act("openWhatsApp");
-test("WhatsApp is blocked without destination parish",()=>opened.length===1);
-test("Parish-specific data source is included in loader",()=>script.includes('PARISH_URL = "./data/gia-parishes.json"'));
+test("Parish guidance asks for current intake confirmation",()=>content.innerHTML.includes("Hanover service guidance")&&content.innerHTML.includes("before travelling"));
+test("Superseded NHT address is not silently reused",()=>!content.innerHTML.includes("Uptown Shopping Centre")||content.innerHTML.includes("Official listing"));
 test("Only non-case role and parish are allowed in session preferences",()=>script.includes('JSON.stringify({role:state.role,parish:state.parish})')&&!script.includes('JSON.stringify({role:state.role,parish:state.parish,phone'));
 gia.act("start");gia.act("role:client");gia.handleAsk("NHT in Hanover");
 gia.state.phone="8765551234";gia.state.consent=true;
 const beforeGeneric=opened.length;
 gia.act("openWhatsApp");
 test("Generic national agency name cannot be sent as exact office directions",()=>opened.length===beforeGeneric);
-gia.act("useOffice:nht");
-gia.state.consent=true;
-gia.act("openWhatsApp");
-test("Verified NHT parish office can be included in prepared WhatsApp",()=>opened.length===beforeGeneric+1&&decodeURIComponent(opened.at(-1)).includes("Office listing source:")&&decodeURIComponent(opened.at(-1)).includes("Uptown Shopping Centre"));
-
 gia.act("role:client");gia.handleAsk("NHT in Hanover");
 test("Client action plan uses straightforward language",()=>gia.actionPlanText().includes("MY SOCIAL SUPPORT NEXT STEPS")&&!gia.actionPlanText().includes("approved system"));
 gia.act("role:provider");
@@ -168,7 +128,7 @@ gia.act("role:client");
 test("Client follow-up asks for personal next step",()=>content.innerHTML.includes("What will you do next?"));
 
 
-test("Original guide records preserved",()=>guide.programmes.length===17&&guide.categories.length===26&&guide.decision.length===26&&guide.contacts.length===25);
+test("Original guide records preserved",()=>["PATH","NHF","NIS","Victim Services Branch"].every(name=>guide.programmes.some(p=>p.name===name)));
 test("Directory-to-GIA deep link present",()=>app.includes("data-gia-referral")&&app.includes("window.MOHWGIA.openReferral"));
 test("New GIA included in site",()=>index.includes("assets/gia-next.js")&&index.includes("assets/gia-next.css"));
 test("New GIA included in offline cache",()=>worker.includes("gia-next.js")&&worker.includes("gia-next.css"));

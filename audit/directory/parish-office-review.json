@@ -1,0 +1,694 @@
+[
+  {
+    "id": "healthDept-kingston-st-andrew",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "kind": "healthDept",
+    "name": "Kingston and St. Andrew Health Department",
+    "address": "1A Caledonia Crescent, Cross Roads, Kingston 5",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-st-catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "kind": "healthDept",
+    "name": "St. Catherine Health Department",
+    "address": "Burke Road, Spanish Town",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-st-thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "kind": "healthDept",
+    "name": "St. Thomas Health Department",
+    "address": "54 Lyssons Road, Morant Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-st-ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "kind": "healthDept",
+    "name": "St. Ann Health Department",
+    "address": "2 Owen Sound Drive, St. Ann’s Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-st-mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "kind": "healthDept",
+    "name": "St. Mary Health Department",
+    "address": "Llanrumney Buccaneers, Port Maria",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-portland",
+    "parishes": [
+      "Portland"
+    ],
+    "kind": "healthDept",
+    "name": "Portland Health Department",
+    "address": "Smatt Road, Port Antonio",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "kind": "healthDept",
+    "name": "Clarendon Health Department",
+    "address": "1–3 Jackson Street, Denbigh",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "kind": "healthDept",
+    "name": "Manchester Health Department",
+    "address": "Ward Avenue, Mandeville",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-st-elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "kind": "healthDept",
+    "name": "St. Elizabeth Health Department",
+    "address": "High Street, Black River",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-st-james",
+    "parishes": [
+      "St. James"
+    ],
+    "kind": "healthDept",
+    "name": "St. James Health Department",
+    "address": "Creek Street, Montego Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "kind": "healthDept",
+    "name": "Hanover Health Department",
+    "address": "Fort Charlotte Drive, Lucea",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "kind": "healthDept",
+    "name": "Westmoreland Health Department",
+    "address": "Barracks Road, Savanna-la-Mar",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "kind": "healthDept",
+    "name": "Trelawny Health Department",
+    "address": "Rodney Street, Falmouth",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-kingston-st-andrew",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "kind": "nht",
+    "name": "NHT Head Office",
+    "address": "4 Park Boulevard, Kingston 5",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-st-catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "kind": "nht",
+    "name": "NHT St. Catherine Branch",
+    "address": "Twickenham, opposite Registrar General’s Department",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-st-james",
+    "parishes": [
+      "St. James"
+    ],
+    "kind": "nht",
+    "name": "NHT St. James Branch",
+    "address": "42B Union Street, Montego Bay",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "kind": "nht",
+    "name": "NHT Clarendon Branch",
+    "address": "55 Manchester Avenue, May Pen",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-st-ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "kind": "nht",
+    "name": "NHT St. Ann Branch",
+    "address": "28 Graham Street, Ocho Rios",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "kind": "nht",
+    "name": "NHT Westmoreland Branch",
+    "address": "123 Great George Street, Savanna-la-Mar",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "kind": "nht",
+    "name": "NHT Manchester Branch",
+    "address": "Lot 22 Caledonia Mall, 3½ Caledonia Road, Mandeville",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-st-mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "kind": "nht",
+    "name": "NHT St. Mary Service Centre",
+    "address": "64 Stennett Street, Port Maria",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-st-thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "kind": "nht",
+    "name": "NHT St. Thomas Service Centre",
+    "address": "2 Georges Street, Morant Bay",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "kind": "nht",
+    "name": "NHT Hanover Service Centre",
+    "address": "Uptown Shopping Centre, Moseley Drive, Lucea",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "kind": "nht",
+    "name": "NHT Trelawny Service Centre",
+    "address": "85 Market Street, Falmouth",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-portland",
+    "parishes": [
+      "Portland"
+    ],
+    "kind": "nht",
+    "name": "NHT Portland Service Centre",
+    "address": "28 Harbour Street, Port Antonio",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "nht-st-elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "kind": "nht",
+    "name": "NHT St. Elizabeth Service Centre",
+    "address": "109 Main Street, Santa Cruz",
+    "sourceUrl": "https://nht.gov.jm/contact",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "kind": "drugServ",
+    "name": "Noel Holmes Hospital Drug Serv",
+    "address": "Fourth Charles Drive, Lucea",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-st-james",
+    "parishes": [
+      "St. James"
+    ],
+    "kind": "drugServ",
+    "name": "St. James Type 5 Health Centre Drug Serv",
+    "address": "Payne Street, Montego Bay",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "kind": "drugServ",
+    "name": "May Pen Hospital Drug Serv",
+    "address": "Manchester Avenue, May Pen",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-st-catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "kind": "drugServ",
+    "name": "Spanish Town Hospital Drug Serv",
+    "address": "Burke Road, Spanish Town",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-st-elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "kind": "drugServ",
+    "name": "Black River Hospital Drug Serv",
+    "address": "45 High Street, Black River",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-st-mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "kind": "drugServ",
+    "name": "Port Maria Hospital Drug Serv",
+    "address": "Trinity, Port Maria",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-st-ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "kind": "drugServ",
+    "name": "St. Ann’s Bay Hospital Drug Serv",
+    "address": "Seville, St. Ann’s Bay",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-portland",
+    "parishes": [
+      "Portland"
+    ],
+    "kind": "drugServ",
+    "name": "Port Antonio Hospital Drug Serv",
+    "address": "Naylors Hill, Port Antonio",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "kind": "drugServ",
+    "name": "Mandeville Regional Hospital Drug Serv",
+    "address": "32 Hargreaves Avenue, Mandeville",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-kingston",
+    "parishes": [
+      "Kingston"
+    ],
+    "kind": "drugServ",
+    "name": "Kingston Public Hospital Drug Serv",
+    "address": "North Street, Kingston",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-st-andrew",
+    "parishes": [
+      "St. Andrew"
+    ],
+    "kind": "drugServ",
+    "name": "Stony Hill Health Centre Drug Serv",
+    "address": "Stony Hill, St. Andrew",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-st-thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "kind": "drugServ",
+    "name": "Isaac Barrant Health Centre Drug Serv",
+    "address": "Isaac Barrant, St. Thomas",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-kingston-st-andrew",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "kind": "mlss",
+    "name": "NIS Kingston and St. Andrew Office",
+    "address": "18 Ripon Road, Kingston 5",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-st-catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "kind": "mlss",
+    "name": "NIS St. Catherine Office",
+    "address": "10 Hanover Street, Spanish Town",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "kind": "mlss",
+    "name": "NIS Clarendon Office",
+    "address": "6B Manchester Avenue, May Pen",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-st-elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "kind": "mlss",
+    "name": "NIS St. Elizabeth Office",
+    "address": "43 Main Street, Santa Cruz",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "kind": "mlss",
+    "name": "NIS Hanover Office",
+    "address": "Shop 4, Uptown Shopping Centre, Mosely Drive, Lucea",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "kind": "mlss",
+    "name": "NIS Westmoreland Office",
+    "address": "17¼ Lewis Street, Savanna-la-Mar",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "kind": "mlss",
+    "name": "NIS Trelawny Office",
+    "address": "4 King Street, Falmouth",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-st-mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "kind": "mlss",
+    "name": "NIS St. Mary Office",
+    "address": "51 Stennett Street, Port Maria",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-st-thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "kind": "mlss",
+    "name": "NIS St. Thomas Office",
+    "address": "Shops 4–6, Morant Bay Plaza, Wharf Road",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-portland",
+    "parishes": [
+      "Portland"
+    ],
+    "kind": "mlss",
+    "name": "NIS Portland Office",
+    "address": "28 Harbour Street, Port Antonio",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-st-james",
+    "parishes": [
+      "St. James"
+    ],
+    "kind": "mlss",
+    "name": "NIS St. James Office",
+    "address": "4 Sam Sharpe Square, Montego Bay",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-st-ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "kind": "mlss",
+    "name": "NIS St. Ann Office",
+    "address": "4 Windsor Road, St. Ann’s Bay",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "mlss-manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "kind": "mlss",
+    "name": "NIS Manchester Office",
+    "address": "Shop 24, Mandeville Plaza, Mandeville",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "kind": "drugServ",
+    "name": "Falmouth Hospital Drug Serv",
+    "address": "Rodney Street, Falmouth",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  },
+  {
+    "id": "drugServ-westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "kind": "drugServ",
+    "name": "Savanna-la-Mar Public General Hospital Drug Serv",
+    "address": "Barracks Road, Savanna-la-Mar",
+    "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
+    "reviewedOn": "2026-11-28",
+    "expiresOn": "2027-05-27",
+    "operationallyConfirmed": false
+  }
+]

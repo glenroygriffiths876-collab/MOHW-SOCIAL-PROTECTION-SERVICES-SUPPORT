@@ -1,0 +1,14 @@
+jspdf 4.2.1
+https://registry.npmjs.org/jspdf/-/jspdf-4.2.1.tgz
+sha512-YyAXyvnmjTbR4bHQRLzex3CuINCDlQnBqoSYyjJwTP2x9jDLuKDzy7aKUl0hgx3uhcl7xzg32agn5vlie6HIlQ==
+Bundle: package/dist/jspdf.umd.min.js
+
+docx 9.16.1
+https://registry.npmjs.org/docx/-/docx-9.16.1.tgz
+sha512-AL6ECiw4TIz74jTk5/DpLCDNyhONelWLyLy35rKAbhihhpX28AuirWStdUsNn9DuTtzxCv+sT7Ta4WBlF7JixQ==
+Bundle: package/dist/index.umd.cjs
+
+qrcodejs 1.0.0
+https://registry.npmjs.org/qrcodejs/-/qrcodejs-1.0.0.tgz
+sha512-67rj3mMBhSBepaD57qENnltO+r8rSYlqM7HGThks/BiyDAkc86sLvkKqjkqPS5v13f7tvnt6dbEf3qt7zq+BCg==
+Bundle: package/qrcode.min.js

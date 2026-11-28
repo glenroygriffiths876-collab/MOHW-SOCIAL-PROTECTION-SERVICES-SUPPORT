@@ -5,15 +5,14 @@
 (() => {
   "use strict";
   const GUIDE_URL = "./data/guide-content.json";
-  const PARISH_URL = "./data/gia-parishes.json";
   const PARISHES = ["Not selected","Hanover","St. James","Westmoreland","Trelawny","St. Elizabeth","Manchester","Clarendon","St. Ann","St. Mary","Portland","St. Thomas","St. Catherine","St. Andrew","Kingston"];
   const TOPICS = [
-    {id:"food",label:"Food & essentials",pattern:/food|hungr|meal|grocer|basic need|school feed|clothing/i,terms:"food meal school feeding poor relief assistance"},
-    {id:"health",label:"Medication & care",pattern:/medic(?:in|at)|\bmeds\b|pharmac|nhf|prescri|treatment|medical|surg|scan|diagnos|dialysis|hospital|clinic|health/i,terms:"NHF compassionate treatment diagnostic medical health"},
+    {id:"food",label:"Food & essentials",pattern:/nothing to eat|empty cupboard|food|hungr|meal|grocer|basic need|school feed|clothing/i,terms:"food meal school feeding poor relief assistance"},
+    {id:"health",label:"Medication & care",pattern:/medic(?:in|at)|\bmeds\b|pharmac|nhf|prescri|treatment|medical|medicine|insulin|sickle.cell|HIV|surg|scan|diagnos|dialysis|hospital|clinic|health/i,terms:"NHF compassionate treatment diagnostic medical health"},
     {id:"transport",label:"Getting to appointments",pattern:/transport|bus fare|taxi fare|travel to|getting to|can't get to|cannot get to|reach the clinic/i,terms:"poor relief emergency assistance transport appointment"},
     {id:"income",label:"Financial support",pattern:/cash|money|financial|benefit|path|nis|pension|unemploy|income|bill|poverty|poor|social pension/i,terms:"PATH NIS social pension cash poor relief assistance"},
-    {id:"housing",label:"Housing & shelter",pattern:/hous|homeless|shelter|roof|rent|landlord|accommodation|home repairs|building/i,terms:"housing NHT new social housing poor relief"},
-    {id:"disability",label:"Disability & caregiving",pattern:/disabil|autis|special need|caregiv|wheelchair|elderly|older person|senior|infirmary/i,terms:"disability senior caregiver infirmary support"},
+    {id:"housing",label:"Housing & shelter",pattern:/hous|homeless|sleeping outside|rough sleep|nowhere to sleep|shelter|roof|rent|landlord|accommodation|home repairs|building/i,terms:"housing NHT new social housing poor relief"},
+    {id:"disability",label:"Disability & caregiving",pattern:/disabil|deaf|blind|hearing|wheelchair|autis|special need|caregiv|wheelchair|elderly|older person|senior|infirmary/i,terms:"disability senior caregiver infirmary support"},
     {id:"family",label:"Children & family",pattern:/child|baby|pregnan|teen|young mother|school|educat|family|parent|youth/i,terms:"child family protection school education support"},
     {id:"jobs",label:"Skills & employment",pattern:/job|work|employ|heart|training|skill|business|farmer|farm|rada|grant/i,terms:"HEART skills employment grants RADA JBDC"},
     {id:"wellbeing",label:"Emotional support",pattern:/mental|stress|counsel|anxiet|depress|substance|addict|drug use|psycholog/i,terms:"mental health NCDA counselling wellbeing"},
@@ -55,7 +54,7 @@
     if(!input.trim()||/not specified/i.test(input))return [];
     return [...new Set(input.split(/;\s*/).map(s=>s.trim().replace(/\.$/,"")).filter(Boolean))].slice(0,18);
   };
-  let guide=null, catalog=[], parishDirectory=null;
+  let guide=null, catalog=[];
   const state={
     view:"home", question:"", tone:"", topicIds:[], results:[], page:0, selected:null,
     parish:"Not selected", destination:"", mapsProvided:"", phone:"", ready:new Set(),
@@ -65,38 +64,70 @@
   const key = value => {
     const n=normal(value);return normal(ALIASES[n]||n).replace(/\s/g,"");
   };
-  function buildCatalog(data){
-    const records=new Map();
-    function add(name,details,kind){
-      const k=key(name); if(!k)return;
-      let s=records.get(k);
-      if(!s){s={id:k,name,kind,support:"",where:"",bring:"",process:"",targets:[],categories:[],contacts:[],meta:{},aliases:[]};records.set(k,s);}
-      if(name!==s.name&&!s.aliases.includes(name))s.aliases.push(name);
-      if(details){
-        for(const f of ["support","where","bring","process"])if(!s[f] && details[f])s[f]=details[f];
-        if(details.target&&!s.targets.includes(details.target))s.targets.push(details.target);
-        if(details.category&&!s.categories.includes(details.category))s.categories.push(details.category);
-      }
-      return s;
-    }
-    (data.programmes||[]).forEach(p=>add(p.name,p,"programme"));
-    (data.categories||[]).forEach(p=>add(p.programme,{support:p.benefits,target:p.target,category:p.category},"category"));
-    (data.decision||[]).forEach(d=>{if(d.situation&&d.options)add("Guide: "+d.situation,{support:d.options,where:d.provider,process:"Contact the relevant provider to confirm the correct referral route."},"decision");});
-    const services=Array.from(records.values());
-    services.forEach(s=>{
-      const metaEntry=Object.entries(data.serviceMetadata||{}).find(([name])=>key(name)===s.id);
-      s.meta=metaEntry ? metaEntry[1] : {};
-      s.agency=s.meta.agency || (s.kind==="decision" ? (s.where||s.name) : s.name);
-      const contactNames=(s.meta.contactAgencies||[]).map(normal);
-      s.contacts=(data.contacts||[]).filter(c=>contactNames.some(n=>normal(c.agency).includes(n)||n.includes(normal(c.agency))));
-    });
-    (data.contacts||[]).forEach(c=>{
-      if(services.some(s=>s.contacts.includes(c)))return;
-      services.push({id:"agency-"+key(c.agency),name:c.agency,kind:"agency",support:"Contact this agency to discuss available services.",where:"Confirm the office and service with the agency.",bring:"",process:"Contact the responsible agency for the referral process.",targets:[],categories:["Agency contacts"],contacts:[c],meta:{},agency:c.agency,aliases:[]});
-    });
-    return services;
+  function publishedClaims(meta){
+    const today=new Date().toISOString().slice(0,10);
+    return (meta.publishedClaims||[]).filter(c=>typeof c.value==="string" && /^https:\/\//.test(c.sourceUrl)
+      && /^\d{4}-\d{2}-\d{2}$/.test(c.reviewedOn) && c.reviewedOn<=today && c.expiresOn>=today);
   }
-
+  function buildCatalog(data){
+    return (data.programmes||[]).map(p=>{
+      const meta=data.serviceMetadata?.[p.name]||{};
+      const claims=publishedClaims(meta);
+      const value=(...fields)=>claims.filter(c=>fields.includes(c.field)).map(c=>c.value).join(" ");
+      return {id:key(p.name),name:p.name,kind:"programme",agency:value("agency","administrator")||p.name,
+        support:value("scope","support"),where:value("applicationLocation"),bring:value("documents"),
+        process:value("application","procedure"),targets:[],categories:(data.categories||[])
+          .filter(c=>c.programme===p.name).map(c=>c.category),aliases:[],contacts:[],claims,meta};
+    });
+  }
+  // These phrases describe needs. Matching them selects directory records, never facts or eligibility.
+  const NEED_ROUTES=[
+    [/sickle[ -]?cell/i,["CAIHR Sickle Cell Unit","Sickle Cell Support Foundation of Jamaica"]],
+    [/lost (?:my|her|his) sight|blind|low vision|cannot see|can't see|white cane|braille/i,["Jamaica Society for the Blind – Adjustment to blindness","Jamaica Society for the Blind – Low vision assessment and support"]],
+    [/hearing aid|hard of hearing|deaf|cannot hear|can't hear|hearing loss/i,["JAD Hearing Assessment","JAD Hearing Aid Services"]],
+    [/sign language|sign interpreter/i,["JAD Jamaican Sign Language Interpreting"]],
+    [/autis/i,["Jamaica Autism Support Association – family advocacy and workshops","Early Stimulation Programme"]],
+    [/wheelchair|mobility aid|crutches|prosthe|walking frame/i,["JCPD Assistive Aid Grant","Food For The Poor – Mobility aid"]],
+    [/HIV|antiretroviral|living with the virus/i,["JASL Clinical Care","JASL Psychosocial Counselling"]],
+    [/homeless|rough sleep|sleeping (?:outside|on the street|in my car)|nowhere to (?:stay|sleep)|drop.in centre|no place to sleep/i,["Homeless drop-in services","Homeless shelter services"]],
+    [/rent arrears|evict|behind on rent|rent is due|cannot pay (?:my |the )?rent|landlord/i,["Parish Poor Relief Department – Rental assistance","Poor Relief Programme"]],
+    [/funeral|bury |burial/i,["Parish Poor Relief Department – Burial assistance","NIS Funeral Grant"]],
+    [/school.{0,20}(?:bus|fare|transport)|bus fare.{0,18}school/i,["Parish Poor Relief Department – School transport assistance"]],
+    [/school.{0,22}(?:lunch|meal|breakfast)|hungry.{0,30}school/i,["School Feeding Programme"]],
+    [/school.{0,20}(?:book|uniform)|uniform.{0,15}school/i,["Parish Poor Relief Department – School uniform and book assistance"]],
+    [/clinic|dialysis|hospital/i,["Primary Health Care Services"]],
+    [/(?:fare|transport).{0,35}(?:dialysis|clinic|hospital|appointment)|(?:dialysis|clinic|hospital).{0,30}(?:fare|transport)/i,["Parish Poor Relief Department – Medical transport assistance"]],
+    [/medicine|medication|prescription|tablets|insulin/i,["NHF","Parish Poor Relief Department – Medication and hospital fee assistance"]],
+    [/mammogram/i,["NHF Mammogram subsidy"]],
+    [/echocardiogram/i,["NHF Echocardiogram subsidy"]],
+    [/pregnan.{0,25}(?:school|teen|student)|(?:teen|student|schoolgirl|daughter|1[3-7]).{0,25}pregnan/i,["Women's Centre Programme for Adolescent Mothers"]],
+    [/child.{0,24}(?:neglect|abuse)|(?:neglect|abuse).{0,24}child/i,["Child abuse and neglect response"]],
+    [/domestic violence|abusive partner|partner violence|my (?:partner|husband|boyfriend) (?:hits|beats|hurts) me|battered|safe house|women.s shelter|confidential shelter/i,["Bureau of Gender Affairs – Gender-based violence helpline referral","Bureau of Gender Affairs – National Shelter Unit referral"]],
+    [/traffick|passport.{0,15}taken|forced to work/i,["Government anti-trafficking referral network – Protected accommodation referral"]],
+    [/foster/i,["Foster care"]],
+    [/adopt(?:ion| a child)/i,["Adoption services"]],
+    [/no food|hungr|empty cupboard|nothing to eat|food parcel/i,["Parish Poor Relief Department – Food and special needs assistance"]],
+    [/elderly|older person|housebound/i,["Senior Citizen Services / Meals on Wheels"]],
+    [/hurricane|flood|disaster|storm damage/i,["Emergency Assistance Grant","Food For The Poor – Disaster relief"]],
+    [/national insurance|pension contributions|retirement pension/i,["NIS Retirement Pension"]],
+    [/social pension|no pension/i,["Social Pension Programme"]],
+    [/laid off|out of work|job hunt|find work|job search/i,["Labour Market Information System","HEART / NSTA"]],
+    [/vocational|learn a trade|skills training/i,["HEART / NSTA","NVQJ Certification"]],
+    [/fisher(?:man|woman|folk|ies)|fishing gear/i,["Fishing livelihood support"]],
+    [/farmer|farm supplies|farm damaged/i,["Agricultural extension services"]],
+    [/small business|start a business/i,["MSME business advisory support"]],
+    [/birth (?:certificate|paper)|birth was never registered/i,["National Identification and Registration Authority – Birth certificate application","National Identification and Registration Authority – Late birth registration"]],
+    [/trauma|panic attack|mental health|depress|counselling for anxiety/i,["Community Mental Health Clinics"]],
+    [/drug use|addict|drinking problem|substance use/i,["NCDA Drug Counselling"]],
+    [/court.{0,20}(?:witness|victim)|witness.{0,20}court/i,["Victim Services Unit – Court preparation and support"]],
+    [/lawyer|legal representation|legal aid/i,["Legal Aid Council"]],
+    [/criminal record|expung/i,["Expungement services"]],
+    [/released from prison|former offender/i,["Planning Institute of Jamaica – Former offender reintegration guide"]],
+    [/returned migrant|deported|repatriat/i,["Planning Institute of Jamaica – Returned migrant reintegration guide"]],
+    [/braille/i,["Jamaica Society for the Blind – Braille training"]],
+    [/home repair|roof blown off/i,["New Social Housing Programme (NSHP)","Emergency Assistance Grant"]]
+  ];
+  const protectedRoute=s=>/protected accommodation|shelter unit|shelter-linked|trafficking|gender-based violence|domestic violence/i.test((s?.name||"")+" "+state.destination);
   const namedServiceAliases = [
     ["PATH",["path","programme of advancement through health"]],
     ["NHF",["nhf","national health fund"]],
@@ -111,6 +142,8 @@
   ];
   function explicitService(query){
     const q=" "+normal(query)+" ";
+    const matches=catalog.filter(s=>q.includes(" "+normal(s.name)+" ")).sort((a,b)=>b.name.length-a.name.length);
+    if(matches.length && (matches.length===1 || matches.slice(1).every(s=>normal(matches[0].name).includes(normal(s.name)))))return matches[0];
     for(const [name,aliases] of namedServiceAliases){
       if(aliases.some(a=>q.includes(" "+normal(a)+" "))){
         const match=catalog.find(s=>key(s.name)===key(name));
@@ -123,7 +156,8 @@
   }
   function extractParish(query){
     const q=" "+normal(query)+" ";
-    return PARISHES.find(p=>p!=="Not selected"&&q.includes(" "+normal(p)+" "))||null;
+    const choices=PARISHES.slice(1);
+    return choices.find(p=>q.includes(" in "+normal(p)+" "))||choices.find(p=>q.includes(" "+normal(p)+" "))||null;
   }
   const friendlyNeeds = ids => ids.map(id=>TOPICS.find(t=>t.id===id)?.label.toLowerCase()).filter(Boolean);
   function sayNeeds(ids){
@@ -211,23 +245,6 @@
   const roleIsProvider = ()=>state.role==="provider";
   const contextRole = ()=>roleIsProvider()?"Healthcare or social-service provider":state.role==="client"?"Individual or caregiver":"Choose your role";
   const parishChosen = ()=>state.parish!=="Not selected";
-  const parishKnown = ()=>parishChosen() && !!parishDirectory?.parishes?.[state.parish];
-  const parishRecord = ()=>parishKnown()?parishDirectory.parishes[state.parish]:null;
-  function directoryRoute(s){
-    const text=normal(s?.name||"")+" "+normal(s?.agency||"")+" "+(s?.kind==="custom"?normal(state.destination):"");
-    if(/\bnht\b|national housing trust/.test(text))return "nht";
-    if(/\bnis\b|national insurance|social pension/.test(text))return "nis";
-    if(/\bpath\b|programme of advancement/.test(text))return "path";
-    if(/\bnhf\b|national health fund|j a d e p|jadep|drug serv/.test(text))return "nhf";
-    if(/\bheart\b|\bnsta\b|skills training|vocational/.test(text))return "heart";
-    if(/local government|poor relief|municipal/.test(text))return "poor-relief";
-    if(/police station|police post|constabulary/.test(text+" "+normal(state.destination)))return "police";
-    if(/hospital|health|clinic|diagnostic|medical|compassionate fund/.test(text))return "health";
-    return "general";
-  }
-  function mapSearch(title){
-    return mapsUrl(title,state.parish,"");
-  }
   function linkTo(url,title){
     if(!/^https:\/\//.test(url||""))return "";
     return "<a class=\"gia2-local-link\" href=\""+esc(url)+"\" target=\"_blank\" rel=\"noopener noreferrer\">"+esc(title)+" ↗</a>";
@@ -237,60 +254,26 @@
     return "<div class=\"gia2-context\" id=\"gia2Context\"><div class=\"gia2-context-field\"><label for=\"gia2Role\">I am...</label><select id=\"gia2Role\"><option value=\"\" "+(!state.role?"selected":"")+">Choose my role</option><option value=\"client\" "+(state.role==="client"?"selected":"")+">Seeking help</option><option value=\"provider\" "+(state.role==="provider"?"selected":"")+">Health/social worker</option></select></div>"+
       "<div class=\"gia2-context-field\"><label for=\"gia2ContextParish\">Parish</label><select id=\"gia2ContextParish\">"+options+"</select></div></div>";
   }
-  function localOfficeMarkup(office,kind,canSelect){
-    if(!office)return "";
-    return "<div class=\"gia2-local-office\"><span class=\"gia2-local-tag\">Official directory listing · confirm current details</span>"+
-      "<strong>"+esc(office.name)+"</strong><p>"+esc(office.address)+"</p>"+(office.phone?"<p>Telephone listed: <a href=\"tel:"+esc(office.phone.replace(/[^\d]/g,""))+"\">"+esc(office.phone)+"</a></p>":"")+
-      (office.scope?"<p class=\"gia2-local-caution\">"+esc(office.scope)+"</p>":"")+
-      "<div class=\"gia2-local-actions\">"+linkTo(office.source,"Official agency listing")+linkTo(mapSearch(office.address),"Find address on Maps")+
-      (canSelect?pill("useOffice:"+kind,"Use this office in referral"):"")+"</div></div>";
+  function publishedOffice(s){
+    if(!s || protectedRoute(s))return null;
+    const name=normal(s.name), today=new Date().toISOString().slice(0,10);
+    const kind=/national housing trust|^nht /.test(name)?"nht":/^path\b|^nis\b|^social pension/.test(name)?"mlss":
+      /^(?:nhf|jadep)\b/.test(name)?"drugServ":/^(?:rha diagnostic support|primary health care services)$/.test(name)?"healthDept":"";
+    return (guide?.parishOffices||[]).find(o=>o.kind===kind && o.parishes.includes(state.parish) &&
+      /^https:\/\//.test(o.sourceUrl) && o.reviewedOn<=today && o.expiresOn>=today);
   }
   function parishHelp(s){
-    const route=directoryRoute(s);
-    if(!parishChosen()){
-      return "<div class=\"gia2-local-panel\"><h4>Find support in the right parish</h4><p>Choose a parish at the top. I'll show official local office listings where available and the appropriate health region. Until then these are national programmes, not confirmed local facilities.</p></div>";
-    }
-    if(!parishKnown()){
-      return "<div class=\"gia2-local-panel\"><h4>"+esc(state.parish)+" guidance</h4><p>The local office directory is not available at the moment. You can still use a parish-specific Maps search, but confirm the receiving office with the agency.</p>"+
-        linkTo(mapSearch(s?.name||state.destination||"social services office"),"Search "+state.parish+" offices")+"</div>";
-    }
-    const p=parishRecord();
-    const label=esc(state.parish);
-    let content="";
-    if(route==="nht")content=localOfficeMarkup(p.nht,"nht",true);
-    else if(route==="nis")content=localOfficeMarkup(p.mlss,"mlss",true);
-    else if(route==="path")content=
-      "<p>PATH is administered through MLSS. Please confirm which "+label+" office handles PATH enquiries before directing someone there.</p>"+
-      localOfficeMarkup(p.mlss,"mlss",false)+linkTo(parishDirectory.serviceRoutes.path.source,"Official PATH information");
-    else if(route==="nhf")content=
-      "<p>NHF-approved pharmacies, Drug Serv and NHF Card-related services are not interchangeable. Search the official provider directory for "+label+" and verify which service a facility offers.</p>"+
-      localOfficeMarkup(p.drugServ,"drugServ",false)+
-      linkTo(parishDirectory.sources.nhf,"Find NHF providers")+linkTo(parishDirectory.sources.nhfDrugServ,"All Drug Serv facilities");
-    else if(route==="heart")content=
-      "<p>Training institutions, courses and parish intake arrangements vary. Use the official HEART/NSTA directory to locate a suitable "+label+" option.</p>"+
-      linkTo(parishDirectory.sources.heart,"HEART parish contacts")+linkTo(parishDirectory.sources.heartProgrammes,"HEART training programmes");
-    else if(route==="poor-relief")content=
-      "<p>Ask the "+label+" municipal corporation/poor relief department about the appropriate local assessment and intake route. This guide does not verify a specific office address.</p>"+
-      linkTo("https://www.localgovjamaica.gov.jm/","Local Government ministry")+linkTo(mapSearch("Municipal Corporation Poor Relief Office"),"Search local offices on Maps");
-    else if(route==="police")content=
-      "<p>Police stations and their contact arrangements can differ within "+label+". Confirm the correct station and emergency arrangements through official channels. Do not treat a Maps result as a verified station.</p>"+
-      linkTo(mapSearch(state.destination||"Police Station"),"Search police stations on Maps");
-    else if(route==="health")content=
-      "<p>"+(roleIsProvider()?"For a healthcare or social-service handover in ":"For help finding public health services in ")+label+", contact the <strong>"+esc(p.healthAuthority.name)+"</strong> or the parish health department. The exact clinic or social-work service must be confirmed.</p>"+
-      localOfficeMarkup(p.healthDept,"healthDept",false)+
-      linkTo(p.healthAuthority.source||parishDirectory.sources.health,"Official health region directory")+
-      linkTo(mapSearch(s?.kind==="custom" ? state.destination||"public health centre" : s?.name||"health centre"),"Search "+state.parish+" services on Maps")+
-      (/(?:medicat|medicin|prescri|pharmac|drug serv)/i.test(state.question+" "+s?.name)?localOfficeMarkup(p.drugServ,"drugServ",false):"");
-    else content=
-      "<p>This service may operate nationally or through another local agency. Confirm its "+label+" catchment and current service point before travelling.</p>"+
-      linkTo(s?.meta?.officialUrl||parishDirectory.sources.health,"Find agency information")+
-      linkTo(mapSearch(s?.name||"social services office"),"Search "+state.parish+" on Maps");
-    if(route!=="health"&&route!=="general")content+="<p class=\"gia2-local-caution\">For healthcare or social-work handover: "+esc(p.healthAuthority.name)+".</p>";
-    return "<section class=\"gia2-local-panel\"><div class=\"gia2-local-heading\"><span>📍</span><div><h4>"+label+" service guidance</h4><p>"+esc(p.healthAuthority.name)+"</p></div></div>"+content+
-      "<small>Address or agency page listed in an official directory, not a confirmed appointment, eligibility decision, opening status or GPS pin. Source directory checked 15 November 2026.</small></section>";
+    const parish=state.parish;
+    if(protectedRoute(s))return caption("For a safe referral, contact the public intake agency privately. Shelter locations and directions are withheld.");
+    if(!parishChosen())return caption("Choose a parish to check the directory for local evidence.");
+    const office=publishedOffice(s);
+    const local=s?.claims?.filter(c=>c.field==="parishAccess" && c.value.toLowerCase().includes(parish.toLowerCase()))||[];
+    return '<section class="gia2-local-panel"><h4>'+esc(parish)+' service guidance</h4>'+
+      (local.length?local.map(c=>line("Published parish information",c.value)+linkTo(c.sourceUrl,"Read source")).join(""):
+        '<p>Current intake and an office serving '+esc(parish)+' need agency confirmation. Ask which office serves your community before travelling.</p>')+
+      (office?line("Published agency location for enquiries",office.name+" · "+office.address)+linkTo(office.sourceUrl,"Official listing")+
+        caption("Confirm that this location handles the specific service before visiting."):"")+'</section>';
   }
-
-
   // Only generic (non-case) context is retained on the device, for this tab.
   // Never persist questions, numbers, documents, case details or messages.
   function storeContext(){
@@ -316,6 +299,7 @@
     const tokens=words(query);
     const q=normal(query);
     const topics=topicMatches(query);
+    const routes=NEED_ROUTES.filter(([pattern])=>pattern.test(query)).flatMap(([,names])=>names);
     const extra=topics.flatMap(id=>words(TOPICS.find(t=>t.id===id).terms));
     const scored=catalog.map(s=>{
       const title=normal(s.name+" "+s.aliases.join(" "));
@@ -330,7 +314,7 @@
         if(title.split(" ").includes(t)){score+=15;}
         else if(agency.split(" ").includes(t)){score+=10;}
         else if(categories.split(" ").includes(t)){score+=7;}
-        else if(other.includes(t)){score+=2;}
+        else if(other.split(" ").includes(t)){score+=2;}
       });
       extra.forEach(t=>{
         if(title.split(" ").includes(t))score+=5;
@@ -350,6 +334,10 @@
       if(topics.includes("disability") && topics.includes("family") && !topics.includes("safety") && n.includes("child protection"))score-=28;
       if(topics.includes("wellbeing") && /substance|addict|drug use/.test(q) && /ncda/.test(n))score+=45;
       if(topics.includes("wellbeing") && /mental|psycholog|depress|anxiet/.test(q) && s.kind==="decision" && /mental health/.test(n))score+=55;
+      const route=routes.indexOf(s.name);
+      if(route>=0)score+=220-route;
+      if(s.meta.parish && parishChosen() && !normal(s.meta.parish).includes(normal(state.parish)))score=0;
+      if(s.meta.parish && parishChosen() && normal(s.meta.parish)===normal(state.parish) && topics.includes("housing") && /drop.in|shelter|homeless|care centre/i.test(s.name))score+=170;
       if(s.kind==="agency")score*=0.65;
       if(s.kind==="decision")score*=0.90;
       return {service:s,score,why};
@@ -357,11 +345,7 @@
     return scored.slice(0,20);
   }
   function composeDocs(s){
-    let list=cleanDocs(s?.bring);
-    if(!list.length){
-      const matching=guide?.programmes?.find(p=>key(p.name)===s?.id);
-      list=cleanDocs(matching?.bring);
-    }
+    const list=guideDocs(s);
     const additions=String(state.customDocs||"").split(/\n|;/).map(x=>x.trim()).filter(Boolean);
     return [...new Set([...list,...additions])].slice(0,24);
   }
@@ -380,7 +364,7 @@
     return "<div class=\"gia2-actions\">"+pill("start","New request")+pill("services","Browse services")+pill("documents","Documents")+pill("follow","Follow up")+"</div>";
   }
   function guidesource(){
-    return "<small class=\"gia2-source\">November 2026 guide · Confirm current arrangements with the agency</small>";
+    return "<small class=\"gia2-source\">Directory suggestions · Ask the agency about current intake</small>";
   }
 
   const voiceAvailable=()=>!!(window.SpeechRecognition||window.webkitSpeechRecognition);
@@ -417,10 +401,14 @@
   function searchForm(){
     return "<form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><label class=\"gia2-visually-hidden\" for=\"gia2Question\">Ask GIA</label><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\"e.g. Help with transport to clinic\" value=\""+esc(state.question)+"\" required>"+voiceButton()+"<button class=\"gia2-send\" type=\"submit\" aria-label=\"Find support\">➜</button></form>";
   }
-  function viewHome(){
-    return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>How can I help you today?</p></div><div id="giaConversation" aria-live="polite">'+aiHistory.map(m=>'<div class="'+(m.role==='user'?'gia2-user-bubble':'gia2-local-panel')+'" style="white-space:pre-wrap">'+esc(m.content)+'</div>').join('')+'</div>'+searchForm()+'<p class="gia2-simple-privacy">General questions are sent to Gia’s cloud AI when you enable it. Please do not share identifying or private medical information.</p><label><input type="checkbox" id="giaCloudConsent" '+(cloudConsent?'checked':'')+'> Enable AI conversation</label><details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+'</details>';
-  }
   let cloudConsent=false;
+  let aiEpoch=0;
+  function viewHome(){
+    return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?")+'</p></div>'+searchForm()+
+      '<p class="gia2-simple-privacy">Type a general question without names or identifying details. Typed questions stay in this tab.</p>'+
+      '<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
+      '<label><input type="checkbox" id="giaCloudConsent" '+(cloudConsent?"checked":"")+'> Use Universal Gia to sort possible services</label><small>Only broad need categories and public service names are shared.</small></details>';
+  }
   function viewResults(){
     if(state.results.length===0){
       return say("<strong>I haven’t found a clear starting point yet.</strong><p>Could you describe the main need another way? I can also show you broad categories or help you contact a medical social worker.</p>")+
@@ -442,8 +430,9 @@
       chips+
       "<div class=\"gia2-parish-results\">"+(parishChosen()?"📍 Showing guidance for "+esc(state.parish)+". Check each service for local offices and contacts.":"📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based.")+"</div>"+
       "<div class=\"gia2-service-list\">"+shown.map(({service:v})=>{
-        const title=v.kind==="decision"?"Guide pathway":v.kind==="agency"?"Agency contact":"Possible service";
-        return "<article class=\"gia2-service\"><div><span class=\"gia2-tag\">"+title+"</span><h4>"+esc(v.name)+"</h4><p>"+esc(short(v.support,180))+"</p></div><button type=\"button\" class=\"gia2-choose\" data-service=\""+esc(v.id)+"\">"+(roleIsProvider()?"View referral route":"See how to get help")+" <span>→</span></button></article>";
+        const status=v.claims.find(c=>c.field==="status");
+        const title=status?esc(status.value):v.claims.length?"Directory entry with published evidence":"Directory lead · confirm with provider";
+        return "<article class=\"gia2-service\"><div><span class=\"gia2-tag\">"+title+"</span><h4>"+esc(v.name)+"</h4><p>"+esc(short(v.support||"Ask the provider to confirm current intake and arrangements.",180))+"</p></div><button type=\"button\" class=\"gia2-choose\" data-service=\""+esc(v.id)+"\">"+(roleIsProvider()?"View referral route":"See how to get help")+" <span>→</span></button></article>";
       }).join("")+"</div>"+
       (state.results.length>3&&!state.page?pill("more","Show more options"):"")+
       "<div class=\"gia2-subtools\">"+pill("ask","Explain a different need")+pill("refer","Prepare a referral")+"</div>"+guidesource();
@@ -463,29 +452,25 @@
     const s=state.selected;
     if(!s)return viewHome();
     const docs=composeDocs(s),contact=s.contacts[0];
+    const facts=(s.claims||[]).filter(c=>!protectedRoute(s)||!["address","location","parishAccess","applicationLocation"].includes(c.field));
     const isPathway=s.kind==="decision";
     const guidance=state.tone==="cost"?"The guide does not establish every fee or eligibility rule. Please confirm current conditions with the receiving agency.":state.tone==="apply"?"Here are the application steps described in the guide. The agency should confirm the current process.":state.tone==="maps"?"I can help you search for the office, but I cannot confirm which local branch is operating.":null;
     return say("<strong>"+esc(s.name)+"</strong><p>"+(isPathway?
       "The guide suggests these possible providers. We should confirm which agency or programme can meet the person's need.":
       (guidance||(roleIsProvider()?"Here is the relevant guide information and local referral route to verify.":"This may be a helpful place to start. Here is what the guide says and how to make enquiries locally.")))+"</p>")+
       "<div class=\"gia2-detail\">"+
-      line("What support is described",s.support)+line("Who it may help",s.targets.join("; "))+line("Where to begin",s.where)+line("How it works in the guide",s.process)+
-      (docs.length?"<div class=\"gia2-fact\"><b>Documents listed in the guide</b><p>"+esc(short(docs.join("; "),320))+"</p></div>":"")+
+      (facts.length?facts.map(c=>line(c.field.replace(/([A-Z])/g," $1"),c.value)+linkTo(c.sourceUrl,"Published source · checked "+c.reviewedOn)).join(""):
+        caption("This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake."))+
       (contact?"<details class=\"gia2-expand\"><summary>Contact details from the guide</summary><p>"+esc(contact.details)+"</p>"+contactActions(s)+"</details>":"")+
-      (s.meta.officialUrl&&/^https:\/\//.test(s.meta.officialUrl)?"<a class=\"gia2-link\" href=\""+esc(s.meta.officialUrl)+"\" target=\"_blank\" rel=\"noopener noreferrer\">Open official agency website ↗</a>":"")+
-      "</div>"+parishHelp(s)+"<div class=\"gia2-primary-actions\">"+
-      pill("refer",roleIsProvider()?"Prepare referral":"Prepare visit details","gia2-primary")+pill("checklist",roleIsProvider()?"Check documents":"What to bring")+pill("plan",roleIsProvider()?"Copy action plan":"Copy next steps")+pill("directions","Find location on Maps")+"</div>"+
+      (s.meta.officialUrl&&/^https:\/\//.test(s.meta.officialUrl)?"<a class=\"gia2-link\" href=\""+esc(s.meta.officialUrl)+"\" target=\"_blank\" rel=\"noopener noreferrer\">Open directory source ↗</a>":"")+
+      "</div>"+(protectedRoute(s)?contactRoutes(["crisis"]):"")+parishHelp(s)+"<div class=\"gia2-primary-actions\">"+
+      pill("refer",roleIsProvider()?"Prepare referral":"Prepare visit details","gia2-primary")+pill("checklist",roleIsProvider()?"Check documents":"What to bring")+pill("plan",roleIsProvider()?"Copy action plan":"Copy next steps")+(protectedRoute(s)?"":pill("directions","Find location on Maps"))+"</div>"+
       "<details class=\"gia2-barriers\"><summary>Having trouble completing the referral?</summary><div class=\"gia2-actions\">"+BARRIERS.map(b=>pill("barrier:"+b.id,b.label)).join("")+"</div></details>"+
       "<div class=\"gia2-actions\">"+pill("follow","Follow up later")+pill("backResults","Other options")+pill("start","New request")+"</div>"+
       guidesource();
   }
   function guideDocs(s){
-    let list=cleanDocs(s?.bring);
-    if(!list.length){
-      const row=guide?.programmes?.find(p=>key(p.name)===s?.id);
-      list=cleanDocs(row?.bring);
-    }
-    return list;
+    return cleanDocs(s?.bring);
   }
   function workerDocs(){
     return [...new Set(String(state.customDocs||"").split(/\n|;/).map(x=>x.trim()).filter(Boolean))].slice(0,16);
@@ -495,7 +480,7 @@
     if(!s){
       return say("<strong>"+(roleIsProvider()?"Let’s check the referral paperwork.":"Let’s see what you need to bring.")+"</strong><p>Search the name of a programme or explore how to obtain a common Jamaican document. Choose your parish above for more relevant local guidance.</p>")+
       searchForm()+"<div class=\"gia2-document-directory\"><h4>Document application guidance in the booklet</h4>"+
-      (guide.documents||[]).map(d=>"<details class=\"gia2-expand\" "+(normal(state.question).includes(normal(d.document))?"open":"")+"><summary>"+esc(d.document)+"</summary><p><b>Where:</b> "+esc(d.where)+"</p><p><b>Listed requirements:</b> "+esc(d.requirements)+"</p><p><b>Process:</b> "+esc(d.process)+"</p><p><b>Cost in booklet:</b> "+esc(d.cost)+"</p></details>").join("")+"</div>"+options();
+      (guide?.documents||[]).map(d=>"<p>"+esc(d.document)+"</p>").join("")+"</div>"+caption("Ask the issuing agency for current document requirements, fees and application instructions.")+options();
     }
     const base=guideDocs(s),extras=workerDocs(),docs=composeDocs(s);
     return say("<strong>Here’s the preparation list for "+esc(s.name)+".</strong><p>"+(roleIsProvider()?"Check what the person has available and clarify accepted alternatives with the receiving agency.":"Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used.")+"</p>")+
@@ -505,19 +490,17 @@
         "</div>":"<p class=\"gia2-muted\">No individual document list is specified for this option in the guide. Ask the receiving agency.</p>")+
       "<div class=\"gia2-checkline\" id=\"gia2DocProgress\">"+state.ready.size+" of "+docs.length+" marked available</div>"+
       "<div class=\"gia2-primary-actions\">"+pill("refer","Prepare WhatsApp information","gia2-primary")+pill("service","Back to service")+"</div>"+
-      "<details class=\"gia2-expand\"><summary>Where can I get missing documents?</summary>"+(guide.documents||[]).map(d=>"<div class=\"gia2-mini-doc\"><b>"+esc(d.document)+"</b><p>"+esc(d.where)+" · "+esc(short(d.process,165))+"</p></div>").join("")+"</details>";
+      "<details class=\"gia2-expand\"><summary>Where can I get missing documents?</summary>"+(guide?.documents||[]).map(d=>"<div class=\"gia2-mini-doc\"><b>"+esc(d.document)+"</b><p>"+"Ask the issuing agency about current arrangements."+"</p></div>").join("")+"</details>";
   }
 
   function referralText(){
     const s=state.selected;
     const name=state.destination.trim()||(s?.agency||"Receiving service to confirm");
     const map=mapsUrl(name,state.parish,state.mapsProvided);
-    const officialOffice=state.localOfficeUsed===state.parish?"Office chosen from official parish directory; current opening and service must still be confirmed.":"";
-    const officialLink=state.localOfficeUsed===state.parish ?
-      (directoryRoute(s)==="nht"?parishRecord()?.nht?.source:parishRecord()?.mlss?.source)||"" : "";
+    const officialOffice="", officialLink="";
     const base=guideDocs(s),extra=workerDocs();
     const list=(arr,offset)=>arr.map((d,i)=>(state.ready.has(offset+i)?"☑ ":"☐ ")+d);
-    const locationLine=(state.mapsProvided.trim()&&validMapsLink(state.mapsProvided)?
+    const locationLine=protectedRoute(s)?"Use a confidential intake channel. Location withheld.":(state.mapsProvided.trim()&&validMapsLink(state.mapsProvided)?
       "Google Maps link supplied by worker (check destination): ":
       "Google Maps search (confirm exact destination): ")+map;
     if(state.recipientMode==="agency"){
@@ -588,18 +571,18 @@
       "Parish: "+(parishChosen()?state.parish:"To establish"),
       "Programme/service to confirm: "+s.name,
       "Relevant agency: "+(s.agency||"Confirm with programme"),
-      "Relevant health region: "+(parishRecord()?.healthAuthority?.name||"Select parish"),
       "Possible assistance described: "+(s.support||"See responsible agency"),
       "Guide application process: "+(s.process||"Confirm process with agency"),
       "Guide-listed documents: "+(base.length?base.join("; "):"Not specified"),
       "Worker-entered additional documents: "+(extra.length?extra.join("; "):"None"),
       "Next step: Confirm suitability, parish catchment, accessible location, documentation, service capacity and consent.",
       "Document actual contact, referral and outcome in the approved system.",
-      "Source: November 2026 Social Protection Services Support Guide; verify current agency arrangements."
+      "Source: Social Protection Hub directory. Confirm arrangements with the receiving agency."
     ].join("\n\n");
   }
   function viewRefer(){
     const s=state.selected;
+    if(protectedRoute(s))return say("<strong>Confidential intake</strong><p>Contact the public referral agency from a safe device to discuss access privately.</p>")+linkTo(s?.meta?.officialUrl,"Public agency information")+pill("start","New request");
     if(!s){
       return say("<strong>Who are we connecting the person with?</strong><p>Search a programme, or choose any destination—including a hospital, clinic, police station, PATH office, NHT or NHF service point.</p>")+
       searchForm()+"<div class=\"gia2-actions\">"+pill("custom","Any other destination","gia2-primary")+
@@ -680,9 +663,15 @@
       "<p class=\"gia2-muted\">"+(roleIsProvider()?"GIA does not create a case record or reminder. Use your approved record and follow-up system.":"GIA does not save these notes or set a reminder. Keep a copy somewhere safe.")+"</p></div>"+
       "<div class=\"gia2-actions\">"+pill("service","Back to service")+pill("start","New request")+"</div>";
   }
+  function contactRoutes(kinds){
+    const today=new Date().toISOString().slice(0,10);
+    return (guide?.emergencyRoutes||[]).filter(r=>kinds.includes(r.kind) && /^[0-9 -]+$/.test(r.number) &&
+      /^https:\/\//.test(r.sourceUrl) && r.reviewedOn<=today && r.expiresOn>=today)
+      .map(r=>'<p><a href="tel:'+esc(r.number.replace(/[^0-9]/g,""))+'">'+esc(r.label)+' · '+esc(r.number)+'</a> '+linkTo(r.sourceUrl,"Published contact")+'</p>').join("");
+  }
   function viewUrgent(){
     return say("<strong>This may need urgent support.</strong><p>"+(roleIsProvider()?"Follow your facility’s emergency and safeguarding procedures before considering an ordinary referral.":"If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby.")+" Do not delay for a directory search.</p>")+
-      "<div class=\"gia2-urgent\"><a href=\"tel:119\">Police emergency: <b>119</b></a><a href=\"tel:110\">Fire / ambulance: <b>110</b></a><a href=\"tel:211\">Child abuse reporting: <b>211</b></a></div>"+
+      '<div class="gia2-urgent">'+contactRoutes(["emergency","child-report"])+'</div>'+
       "<p class=\"gia2-muted\">Use a safe device and private communication method if violence or abuse is involved.</p>"+
       "<div class=\"gia2-actions\">"+pill("start","Back to GIA")+pill("services","Find additional support")+"</div>";
   }
@@ -695,7 +684,7 @@
     content.innerHTML=state.view==="home"?viewHome():state.view==="results"?viewResults():state.view==="service"?viewService():
       state.view==="documents"?viewDocs():state.view==="refer"?viewRefer():state.view==="follow"?viewFollow():state.view==="urgent"?viewUrgent():state.view==="barrier"?viewBarrier():state.view==="roadmap"?viewRoadmap():viewHome();
     if(["results","service"].includes(state.view)||(state.view==="documents"&&state.selected)){
-      content.insertAdjacentHTML("beforeend","<div class=\"gia2-chat-follow\"><label for=\"gia2Question\">Another question? Just ask.</label><form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\"e.g. What documents do I bring?\" value=\"\">"+voiceButton()+"<button type=\"submit\" class=\"gia2-send\" aria-label=\"Ask GIA\">➜</button></form></div>");
+      if(!content.querySelector?.("#gia2SearchForm"))content.insertAdjacentHTML("beforeend","<div class=\"gia2-chat-follow\"><label for=\"gia2Question\">Another question? Just ask.</label><form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\"e.g. What documents do I bring?\" value=\"\">"+voiceButton()+"<button type=\"submit\" class=\"gia2-send\" aria-label=\"Ask GIA\">➜</button></form></div>");
     }
     content.classList.toggle("gia-conversation-mode",state.view==="home");content.scrollTop=0;
   }
@@ -716,32 +705,45 @@
     state.selected=s;state.ready=new Set();state.destination=s.kind==="decision"?"":(s.agency||s.name);state.mapsProvided="";state.consent=false;state.tone="";state.localOfficeUsed="";
     show("service");
   }
-  const aiHistory=[];
-  let aiEpoch=0;
-  async function askCloud(question){
-    const epoch=++aiEpoch;
-    const mount=$("#gia2Content");
-    if(!mount||!$("#gia2Dialog")?.open)return;
-    const panel=document.createElement("section");
-    panel.className="gia2-local-panel";
-    const heading=document.createElement("h4");heading.textContent="Gia · AI conversation";
-    const answer=document.createElement("p");answer.setAttribute("role","status");answer.textContent="Thinking…";answer.style.whiteSpace="pre-wrap";
-    panel.append(heading,answer);const conversation=$("#giaConversation");if(conversation){const user=document.createElement("div");user.className="gia2-user-bubble";user.textContent=question;conversation.append(user,panel);conversation.scrollTop=conversation.scrollHeight;}else mount.prepend(panel);
+  // The worker may suggest an order for local candidates. Never render generated prose or submit free text.
+  async function rankWithUniversalGia(){
+    if(!cloudConsent || state.view!=="results" || !state.topicIds.length || state.results.length<2)return;
+    const epoch=aiEpoch, candidates=state.results.slice(0,6), topics=state.topicIds.slice();
+    const message="Rank these public Jamaican service options for these broad needs: "+topics.join(", ")+
+      ". Reply with a JSON array of the supplied integer positions only. "+
+      candidates.map(({service},i)=>i+". "+service.name).join("; ");
     try{
-      const response=await fetch("https://universal-gia-staging.glenroygriffiths876.workers.dev/v1/social-protection",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:question+"\n\n[Response guidance: Be concise and actionable. Ask one relevant follow-up about needs or parish. Ground recommendations in the directory; do not invent eligibility or coverage. For blindness prioritize disability-specific agencies where supported.]",history:aiHistory.slice(-8)}),signal:AbortSignal.timeout(20000)});
-      const data=await response.json();
-      if(!response.ok||data.mode!=="generative-ai"||typeof data.reply!=="string")throw Error("AI unavailable");
-      if(epoch!==aiEpoch||!panel.isConnected)return;
-      answer.textContent=data.reply;conversation?.scrollTo({top:conversation.scrollHeight,behavior:"smooth"});
-      aiHistory.push({role:"user",content:question},{role:"assistant",content:data.reply});if(aiHistory.length>8)aiHistory.splice(0,aiHistory.length-8);
-    }catch{if(panel.isConnected){answer.textContent="AI conversation is currently unavailable. ";const fallback=document.createElement("button");fallback.type="button";fallback.textContent="Search the local guide";fallback.onclick=()=>handleAsk(question);panel.append(fallback);}}
+      const response=await fetch("https://universal-gia-staging.glenroygriffiths876.workers.dev/v1/social-protection",
+        {method:"POST",credentials:"omit",referrerPolicy:"no-referrer",headers:{"Content-Type":"application/json"},
+         body:JSON.stringify({message,history:[]}),signal:AbortSignal.timeout(8000)});
+      if(!response.ok)return;
+      const body=await response.json(), order=JSON.parse(body.reply);
+      if(!Array.isArray(order)||order.length!==candidates.length||new Set(order).size!==order.length||
+        !order.every(i=>Number.isInteger(i)&&i>=0&&i<candidates.length))return;
+      if(epoch!==aiEpoch || state.view!=="results" || !$("#gia2Dialog")?.open || state.results[0]!==candidates[0])return;
+      // Keep the highest-confidence local route first and allow sorting only among close alternatives.
+      const eligible=candidates.slice(1).filter(v=>v.score>=candidates[0].score*0.85);
+      const sorted=order.map(i=>candidates[i]).filter(v=>eligible.includes(v));
+      if(sorted.length<2 || sorted.every((v,i)=>v===eligible[i]))return;
+      state.results=state.results.map(v=>eligible.includes(v)?sorted.shift():v);
+      render();
+    }catch{/* Local results remain available if the worker is offline or returns prose. */}
+  }
+  function urgent(question){
+    const text=question.replace(/(?:not|no longer) (?:suicidal|in immediate danger|being attacked)\b/ig,"");
+    return DANGER.test(text)||/can(?:not|'t) breathe|choking|bleeding (?:badly|heavily)|won.t wake up|collapsed and|house is on fire|threaten(?:s|ing|ed) to (?:kill|shoot|stab)|(?:hitting|beating|attacking) (?:me|her|him|us|a child) (?:now|right now)|holding (?:a |me at )?(?:knife|gun)(?:point)?|locked (?:me|her|us) (?:in|inside)|trying to kill|took (?:all|a bottle of) (?:my |the )?(?:pills|tablets)/i.test(text);
   }
   function handleAsk(raw){
     const question=String(raw||"").trim();
     if(!question)return;
+    aiEpoch++;
     const lower=normal(question);
     // Urgent-safety routing always takes priority over programme lookup.
-    if(DANGER.test(question)){state.question=question;show("urgent");return;}
+    if(urgent(question)){state.question="";show("urgent");return;}
+    if(/\b(?:medicaid|snap benefits|section 8|universal credit|food stamps|canada child benefit)\b/i.test(question)){
+      state.selected=null;state.results=[];state.topicIds=[];state.question="";show("results");
+      message("Gia covers Jamaica. Tell me the need and your Jamaican parish so I can look for a local starting point.");return;
+    }
     if(/^(?:(?:hi|hello|hey)(?: gia)?|good morning(?: gia)?|good afternoon(?: gia)?|good evening(?: gia)?|what can you do)[!. ]*$/.test(lower)){show("home");return;}
     if(/^(?:start again|reset|new request)$/.test(lower)){act("start");return;}
     const parish=extractParish(question);
@@ -792,10 +794,10 @@
       }
       state.question=question;show("refer");return;
     }
-    if(knownDocument && !state.selected){
+    if(knownDocument && !state.selected && !NEED_ROUTES.some(([pattern])=>pattern.test(question))){
       state.question=knownDocument.document;show("documents");return;
     }
-    if(obstacle){state.question=question;state.barrier=obstacle.id;show("barrier");return;}
+    if(obstacle && (state.selected || !NEED_ROUTES.some(([pattern])=>pattern.test(question)))){state.question=question;state.barrier=obstacle.id;show("barrier");return;}
     if(wantsFollow && !/another service/.test(lower)){show("follow");return;}
     if(state.selected){
       state.question=question;
@@ -864,6 +866,7 @@
   }
   function launchWhatsApp(){
     preserveInputs();
+    if(protectedRoute(state.selected)){message("Use a confidential agency intake channel.",true);return;}
     const digits=phone(state.phone);
     if(!digits){message("Enter a valid phone number, including the area or country code.",true);$("#gia2To")?.focus();return;}
     if(!parishChosen()){message("Please choose the destination parish first, so the referral does not point to the wrong place.",true);$("#gia2Parish")?.focus();return;}
@@ -886,24 +889,13 @@
   function act(action){
     preserveInputs();
     if(action==="start"){
-      aiHistory.length=0;aiEpoch++;
+      aiEpoch++;
       Object.assign(state,{view:"home",question:"",tone:"",topicIds:[],results:[],page:0,selected:null,parish:state.parish,destination:"",mapsProvided:"",phone:"",ready:new Set(),consent:false,outcome:"",next:"",followDate:"",sessionRef:"",customDocs:"",focusTopic:"",originalQuestion:"",barrier:"",recipientMode:"client",localOfficeUsed:""});
       show("home");return;
     }
     if(action==="ask"){state.question="";show("home");$("#gia2Question")?.focus();return;}
     if(action.startsWith("role:")){
       state.role=action.slice(5)==="provider"?"provider":"client";storeContext();render();return;
-    }
-    if(action.startsWith("useOffice:")){
-      const kind=action.slice(10);
-      const profile=parishRecord();
-      const office=kind==="nht"?profile?.nht:kind==="mlss"?profile?.mlss:null;
-      if(!office){message("Please choose a parish with a listed local office before using this action.",true);return;}
-      state.destination=office.name+", "+office.address;
-      state.localOfficeUsed=state.parish;
-      state.mapsProvided="";
-      state.consent=false;
-      show("refer");return;
     }
     if(action==="voice"){dictate();return;}
     if(action==="custom"){
@@ -934,6 +926,7 @@
       const topic=TOPICS.find(t=>t.id===action.slice(6));if(topic)handleAsk(topic.terms);return;
     }
     if(action==="directions"||action==="map"){
+      if(protectedRoute(state.selected)){message("Location withheld for confidential intake.",true);return;}
       if(!parishChosen()){message("Choose the parish above before looking up a local destination.",true);return;}
       if(state.mapsProvided.trim()&&!validMapsLink(state.mapsProvided)){message("That Google Maps link needs correcting. Remove it to use a location search.",true);return;}
       const name=state.destination||state.selected?.agency||"social services";
@@ -964,18 +957,16 @@
     document.body.append(button,dialog);
     button.addEventListener("click",()=>open());
     $("#gia2Close").addEventListener("click",()=>dialog.close());
-    dialog.addEventListener("close",()=>{aiHistory.length=0;aiEpoch++;document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");button.focus();});
+    dialog.addEventListener("close",()=>{cloudConsent=false;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");button.focus();});
     dialog.addEventListener("submit",e=>{
       if(e.target.id!=="gia2SearchForm")return;
       e.preventDefault();
       const question=$("#gia2Question")?.value.trim()||"";
       if(!question)return;
       preserveInputs();
-      if(DANGER.test(question)){handleAsk(question);return;}
-      if(/^(?:start again|reset|new request)$/i.test(question)){aiHistory.length=0;handleAsk(question);return;}
       if(state.view==="home"&&$("#giaCloudConsent"))cloudConsent=$("#giaCloudConsent").checked;
-      if(!cloudConsent||/\d{7,}|\b[\w.+-]+@[\w.-]+\.[a-z]{2,}\b|(?:\d[\s().-]*){9,}/i.test(question)){handleAsk(question);return;}
-      state.question="";state.view="home";render();askCloud(question);
+      handleAsk(question);
+      if(state.view==="results")rankWithUniversalGia();
 
     });
     dialog.addEventListener("click",e=>{
@@ -1042,11 +1033,6 @@
       if(!response.ok)throw new Error("Guide unavailable");
       guide=await response.json();catalog=buildCatalog(guide);
     }catch(error){console.warn("GIA could not load guide data",error);}
-    try{
-      const response=await fetch(PARISH_URL,{cache:"no-store"});
-      if(response.ok)parishDirectory=await response.json();
-      else throw new Error("Local directory unavailable");
-    }catch(error){console.warn("GIA parish data unavailable; map search remains usable",error);}
     restoreContext();
     mount();
   },{once:true});

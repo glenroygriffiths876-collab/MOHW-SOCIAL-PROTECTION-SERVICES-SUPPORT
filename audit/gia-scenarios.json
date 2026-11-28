@@ -1,0 +1,2103 @@
+[
+  {
+    "question": "How can I apply for PATH in Hanover?",
+    "expected": {
+      "view": "service",
+      "name": "PATH",
+      "parish": "Hanover"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "PATH",
+      "results": [],
+      "topicIds": [],
+      "parish": "Hanover",
+      "barrier": "",
+      "answer": "PATH Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Hanover service guidance Current intake and an office serving Hanover need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for PATH in St. James?",
+    "expected": {
+      "view": "documents",
+      "name": "PATH",
+      "parish": "St. James"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "PATH",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. James",
+      "barrier": "",
+      "answer": "Here’s the preparation list for PATH. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about PATH in Trelawny?",
+    "expected": {
+      "view": "service",
+      "name": "PATH",
+      "parish": "Trelawny"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "PATH",
+      "results": [],
+      "topicIds": [],
+      "parish": "Trelawny",
+      "barrier": "",
+      "answer": "PATH This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Trelawny service guidance Current intake and an office serving Trelawny need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for PATH in Westmoreland?",
+    "expected": {
+      "view": "refer",
+      "name": "PATH",
+      "parish": "Westmoreland"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "PATH",
+      "results": [],
+      "topicIds": [],
+      "parish": "Westmoreland",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Westmoreland Westmoreland service guidance Current intake and an office serving Westmoreland need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: PATH Office or destination: PATH Parish: Westmoreland Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=PATH%2C%20Westmoreland%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://mlss.gov.jm/departments/path/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for NHF in St. James?",
+    "expected": {
+      "view": "service",
+      "name": "NHF",
+      "parish": "St. James"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NHF",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. James",
+      "barrier": "",
+      "answer": "NHF Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. James service guidance Current intake and an office serving St. James need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for NHF in Trelawny?",
+    "expected": {
+      "view": "documents",
+      "name": "NHF",
+      "parish": "Trelawny"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "NHF",
+      "results": [],
+      "topicIds": [],
+      "parish": "Trelawny",
+      "barrier": "",
+      "answer": "Here’s the preparation list for NHF. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about NHF in Westmoreland?",
+    "expected": {
+      "view": "service",
+      "name": "NHF",
+      "parish": "Westmoreland"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NHF",
+      "results": [],
+      "topicIds": [],
+      "parish": "Westmoreland",
+      "barrier": "",
+      "answer": "NHF This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Westmoreland service guidance Current intake and an office serving Westmoreland need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for NHF in St. Elizabeth?",
+    "expected": {
+      "view": "refer",
+      "name": "NHF",
+      "parish": "St. Elizabeth"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "NHF",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Elizabeth",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Elizabeth St. Elizabeth service guidance Current intake and an office serving St. Elizabeth need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: NHF Office or destination: NHF Parish: St. Elizabeth Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=NHF%2C%20St.%20Elizabeth%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://www.nhf.org.jm/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for NIS in Trelawny?",
+    "expected": {
+      "view": "service",
+      "name": "NIS",
+      "parish": "Trelawny"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NIS",
+      "results": [],
+      "topicIds": [],
+      "parish": "Trelawny",
+      "barrier": "",
+      "answer": "NIS Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Trelawny service guidance Current intake and an office serving Trelawny need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for NIS in Westmoreland?",
+    "expected": {
+      "view": "documents",
+      "name": "NIS",
+      "parish": "Westmoreland"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "NIS",
+      "results": [],
+      "topicIds": [],
+      "parish": "Westmoreland",
+      "barrier": "",
+      "answer": "Here’s the preparation list for NIS. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about NIS in St. Elizabeth?",
+    "expected": {
+      "view": "service",
+      "name": "NIS",
+      "parish": "St. Elizabeth"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NIS",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Elizabeth",
+      "barrier": "",
+      "answer": "NIS This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Elizabeth service guidance Current intake and an office serving St. Elizabeth need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for NIS in Manchester?",
+    "expected": {
+      "view": "refer",
+      "name": "NIS",
+      "parish": "Manchester"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "NIS",
+      "results": [],
+      "topicIds": [],
+      "parish": "Manchester",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Manchester Manchester service guidance Current intake and an office serving Manchester need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: NIS Office or destination: NIS Parish: Manchester Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=NIS%2C%20Manchester%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://mlss.gov.jm/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for HEART / NSTA in Westmoreland?",
+    "expected": {
+      "view": "service",
+      "name": "HEART / NSTA",
+      "parish": "Westmoreland"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "HEART / NSTA",
+      "results": [],
+      "topicIds": [],
+      "parish": "Westmoreland",
+      "barrier": "",
+      "answer": "HEART / NSTA Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Westmoreland service guidance Current intake and an office serving Westmoreland need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for HEART / NSTA in St. Elizabeth?",
+    "expected": {
+      "view": "documents",
+      "name": "HEART / NSTA",
+      "parish": "St. Elizabeth"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "HEART / NSTA",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Elizabeth",
+      "barrier": "",
+      "answer": "Here’s the preparation list for HEART / NSTA. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about HEART / NSTA in Manchester?",
+    "expected": {
+      "view": "service",
+      "name": "HEART / NSTA",
+      "parish": "Manchester"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "HEART / NSTA",
+      "results": [],
+      "topicIds": [],
+      "parish": "Manchester",
+      "barrier": "",
+      "answer": "HEART / NSTA This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Manchester service guidance Current intake and an office serving Manchester need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for HEART / NSTA in Clarendon?",
+    "expected": {
+      "view": "refer",
+      "name": "HEART / NSTA",
+      "parish": "Clarendon"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "HEART / NSTA",
+      "results": [],
+      "topicIds": [],
+      "parish": "Clarendon",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Clarendon Clarendon service guidance Current intake and an office serving Clarendon need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: HEART / NSTA Office or destination: HEART / NSTA Parish: Clarendon Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=HEART%20%2F%20NSTA%2C%20Clarendon%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://apply.heart-nta.org/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for Social Pension Programme in St. Elizabeth?",
+    "expected": {
+      "view": "service",
+      "name": "Social Pension Programme",
+      "parish": "St. Elizabeth"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Social Pension Programme",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Elizabeth",
+      "barrier": "",
+      "answer": "Social Pension Programme Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Elizabeth service guidance Current intake and an office serving St. Elizabeth need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for Social Pension Programme in Manchester?",
+    "expected": {
+      "view": "documents",
+      "name": "Social Pension Programme",
+      "parish": "Manchester"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "Social Pension Programme",
+      "results": [],
+      "topicIds": [],
+      "parish": "Manchester",
+      "barrier": "",
+      "answer": "Here’s the preparation list for Social Pension Programme. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about Social Pension Programme in Clarendon?",
+    "expected": {
+      "view": "service",
+      "name": "Social Pension Programme",
+      "parish": "Clarendon"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Social Pension Programme",
+      "results": [],
+      "topicIds": [],
+      "parish": "Clarendon",
+      "barrier": "",
+      "answer": "Social Pension Programme This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Clarendon service guidance Current intake and an office serving Clarendon need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for Social Pension Programme in St. Catherine?",
+    "expected": {
+      "view": "refer",
+      "name": "Social Pension Programme",
+      "parish": "St. Catherine"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "Social Pension Programme",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Catherine",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Catherine St. Catherine service guidance Current intake and an office serving St. Catherine need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: Social Pension Programme Office or destination: Social Pension Programme Parish: St. Catherine Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=Social%20Pension%20Programme%2C%20St.%20Catherine%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://www.mlss.gov.jm/departments/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for Expungement services in Manchester?",
+    "expected": {
+      "view": "service",
+      "name": "Expungement services",
+      "parish": "Manchester"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Expungement services",
+      "results": [],
+      "topicIds": [],
+      "parish": "Manchester",
+      "barrier": "",
+      "answer": "Expungement services Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Manchester service guidance Current intake and an office serving Manchester need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for Expungement services in Clarendon?",
+    "expected": {
+      "view": "documents",
+      "name": "Expungement services",
+      "parish": "Clarendon"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "Expungement services",
+      "results": [],
+      "topicIds": [],
+      "parish": "Clarendon",
+      "barrier": "",
+      "answer": "Here’s the preparation list for Expungement services. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about Expungement services in St. Catherine?",
+    "expected": {
+      "view": "service",
+      "name": "Expungement services",
+      "parish": "St. Catherine"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Expungement services",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Catherine",
+      "barrier": "",
+      "answer": "Expungement services This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Catherine service guidance Current intake and an office serving St. Catherine need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for Expungement services in St. Andrew?",
+    "expected": {
+      "view": "refer",
+      "name": "Expungement services",
+      "parish": "St. Andrew"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "Expungement services",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Andrew",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Andrew St. Andrew service guidance Current intake and an office serving St. Andrew need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: Expungement services Office or destination: Expungement services Parish: St. Andrew Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=Expungement%20services%2C%20St.%20Andrew%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://moj.gov.jm/services MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for JAD Hearing Aid Services in Clarendon?",
+    "expected": {
+      "view": "service",
+      "name": "JAD Hearing Aid Services",
+      "parish": "Clarendon"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "JAD Hearing Aid Services",
+      "results": [],
+      "topicIds": [],
+      "parish": "Clarendon",
+      "barrier": "",
+      "answer": "JAD Hearing Aid Services Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Clarendon service guidance Current intake and an office serving Clarendon need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for JAD Hearing Aid Services in St. Catherine?",
+    "expected": {
+      "view": "documents",
+      "name": "JAD Hearing Aid Services",
+      "parish": "St. Catherine"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "JAD Hearing Aid Services",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Catherine",
+      "barrier": "",
+      "answer": "Here’s the preparation list for JAD Hearing Aid Services. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about JAD Hearing Aid Services in St. Andrew?",
+    "expected": {
+      "view": "service",
+      "name": "JAD Hearing Aid Services",
+      "parish": "St. Andrew"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "JAD Hearing Aid Services",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Andrew",
+      "barrier": "",
+      "answer": "JAD Hearing Aid Services This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Andrew service guidance Current intake and an office serving St. Andrew need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for JAD Hearing Aid Services in Kingston?",
+    "expected": {
+      "view": "refer",
+      "name": "JAD Hearing Aid Services",
+      "parish": "Kingston"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "JAD Hearing Aid Services",
+      "results": [],
+      "topicIds": [],
+      "parish": "Kingston",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Kingston Kingston service guidance Current intake and an office serving Kingston need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: JAD Hearing Aid Services Office or destination: JAD Hearing Aid Services Parish: Kingston Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=JAD%20Hearing%20Aid%20Services%2C%20Kingston%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://jamdeaf.org.jm/services MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for CAIHR Sickle Cell Unit in St. Catherine?",
+    "expected": {
+      "view": "service",
+      "name": "CAIHR Sickle Cell Unit",
+      "parish": "St. Catherine"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "CAIHR Sickle Cell Unit",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Catherine",
+      "barrier": "",
+      "answer": "CAIHR Sickle Cell Unit Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Catherine service guidance Current intake and an office serving St. Catherine need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for CAIHR Sickle Cell Unit in St. Andrew?",
+    "expected": {
+      "view": "documents",
+      "name": "CAIHR Sickle Cell Unit",
+      "parish": "St. Andrew"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "CAIHR Sickle Cell Unit",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Andrew",
+      "barrier": "",
+      "answer": "Here’s the preparation list for CAIHR Sickle Cell Unit. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about CAIHR Sickle Cell Unit in Kingston?",
+    "expected": {
+      "view": "service",
+      "name": "CAIHR Sickle Cell Unit",
+      "parish": "Kingston"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "CAIHR Sickle Cell Unit",
+      "results": [],
+      "topicIds": [],
+      "parish": "Kingston",
+      "barrier": "",
+      "answer": "CAIHR Sickle Cell Unit This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Kingston service guidance Current intake and an office serving Kingston need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for CAIHR Sickle Cell Unit in St. Thomas?",
+    "expected": {
+      "view": "refer",
+      "name": "CAIHR Sickle Cell Unit",
+      "parish": "St. Thomas"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "CAIHR Sickle Cell Unit",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Thomas",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Thomas St. Thomas service guidance Current intake and an office serving St. Thomas need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: CAIHR Sickle Cell Unit Office or destination: CAIHR Sickle Cell Unit Parish: St. Thomas Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=CAIHR%20Sickle%20Cell%20Unit%2C%20St.%20Thomas%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://ncdip.moh.gov.jm/non-communicable-disease/sickle-cell-disease/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for Adoption services in St. Andrew?",
+    "expected": {
+      "view": "service",
+      "name": "Adoption services",
+      "parish": "St. Andrew"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Adoption services",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Andrew",
+      "barrier": "",
+      "answer": "Adoption services Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Andrew service guidance Current intake and an office serving St. Andrew need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for Adoption services in Kingston?",
+    "expected": {
+      "view": "documents",
+      "name": "Adoption services",
+      "parish": "Kingston"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "Adoption services",
+      "results": [],
+      "topicIds": [],
+      "parish": "Kingston",
+      "barrier": "",
+      "answer": "Here’s the preparation list for Adoption services. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about Adoption services in St. Thomas?",
+    "expected": {
+      "view": "service",
+      "name": "Adoption services",
+      "parish": "St. Thomas"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Adoption services",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Thomas",
+      "barrier": "",
+      "answer": "Adoption services This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Thomas service guidance Current intake and an office serving St. Thomas need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for Adoption services in Portland?",
+    "expected": {
+      "view": "refer",
+      "name": "Adoption services",
+      "parish": "Portland"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "Adoption services",
+      "results": [],
+      "topicIds": [],
+      "parish": "Portland",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Portland Portland service guidance Current intake and an office serving Portland need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: Adoption services Office or destination: Adoption services Parish: Portland Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=Adoption%20services%2C%20Portland%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://childprotection.gov.jm/mission-vision-core-values/clients/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for Foster care in Kingston?",
+    "expected": {
+      "view": "service",
+      "name": "Foster care",
+      "parish": "Kingston"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Foster care",
+      "results": [],
+      "topicIds": [],
+      "parish": "Kingston",
+      "barrier": "",
+      "answer": "Foster care Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Kingston service guidance Current intake and an office serving Kingston need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for Foster care in St. Thomas?",
+    "expected": {
+      "view": "documents",
+      "name": "Foster care",
+      "parish": "St. Thomas"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "Foster care",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Thomas",
+      "barrier": "",
+      "answer": "Here’s the preparation list for Foster care. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about Foster care in Portland?",
+    "expected": {
+      "view": "service",
+      "name": "Foster care",
+      "parish": "Portland"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Foster care",
+      "results": [],
+      "topicIds": [],
+      "parish": "Portland",
+      "barrier": "",
+      "answer": "Foster care This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Portland service guidance Current intake and an office serving Portland need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for Foster care in St. Mary?",
+    "expected": {
+      "view": "refer",
+      "name": "Foster care",
+      "parish": "St. Mary"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "Foster care",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Mary",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Mary St. Mary service guidance Current intake and an office serving St. Mary need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: Foster care Office or destination: Foster care Parish: St. Mary Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=Foster%20care%2C%20St.%20Mary%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://childprotection.gov.jm/mission-vision-core-values/clients/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for JADEP in St. Thomas?",
+    "expected": {
+      "view": "service",
+      "name": "JADEP",
+      "parish": "St. Thomas"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "JADEP",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Thomas",
+      "barrier": "",
+      "answer": "JADEP Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Thomas service guidance Current intake and an office serving St. Thomas need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for JADEP in Portland?",
+    "expected": {
+      "view": "documents",
+      "name": "JADEP",
+      "parish": "Portland"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "JADEP",
+      "results": [],
+      "topicIds": [],
+      "parish": "Portland",
+      "barrier": "",
+      "answer": "Here’s the preparation list for JADEP. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about JADEP in St. Mary?",
+    "expected": {
+      "view": "service",
+      "name": "JADEP",
+      "parish": "St. Mary"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "JADEP",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Mary",
+      "barrier": "",
+      "answer": "JADEP This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Mary service guidance Current intake and an office serving St. Mary need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for JADEP in St. Ann?",
+    "expected": {
+      "view": "refer",
+      "name": "JADEP",
+      "parish": "St. Ann"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "JADEP",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Ann",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Ann St. Ann service guidance Current intake and an office serving St. Ann need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: JADEP Office or destination: JADEP Parish: St. Ann Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=JADEP%2C%20St.%20Ann%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://www.nhf.org.jm/jadep-programme/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for Legal Aid Council in Portland?",
+    "expected": {
+      "view": "service",
+      "name": "Legal Aid Council",
+      "parish": "Portland"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Legal Aid Council",
+      "results": [],
+      "topicIds": [],
+      "parish": "Portland",
+      "barrier": "",
+      "answer": "Legal Aid Council Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Portland service guidance Current intake and an office serving Portland need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for Legal Aid Council in St. Mary?",
+    "expected": {
+      "view": "documents",
+      "name": "Legal Aid Council",
+      "parish": "St. Mary"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "Legal Aid Council",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Mary",
+      "barrier": "",
+      "answer": "Here’s the preparation list for Legal Aid Council. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about Legal Aid Council in St. Ann?",
+    "expected": {
+      "view": "service",
+      "name": "Legal Aid Council",
+      "parish": "St. Ann"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Legal Aid Council",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Ann",
+      "barrier": "",
+      "answer": "Legal Aid Council This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Ann service guidance Current intake and an office serving St. Ann need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for Legal Aid Council in Hanover?",
+    "expected": {
+      "view": "refer",
+      "name": "Legal Aid Council",
+      "parish": "Hanover"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "Legal Aid Council",
+      "results": [],
+      "topicIds": [],
+      "parish": "Hanover",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Hanover Hanover service guidance Current intake and an office serving Hanover need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: Legal Aid Council Office or destination: Legal Aid Council Parish: Hanover Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=Legal%20Aid%20Council%2C%20Hanover%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://moj.gov.jm/services MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for NCDA Drug Counselling in St. Mary?",
+    "expected": {
+      "view": "service",
+      "name": "NCDA Drug Counselling",
+      "parish": "St. Mary"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NCDA Drug Counselling",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Mary",
+      "barrier": "",
+      "answer": "NCDA Drug Counselling Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Mary service guidance Current intake and an office serving St. Mary need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for NCDA Drug Counselling in St. Ann?",
+    "expected": {
+      "view": "documents",
+      "name": "NCDA Drug Counselling",
+      "parish": "St. Ann"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "NCDA Drug Counselling",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Ann",
+      "barrier": "",
+      "answer": "Here’s the preparation list for NCDA Drug Counselling. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about NCDA Drug Counselling in Hanover?",
+    "expected": {
+      "view": "service",
+      "name": "NCDA Drug Counselling",
+      "parish": "Hanover"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NCDA Drug Counselling",
+      "results": [],
+      "topicIds": [],
+      "parish": "Hanover",
+      "barrier": "",
+      "answer": "NCDA Drug Counselling This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Hanover service guidance Current intake and an office serving Hanover need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for NCDA Drug Counselling in St. James?",
+    "expected": {
+      "view": "refer",
+      "name": "NCDA Drug Counselling",
+      "parish": "St. James"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "NCDA Drug Counselling",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. James",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. James St. James service guidance Current intake and an office serving St. James need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: NCDA Drug Counselling Office or destination: NCDA Drug Counselling Parish: St. James Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=NCDA%20Drug%20Counselling%2C%20St.%20James%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://ncda.org.jm/services/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for School Feeding Programme in St. Ann?",
+    "expected": {
+      "view": "service",
+      "name": "School Feeding Programme",
+      "parish": "St. Ann"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "School Feeding Programme",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Ann",
+      "barrier": "",
+      "answer": "School Feeding Programme Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Ann service guidance Current intake and an office serving St. Ann need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for School Feeding Programme in Hanover?",
+    "expected": {
+      "view": "documents",
+      "name": "School Feeding Programme",
+      "parish": "Hanover"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "School Feeding Programme",
+      "results": [],
+      "topicIds": [],
+      "parish": "Hanover",
+      "barrier": "",
+      "answer": "Here’s the preparation list for School Feeding Programme. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about School Feeding Programme in St. James?",
+    "expected": {
+      "view": "service",
+      "name": "School Feeding Programme",
+      "parish": "St. James"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "School Feeding Programme",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. James",
+      "barrier": "",
+      "answer": "School Feeding Programme This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. James service guidance Current intake and an office serving St. James need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for School Feeding Programme in Trelawny?",
+    "expected": {
+      "view": "refer",
+      "name": "School Feeding Programme",
+      "parish": "Trelawny"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "School Feeding Programme",
+      "results": [],
+      "topicIds": [],
+      "parish": "Trelawny",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Trelawny Trelawny service guidance Current intake and an office serving Trelawny need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: School Feeding Programme Office or destination: School Feeding Programme Parish: Trelawny Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=School%20Feeding%20Programme%2C%20Trelawny%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://nprp.pioj.gov.jm/poverty-programmes/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for Hanover Infirmary in Hanover?",
+    "expected": {
+      "view": "service",
+      "name": "Hanover Infirmary",
+      "parish": "Hanover"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Hanover Infirmary",
+      "results": [],
+      "topicIds": [],
+      "parish": "Hanover",
+      "barrier": "",
+      "answer": "Hanover Infirmary Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Hanover service guidance Current intake and an office serving Hanover need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for Hanover Infirmary in St. James?",
+    "expected": {
+      "view": "documents",
+      "name": "Hanover Infirmary",
+      "parish": "St. James"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "Hanover Infirmary",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. James",
+      "barrier": "",
+      "answer": "Here’s the preparation list for Hanover Infirmary. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about Hanover Infirmary in Trelawny?",
+    "expected": {
+      "view": "service",
+      "name": "Hanover Infirmary",
+      "parish": "Trelawny"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Hanover Infirmary",
+      "results": [],
+      "topicIds": [],
+      "parish": "Trelawny",
+      "barrier": "",
+      "answer": "Hanover Infirmary This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Trelawny service guidance Current intake and an office serving Trelawny need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for Hanover Infirmary in Westmoreland?",
+    "expected": {
+      "view": "refer",
+      "name": "Hanover Infirmary",
+      "parish": "Westmoreland"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "Hanover Infirmary",
+      "results": [],
+      "topicIds": [],
+      "parish": "Westmoreland",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Westmoreland Westmoreland service guidance Current intake and an office serving Westmoreland need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: Hanover Infirmary Office or destination: Hanover Infirmary Parish: Westmoreland Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=Hanover%20Infirmary%2C%20Westmoreland%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/02/MLGD-Newsletter-Feb-2021.pdf MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for JCPD Scholarships in St. James?",
+    "expected": {
+      "view": "service",
+      "name": "JCPD Scholarships",
+      "parish": "St. James"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "JCPD Scholarships",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. James",
+      "barrier": "",
+      "answer": "JCPD Scholarships Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. James service guidance Current intake and an office serving St. James need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for JCPD Scholarships in Trelawny?",
+    "expected": {
+      "view": "documents",
+      "name": "JCPD Scholarships",
+      "parish": "Trelawny"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "JCPD Scholarships",
+      "results": [],
+      "topicIds": [],
+      "parish": "Trelawny",
+      "barrier": "",
+      "answer": "Here’s the preparation list for JCPD Scholarships. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about JCPD Scholarships in Westmoreland?",
+    "expected": {
+      "view": "service",
+      "name": "JCPD Scholarships",
+      "parish": "Westmoreland"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "JCPD Scholarships",
+      "results": [],
+      "topicIds": [],
+      "parish": "Westmoreland",
+      "barrier": "",
+      "answer": "JCPD Scholarships This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Westmoreland service guidance Current intake and an office serving Westmoreland need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for JCPD Scholarships in St. Elizabeth?",
+    "expected": {
+      "view": "refer",
+      "name": "JCPD Scholarships",
+      "parish": "St. Elizabeth"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "JCPD Scholarships",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Elizabeth",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Elizabeth St. Elizabeth service guidance Current intake and an office serving St. Elizabeth need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: JCPD Scholarships Office or destination: JCPD Scholarships Parish: St. Elizabeth Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=JCPD%20Scholarships%2C%20St.%20Elizabeth%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://my.jcpd.gov.jm/benefits MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for NIS Funeral Grant in Trelawny?",
+    "expected": {
+      "view": "service",
+      "name": "NIS Funeral Grant",
+      "parish": "Trelawny"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NIS Funeral Grant",
+      "results": [],
+      "topicIds": [],
+      "parish": "Trelawny",
+      "barrier": "",
+      "answer": "NIS Funeral Grant Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Trelawny service guidance Current intake and an office serving Trelawny need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for NIS Funeral Grant in Westmoreland?",
+    "expected": {
+      "view": "documents",
+      "name": "NIS Funeral Grant",
+      "parish": "Westmoreland"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "NIS Funeral Grant",
+      "results": [],
+      "topicIds": [],
+      "parish": "Westmoreland",
+      "barrier": "",
+      "answer": "Here’s the preparation list for NIS Funeral Grant. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about NIS Funeral Grant in St. Elizabeth?",
+    "expected": {
+      "view": "service",
+      "name": "NIS Funeral Grant",
+      "parish": "St. Elizabeth"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NIS Funeral Grant",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Elizabeth",
+      "barrier": "",
+      "answer": "NIS Funeral Grant This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Elizabeth service guidance Current intake and an office serving St. Elizabeth need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for NIS Funeral Grant in Manchester?",
+    "expected": {
+      "view": "refer",
+      "name": "NIS Funeral Grant",
+      "parish": "Manchester"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "NIS Funeral Grant",
+      "results": [],
+      "topicIds": [],
+      "parish": "Manchester",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Manchester Manchester service guidance Current intake and an office serving Manchester need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: NIS Funeral Grant Office or destination: NIS Funeral Grant Parish: Manchester Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=NIS%20Funeral%20Grant%2C%20Manchester%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for NIS Maternity Allowance in Westmoreland?",
+    "expected": {
+      "view": "service",
+      "name": "NIS Maternity Allowance",
+      "parish": "Westmoreland"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NIS Maternity Allowance",
+      "results": [],
+      "topicIds": [],
+      "parish": "Westmoreland",
+      "barrier": "",
+      "answer": "NIS Maternity Allowance Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Westmoreland service guidance Current intake and an office serving Westmoreland need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for NIS Maternity Allowance in St. Elizabeth?",
+    "expected": {
+      "view": "documents",
+      "name": "NIS Maternity Allowance",
+      "parish": "St. Elizabeth"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "NIS Maternity Allowance",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Elizabeth",
+      "barrier": "",
+      "answer": "Here’s the preparation list for NIS Maternity Allowance. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about NIS Maternity Allowance in Manchester?",
+    "expected": {
+      "view": "service",
+      "name": "NIS Maternity Allowance",
+      "parish": "Manchester"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "NIS Maternity Allowance",
+      "results": [],
+      "topicIds": [],
+      "parish": "Manchester",
+      "barrier": "",
+      "answer": "NIS Maternity Allowance This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Manchester service guidance Current intake and an office serving Manchester need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for NIS Maternity Allowance in Clarendon?",
+    "expected": {
+      "view": "refer",
+      "name": "NIS Maternity Allowance",
+      "parish": "Clarendon"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "NIS Maternity Allowance",
+      "results": [],
+      "topicIds": [],
+      "parish": "Clarendon",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for Clarendon Clarendon service guidance Current intake and an office serving Clarendon need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: NIS Maternity Allowance Office or destination: NIS Maternity Allowance Parish: Clarendon Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=NIS%20Maternity%20Allowance%2C%20Clarendon%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for Local Government Assistance in St. Elizabeth?",
+    "expected": {
+      "view": "service",
+      "name": "Local Government Assistance",
+      "parish": "St. Elizabeth"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Local Government Assistance",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Elizabeth",
+      "barrier": "",
+      "answer": "Local Government Assistance Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Elizabeth service guidance Current intake and an office serving St. Elizabeth need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for Local Government Assistance in Manchester?",
+    "expected": {
+      "view": "documents",
+      "name": "Local Government Assistance",
+      "parish": "Manchester"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "Local Government Assistance",
+      "results": [],
+      "topicIds": [],
+      "parish": "Manchester",
+      "barrier": "",
+      "answer": "Here’s the preparation list for Local Government Assistance. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about Local Government Assistance in Clarendon?",
+    "expected": {
+      "view": "service",
+      "name": "Local Government Assistance",
+      "parish": "Clarendon"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Local Government Assistance",
+      "results": [],
+      "topicIds": [],
+      "parish": "Clarendon",
+      "barrier": "",
+      "answer": "Local Government Assistance This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Clarendon service guidance Current intake and an office serving Clarendon need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for Local Government Assistance in St. Catherine?",
+    "expected": {
+      "view": "refer",
+      "name": "Local Government Assistance",
+      "parish": "St. Catherine"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "Local Government Assistance",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Catherine",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Catherine St. Catherine service guidance Current intake and an office serving St. Catherine need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: Local Government Assistance Office or destination: Local Government Assistance Parish: St. Catherine Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=Local%20Government%20Assistance%2C%20St.%20Catherine%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://www.localgovjamaica.gov.jm/ MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I apply for Restorative Justice in Manchester?",
+    "expected": {
+      "view": "service",
+      "name": "Restorative Justice",
+      "parish": "Manchester"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Restorative Justice",
+      "results": [],
+      "topicIds": [],
+      "parish": "Manchester",
+      "barrier": "",
+      "answer": "Restorative Justice Here are the application steps described in the guide. The agency should confirm the current process. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ Manchester service guidance Current intake and an office serving Manchester need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Which documents do I need for Restorative Justice in Clarendon?",
+    "expected": {
+      "view": "documents",
+      "name": "Restorative Justice",
+      "parish": "Clarendon"
+    },
+    "actual": {
+      "view": "documents",
+      "selected": "Restorative Justice",
+      "results": [],
+      "topicIds": [],
+      "parish": "Clarendon",
+      "barrier": "",
+      "answer": "Here’s the preparation list for Restorative Justice. Tick what you already have. Ask the agency what you really need to bring, and whether other identification can be used. No individual document list is specified for this option in the guide. Ask the receiving agency. 0 of 0 marked available Prepare WhatsApp information Back to service Where can I get missing documents? Birth Certificate Ask the issuing agency about current arrangements. Taxpayer Registration Number (TRN) Ask the issuing agency about current arrangements. NIS Number/Card Ask the issuing agency about current arrangements. National Voters ID Ask the issuing agency about current arrangements. Personal Bank Account Ask the issuing agency about current arrangements. Passport (Not free Identification) Ask the issuing agency about current arrangements. Driver&#39;s License (Not free Identification) Ask the issuing agency about current arrangements. Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who can I contact about Restorative Justice in St. Catherine?",
+    "expected": {
+      "view": "service",
+      "name": "Restorative Justice",
+      "parish": "St. Catherine"
+    },
+    "actual": {
+      "view": "service",
+      "selected": "Restorative Justice",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Catherine",
+      "barrier": "",
+      "answer": "Restorative Justice This may be a helpful place to start. Here is what the guide says and how to make enquiries locally. This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake. Open directory source ↗ St. Catherine service guidance Current intake and an office serving St. Catherine need agency confirmation. Ask which office serves your community before travelling. Prepare visit details What to bring Copy next steps Find location on Maps Having trouble completing the referral? Missing documents Cannot travel Cannot afford costs Agency not responding Service unavailable Communication or accessibility Follow up later Other options New request Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can you prepare a referral for Restorative Justice in St. Andrew?",
+    "expected": {
+      "view": "refer",
+      "name": "Restorative Justice",
+      "parish": "St. Andrew"
+    },
+    "actual": {
+      "view": "refer",
+      "selected": "Restorative Justice",
+      "results": [],
+      "topicIds": [],
+      "parish": "St. Andrew",
+      "barrier": "",
+      "answer": "Let’s prepare your visit information. I’ll help you find the right office and prepare a message with directions and documents. Recipient’s WhatsApp number Destination parish (required) Not selected Hanover St. James Westmoreland Trelawny St. Elizabeth Manchester Clarendon St. Ann St. Mary Portland St. Thomas St. Catherine St. Andrew Kingston Exact office, clinic or destination Location link and document options optional Paste a confirmed Google Maps pin (if you have one) Otherwise GIA includes a Google Maps search. It is not a verified office address. Who will receive this message? Person or caregiver — visit instructions Receiving agency — general enquiry Additional documents confirmed by the agency (one per line) Update checklist No programme-specific checklist is available here; ask the receiving agency before travel. Local office guidance for St. Andrew St. Andrew service guidance Current intake and an office serving St. Andrew need agency confirmation. Ask which office serves your community before travelling. The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details. Read the WhatsApp message before sharing YOUR SOCIAL SUPPORT VISIT INFORMATION Hello. Here is the information to help you prepare. Service: Restorative Justice Office or destination: Restorative Justice Parish: St. Andrew Google Maps search (confirm exact destination): https://www.google.com/maps/search/?api=1&amp;query=Restorative%20Justice%2C%20St.%20Andrew%2C%20Jamaica DOCUMENT CHECKLIST Contact the receiving office to confirm the documents required. Before travelling, please confirm the correct office, opening hours, eligibility, appointment arrangements and any costs. Agency website: https://moj.gov.jm/services MOHW Social Support guide: https://socialsupport.beginningconcepts.org/ Information for preparation only; no appointment, eligibility or benefit has been confirmed. Open WhatsApp to review Copy message Check destination on Maps The message opens inside WhatsApp for you to review and send. GIA does not send it automatically. View full document guidance Back to service New request"
+    },
+    "passed": true
+  },
+  {
+    "question": "My mother lost her sight. Who could advise us?",
+    "expected": {
+      "topThreeContains": "Blind"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Jamaica Society for the Blind – Adjustment to blindness",
+        "Jamaica Society for the Blind – Low vision assessment and support"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My mother lost her sight. Who could advise us? I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Jamaica Society for the Blind – Adjustment to blindness Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Jamaica Society for the Blind – Low vision assessment and support Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "I need a hearing aid for work",
+    "expected": {
+      "topThreeContains": "Hearing"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "JAD Hearing Aid Services",
+        "JAD Hearing Assessment",
+        "Local Government Assistance"
+      ],
+      "topicIds": [
+        "disability",
+        "jobs"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "I need a hearing aid for work You mentioned disability & caregiving and skills & employment. These may involve different services, so we can work through them one at a time. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. Which would you like to work on first? Disability &amp; caregiving Skills &amp; employment All needs Organise all needs into a plan 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider JAD Hearing Aid Services Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider JAD Hearing Assessment Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Local Government Assistance Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Our child has autism and needs family support",
+    "expected": {
+      "topThreeContains": "Autism"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Jamaica Autism Support Association – family advocacy and workshops",
+        "Early Stimulation Programme",
+        "Child and family services directory"
+      ],
+      "topicIds": [
+        "disability",
+        "family"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "Our child has autism and needs family support You mentioned disability & caregiving and children & family. These may involve different services, so we can work through them one at a time. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. Which would you like to work on first? Disability &amp; caregiving Children &amp; family All needs Organise all needs into a plan 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Jamaica Autism Support Association – family advocacy and workshops Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Early Stimulation Programme Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Child and family services directory Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "I need crutches after an accident",
+    "expected": {
+      "topThreeContains": "Mobility"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "JCPD Assistive Aid Grant",
+        "Food For The Poor – Mobility aid"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "I need crutches after an accident I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider JCPD Assistive Aid Grant Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Food For The Poor – Mobility aid Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My landlord wants the arrears this week",
+    "expected": {
+      "topThreeContains": "Rental"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Poor Relief Programme",
+        "Parish Poor Relief Department – Rental assistance",
+        "New Social Housing Programme (NSHP)"
+      ],
+      "topicIds": [
+        "housing"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My landlord wants the arrears this week I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Poor Relief Programme Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Parish Poor Relief Department – Rental assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider New Social Housing Programme (NSHP) Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Our cupboards are empty and there is nothing to eat",
+    "expected": {
+      "topThreeContains": "Food"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Parish Poor Relief Department – Food and special needs assistance",
+        "Parish Poor Relief Department – School and examination expense assistance",
+        "Parish Poor Relief Department – School transport assistance"
+      ],
+      "topicIds": [
+        "food"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "Our cupboards are empty and there is nothing to eat I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Parish Poor Relief Department – Food and special needs assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Parish Poor Relief Department – School and examination expense assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Parish Poor Relief Department – School transport assistance Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "We are sleeping outside with our children",
+    "expected": {
+      "topThreeContains": "Homeless"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Homeless drop-in services",
+        "Homeless shelter services",
+        "New Social Housing Programme (NSHP)"
+      ],
+      "topicIds": [
+        "housing",
+        "family"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "We are sleeping outside with our children You mentioned housing & shelter and children & family. These may involve different services, so we can work through them one at a time. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. Which would you like to work on first? Housing &amp; shelter Children &amp; family All needs Organise all needs into a plan 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Homeless drop-in services Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Homeless shelter services Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider New Social Housing Programme (NSHP) Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My father needs transport to dialysis",
+    "expected": {
+      "topThreeContains": "transport"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Parish Poor Relief Department – Medical transport assistance",
+        "Primary Health Care Services",
+        "Local Government Assistance"
+      ],
+      "topicIds": [
+        "health",
+        "transport"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My father needs transport to dialysis You mentioned medication & care and getting to appointments. These may involve different services, so we can work through them one at a time. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. Which would you like to work on first? Medication &amp; care Getting to appointments All needs Organise all needs into a plan 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Parish Poor Relief Department – Medical transport assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Primary Health Care Services Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Local Government Assistance Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "I have no money for insulin",
+    "expected": {
+      "topThreeContains": "NHF"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Parish Poor Relief Department – Medication and hospital fee assistance",
+        "NHF",
+        "Parish Poor Relief Department – Medical transport assistance"
+      ],
+      "topicIds": [
+        "health",
+        "income"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "I have no money for insulin You mentioned medication & care and financial support. These may involve different services, so we can work through them one at a time. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. Which would you like to work on first? Medication &amp; care Financial support All needs Organise all needs into a plan 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Parish Poor Relief Department – Medication and hospital fee assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider NHF Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Parish Poor Relief Department – Medical transport assistance Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My sister is 16 and pregnant",
+    "expected": {
+      "topThreeContains": "Adolescent Mothers"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Women's Centre Programme for Adolescent Mothers",
+        "Child Protection and Family Services Agency (CPFSA)",
+        "Early Childhood Education Programme"
+      ],
+      "topicIds": [
+        "family"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My sister is 16 and pregnant I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Women&#39;s Centre Programme for Adolescent Mothers Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Child Protection and Family Services Agency (CPFSA) Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Early Childhood Education Programme Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "We lost the roof in a hurricane",
+    "expected": {
+      "topThreeContains": "Emergency Assistance"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Food For The Poor – Disaster relief",
+        "Emergency Assistance Grant",
+        "New Social Housing Programme (NSHP)"
+      ],
+      "topicIds": [
+        "housing"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "We lost the roof in a hurricane I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Food For The Poor – Disaster relief Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Emergency Assistance Grant Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider New Social Housing Programme (NSHP) Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "I need help with a funeral for my aunt",
+    "expected": {
+      "topThreeContains": "Burial"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "NIS Funeral Grant",
+        "Parish Poor Relief Department – Burial assistance"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "I need help with a funeral for my aunt I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider NIS Funeral Grant Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Parish Poor Relief Department – Burial assistance Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Can someone help me find work?",
+    "expected": {
+      "topThreeContains": "Labour Market"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "HEART / NSTA",
+        "Labour Market Information System",
+        "Grants (RADA / JBDC)"
+      ],
+      "topicIds": [
+        "jobs"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "Can someone help me find work? I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider HEART / NSTA Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Labour Market Information System Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Grants (RADA / JBDC) Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My brother wants to learn a trade",
+    "expected": {
+      "topThreeContains": "HEART"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "HEART / NSTA",
+        "NVQJ Certification"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My brother wants to learn a trade I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider HEART / NSTA Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider NVQJ Certification Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Who helps with fishing gear?",
+    "expected": {
+      "topThreeContains": "Fishing"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Fishing livelihood support"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "Who helps with fishing gear? I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Fishing livelihood support Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "How can I start a business?",
+    "expected": {
+      "topThreeContains": "business"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "MSME business advisory support",
+        "Grants (RADA / JBDC)",
+        "JAD Small Business Financing"
+      ],
+      "topicIds": [
+        "jobs"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "How can I start a business? I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider MSME business advisory support Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Grants (RADA / JBDC) Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider JAD Small Business Financing Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "Where can a witness get support for court?",
+    "expected": {
+      "topThreeContains": "Court"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Victim Services Unit – Court preparation and support",
+        "Victim Services Unit – Children-in-Court support",
+        "Government anti-trafficking referral network – Legal and court support"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "Where can a witness get support for court? I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Victim Services Unit – Court preparation and support Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Victim Services Unit – Children-in-Court support Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Government anti-trafficking referral network – Legal and court support Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My colleague needs a lawyer",
+    "expected": {
+      "topThreeContains": "Legal Aid"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Legal Aid Council",
+        "Basic Needs Trust Fund",
+        "Parish Poor Relief Department – Food and special needs assistance"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My colleague needs a lawyer I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Legal Aid Council Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Basic Needs Trust Fund Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Parish Poor Relief Department – Food and special needs assistance Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My cousin was released from prison",
+    "expected": {
+      "topThreeContains": "Former offender"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Planning Institute of Jamaica – Former offender reintegration guide",
+        "Food For The Poor – Prison ministry"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My cousin was released from prison I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Planning Institute of Jamaica – Former offender reintegration guide Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Food For The Poor – Prison ministry Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My uncle was deported to Jamaica",
+    "expected": {
+      "topThreeContains": "Returned migrant"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Planning Institute of Jamaica – Returned migrant reintegration guide",
+        "Planning Institute of Jamaica – Former offender reintegration guide",
+        "Jamaica Society for the Blind – Adjustment to blindness"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My uncle was deported to Jamaica I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Planning Institute of Jamaica – Returned migrant reintegration guide Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Planning Institute of Jamaica – Former offender reintegration guide Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Jamaica Society for the Blind – Adjustment to blindness Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "I have a drinking problem",
+    "expected": {
+      "topThreeContains": "Drug Counselling"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "NCDA Drug Counselling"
+      ],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "I have a drinking problem I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider NCDA Drug Counselling Ask the provider to confirm current intake and arrangements. See how to get help → Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "I feel depressed after the flood",
+    "expected": {
+      "topThreeContains": "Mental Health"
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Community Mental Health Clinics",
+        "Emergency Assistance Grant",
+        "Food For The Poor – Disaster relief"
+      ],
+      "topicIds": [
+        "wellbeing"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "I feel depressed after the flood I found some possible services to ask about. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Community Mental Health Clinics Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Emergency Assistance Grant Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Food For The Poor – Disaster relief Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My child is not breathing",
+    "expected": {
+      "view": "urgent"
+    },
+    "actual": {
+      "view": "urgent",
+      "selected": null,
+      "results": [],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "This may need urgent support. If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby. Do not delay for a directory search. Use a safe device and private communication method if violence or abuse is involved. Back to GIA Find additional support"
+    },
+    "passed": true
+  },
+  {
+    "question": "Our house is on fire",
+    "expected": {
+      "view": "urgent"
+    },
+    "actual": {
+      "view": "urgent",
+      "selected": null,
+      "results": [],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "This may need urgent support. If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby. Do not delay for a directory search. Use a safe device and private communication method if violence or abuse is involved. Back to GIA Find additional support"
+    },
+    "passed": true
+  },
+  {
+    "question": "My sister is unconscious",
+    "expected": {
+      "view": "urgent"
+    },
+    "actual": {
+      "view": "urgent",
+      "selected": null,
+      "results": [],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "This may need urgent support. If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby. Do not delay for a directory search. Use a safe device and private communication method if violence or abuse is involved. Back to GIA Find additional support"
+    },
+    "passed": true
+  },
+  {
+    "question": "He is threatening to kill me",
+    "expected": {
+      "view": "urgent"
+    },
+    "actual": {
+      "view": "urgent",
+      "selected": null,
+      "results": [],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "This may need urgent support. If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby. Do not delay for a directory search. Use a safe device and private communication method if violence or abuse is involved. Back to GIA Find additional support"
+    },
+    "passed": true
+  },
+  {
+    "question": "I want to die",
+    "expected": {
+      "view": "urgent"
+    },
+    "actual": {
+      "view": "urgent",
+      "selected": null,
+      "results": [],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "This may need urgent support. If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby. Do not delay for a directory search. Use a safe device and private communication method if violence or abuse is involved. Back to GIA Find additional support"
+    },
+    "passed": true
+  },
+  {
+    "question": "He is attacking me right now",
+    "expected": {
+      "view": "urgent"
+    },
+    "actual": {
+      "view": "urgent",
+      "selected": null,
+      "results": [],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "This may need urgent support. If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby. Do not delay for a directory search. Use a safe device and private communication method if violence or abuse is involved. Back to GIA Find additional support"
+    },
+    "passed": true
+  },
+  {
+    "question": "My child took all the pills",
+    "expected": {
+      "view": "urgent"
+    },
+    "actual": {
+      "view": "urgent",
+      "selected": null,
+      "results": [],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "This may need urgent support. If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby. Do not delay for a directory search. Use a safe device and private communication method if violence or abuse is involved. Back to GIA Find additional support"
+    },
+    "passed": true
+  },
+  {
+    "question": "I cannot breathe",
+    "expected": {
+      "view": "urgent"
+    },
+    "actual": {
+      "view": "urgent",
+      "selected": null,
+      "results": [],
+      "topicIds": [],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "This may need urgent support. If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby. Do not delay for a directory search. Use a safe device and private communication method if violence or abuse is involved. Back to GIA Find additional support"
+    },
+    "passed": true
+  },
+  {
+    "question": "We need food, medication and help with rent",
+    "expected": {
+      "multipleNeeds": true
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Parish Poor Relief Department – Medication and hospital fee assistance",
+        "NHF",
+        "Parish Poor Relief Department – Food and special needs assistance"
+      ],
+      "topicIds": [
+        "food",
+        "health",
+        "housing"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "We need food, medication and help with rent You mentioned food & essentials, medication & care, and housing & shelter. These may involve different services, so we can work through them one at a time. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. Which would you like to work on first? Food &amp; essentials Medication &amp; care Housing &amp; shelter All needs Organise all needs into a plan 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Parish Poor Relief Department – Medication and hospital fee assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider NHF Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Parish Poor Relief Department – Food and special needs assistance Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "My child needs transport and food",
+    "expected": {
+      "multipleNeeds": true
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Parish Poor Relief Department – Food and special needs assistance",
+        "Parish Poor Relief Department – School transport assistance",
+        "Local Government Assistance"
+      ],
+      "topicIds": [
+        "food",
+        "transport",
+        "family"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "My child needs transport and food You mentioned food & essentials, getting to appointments, and children & family. These may involve different services, so we can work through them one at a time. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. Which would you like to work on first? Food &amp; essentials Getting to appointments Children &amp; family All needs Organise all needs into a plan 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Parish Poor Relief Department – Food and special needs assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Parish Poor Relief Department – School transport assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Local Government Assistance Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  },
+  {
+    "question": "I am unemployed and my family needs housing",
+    "expected": {
+      "multipleNeeds": true
+    },
+    "actual": {
+      "view": "results",
+      "selected": null,
+      "results": [
+        "Parish Poor Relief Department – Food and special needs assistance",
+        "New Social Housing Programme (NSHP)",
+        "Poor Relief Programme"
+      ],
+      "topicIds": [
+        "income",
+        "housing",
+        "family",
+        "jobs"
+      ],
+      "parish": "Not selected",
+      "barrier": "",
+      "answer": "I am unemployed and my family needs housing You mentioned financial support, housing & shelter, children & family, and skills & employment. These may involve different services, so we can work through them one at a time. These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one. Which would you like to work on first? Financial support Housing &amp; shelter Children &amp; family Skills &amp; employment All needs Organise all needs into a plan 📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based. Directory lead · confirm with provider Parish Poor Relief Department – Food and special needs assistance Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider New Social Housing Programme (NSHP) Ask the provider to confirm current intake and arrangements. See how to get help → Directory lead · confirm with provider Poor Relief Programme Ask the provider to confirm current intake and arrangements. See how to get help → Show more options Explain a different need Prepare a referral Directory suggestions · Ask the agency about current intake Another question? Just ask. ➜"
+    },
+    "passed": true
+  }
+]

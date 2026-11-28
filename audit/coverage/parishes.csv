@@ -1,0 +1,15 @@
+parish,NIS_published_office_town,MOHW_published_HIV_treatment_site_example,office_grouping,confirmation_or_discrepancy
+Kingston,Kingston 5,Kingston Public Hospital,Joint Kingston and St. Andrew listing,Confirm which location serves the client; no separate office inferred
+St. Andrew,Kingston 5,National Chest Hospital,Joint Kingston and St. Andrew listing,MOHW source combines parish headings; exact boundary not asserted
+St. Thomas,Morant Bay,Morant Bay Health Centre,St. Thomas,Confirm current appointments
+Portland,Port Antonio,Port Antonio Health Centre,Portland,Confirm current appointments
+St. Mary,Port Maria,Port Maria Health Centre,St. Mary,Highgate entry has a Port Maria address; verify before giving directions
+St. Ann,St. Ann’s Bay,St. Ann’s Bay Health Centre,St. Ann,Confirm current appointments
+Trelawny,Falmouth,Duncans Health Centre,Trelawny,Confirm current appointments
+St. James,Montego Bay,Montego Bay Type V Health Centre,St. James,West Jamaica Conference entry shows St. Ann’s Bay address; do not reproduce directions
+Hanover,Lucea,Noel Holmes Hospital,Hanover,Lucea Reproductive Health Clinic entry also says Green Island; verify address before travel
+Westmoreland,Savanna-la-Mar,Savanna La Mar Public General Hospital,Westmoreland,Confirm current appointments
+St. Elizabeth,Santa Cruz,Black River Health Centre,St. Elizabeth,NIS office entry does not establish a separate hurricane relief intake office
+Manchester,Mandeville,Mandeville Regional Hospital,Manchester,Confirm current appointments
+Clarendon,May Pen,May Pen Health Centre,Clarendon,May Pen Health Centre appears twice in MOHW directory; count once
+St. Catherine,Spanish Town,St. Jago Park Health Centre,St. Catherine,Confirm current appointments

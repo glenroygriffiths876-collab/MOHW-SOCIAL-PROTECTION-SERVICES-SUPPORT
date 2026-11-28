@@ -127,7 +127,7 @@ html.ad-preview #cr-panel-programmes .programme-card .card-action{margin-top:aut
 html.ad-preview #cr-panel-programmes .category-card .tag,html.ad-preview #cr-panel-contacts .contact-card .tag{background:#ebeaff!important;color:#42338d!important;border-radius:999px!important;font-size:11px!important}
 html.ad-preview #cr-panel-programmes .category-card .category-programme{display:block!important;margin-top:12px;color:#575f7e!important;font-size:12px!important}
 html.ad-preview #cr-panel-contacts .contact-card .card-top{display:none!important}
-html.ad-preview #cr-panel-contacts .contact-card .verify-label{font-size:11px!important;color:#757b94!important}
+html.ad-preview #cr-panel-contacts .contact-card .verify-label{font-size:12px!important;color:#49516c!important}
 html.ad-preview #cr-panel-contacts .contact-card .social-link-list{margin:7px 0!important}
 html.ad-preview .cr-show-more{display:block;margin:14px auto 0;background:#231c64!important;color:#fff!important;padding:12px 20px!important;border:0!important;border-radius:12px!important;font-weight:850!important}
 html.ad-preview #cr-programme-native:not(.cr-expanded) #programmeCards>article:nth-child(n+8),
