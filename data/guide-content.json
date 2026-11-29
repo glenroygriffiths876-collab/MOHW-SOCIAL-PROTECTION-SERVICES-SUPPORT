@@ -109,7 +109,7 @@
       "where": "Confirm current arrangements with the provider.",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
-      "support": "The government describes CHASE medical assistance for eligible requests. Confirm the specific treatment and funding availability before referral.",
+      "support": "JIS described financial help through CHASE for people unable to afford medical treatment. Confirm current intake, treatments and funding.",
       "id": "jm-sp-0009"
     },
     {
@@ -355,8 +355,8 @@
     {
       "name": "NIS Funeral Grant",
       "where": "Confirm current arrangements with the provider.",
-      "bring": "Confirm current arrangements with the provider.",
-      "process": "Confirm current arrangements with the provider.",
+      "bring": "Provide proof of death, the claim form and the undertaker’s invoice or receipt. A receipt is required for payment. Relationship evidence is required if using a spouse’s contributions.",
+      "process": "Submit the funeral grant application through MLSS online or at an MLSS office.",
       "support": "MLSS describes a funeral grant payable when the deceased or their spouse meets scheme conditions.",
       "id": "jm-sp-0040"
     },
@@ -2192,7 +2192,7 @@
       "category": "Health Support",
       "programme": "CHASE / Compassionate Medical Assistance",
       "programmeId": "jm-sp-0009",
-      "benefits": "The government describes CHASE medical assistance for eligible requests. Confirm the specific treatment and funding availability before referral.",
+      "benefits": "JIS described financial help through CHASE for people unable to afford medical treatment. Confirm current intake, treatments and funding.",
       "target": "Confirm with the provider."
     },
     {
@@ -4075,684 +4075,598 @@
   ],
   "decision": [
     {
-      "situation": "Someone who wants/needs mental health support",
-      "options": "Outpatient mental health clinics (counselling, crisis interventions – psychology and psychiatric care), Mental health and suicide prevention hotline, Wellness bus Child guidance services",
-      "provider": "MOHW, NCDA, the public community health clinics in SERHA, NERHA, SRHA, WRHA"
-    },
-    {
-      "situation": "A Parent or Student",
-      "options": "PATH (Cash for school/health)",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
-      "situation": "A Parent or Student",
-      "options": "Rehabilitation Programme",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
-      "situation": "A Parent or Student",
-      "options": "STW/ OJT/SIP",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
-      "situation": "A Parent or Student",
-      "options": "School Feeding & Tertiary Grants",
-      "provider": "MOESYI/ Poor Relief"
-    },
-    {
-      "situation": "A Parent or Student",
-      "options": "Early Stimulation Programme (for children with disabilities)",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
-      "situation": "A Senior (60+)",
-      "options": "NHF Card (Low-cost medicine)",
-      "provider": "National Health Fund (NHF)"
-    },
-    {
-      "situation": "A Senior (60+)",
-      "options": "Social Pension (for those 75+ without a pension)",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
-      "situation": "A Senior (60+)",
-      "options": "NIS Pension (if you contributed while working)",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
-      "situation": "A Senior (60+)",
-      "options": "Meals, referrals, advocacy, social support, senior citizens club, and community-based assistance for seniors.",
-      "provider": "NCSC – National Council for Senior Citizens"
-    },
-    {
-      "situation": "A Senior (60+)",
-      "options": "Institutional care Infirmary",
-      "provider": "Poor Relief"
-    },
-    {
-      "situation": "Looking for Skills Training and Work",
-      "options": "HEART/NSTA Trust (Free skills training)",
-      "provider": "HEART/NSTA Trust"
-    },
-    {
-      "situation": "Looking for Skills Training and Work",
-      "options": "Steps to Work (Job readiness for PATH families)",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
       "situation": "A Person with a Disability",
-      "options": "Economic Empowerment Grant (Business startup)",
-      "provider": "Jamaica Council for Persons with Disabilities (JCPD)"
-    },
-    {
-      "situation": "A Person with a Disability",
-      "options": "Non-repayable grant of up to $300,000 per person (max 2 per household) for necessary physical accessibility modifications to home",
-      "provider": "National Housing Trust (NHT)"
-    },
-    {
-      "situation": "A Person with a Disability",
+      "programmeId": "jm-sp-0056",
       "options": "Early Stimulation Programme",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
-      "situation": "In a Crisis (Fire, Death)",
-      "options": "Rehabilitation / Compassionate Grants",
-      "provider": "Ministry of Labour and Social Security (MLSS)"
-    },
-    {
-      "situation": "In a Crisis (Fire, Death)",
-      "options": "Emergency Poor Relief",
-      "provider": "Board of Supervision, Ministry of Local Government and Community Development (MLGCD)"
-    },
-    {
-      "situation": "An Entrepreneur/Farmer/ Backyard Gardening",
-      "options": "JBDC / MIDA (Small business loans/advice)",
-      "provider": "JBDC"
-    },
-    {
-      "situation": "An Entrepreneur/Farmer/ Backyard Gardening",
-      "options": "RADA Grants (Farming support)",
-      "provider": "RADA"
-    },
-    {
-      "situation": "A Patient Needing Tests",
-      "options": "RHA diagnostic support for CT scans, MRIs, ultrasounds, and approved tests",
-      "provider": "Regional Health Authorities (RHAs)"
-    },
-    {
-      "situation": "A Patient Needing Treatment",
-      "options": "Compassionate Fund Programme / CHASE medical assistance for urgent or specialised care",
-      "provider": "Ministry of Health and Wellness (MOHW)/ CHASE"
-    },
-    {
-      "situation": "Affected by Substance Misuse",
-      "options": "NCDA counselling, community clinic support, prevention programmes, and treatment referrals",
-      "provider": "National Council on Drug Abuse (NCDA)"
-    },
-    {
-      "situation": "Experiencing Abuse, Domestic Violence, or GBV",
-      "options": "Call 1-888-NO-ABUSE for BGA support; if in immediate danger, contact police/emergency services. Ask for counselling, safe referral, victim services, shelter, or legal/welfare referral. Female helpline: 876-553-0372, Male helpline: 876-553-0387",
-      "provider": "BGA / MOJ VSB / Police DVIC / CPFSA where children are involved"
-    },
-    {
-      "situation": "Affected by Disaster or Fire",
-      "options": "Shelter information, damage assessment, emergency assistance, and recovery referrals",
-      "provider": "MLSS / MLGCD"
-    },
-    {
-      "situation": "A Pregnant Adolescent or Adolescent Mother or Vulnerable Chidren",
-      "options": "Contact the Women's Centre for education continuation, counselling, parenting guidance, and school reintegration support,",
-      "provider": "Women's Centre of Jamaica Foundation"
+      "provider": "See published service profile"
     },
     {
       "situation": "People seeking to restore income",
+      "programmeId": "jm-sp-0018",
       "options": "Rehabilitation Assistance Grant",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing urgent medical, burial or household support",
+      "programmeId": "jm-sp-0019",
       "options": "Compassionate Assistance Grant",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "People affected by fire, hurricane or other disaster",
+      "programmeId": "jm-sp-0020",
       "options": "Emergency Assistance Grant",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Children with unmet school needs",
+      "programmeId": "jm-sp-0021",
       "options": "Education and Social Intervention Grant",
-      "provider": "MLSS"
-    },
-    {
-      "situation": "Registered persons with disabilities and caregivers",
-      "options": "JCPD Assistive Aid Grant",
-      "provider": "JCPD"
-    },
-    {
-      "situation": "Registered persons with disabilities seeking self-employment",
-      "options": "JCPD Economic Empowerment Grant",
-      "provider": "JCPD"
+      "provider": "See published service profile"
     },
     {
       "situation": "Older people needing medication",
+      "programmeId": "jm-sp-0024",
       "options": "JADEP",
-      "provider": "NHF"
+      "provider": "National Health Fund"
     },
     {
       "situation": "People needing ECG",
+      "programmeId": "jm-sp-0025",
       "options": "NHF ECG subsidy",
-      "provider": "NHF"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing Echocardiogram",
+      "programmeId": "jm-sp-0026",
       "options": "NHF Echocardiogram subsidy",
-      "provider": "NHF"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing Mammogram",
+      "programmeId": "jm-sp-0027",
       "options": "NHF Mammogram subsidy",
-      "provider": "NHF"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing Pap smear",
+      "programmeId": "jm-sp-0028",
       "options": "NHF Pap smear subsidy",
-      "provider": "NHF"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing PSA",
+      "programmeId": "jm-sp-0029",
       "options": "NHF PSA subsidy",
-      "provider": "NHF"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing HbA1c",
+      "programmeId": "jm-sp-0030",
       "options": "NHF HbA1c subsidy",
-      "provider": "NHF"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing Breast receptor studies",
+      "programmeId": "jm-sp-0031",
       "options": "NHF Breast receptor studies subsidy",
-      "provider": "NHF"
+      "provider": "See published service profile"
     },
     {
       "situation": "Older adults without adequate pension income",
+      "programmeId": "jm-sp-0032",
       "options": "Social Pension Programme",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Households seeking review of a PATH decision",
+      "programmeId": "jm-sp-0033",
       "options": "PATH Appeals",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Eligible students from PATH households",
+      "programmeId": "jm-sp-0034",
       "options": "PATH Tertiary Grants",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "PATH households seeking employment support",
+      "programmeId": "jm-sp-0035",
       "options": "Steps to Work",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "People facing hardship requiring social work assessment",
+      "programmeId": "jm-sp-0036",
       "options": "Social Intervention Programme",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Contributors approaching retirement",
+      "programmeId": "jm-sp-0037",
       "options": "NIS Retirement Pension",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Contributors unable to work due to disability",
+      "programmeId": "jm-sp-0038",
       "options": "NIS Invalidity Benefit",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Dependants of deceased contributors",
+      "programmeId": "jm-sp-0039",
       "options": "NIS Survivors Benefit",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "People responsible for funeral expenses",
+      "programmeId": "jm-sp-0040",
       "options": "NIS Funeral Grant",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Eligible insured workers around childbirth",
+      "programmeId": "jm-sp-0041",
       "options": "NIS Maternity Allowance",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Workers injured at work",
+      "programmeId": "jm-sp-0042",
       "options": "NIS Employment Injury Benefit",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Eligible children of deceased contributors",
+      "programmeId": "jm-sp-0043",
       "options": "NIS Orphan Benefit",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Children with qualifying circumstances under NIS",
+      "programmeId": "jm-sp-0044",
       "options": "NIS Special Child Benefit",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "NIS pensioners seeking health insurance support",
+      "programmeId": "jm-sp-0045",
       "options": "NI Gold",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "People without shelter needing immediate basic support",
+      "programmeId": "jm-sp-0046",
       "options": "Homeless drop-in services",
-      "provider": "Municipal corporations"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing temporary accommodation",
+      "programmeId": "jm-sp-0047",
       "options": "Homeless shelter services",
-      "provider": "Municipal corporations"
+      "provider": "See published service profile"
     },
     {
       "situation": "People transitioning out of homelessness",
+      "programmeId": "jm-sp-0048",
       "options": "Transitional housing support",
-      "provider": "Municipal corporations"
+      "provider": "See published service profile"
     },
     {
       "situation": "People unable to meet basic needs",
+      "programmeId": "jm-sp-0049",
       "options": "Poor Relief Programme",
-      "provider": "Municipal corporations"
+      "provider": "See published service profile"
     },
     {
       "situation": "Households experiencing food insecurity",
+      "programmeId": "jm-sp-0050",
       "options": "Food Supply Programme",
-      "provider": "Food For The Poor"
+      "provider": "See published service profile"
     },
     {
       "situation": "Small fishing communities seeking livelihood assistance",
+      "programmeId": "jm-sp-0051",
       "options": "Fishing livelihood support",
-      "provider": "Food For The Poor"
+      "provider": "See published service profile"
     },
     {
       "situation": "Households experiencing inadequate housing",
+      "programmeId": "jm-sp-0052",
       "options": "Charitable housing assistance",
-      "provider": "Food For The Poor"
+      "provider": "See published service profile"
     },
     {
       "situation": "People experiencing poverty or hardship",
+      "programmeId": "jm-sp-0053",
       "options": "Salvation Army welfare assistance",
-      "provider": "Salvation Army"
+      "provider": "See published service profile"
     },
     {
       "situation": "Students experiencing food insecurity",
+      "programmeId": "jm-sp-0054",
       "options": "School Feeding Programme",
-      "provider": "Ministry of Education"
+      "provider": "See published service profile"
     },
     {
       "situation": "Youth seeking vocational education",
+      "programmeId": "jm-sp-0055",
       "options": "Career Advancement Programme",
-      "provider": "Ministry of Education"
+      "provider": "See published service profile"
     },
     {
       "situation": "Young children with developmental disabilities and their families",
+      "programmeId": "jm-sp-0056",
       "options": "Early Stimulation Programme",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Children at risk of exploitative labour",
+      "programmeId": "jm-sp-0057",
       "options": "Child labour prevention services",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Adults without completed secondary schooling",
+      "programmeId": "jm-sp-0058",
       "options": "High School Diploma Equivalency",
-      "provider": "HEART/NSTA"
+      "provider": "See published service profile"
     },
     {
       "situation": "People seeking vocational qualifications",
+      "programmeId": "jm-sp-0059",
       "options": "NVQJ Certification",
-      "provider": "HEART/NSTA"
+      "provider": "See published service profile"
     },
     {
       "situation": "Jobseekers seeking employment information",
+      "programmeId": "jm-sp-0060",
       "options": "Labour Market Information System",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Eligible applicants seeking overseas work",
+      "programmeId": "jm-sp-0061",
       "options": "Overseas Employment Programme",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Workers experiencing employment disputes",
+      "programmeId": "jm-sp-0062",
       "options": "Labour Relations services",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Small entrepreneurs needing guidance",
+      "programmeId": "jm-sp-0063",
       "options": "MSME business advisory support",
-      "provider": "JBDC"
+      "provider": "See published service profile"
     },
     {
       "situation": "Small businesses seeking finance",
+      "programmeId": "jm-sp-0064",
       "options": "MSME financing pathways",
-      "provider": "DBJ"
+      "provider": "See published service profile"
     },
     {
       "situation": "Small farmers needing technical assistance",
+      "programmeId": "jm-sp-0065",
       "options": "Agricultural extension services",
-      "provider": "RADA"
+      "provider": "See published service profile"
     },
     {
       "situation": "Communities seeking livelihood opportunities",
+      "programmeId": "jm-sp-0066",
       "options": "Local Economic Development support",
-      "provider": "SDC"
+      "provider": "See published service profile"
     },
     {
       "situation": "People seeking secure land tenure",
+      "programmeId": "jm-sp-0067",
       "options": "Land tenure assistance pathway",
-      "provider": "National Land Agency"
+      "provider": "See published service profile"
     },
     {
       "situation": "People needing legal assistance",
+      "programmeId": "jm-sp-0068",
       "options": "Legal Aid Council",
-      "provider": "Ministry of Justice"
+      "provider": "See published service profile"
     },
     {
       "situation": "People seeking supported resolution of harm",
+      "programmeId": "jm-sp-0069",
       "options": "Restorative Justice",
-      "provider": "Ministry of Justice"
-    },
-    {
-      "situation": "Children accused of qualifying offences",
-      "options": "National Child Diversion Programme",
-      "provider": "Ministry of Justice"
+      "provider": "See published service profile"
     },
     {
       "situation": "People seeking lawful removal of eligible criminal records",
+      "programmeId": "jm-sp-0071",
       "options": "Expungement services",
-      "provider": "Ministry of Justice"
+      "provider": "See published service profile"
     },
     {
       "situation": "People seeking access to government records",
+      "programmeId": "jm-sp-0072",
       "options": "Access to Information",
-      "provider": "Ministry of Justice"
+      "provider": "See published service profile"
     },
     {
       "situation": "Children experiencing abuse, abandonment or neglect",
+      "programmeId": "jm-sp-0073",
       "options": "Child abuse and neglect response",
-      "provider": "CPFSA"
+      "provider": "See published service profile"
     },
     {
       "situation": "Children needing family-based alternative care and prospective foster parents",
+      "programmeId": "jm-sp-0074",
       "options": "Foster care",
-      "provider": "CPFSA"
+      "provider": "See published service profile"
     },
     {
       "situation": "Prospective adoptive parents and eligible children",
+      "programmeId": "jm-sp-0075",
       "options": "Adoption services",
-      "provider": "CPFSA"
+      "provider": "See published service profile"
     },
     {
       "situation": "Families experiencing difficulties caring for children",
+      "programmeId": "jm-sp-0076",
       "options": "Family support services",
-      "provider": "CPFSA"
+      "provider": "See published service profile"
     },
     {
       "situation": "Families seeking local child development, disability, counselling or family support providers",
+      "programmeId": "jm-sp-0077",
       "options": "Child and family services directory",
-      "provider": "Early Childhood Commission / UNICEF"
+      "provider": "See published service profile"
     },
     {
       "situation": "JCPD-registered persons with disabilities",
+      "programmeId": "jm-sp-0078",
       "options": "NHF Disability Double Subsidy",
-      "provider": "NHF"
+      "provider": "See published service profile"
     },
     {
       "situation": "Students with disabilities",
+      "programmeId": "jm-sp-0079",
       "options": "JCPD Scholarships",
-      "provider": "JCPD"
+      "provider": "See published service profile"
     },
     {
       "situation": "Persons registered with JCPD",
+      "programmeId": "jm-sp-0080",
       "options": "JCPD Verified Official Letters",
-      "provider": "JCPD"
+      "provider": "See published service profile"
     },
     {
       "situation": "Persons with disabilities",
+      "programmeId": "jm-sp-0081",
       "options": "JCPD Disability Sticker and Registration ID",
-      "provider": "JCPD"
+      "provider": "See published service profile"
     },
     {
       "situation": "Eligible NHT mortgagors with disability or qualifying household relative",
+      "programmeId": "jm-sp-0082",
       "options": "NHT Special Grant for Persons with Disabilities",
-      "provider": "NHT"
-    },
-    {
-      "situation": "Persons with disabilities earning taxable income",
-      "options": "Disability Income Tax Exemption",
-      "provider": "JCPD / TAJ"
-    },
-    {
-      "situation": "Vulnerable households",
-      "options": "Municipal Social Assistance Programme",
-      "provider": "Municipal corporations"
-    },
-    {
-      "situation": "People experiencing hardship",
-      "options": "Short-Term Poverty Alleviation",
-      "provider": "Local government"
-    },
-    {
-      "situation": "Young jobseekers",
-      "options": "Special Employment Programme",
-      "provider": "MLSS"
-    },
-    {
-      "situation": "Students facing financial barriers",
-      "options": "School Fee Assistance",
-      "provider": "Ministry of Education"
+      "provider": "See published service profile"
     },
     {
       "situation": "Child development support involving families and communities.",
+      "programmeId": "jm-sp-0088",
       "options": "Early Childhood Education Programme",
-      "provider": "ECC"
+      "provider": "See published service profile"
     },
     {
       "situation": "Identification and referral for children with unmet special education needs.",
+      "programmeId": "jm-sp-0089",
       "options": "Child Find Project",
-      "provider": "Ministry of Education"
+      "provider": "See published service profile"
     },
     {
       "situation": "Vocational training for persons with disabilities.",
+      "programmeId": "jm-sp-0090",
       "options": "Abilities Foundation Vocational Training",
-      "provider": "Abilities Foundation"
+      "provider": "See published service profile"
     },
     {
       "situation": "Parent education and parenting skills support.",
+      "programmeId": "jm-sp-0091",
       "options": "Parenting Support Initiatives",
-      "provider": "NPSC"
+      "provider": "See published service profile"
     },
     {
       "situation": "Tuition financing and eligible student support.",
+      "programmeId": "jm-sp-0092",
       "options": "Students Loan and Grant Programme",
-      "provider": "SLB"
+      "provider": "See published service profile"
     },
     {
       "situation": "Agro-processing and agricultural livelihood skills.",
+      "programmeId": "jm-sp-0093",
       "options": "RADA Social Services and Home Economics",
-      "provider": "RADA"
+      "provider": "See published service profile"
     },
     {
       "situation": "Productivity and resilience support for small banana farmers.",
+      "programmeId": "jm-sp-0094",
       "options": "Banana Farmer Support",
-      "provider": "Banana Board"
+      "provider": "See published service profile"
     },
     {
       "situation": "Business development support for social enterprises.",
+      "programmeId": "jm-sp-0095",
       "options": "Social Enterprise Support",
-      "provider": "JN Foundation"
+      "provider": "See published service profile"
     },
     {
       "situation": "Overseas agricultural employment pathway in Canada.",
+      "programmeId": "jm-sp-0096",
       "options": "Canadian Farm Work Programme",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Overseas agricultural employment pathway in the US.",
+      "programmeId": "jm-sp-0097",
       "options": "US Farm Work Programme",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Overseas hospitality employment pathway.",
+      "programmeId": "jm-sp-0098",
       "options": "Overseas Hotel Work Programme",
-      "provider": "MLSS"
+      "provider": "See published service profile"
     },
     {
       "situation": "Family planning and reproductive health access.",
+      "programmeId": "jm-sp-0099",
       "options": "Sexual and Reproductive Health Services",
-      "provider": "MOHW"
+      "provider": "See published service profile"
     },
     {
       "situation": "Support pathway historically listed for adolescent antenatal clients at Victoria Jubilee Hospital.",
+      "programmeId": "jm-sp-0100",
       "options": "Teenage Pregnancy Clinic",
-      "provider": "MOHW"
+      "provider": "See published service profile"
     },
     {
       "situation": "Conflict resolution and anger management for suspended students.",
+      "programmeId": "jm-sp-0101",
       "options": "School Suspension Intervention",
-      "provider": "Dispute Resolution Foundation"
+      "provider": "See published service profile"
     },
     {
       "situation": "Youth mentoring and personal development.",
+      "programmeId": "jm-sp-0102",
       "options": "Youth Mentorship Programmes",
-      "provider": "International Youth Fellowship"
+      "provider": "See published service profile"
     },
     {
       "situation": "Land titling and basic amenities pathways in informal settlements.",
+      "programmeId": "jm-sp-0103",
       "options": "Informal Settlements Regularisation",
-      "provider": "HAJ"
+      "provider": "See published service profile"
     },
     {
       "situation": "Public health centre and outpatient services.",
+      "programmeId": "jm-sp-0104",
       "options": "Primary Health Care Services",
-      "provider": "MOHW / RHAs"
+      "provider": "See published service profile"
     },
     {
       "situation": "Community capacity development and empowerment.",
+      "programmeId": "jm-sp-0105",
       "options": "Community Renewal Programme",
-      "provider": "PIOJ"
+      "provider": "See published service profile"
     },
     {
       "situation": "Community infrastructure and human development interventions.",
+      "programmeId": "jm-sp-0106",
       "options": "Basic Needs Trust Fund",
-      "provider": "JSIF"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Kingston",
+      "programmeId": "jm-sp-0107",
       "options": "Marie Atkins Drop-in Centre and Night Shelter",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Kingston",
-      "options": "Church Street Shelter",
-      "provider": "Local Government / Poor Relief"
-    },
-    {
-      "situation": "Homelessness, shelter or social care in Kingston",
+      "programmeId": "jm-sp-0109",
       "options": "Desmond McKenzie Transitional Centre",
-      "provider": "Local Government / Poor Relief"
-    },
-    {
-      "situation": "Homelessness, shelter or social care in Kingston",
-      "options": "Open Arms Development Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in St. Thomas",
+      "programmeId": "jm-sp-0111",
       "options": "St. Thomas Drop-in Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in St. Thomas",
+      "programmeId": "jm-sp-0112",
       "options": "St. Thomas Night Shelter",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Portland",
+      "programmeId": "jm-sp-0113",
       "options": "Portland Rehabilitation Management Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Portland",
+      "programmeId": "jm-sp-0114",
       "options": "Portland Drop-in Centre and Night Shelter",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in St. Mary",
+      "programmeId": "jm-sp-0115",
       "options": "St. Mary Drop-in Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in St. Ann",
+      "programmeId": "jm-sp-0116",
       "options": "St. Ann Drop-in Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Trelawny",
+      "programmeId": "jm-sp-0117",
       "options": "Trelawny Drop-in Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in St. James",
+      "programmeId": "jm-sp-0118",
       "options": "St. James Care Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in St. James",
+      "programmeId": "jm-sp-0119",
       "options": "Refuge of Hope",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Hanover",
+      "programmeId": "jm-sp-0120",
       "options": "Hanover Drop-in Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Westmoreland",
+      "programmeId": "jm-sp-0121",
       "options": "Westmoreland homeless care facility",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in St. Elizabeth",
+      "programmeId": "jm-sp-0122",
       "options": "St. Elizabeth Drop-in Centre",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Manchester",
+      "programmeId": "jm-sp-0123",
       "options": "Ebenezer Home",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Manchester",
+      "programmeId": "jm-sp-0124",
       "options": "Candle in the Dark",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     },
     {
       "situation": "Homelessness, shelter or social care in Clarendon",
+      "programmeId": "jm-sp-0125",
       "options": "Clarendon Drop-in Centre and Night Shelter",
-      "provider": "Local Government / Poor Relief"
-    },
-    {
-      "situation": "Homelessness, shelter or social care in St. Catherine",
-      "options": "Spanish Town Care Centre",
-      "provider": "Local Government / Poor Relief"
-    },
-    {
-      "situation": "Homelessness, shelter or social care in St. Elizabeth",
-      "options": "St. Elizabeth Infirmary",
-      "provider": "Local Government / Poor Relief"
+      "provider": "See published service profile"
     }
   ],
   "contacts": [
@@ -4968,7 +4882,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0001",
       "publishedClaims": [
@@ -5042,7 +4957,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "historical"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0002",
       "publishedClaims": [
@@ -5086,7 +5002,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0003",
       "publishedClaims": [
@@ -5138,7 +5055,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0004",
       "publishedClaims": [
@@ -5159,7 +5077,7 @@
       "contactAgencies": [
         "Ministry of Labour and Social Security"
       ],
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "verificationStatus": "partially-verified · Published description reviewed. Confirm the present intake arrangements with the agency.",
       "verification": {
         "existence": "partially-verified",
@@ -5167,20 +5085,21 @@
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Ministry guide with independent field review",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0005",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "MLSS administers Jamaica’s contributory National Insurance Scheme.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
@@ -5208,7 +5127,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0006",
       "publishedClaims": [
@@ -5243,7 +5163,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0007",
       "publishedClaims": [
@@ -5310,7 +5231,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "unverified"
+        "status": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0008",
       "publishedClaims": [],
@@ -5323,28 +5245,29 @@
       "contactAgencies": [
         "Culture, Health, Arts, Sports, and Education Fund"
       ],
-      "officialUrl": "https://chase.org.jm/",
-      "verificationStatus": "partially-verified · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
+      "officialUrl": "https://jis.gov.jm/information/get-the-facts/aiding-the-ailing-government-provisions-for-medical-needs/",
+      "verificationStatus": "historical · Published description reviewed. Confirm the present intake arrangements with the agency.",
       "verification": {
-        "existence": "partially-verified",
+        "existence": "historical",
         "eligibility": "unverified",
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://chase.org.jm/",
+        "sourceUrl": "https://jis.gov.jm/information/get-the-facts/aiding-the-ailing-government-provisions-for-medical-needs/",
         "sourceType": "Ministry guide with independent field review",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0009",
       "publishedClaims": [
         {
           "field": "scope",
-          "value": "The government describes CHASE medical assistance for eligible requests. Confirm the specific treatment and funding availability before referral.",
-          "sourceUrl": "https://chase.org.jm/",
-          "locator": "CHASE Fund",
+          "value": "JIS described financial help through CHASE for people unable to afford medical treatment. Confirm current intake, treatments and funding.",
+          "sourceUrl": "https://jis.gov.jm/information/get-the-facts/aiding-the-ailing-government-provisions-for-medical-needs/",
+          "locator": "CHASE Fund Medical Assistance Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
@@ -5387,7 +5310,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "historical"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0010",
       "publishedClaims": [
@@ -5421,7 +5345,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "officialUrl": "https://www.moh.gov.jm/enhancing-health-care-service-delivery-ehcsd/",
       "id": "jm-sp-0011",
@@ -5456,7 +5381,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0012",
       "publishedClaims": [
@@ -5492,7 +5418,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0013",
       "publishedClaims": [
@@ -5501,6 +5428,14 @@
           "value": "The Child Protection and Family Services Agency describes support for children in need of care and protection and their families.",
           "sourceUrl": "https://childprotection.gov.jm/mission-vision-core-values/clients/",
           "locator": "CPFSA",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "targetPopulation",
+          "value": "The agency lists children facing abandonment, abuse or neglect, children in state care, and families needing support.",
+          "sourceUrl": "https://childprotection.gov.jm/mission-vision-core-values/clients/",
+          "locator": "CPFSA client groups",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
@@ -5526,7 +5461,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "officialUrl": "https://moj.gov.jm/sites/default/files/publication/documnet/CITIZENS%20CHARTER%20BOOKLET%202024.pdf",
       "id": "jm-sp-0014",
@@ -5561,7 +5497,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0015",
       "publishedClaims": [
@@ -5570,6 +5507,14 @@
           "value": "The Women’s Centre of Jamaica Foundation supports adolescent mothers.",
           "sourceUrl": "https://womenscentreja.com/",
           "locator": "Adolescent Mothers",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "referral",
+          "value": "The Foundation describes referrals from schools, clinics, hospitals and communities. Counsellors introduce the programme to the adolescent and her family.",
+          "sourceUrl": "https://womenscentreja.com/",
+          "locator": "Programme of Adolescent Mothers",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
@@ -5595,7 +5540,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "officialUrl": "https://www.mlss.gov.jm/departments/national-council-for-senior-citizens/",
       "id": "jm-sp-0016",
@@ -5607,6 +5553,22 @@
           "locator": "Meals on Wheels",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "geographicCoverage",
+          "value": "MLSS describes Meals on Wheels for homebound older people in the Corporate Area. Parish-wide availability elsewhere requires confirmation.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-council-for-senior-citizens/",
+          "locator": "Meals on Wheels (Feeding Programme)",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "frequency",
+          "value": "MLSS describes cooked meals on weekdays and food packages on public holidays.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-council-for-senior-citizens/",
+          "locator": "Meals on Wheels (Feeding Programme)",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2026-12-28"
         }
       ],
       "recordType": "programme",
@@ -5630,7 +5592,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0017",
       "publishedClaims": [
@@ -5667,7 +5630,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0035",
       "publishedClaims": [
@@ -5704,7 +5668,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0018",
       "publishedClaims": [
@@ -5717,7 +5682,7 @@
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "Compassionate Assistance Grant": {
       "agency": "MLSS",
@@ -5741,7 +5706,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0019",
       "publishedClaims": [
@@ -5754,7 +5720,7 @@
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "Emergency Assistance Grant": {
       "agency": "MLSS",
@@ -5778,7 +5744,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0020",
       "publishedClaims": [
@@ -5791,7 +5758,7 @@
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "Education and Social Intervention Grant": {
       "agency": "MLSS",
@@ -5815,7 +5782,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0021",
       "publishedClaims": [
@@ -5828,7 +5796,7 @@
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "JCPD Assistive Aid Grant": {
       "agency": "JCPD",
@@ -5842,8 +5810,8 @@
       "verificationStatus": "partially-verified · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "partially-verified",
-        "eligibility": "unverified",
-        "availability": "unverified",
+        "eligibility": "published information only",
+        "availability": "published information only",
         "contacts": "unverified",
         "parishAccess": "unverified",
         "sourceUrl": "https://my.jcpd.gov.jm/grants",
@@ -5851,7 +5819,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-05"
       },
       "id": "jm-sp-0022",
       "publishedClaims": [
@@ -5904,7 +5873,7 @@
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "JCPD Economic Empowerment Grant": {
       "agency": "JCPD",
@@ -5918,8 +5887,8 @@
       "verificationStatus": "partially-verified · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "partially-verified",
-        "eligibility": "unverified",
-        "availability": "unverified",
+        "eligibility": "published information only",
+        "availability": "published information only",
         "contacts": "unverified",
         "parishAccess": "unverified",
         "sourceUrl": "https://my.jcpd.gov.jm/grants",
@@ -5927,7 +5896,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-05"
       },
       "id": "jm-sp-0023",
       "publishedClaims": [
@@ -5980,7 +5950,7 @@
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "JADEP": {
       "agency": "NHF",
@@ -6003,7 +5973,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0024",
       "publishedClaims": [
@@ -6032,7 +6003,7 @@
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NHF ECG subsidy": {
       "agency": "NHF",
@@ -6055,7 +6026,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0025",
       "publishedClaims": [
@@ -6084,7 +6056,7 @@
           "expiresOn": "2026-12-28"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NHF Echocardiogram subsidy": {
       "agency": "NHF",
@@ -6107,7 +6079,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0026",
       "publishedClaims": [
@@ -6136,7 +6109,7 @@
           "expiresOn": "2026-12-28"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NHF Mammogram subsidy": {
       "agency": "NHF",
@@ -6159,7 +6132,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0027",
       "publishedClaims": [
@@ -6188,7 +6162,7 @@
           "expiresOn": "2026-12-28"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NHF Pap smear subsidy": {
       "agency": "NHF",
@@ -6211,7 +6185,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0028",
       "publishedClaims": [
@@ -6240,7 +6215,7 @@
           "expiresOn": "2026-12-28"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NHF PSA subsidy": {
       "agency": "NHF",
@@ -6263,7 +6238,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0029",
       "publishedClaims": [
@@ -6284,7 +6260,7 @@
           "expiresOn": "2026-12-28"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NHF HbA1c subsidy": {
       "agency": "NHF",
@@ -6307,7 +6283,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0030",
       "publishedClaims": [
@@ -6328,7 +6305,7 @@
           "expiresOn": "2026-12-28"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NHF Breast receptor studies subsidy": {
       "agency": "NHF",
@@ -6351,7 +6328,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0031",
       "publishedClaims": [
@@ -6372,7 +6350,7 @@
           "expiresOn": "2026-12-28"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "Social Pension Programme": {
       "agency": "MLSS",
@@ -6395,7 +6373,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0032",
       "publishedClaims": [
@@ -6431,7 +6410,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0033",
       "publishedClaims": [
@@ -6467,7 +6447,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0034",
       "publishedClaims": [
@@ -6480,7 +6461,7 @@
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "Social Intervention Programme": {
       "agency": "MLSS",
@@ -6503,7 +6484,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0036",
       "publishedClaims": [
@@ -6520,7 +6502,7 @@
     },
     "NIS Retirement Pension": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6534,29 +6516,30 @@
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0037",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "NIS includes a retirement benefit subject to contribution and other conditions.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NIS Invalidity Benefit": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6570,29 +6553,30 @@
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0038",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "NIS provides an invalidity benefit subject to the scheme’s qualifying conditions.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NIS Survivors Benefit": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6606,29 +6590,30 @@
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0039",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "NIS lists benefits for qualifying surviving spouses.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NIS Funeral Grant": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6642,29 +6627,54 @@
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0040",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "MLSS describes a funeral grant payable when the deceased or their spouse meets scheme conditions.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "frequency",
+          "value": "One payment for an approved claim.",
           "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "locator": "Funeral Grant FAQs, sections 6 and 8",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "documents",
+          "value": "Provide proof of death, the claim form and the undertaker’s invoice or receipt. A receipt is required for payment. Relationship evidence is required if using a spouse’s contributions.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/",
+          "locator": "Funeral Grant FAQs, section 6",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "application",
+          "value": "Submit the funeral grant application through MLSS online or at an MLSS office.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/",
+          "locator": "Funeral Grant FAQs, section 6",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NIS Maternity Allowance": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6674,33 +6684,42 @@
       "lastReviewed": "2026-11-28",
       "verification": {
         "existence": "partially-verified",
-        "eligibility": "unverified",
+        "eligibility": "published information only",
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0041",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "NIS lists maternity benefits for eligible insured domestic workers.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "eligibility",
+          "value": "MLSS describes a maternity allowance for domestic workers who meet NIS conditions.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "Benefits provided",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NIS Employment Injury Benefit": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6710,33 +6729,42 @@
       "lastReviewed": "2026-11-28",
       "verification": {
         "existence": "partially-verified",
-        "eligibility": "unverified",
+        "eligibility": "published information only",
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0042",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "NIS lists benefits for employment-related injuries.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "eligibility",
+          "value": "A work accident during insurable employment or a prescribed work-related disease can give rise to a claim.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "Benefits provided",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NIS Orphan Benefit": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6746,33 +6774,42 @@
       "lastReviewed": "2026-11-28",
       "verification": {
         "existence": "partially-verified",
-        "eligibility": "unverified",
+        "eligibility": "published information only",
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0043",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "NIS lists provision for qualifying orphans.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "eligibility",
+          "value": "The benefit is for the guardian of a child under 18 whose parents have died. Contributions and the parents’ marital or established common-law relationship are considered.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "Benefits provided",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NIS Special Child Benefit": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6782,33 +6819,42 @@
       "lastReviewed": "2026-11-28",
       "verification": {
         "existence": "partially-verified",
-        "eligibility": "unverified",
+        "eligibility": "published information only",
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0044",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "NIS lists a special child benefit subject to the scheme’s qualifying conditions.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "eligibility",
+          "value": "MLSS describes support for the guardian of a child under 18 whose mother died and whose father cannot be located. The mother’s contributions determine qualification.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "Benefits provided",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "NI Gold": {
       "agency": "MLSS",
-      "officialUrl": "https://www.mlss.gov.jm/departments/",
+      "officialUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
       "contactAgencies": [
         "MLSS"
       ],
@@ -6818,29 +6864,46 @@
       "lastReviewed": "2026-11-28",
       "verification": {
         "existence": "partially-verified",
-        "eligibility": "unverified",
+        "eligibility": "published information only",
         "availability": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0045",
       "publishedClaims": [
         {
           "field": "scope",
           "value": "MLSS describes NI Gold health coverage for NIS pensioners.",
-          "sourceUrl": "https://www.mlss.gov.jm/departments/",
-          "locator": "MLSS National Insurance Scheme, benefit descriptions",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "National Insurance Scheme: benefits and claims",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "eligibility",
+          "value": "Award of an NIS pension qualifies the pensioner for NI Gold.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "Benefits provided",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "fees",
+          "value": "MLSS states that the pensioner pays no premium for NI Gold.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+          "locator": "NI Gold",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2026-12-28"
         }
       ],
-      "recordType": "service-pathway"
+      "recordType": "benefit"
     },
     "Homeless drop-in services": {
       "agency": "Municipal corporations",
@@ -6863,7 +6926,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0046",
       "publishedClaims": [
@@ -6899,7 +6963,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0047",
       "publishedClaims": [
@@ -6935,7 +7000,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0048",
       "publishedClaims": [
@@ -6971,7 +7037,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0049",
       "publishedClaims": [
@@ -7007,7 +7074,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0050",
       "publishedClaims": [
@@ -7043,7 +7111,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0051",
       "publishedClaims": [
@@ -7079,7 +7148,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0052",
       "publishedClaims": [
@@ -7115,7 +7185,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0053",
       "publishedClaims": [
@@ -7151,7 +7222,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0054",
       "publishedClaims": [
@@ -7187,7 +7259,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0055",
       "publishedClaims": [
@@ -7223,7 +7296,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0056",
       "publishedClaims": [
@@ -7259,7 +7333,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0057",
       "publishedClaims": [
@@ -7295,7 +7370,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0058",
       "publishedClaims": [
@@ -7331,7 +7407,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0059",
       "publishedClaims": [
@@ -7367,7 +7444,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0060",
       "publishedClaims": [
@@ -7403,7 +7481,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0061",
       "publishedClaims": [
@@ -7439,7 +7518,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0062",
       "publishedClaims": [
@@ -7475,7 +7555,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0063",
       "publishedClaims": [
@@ -7511,7 +7592,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0064",
       "publishedClaims": [
@@ -7547,7 +7629,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0065",
       "publishedClaims": [
@@ -7583,7 +7666,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0066",
       "publishedClaims": [
@@ -7619,7 +7703,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0067",
       "publishedClaims": [
@@ -7655,7 +7740,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0068",
       "publishedClaims": [
@@ -7691,7 +7777,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0069",
       "publishedClaims": [
@@ -7727,7 +7814,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "historical"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0070",
       "publishedClaims": [
@@ -7763,7 +7851,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0071",
       "publishedClaims": [
@@ -7799,7 +7888,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0072",
       "publishedClaims": [
@@ -7859,7 +7949,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0073",
       "publishedClaims": [
@@ -7895,7 +7986,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0074",
       "publishedClaims": [
@@ -7931,7 +8023,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0075",
       "publishedClaims": [
@@ -7967,7 +8060,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0076",
       "publishedClaims": [
@@ -8003,7 +8097,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0077",
       "publishedClaims": [
@@ -8039,7 +8134,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0078",
       "publishedClaims": [
@@ -8075,7 +8171,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0079",
       "publishedClaims": [
@@ -8111,7 +8208,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0080",
       "publishedClaims": [
@@ -8147,7 +8245,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0081",
       "publishedClaims": [
@@ -8183,7 +8282,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0082",
       "publishedClaims": [
@@ -8219,7 +8319,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "historical"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0083",
       "publishedClaims": [
@@ -8255,7 +8356,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "historical"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0084",
       "publishedClaims": [
@@ -8291,7 +8393,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "historical"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0085",
       "publishedClaims": [
@@ -8327,7 +8430,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "historical"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0086",
       "publishedClaims": [
@@ -8363,7 +8467,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "historical"
+        "status": "historical",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0087",
       "publishedClaims": [
@@ -8399,7 +8504,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0088",
       "publishedClaims": [
@@ -8435,7 +8541,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0089",
       "publishedClaims": [
@@ -8471,7 +8578,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0090",
       "publishedClaims": [
@@ -8507,7 +8615,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0091",
       "publishedClaims": [
@@ -8543,7 +8652,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0092",
       "publishedClaims": [
@@ -8579,7 +8689,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0093",
       "publishedClaims": [
@@ -8615,7 +8726,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0094",
       "publishedClaims": [
@@ -8651,7 +8763,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0095",
       "publishedClaims": [
@@ -8687,7 +8800,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0096",
       "publishedClaims": [
@@ -8723,7 +8837,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0097",
       "publishedClaims": [
@@ -8759,7 +8874,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0098",
       "publishedClaims": [
@@ -8795,7 +8911,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0099",
       "publishedClaims": [
@@ -8831,7 +8948,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0100",
       "publishedClaims": [
@@ -8867,7 +8985,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0101",
       "publishedClaims": [
@@ -8903,7 +9022,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0102",
       "publishedClaims": [
@@ -8939,7 +9059,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0103",
       "publishedClaims": [
@@ -8975,7 +9096,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0104",
       "publishedClaims": [
@@ -9011,7 +9133,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0105",
       "publishedClaims": [
@@ -9047,7 +9170,8 @@
         "auditDate": "2026-11-28",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "partially-verified"
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0106",
       "publishedClaims": [
@@ -9077,13 +9201,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0107",
       "publishedClaims": [
@@ -9112,13 +9238,15 @@
         "existence": "historical",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/2023/09/",
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0108",
       "publishedClaims": [
@@ -9147,13 +9275,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0109",
       "publishedClaims": [
@@ -9182,13 +9312,15 @@
         "existence": "historical",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/2023/09/",
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0110",
       "publishedClaims": [
@@ -9217,13 +9349,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0111",
       "publishedClaims": [
@@ -9252,13 +9386,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/local-government-securing-our-less-fortunate/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0112",
       "publishedClaims": [
@@ -9287,14 +9423,16 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0113",
       "publishedClaims": [
@@ -9323,13 +9461,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0114",
       "publishedClaims": [
@@ -9358,13 +9498,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0115",
       "publishedClaims": [
@@ -9393,13 +9535,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0118",
       "publishedClaims": [
@@ -9428,13 +9572,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0119",
       "publishedClaims": [
@@ -9463,13 +9609,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0120",
       "publishedClaims": [
@@ -9498,14 +9646,16 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0121",
       "publishedClaims": [
@@ -9534,13 +9684,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0122",
       "publishedClaims": [
@@ -9569,13 +9721,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0123",
       "publishedClaims": [
@@ -9604,13 +9758,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0124",
       "publishedClaims": [
@@ -9639,13 +9795,15 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/minister-mckenzie-pledges-upgrades-to-clarendon-drop-in-centre/",
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0125",
       "publishedClaims": [
@@ -9674,13 +9832,15 @@
         "existence": "historical",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/2023/09/",
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0126",
       "publishedClaims": [
@@ -9709,13 +9869,15 @@
         "existence": "historical",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://jis.gov.jm/features/st-elizabeth-infirmary-providing-care-and-hope-for-jamaicas-vulnerable/",
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "operationalUpdateSource": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
       "id": "jm-sp-0127",
@@ -9749,7 +9911,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0128",
       "publishedClaims": [
@@ -9782,7 +9945,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0129",
       "publishedClaims": [
@@ -9815,7 +9979,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0130",
       "publishedClaims": [
@@ -9848,7 +10013,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0131",
       "publishedClaims": [
@@ -9881,7 +10047,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0132",
       "publishedClaims": [
@@ -9914,7 +10081,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0133",
       "publishedClaims": [
@@ -9947,7 +10115,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0134",
       "publishedClaims": [
@@ -9980,7 +10149,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0135",
       "publishedClaims": [
@@ -10013,7 +10183,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0136",
       "publishedClaims": [
@@ -10046,7 +10217,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0137",
       "publishedClaims": [
@@ -10079,7 +10251,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0138",
       "publishedClaims": [
@@ -10112,7 +10285,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "unverified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0139",
       "publishedClaims": [],
@@ -10137,7 +10311,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "unverified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0140",
       "publishedClaims": [],
@@ -10162,7 +10337,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0141",
       "publishedClaims": [
@@ -10195,7 +10371,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0142",
       "publishedClaims": [
@@ -10228,7 +10405,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0143",
       "publishedClaims": [
@@ -10261,7 +10439,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0144",
       "publishedClaims": [
@@ -10294,7 +10473,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0145",
       "publishedClaims": [
@@ -10327,7 +10507,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0146",
       "publishedClaims": [
@@ -10360,7 +10541,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0147",
       "publishedClaims": [
@@ -10393,7 +10575,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0148",
       "publishedClaims": [
@@ -10426,7 +10609,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0149",
       "publishedClaims": [
@@ -10459,7 +10643,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0150",
       "publishedClaims": [
@@ -10492,7 +10677,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0151",
       "publishedClaims": [
@@ -10525,7 +10711,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0152",
       "publishedClaims": [
@@ -10557,7 +10744,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0153",
       "publishedClaims": [
@@ -10597,7 +10785,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0154",
       "publishedClaims": [
@@ -10637,7 +10826,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0155",
       "publishedClaims": [
@@ -10669,7 +10859,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0156",
       "publishedClaims": [
@@ -10701,7 +10892,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0157",
       "publishedClaims": [
@@ -10741,7 +10933,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0158",
       "publishedClaims": [
@@ -10781,7 +10974,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0159",
       "publishedClaims": [
@@ -10821,7 +11015,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0160",
       "publishedClaims": [
@@ -10861,7 +11056,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "unverified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0161",
       "publishedClaims": [],
@@ -10885,7 +11081,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0162",
       "publishedClaims": [
@@ -10925,7 +11122,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0163",
       "publishedClaims": [
@@ -10965,7 +11163,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0164",
       "publishedClaims": [
@@ -11005,7 +11204,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0165",
       "publishedClaims": [
@@ -11037,7 +11237,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0166",
       "publishedClaims": [
@@ -11069,7 +11270,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0167",
       "publishedClaims": [
@@ -11101,7 +11303,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0168",
       "publishedClaims": [
@@ -11133,7 +11336,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0169",
       "publishedClaims": [
@@ -11165,7 +11369,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "historical",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0170",
       "publishedClaims": [
@@ -11197,7 +11402,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0171",
       "publishedClaims": [
@@ -11229,7 +11435,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0172",
       "publishedClaims": [
@@ -11261,7 +11468,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0173",
       "publishedClaims": [
@@ -11293,7 +11501,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0174",
       "publishedClaims": [
@@ -11325,7 +11534,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0175",
       "publishedClaims": [
@@ -11357,7 +11567,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0176",
       "publishedClaims": [
@@ -11389,7 +11600,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0177",
       "publishedClaims": [
@@ -11421,7 +11633,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0178",
       "publishedClaims": [
@@ -11453,7 +11666,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "unverified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0179",
       "publishedClaims": [],
@@ -11477,7 +11691,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0180",
       "publishedClaims": [
@@ -11509,7 +11724,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0181",
       "publishedClaims": [
@@ -11541,7 +11757,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0182",
       "publishedClaims": [
@@ -11573,7 +11790,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0183",
       "publishedClaims": [
@@ -11605,7 +11823,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0184",
       "publishedClaims": [
@@ -11637,7 +11856,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0185",
       "publishedClaims": [
@@ -11669,7 +11889,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0186",
       "publishedClaims": [
@@ -11701,7 +11922,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0187",
       "publishedClaims": [
@@ -11733,7 +11955,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0188",
       "publishedClaims": [
@@ -11765,7 +11988,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0189",
       "publishedClaims": [
@@ -11797,7 +12021,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0190",
       "publishedClaims": [
@@ -11829,7 +12054,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0191",
       "publishedClaims": [
@@ -11861,7 +12087,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0192",
       "publishedClaims": [
@@ -11893,7 +12120,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0193",
       "publishedClaims": [
@@ -11925,7 +12153,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0194",
       "publishedClaims": [
@@ -11957,7 +12186,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0195",
       "publishedClaims": [
@@ -11989,7 +12219,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0196",
       "publishedClaims": [
@@ -12021,7 +12252,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0197",
       "publishedClaims": [
@@ -12053,7 +12285,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0198",
       "publishedClaims": [
@@ -12085,7 +12318,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0199",
       "publishedClaims": [
@@ -12117,7 +12351,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0200",
       "publishedClaims": [
@@ -12149,7 +12384,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0201",
       "publishedClaims": [
@@ -12181,7 +12417,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0202",
       "publishedClaims": [
@@ -12213,7 +12450,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0203",
       "publishedClaims": [
@@ -12245,7 +12483,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0204",
       "publishedClaims": [
@@ -12277,7 +12516,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0205",
       "publishedClaims": [
@@ -12309,7 +12549,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0206",
       "publishedClaims": [
@@ -12341,7 +12582,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0207",
       "publishedClaims": [
@@ -12373,7 +12615,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0208",
       "publishedClaims": [
@@ -12405,7 +12648,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0209",
       "publishedClaims": [
@@ -12437,7 +12681,8 @@
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0210",
       "publishedClaims": [
@@ -12470,7 +12715,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0211",
       "publishedClaims": [
@@ -12503,7 +12749,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "operationalUpdateSource": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
       "id": "jm-sp-0212",
@@ -12537,7 +12784,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "operationalUpdateSource": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
       "id": "jm-sp-0213",
@@ -12571,7 +12819,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0214",
       "publishedClaims": [
@@ -12604,7 +12853,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "operationalUpdateSource": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
       "id": "jm-sp-0215",
@@ -12638,7 +12888,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "operationalUpdateSource": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
       "id": "jm-sp-0216",
@@ -12672,7 +12923,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0217",
       "publishedClaims": [
@@ -12705,7 +12957,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0218",
       "publishedClaims": [
@@ -12738,7 +12991,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0219",
       "publishedClaims": [
@@ -12771,7 +13025,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0220",
       "publishedClaims": [
@@ -12804,7 +13059,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0221",
       "publishedClaims": [
@@ -12837,7 +13093,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0222",
       "publishedClaims": [
@@ -12870,7 +13127,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0223",
       "publishedClaims": [
@@ -12903,7 +13161,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0224",
       "publishedClaims": [
@@ -12936,7 +13195,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0225",
       "publishedClaims": [
@@ -12969,7 +13229,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0226",
       "publishedClaims": [
@@ -13002,7 +13263,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0227",
       "publishedClaims": [
@@ -13035,7 +13297,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0228",
       "publishedClaims": [
@@ -13068,7 +13331,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0229",
       "publishedClaims": [
@@ -13101,7 +13365,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0230",
       "publishedClaims": [
@@ -13134,7 +13399,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0231",
       "publishedClaims": [
@@ -13167,7 +13433,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0232",
       "publishedClaims": [
@@ -13200,7 +13467,8 @@
         "definitiveEligibilityAllowed": false,
         "status": "unverified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0233",
       "publishedClaims": [],
@@ -13210,13 +13478,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "Kingston & St. Andrew",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13226,7 +13494,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0234",
       "publishedClaims": [
@@ -13237,6 +13507,14 @@
           "locator": "Kingston & St. Andrew",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes Kingston & St. Andrew. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: Kingston & St. Andrew",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13244,13 +13522,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "St. Thomas",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13260,7 +13538,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0235",
       "publishedClaims": [
@@ -13271,6 +13551,14 @@
           "locator": "St. Thomas",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes St. Thomas. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: St. Thomas",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13278,13 +13566,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "Portland",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13294,7 +13582,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0236",
       "publishedClaims": [
@@ -13305,6 +13595,14 @@
           "locator": "Portland",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes Portland. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: Portland",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13312,13 +13610,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "St. Mary",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13328,7 +13626,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0237",
       "publishedClaims": [
@@ -13339,6 +13639,14 @@
           "locator": "St. Mary",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes St. Mary. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: St. Mary",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13346,13 +13654,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "St. Ann",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13362,7 +13670,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0238",
       "publishedClaims": [
@@ -13373,6 +13683,14 @@
           "locator": "St. Ann",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes St. Ann. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: St. Ann",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13380,13 +13698,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "Trelawny",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13396,7 +13714,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0239",
       "publishedClaims": [
@@ -13407,6 +13727,14 @@
           "locator": "Trelawny",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes Trelawny. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: Trelawny",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13414,13 +13742,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "St. James",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13430,7 +13758,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0240",
       "publishedClaims": [
@@ -13441,6 +13771,14 @@
           "locator": "St. James",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes St. James. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: St. James",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13448,13 +13786,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "Hanover",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13464,7 +13802,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0241",
       "publishedClaims": [
@@ -13475,6 +13815,14 @@
           "locator": "Hanover",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes Hanover. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: Hanover",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13482,13 +13830,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "Westmoreland",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13498,7 +13846,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0242",
       "publishedClaims": [
@@ -13509,6 +13859,14 @@
           "locator": "Westmoreland",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes Westmoreland. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: Westmoreland",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13516,13 +13874,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "Manchester",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13532,7 +13890,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0243",
       "publishedClaims": [
@@ -13543,6 +13903,14 @@
           "locator": "Manchester",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes Manchester. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: Manchester",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13550,13 +13918,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "Clarendon",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13566,7 +13934,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0244",
       "publishedClaims": [
@@ -13577,6 +13947,14 @@
           "locator": "Clarendon",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes Clarendon. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: Clarendon",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
         }
       ]
     },
@@ -13584,13 +13962,13 @@
       "agency": "Ministry of Labour and Social Security",
       "officialUrl": "https://supportjamaica.gov.jm/parish-manager",
       "parish": "St. Catherine",
-      "recordType": "facility",
+      "recordType": "referral office",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "historical · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "historical",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
@@ -13600,7 +13978,9 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "published information only",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0245",
       "publishedClaims": [
@@ -13609,6 +13989,14 @@
           "value": "The hurricane relief directory lists a parish coordination contact for St. Catherine. Confirm the current relief intake before travelling.",
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "St. Catherine",
+          "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "The published hurricane response directory includes St. Catherine. Confirm the office and current services before travel.",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Directory parish row: St. Catherine",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
         }
@@ -13624,7 +14012,7 @@
       "verificationStatus": "partially-verified · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "partially-verified",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://localauthorities.gov.jm/st-thomas-infirmary",
@@ -13632,7 +14020,9 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0246",
       "publishedClaims": [
@@ -13656,7 +14046,7 @@
       "verificationStatus": "partially-verified · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "partially-verified",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://ncdip.moh.gov.jm/non-communicable-disease/sickle-cell-disease/",
@@ -13664,7 +14054,9 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0247",
       "publishedClaims": [
@@ -13688,7 +14080,7 @@
       "verificationStatus": "partially-verified · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
         "existence": "partially-verified",
-        "contacts": "published only",
+        "contacts": "unverified",
         "availability": "unverified",
         "eligibility": "unverified",
         "sourceUrl": "https://ncdip.moh.gov.jm/non-communicable-disease/sickle-cell-disease/",
@@ -13696,7 +14088,9 @@
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "parishAccess": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0248",
       "publishedClaims": [
@@ -13725,14 +14119,16 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0117",
       "publishedClaims": [
@@ -13761,14 +14157,16 @@
         "existence": "partially-verified",
         "availability": "unverified",
         "contacts": "unverified",
-        "parishAccess": "documented location; current access unverified",
+        "parishAccess": "unverified",
         "lastVerified": null,
         "sourceUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
         "status": "partially-verified",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28"
+        "auditDate": "2026-11-28",
+        "eligibility": "unverified",
+        "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0116",
       "publishedClaims": [
@@ -13836,7 +14234,9 @@
         "sourceUrl": "https://mlss.gov.jm/departments/national-council-for-senior-citizens/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Senior Citizens Home Help": {
@@ -13872,7 +14272,9 @@
         "sourceUrl": "https://mlss.gov.jm/departments/national-council-for-senior-citizens/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Senior Citizens Computer Classes": {
@@ -13922,7 +14324,9 @@
         "sourceUrl": "https://mlss.gov.jm/departments/national-council-for-senior-citizens/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Senior Day Activity Centres": {
@@ -13958,14 +14362,16 @@
         "sourceUrl": "https://mlss.gov.jm/departments/national-council-for-senior-citizens/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "HIV treatment site directory": {
       "id": "jm-sp-0253",
       "agency": "Ministry of Health & Wellness National HIV/STI/TB Programme",
       "officialUrl": "https://hstu.moh.gov.jm/treatment-sites-and-locations/",
-      "recordType": "referral pathway",
+      "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Supplementary research; Ministry approval has not been established.",
       "verificationStatus": "Published details only; confirm current availability.",
@@ -13994,7 +14400,9 @@
         "sourceUrl": "https://hstu.moh.gov.jm/treatment-sites-and-locations/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "AHF Jamaica HIV and STI services": {
@@ -14037,14 +14445,16 @@
         "sourceUrl": "https://www.aidshealth.org/global/Jamaica/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Tuberculosis exposure assessment referral": {
       "id": "jm-sp-0255",
       "agency": "Ministry of Health & Wellness National HIV/STI/TB Programme",
       "officialUrl": "https://hstu.moh.gov.jm/information-on-hiv-sti-tb/tuberculosis-fact-sheet-jamaica/",
-      "recordType": "referral pathway",
+      "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Supplementary research; Ministry approval has not been established.",
       "verificationStatus": "Published details only; confirm current availability.",
@@ -14073,14 +14483,16 @@
         "sourceUrl": "https://hstu.moh.gov.jm/information-on-hiv-sti-tb/tuberculosis-fact-sheet-jamaica/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Jamaica Kidney Kids Foundation family support enquiries": {
       "id": "jm-sp-0256",
       "agency": "Jamaica Kidney Kids Foundation",
       "officialUrl": "https://www.kidneykidsja.com/index.php",
-      "recordType": "referral pathway",
+      "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Supplementary research; Ministry approval has not been established.",
       "verificationStatus": "Published details only; confirm current availability.",
@@ -14116,7 +14528,9 @@
         "sourceUrl": "https://www.kidneykidsja.com/index.php",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Jamaica Reach to Recovery breast cancer peer support": {
@@ -14159,14 +14573,16 @@
         "sourceUrl": "https://www.jareachtorecovery.com/about-us",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Utility consumer complaint appeal": {
       "id": "jm-sp-0258",
       "agency": "Office of Utilities Regulation",
       "officialUrl": "https://our.org.jm/consumer-information/how-to-submit-an-appeal/",
-      "recordType": "referral pathway",
+      "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Supplementary research; Ministry approval has not been established.",
       "verificationStatus": "Published details only; confirm current availability.",
@@ -14209,14 +14625,16 @@
         "sourceUrl": "https://our.org.jm/consumer-information/how-to-submit-an-appeal/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Public Defender complaint": {
       "id": "jm-sp-0259",
       "agency": "Office of the Public Defender",
       "officialUrl": "https://opd.gov.jm/complaint-process-overview",
-      "recordType": "referral pathway",
+      "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Supplementary research; Ministry approval has not been established.",
       "verificationStatus": "Published details only; confirm current availability.",
@@ -14252,7 +14670,9 @@
         "sourceUrl": "https://opd.gov.jm/complaint-process-overview",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "St. Elizabeth minor water supply": {
@@ -14288,7 +14708,9 @@
         "sourceUrl": "https://localauthorities.gov.jm/minor-water-supply/minor-water-supply",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Community development planning support": {
@@ -14324,14 +14746,16 @@
         "sourceUrl": "https://sdc.gov.jm/service/community-development/",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "partially-verified",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Hope Institute oncology and palliative care enquiry": {
       "id": "jm-sp-0262",
       "agency": "Hope Institute Hospital",
       "officialUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
-      "recordType": "referral pathway",
+      "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Supplementary research; Ministry approval has not been established.",
       "verificationStatus": "Published details only; confirm current availability.",
@@ -14353,14 +14777,16 @@
         "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "historical",
+        "reviewDueOn": "2026-12-28"
       }
     },
     "Sir John Golding Rehabilitation Centre enquiry": {
       "id": "jm-sp-0263",
       "agency": "Sir John Golding Rehabilitation Centre",
       "officialUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
-      "recordType": "referral pathway",
+      "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Supplementary research; Ministry approval has not been established.",
       "verificationStatus": "Published details only; confirm current availability.",
@@ -14382,7 +14808,9 @@
         "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
         "auditDate": "2026-11-28",
         "definitiveEligibilityAllowed": false,
-        "sourceType": "Supplementary research"
+        "sourceType": "Supplementary research",
+        "status": "historical",
+        "reviewDueOn": "2026-12-28"
       }
     }
   },

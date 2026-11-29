@@ -7068,5 +7068,26 @@
     "before": "Confirm current arrangements with the provider.",
     "after": "The programme lists a completed form, certified identification and TRN copies, a supporting letter and evidence of permission to occupy or ownership of the land. Fire and disaster cases require the relevant official report.",
     "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0040",
+    "field": "bring",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "Provide proof of death, the claim form and the undertaker’s invoice or receipt. A receipt is required for payment. Relationship evidence is required if using a spouse’s contributions.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0040",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "Submit the funeral grant application through MLSS online or at an MLSS office.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0009",
+    "field": "support",
+    "before": "The government describes CHASE medical assistance for eligible requests. Confirm the specific treatment and funding availability before referral.",
+    "after": "JIS described financial help through CHASE for people unable to afford medical treatment. Confirm current intake, treatments and funding.",
+    "reason": "Further field-specific publication review."
   }
 ]

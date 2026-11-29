@@ -43,6 +43,13 @@ def validate(today):
         url = urlsplit(row["url"])
         if url.scheme not in {"https", "http"} or not url.hostname or url.username or url.password:
             problems.append(f"Invalid URL for {row['id']}")
+    by_name = {p["name"]: p["id"] for p in programmes}
+    if any(c.get("programmeId") != by_name.get(c["programme"]) for c in guide["categories"]):
+        problems.append("Mismatched category ID")
+    source_urls = {row["url"] for row in sources}
+    confirmation = read("audit/confirmation.json")
+    if {r["id"] for r in confirmation} != ids:
+        problems.append("Incomplete confirmation register")
     evidence = {r["id"]: r for r in verification}
     for row in programmes:
         identifier, name = row["id"], row["name"]
@@ -52,7 +59,13 @@ def validate(today):
         if register.get("name") != name or set(register.get("sourceIds", [])) - source_ids:
             problems.append(f"Record/source mismatch for {identifier}")
         meta = guide["serviceMetadata"].get(name, {})
+        if meta.get("publishedClaims", []) != register.get("publishedClaims"):
+            problems.append(f"Public claims and register differ for {identifier}")
+        if register.get("reviewDueOn", "") < today.isoformat():
+            stale.append(f"{identifier}: record review due")
         for claim in meta.get("publishedClaims", []):
+            if claim.get("sourceUrl") not in source_urls:
+                problems.append(f"Unregistered source for {identifier}")
             try:
                 reviewed = dt.date.fromisoformat(claim["reviewedOn"])
                 expires = dt.date.fromisoformat(claim["expiresOn"])

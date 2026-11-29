@@ -70,13 +70,32 @@ function drawReferrals(){
  showStep(0);
 }
 
-function categoryOf(programme){const n=norm(programme);if(n==='path'||n==='local government assistance'||n==='nis')return 'Cash Assistance';if(n.includes('nhf')||n.includes('compassionate')||n.includes('diagnostic')||n.includes('chase'))return 'Health Support';if(n.includes('heart')||n.includes('skills'))return 'Skill Building';if(n.includes('housing')||n.includes('nht')||n.includes('nshp'))return 'Housing Support';if(n.includes('child protection')||n.includes('women')||n.includes('senior citizen'))return 'Family & Children Youth Support';if(n.includes('victim services')||n.includes('gender affairs'))return 'Justice & Safety Support';if(n.includes('ncda'))return 'Psychosocial Support';const m=data.categories.find(c=>norm(c.programme)===n);return m?.category||'Other support'}
-function drawProgramFilters(){const cats=['All','Health Support','Cash Assistance','Skill Building','Housing Support','Family & Children Youth Support','Other'];$('#programmeFilters').innerHTML=cats.map((c,i)=>`<button class="chip ${i===0?'active':''}" data-prog-filter="${esc(i===0?'all':c)}">${esc(i===0?'All programmes':c)}</button>`).join('');$$('[data-prog-filter]').forEach(b=>b.addEventListener('click',()=>{programFilter=b.dataset.progFilter;$$('[data-prog-filter]').forEach(x=>x.classList.toggle('active',x===b));renderProgrammes()}))}
-function renderProgrammes(){const q=norm($('#programmeSearch').value);const list=data.programmes.filter(p=>(programFilter==='all'||categoryOf(p.name)===programFilter)&&(!q||norm(Object.values(p).join(' ')).includes(q)));$('#programmeCount').textContent=`${list.length} programme profiles · Draft content transcribed from the guide`;$('#programmeCards').innerHTML=list.length?list.map((p,i)=>`<article class="programme-card"><div class="card-top"><span class="card-icon">${['◉','✚','⌂','♡','↗','▤'][i%6]}</span><span class="tag">${esc(categoryOf(p.name))}</span></div><h3>${esc(p.name)}</h3><p>${esc(p.support)}</p><button class="card-action" data-open-program="${data.programmes.indexOf(p)}">View full profile →</button></article>`).join(''):'<div class="empty-state">No programme matches this search. Try a broader term.</div>';$$('[data-open-program]').forEach(b=>b.addEventListener('click',()=>openProgramme(Number(b.dataset.openProgram))))}
-function openProgramme(i){const p=data.programmes[i];$('#modalEyebrow').textContent=categoryOf(p.name)+' · Draft profile';$('#modalTitle').textContent=p.name;$('#modalBody').innerHTML=[['Where to go',p.where],['What to bring',p.bring],['The process',p.process],['Type of support',p.support]].map(([h,v])=>`<section><h3>${h}</h3><p>${esc(v)}</p></section>`).join('')+'<div class="modal-draft">Draft details from the supplied November 2026 booklet. Confirm current requirements, benefits, locations, and eligibility directly with the responsible agency.</div>';$('#programmeModal').showModal()}
+function categoryOf(programme){
+  return data.categories.find(row=>row.programme===programme)?.category || 'Other support';
+}
+function drawProgramFilters(){
+  const cats=['all',...new Set(data.programmes.map(p=>categoryOf(p.name)))];
+  const filter=$('#programmeFilters');
+  filter.innerHTML=cats.map(c=>'<button class="chip" data-prog-filter="'+esc(c)+'">'+esc(c==='all'?'All programmes':c)+'</button>').join('');
+  filter.querySelector('button').classList.add('active');
+  filter.addEventListener('click',e=>{
+    const button=e.target.closest('[data-prog-filter]');if(!button)return;
+    programFilter=button.dataset.progFilter;
+    filter.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b===button));
+    renderProgrammes();
+  });
+}
+function evidenceMarkup(meta){
+  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Jamaica'}).format(new Date());
+  const claims=(meta?.publishedClaims||[]).filter(c=>c.reviewedOn<=today && c.expiresOn>=today && /^https:\/\//.test(c.sourceUrl));
+  const status=meta?.verification?.status==='historical'?'Historical evidence. Confirm current availability.':meta?.verificationStatus||'Agency confirmation required.';
+  return '<section><h3>Evidence and access</h3><p>'+esc(status)+'</p>'+claims.map(c=>'<p><strong>'+esc(c.field)+'</strong> · '+esc(c.value)+' <a target="_blank" rel="noopener" href="'+esc(c.sourceUrl)+'">Source</a></p>').join('')+'</section>';
+}
+function renderProgrammes(){const q=norm($('#programmeSearch').value);const list=data.programmes.filter(p=>(programFilter==='all'||categoryOf(p.name)===programFilter)&&(!q||norm(Object.values(p).join(' ')).includes(q)));$('#programmeCount').textContent=`${list.length} programme profiles · manual and supplementary records`;$('#programmeCards').innerHTML=list.length?list.map((p,i)=>`<article class="programme-card"><div class="card-top"><span class="card-icon">${['◉','✚','⌂','♡','↗','▤'][i%6]}</span><span class="tag">${esc(categoryOf(p.name))}</span></div><h3>${esc(p.name)}</h3><p>${esc(p.support)}</p><button class="card-action" data-open-program="${data.programmes.indexOf(p)}">View full profile →</button></article>`).join(''):'<div class="empty-state">No programme matches this search. Try a broader term.</div>';$$('[data-open-program]').forEach(b=>b.addEventListener('click',()=>openProgramme(Number(b.dataset.openProgram))))}
+function openProgramme(i){const p=data.programmes[i];$('#modalEyebrow').textContent=categoryOf(p.name)+' · Draft profile';$('#modalTitle').textContent=p.name;$('#modalBody').innerHTML=[['Where to go',p.where],['What to bring',p.bring],['The process',p.process],['Type of support',p.support]].map(([h,v])=>`<section><h3>${h}</h3><p>${esc(v)}</p></section>`).join('')+evidenceMarkup(data.serviceMetadata[p.name]);$('#programmeModal').showModal()}
 $('#modalClose').addEventListener('click',()=>$('#programmeModal').close());$('#programmeModal').addEventListener('click',e=>{if(e.target===$('#programmeModal'))$('#programmeModal').close()});$('#programmeSearch').addEventListener('input',renderProgrammes);
 function drawCategoryFilters(){const cats=['All',...new Set(data.categories.map(c=>c.category))];$('#categoryFilters').innerHTML=cats.map((c,i)=>`<button class="chip ${i===0?'active':''}" data-cat-filter="${esc(i===0?'all':c)}">${esc(i===0?'All categories':c)}</button>`).join('');$$('[data-cat-filter]').forEach(b=>b.addEventListener('click',()=>{categoryFilter=b.dataset.catFilter;$$('[data-cat-filter]').forEach(x=>x.classList.toggle('active',x===b));renderCategories()}))}
-function renderCategories(){const q=norm($('#categorySearch').value);const list=data.categories.filter(c=>(categoryFilter==='all'||c.category===categoryFilter)&&(!q||norm(Object.values(c).join(' ')).includes(q)));$('#categoryCount').textContent=`${list.length} listings across ${new Set(list.map(c=>c.category)).size} categories · Source: supplied guide`;$('#categoryCards').innerHTML=list.length?list.map(c=>`<article class="category-card"><span class="tag">${esc(c.category)}</span><h3>${esc(c.programme)}</h3><p>${esc(c.benefits)}</p><span class="category-programme"><b>Guide names as target group:</b> ${esc(c.target)}</span></article>`).join(''):'<div class="empty-state">No category listing matches this search.</div>'}
+function renderCategories(){const q=norm($('#categorySearch').value);const list=data.categories.filter(c=>(categoryFilter==='all'||c.category===categoryFilter)&&(!q||norm(Object.values(c).join(' ')).includes(q)));$('#categoryCount').textContent=`${list.length} listings across ${new Set(list.map(c=>c.category)).size} categories`;$('#categoryCards').innerHTML=list.length?list.map(c=>`<article class="category-card"><span class="tag">${esc(c.category)}</span><h3>${esc(c.programme)}</h3><p>${esc(c.benefits)}</p><span class="category-programme"><b>Intended group:</b> ${esc(c.target)}</span></article>`).join(''):'<div class="empty-state">No category listing matches this search.</div>'}
 $('#categorySearch').addEventListener('input',renderCategories);
 let selectedDecisionSituation='';
 const decisionLabels={
@@ -110,6 +129,7 @@ function decisionMatchText(d){return norm(Object.values(d).join(' '))}
 function decisionServiceMatches(d){
  const query=String(d.options||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  const matches=[];
+ if(d.programmeId)return serviceCatalog.flatMap((s,i)=>s.id===d.programmeId?[i]:[]);
  serviceCatalog.forEach((s,index)=>{
   const names=[s.name,...(s.aliases||[]),...(s.categoryRows||[]).map(r=>r.programme)];
   if(names.some(name=>{
@@ -179,7 +199,7 @@ $('#decisionCards').addEventListener('click',e=>{
   $$('[data-parish]').forEach(b=>b.classList.remove('active'));renderMapResults();
  }
 });
-function renderContacts(){const q=norm($('#contactSearch').value);const list=data.contacts.filter(c=>!q||norm(c.agency+' '+c.details).includes(q));$('#contactCards').innerHTML=list.length?list.map(c=>{const meta=metadataForContact(c);return `<article class="contact-card"><div class="card-top"><span class="service-logo">${logoMarkup({name:c.agency,agency:c.agency,meta:{}})}</span><span class="tag">Agency contact</span></div><h3>${esc(c.agency)}</h3><p class="contact-info">${esc(c.details)}</p>${socialLinksMarkup(meta.socialLinks)}<span class="verify-label">Copied from draft · Verify before use</span></article>`}).join(''):'<div class="empty-state">No agency matches this search.</div>';$('#hotlineList').innerHTML=`<div class="hotline-text">${esc(data.hotlines)}</div>`;$('#documentCards').innerHTML=data.documents.map(d=>`<article class="document-card"><h3>${esc(d.document)}</h3><dl><div><dt>Where to apply</dt><dd>${esc(d.where)}</dd></div><div><dt>Requirements</dt><dd>${esc(d.requirements)}</dd></div><div><dt>Process</dt><dd>${esc(d.process)}</dd></div><div><dt>Cost stated in booklet</dt><dd>${esc(d.cost)}</dd></div></dl><span class="verify-label">Draft · confirm current fees and requirements</span></article>`).join('')}
+function renderContacts(){const q=norm($('#contactSearch').value);const list=data.contacts.filter(c=>!q||norm(c.agency+' '+c.details).includes(q));$('#contactCards').innerHTML=list.length?list.map(c=>{const meta=metadataForContact(c);return `<article class="contact-card"><div class="card-top"><span class="service-logo">${logoMarkup({name:c.agency,agency:c.agency,meta:{}})}</span><span class="tag">Agency contact</span></div><h3>${esc(c.agency)}</h3><p class="contact-info">${esc(c.details)}</p>${socialLinksMarkup(meta.socialLinks)}<span class="verify-label">${c.officialUrl ? '<a href="'+esc(c.officialUrl)+'" target="_blank" rel="noopener">Published contact source</a> · Confirm before travel' : 'Agency confirmation required'}</span></article>`}).join(''):'<div class="empty-state">No agency matches this search.</div>';$('#hotlineList').innerHTML=`<div class="hotline-text">${esc(data.hotlines)}</div>`;$('#documentCards').innerHTML=data.documents.map(d=>`<article class="document-card"><h3>${esc(d.document)}</h3><dl><div><dt>Where to apply</dt><dd>${esc(d.where)}</dd></div><div><dt>Requirements</dt><dd>${esc(d.requirements)}</dd></div><div><dt>Process</dt><dd>${esc(d.process)}</dd></div><div><dt>Cost</dt><dd>${esc(d.cost)}</dd></div></dl><span class="verify-label">Draft · confirm current fees and requirements</span></article>`).join('')}
 $('#contactSearch').addEventListener('input',renderContacts);
 function serviceKey(value){
   const key=norm(value).replace(/[^a-z0-9]/g,'');
@@ -324,8 +344,7 @@ function openService(index){
   const modal=$('#serviceModal'),logo=serviceLogo(s),meta=s.meta||{};
   $('#serviceModalEyebrow').textContent=(s.kind==='agency'?'Agency contact':'Service profile')+' · '+(s.categories||[]).join(' · ');
   $('#serviceModalTitle').textContent=s.name;
-  const parts=[];
-  parts.push('<section class="profile-note"><strong>Verification status:</strong> '+esc(meta.verificationStatus||'Not independently verified')+'<p>Confirm eligibility, availability and contact details with the agency before applying or referring. '+esc(meta.approvalStatus||'')+'</p></section>');
+  const parts=[evidenceMarkup(meta)];
   parts.push('<div class="service-profile-intro"><div class="service-logo profile-logo">'+logoMarkup(s)+'</div><div><p>'+esc(s.support||'Contact this agency to ask which service fits your situation.')+'</p><small>'+esc(s.agency)+'</small></div></div>');
   if(s.categoryRows.length){parts.push('<section><h3>Support and intended groups</h3>'+s.categoryRows.map(r=>'<div class="profile-fact"><b>'+esc(r.programme)+' · '+esc(r.category)+'</b><p>'+esc(r.benefits)+'</p><p><strong>Listed target group (not confirmed eligibility):</strong> '+esc(r.target)+'</p></div>').join('')+'</section>')}
   parts.push('<section class="profile-grid"><div><h3>Where to start</h3><p>'+esc(s.where||'The guide does not specify a starting location for this listing. Confirm the correct office with the responsible agency.')+'</p></div><div><h3>What to bring</h3><p>'+esc(s.bring||'The guide does not specify documents for this listing. Confirm requirements with the responsible agency.')+'</p></div><div><h3>Referral or application steps</h3><p>'+esc(s.process||'The guide does not list application steps for this entry. Contact the agency to confirm the current process.')+'</p></div></section>');
@@ -344,5 +363,22 @@ function openService(index){
   modal.showModal();
 }
 
-async function init(){try{const r=await fetch('data/guide-content.json?v=directory-8', {cache:'no-store'});if(!r.ok)throw Error('Content unavailable');data=await r.json();drawAbout();drawReferrals();drawProgramFilters();renderProgrammes();drawCategoryFilters();renderCategories();renderDecision();renderContacts();renderMap();renderDecision();let initial=location.hash.slice(1);if(['programmes','categories','contacts'].includes(initial))initial='services';showView(NAV.includes(initial)?initial:'about')}catch(e){console.error(e);$('#main').innerHTML='<div class="wrap page-content"><div class="empty-state"><b>Guide content could not be loaded.</b> Refresh the page or contact the site owner.</div></div>'}}
+function applyReviewDates(){
+  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Jamaica'}).format(new Date());
+  const fresh=r=>r.reviewedOn<=today && today<=r.expiresOn;
+  const routes=(data.emergencyRoutes||[]).filter(fresh);
+  data.quickContacts=routes.map(r=>({label:r.label,details:r.number}));
+  data.hotlines=routes.map(r=>r.label+' · '+r.number).join(' • ');
+  data.contacts.forEach(c=>{if(c.expiresOn&&!fresh(c))c.details='Contact details are due for review. Consult the agency directly.';});
+  for(const p of data.programmes){
+    const claims=data.serviceMetadata[p.name]?.publishedClaims||[];
+    for(const [key,field] of Object.entries({bring:'documents',process:'application',support:'scope',where:'address'})){
+      if(claims.some(c=>c.field===field&&!fresh(c))&&!claims.some(c=>c.field===field&&fresh(c)))p[key]='This detail is due for review. Confirm with the provider.';
+    }
+    if(claims.some(c=>c.field==='status'&&!fresh(c)))p.process='Intake status is due for review. Confirm with the provider.';
+  }
+  const byId=new Map(data.programmes.map(p=>[p.id,p]));
+  data.categories.forEach(c=>{const p=byId.get(c.programmeId);if(p)c.benefits=p.support;});
+}
+async function init(){try{const r=await fetch('data/guide-content.json?v=directory-8', {cache:'no-store'});if(!r.ok)throw Error('Content unavailable');data=await r.json();applyReviewDates();drawAbout();drawReferrals();drawProgramFilters();renderProgrammes();drawCategoryFilters();renderCategories();renderDecision();renderContacts();renderMap();renderDecision();let initial=location.hash.slice(1);if(['programmes','categories','contacts'].includes(initial))initial='services';showView(NAV.includes(initial)?initial:'about')}catch(e){console.error(e);$('#main').innerHTML='<div class="wrap page-content"><div class="empty-state"><b>Guide content could not be loaded.</b> Refresh the page or contact the site owner.</div></div>'}}
 init();

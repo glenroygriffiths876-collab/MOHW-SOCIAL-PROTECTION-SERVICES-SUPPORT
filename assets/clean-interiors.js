@@ -123,6 +123,7 @@ function currentClaims(name){
 function routesFor(index){
  if(!topics[index][1])return [];
  return guide.programmes.filter(p=>{
+  if(index===4 && p.name==='Rehabilitation Assistance Grant')return false;
   const claims=currentClaims(p.name).filter(c=>['scope','existence'].includes(c.field));
   return claims.length && topics[index][1].test([p.name,...claims.map(c=>c.value)].join(' '));
  });

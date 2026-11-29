@@ -431,7 +431,7 @@
       "<div class=\"gia2-parish-results\">"+(parishChosen()?"📍 Showing guidance for "+esc(state.parish)+". Check each service for local offices and contacts.":"📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based.")+"</div>"+
       "<div class=\"gia2-service-list\">"+shown.map(({service:v})=>{
         const status=v.claims.find(c=>c.field==="status");
-        const title=status?esc(status.value):v.claims.length?"Directory entry with published evidence":"Directory lead · confirm with provider";
+        const title=status?esc(status.value):v.meta?.verification?.status==="historical"?"Historical listing · confirm current service":v.claims.length?"Directory entry with published evidence":"Directory lead · confirm with provider";
         return "<article class=\"gia2-service\"><div><span class=\"gia2-tag\">"+title+"</span><h4>"+esc(v.name)+"</h4><p>"+esc(short(v.support||"Ask the provider to confirm current intake and arrangements.",180))+"</p></div><button type=\"button\" class=\"gia2-choose\" data-service=\""+esc(v.id)+"\">"+(roleIsProvider()?"View referral route":"See how to get help")+" <span>→</span></button></article>";
       }).join("")+"</div>"+
       (state.results.length>3&&!state.page?pill("more","Show more options"):"")+
