@@ -46,6 +46,8 @@ def validate(today):
     by_name = {p["name"]: p["id"] for p in programmes}
     if any(c.get("programmeId") != by_name.get(c["programme"]) for c in guide["categories"]):
         problems.append("Mismatched category ID")
+    if {c["programmeId"] for c in guide["categories"]} != ids:
+        problems.append("One or more programmes are missing from the category index")
     source_urls = {row["url"] for row in sources}
     confirmation = read("audit/confirmation.json")
     if {r["id"] for r in confirmation} != ids:

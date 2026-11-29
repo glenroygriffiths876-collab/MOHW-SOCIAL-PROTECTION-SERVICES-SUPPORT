@@ -1,0 +1,784 @@
+{
+  "checkedAt": "2026-11-29T13:20:49.354598+00:00",
+  "results": [
+    {
+      "url": "https://apply.heart-nta.org/",
+      "http": 200,
+      "destination": "https://apply.heart-nta.org/",
+      "issue": ""
+    },
+    {
+      "url": "https://bjdc.mfaft.gov.jm/pdf/NIRA.pdf",
+      "http": 200,
+      "destination": "https://bjdc.mfaft.gov.jm/pdf/NIRA.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://chase.org.jm/",
+      "http": 200,
+      "destination": "https://chase.org.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://chase.org.jm/contact-us/",
+      "http": 200,
+      "destination": "https://chase.org.jm/contact-us/",
+      "issue": ""
+    },
+    {
+      "url": "https://childprotection.gov.jm/",
+      "http": 200,
+      "destination": "https://childprotection.gov.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://childprotection.gov.jm/mission-vision-core-values/clients/",
+      "http": 200,
+      "destination": "https://childprotection.gov.jm/mission-vision-core-values/clients/",
+      "issue": ""
+    },
+    {
+      "url": "https://dcs.gov.jm/learn-about-correcti/government-documents-initiative/",
+      "issue": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://digitallibrary.un.org/record/4094554/files/A_HRC_WG.6_50_JAM_1-EN.pdf",
+      "http": 200,
+      "destination": "https://digitallibrary.un.org/nanna/record/4094554/files/A_HRC_WG.6_50_JAM_1-EN.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1",
+      "issue": ""
+    },
+    {
+      "url": "https://ecc.gov.jm/html/wp-content/uploads/2022/03/Directory-of-Services-for-Children-Families.pdf-.pdf",
+      "issue": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://foodforthepoorja.org/",
+      "http": 200,
+      "destination": "https://foodforthepoorja.org/",
+      "issue": ""
+    },
+    {
+      "url": "https://hstu.moh.gov.jm/information-on-hiv-sti-tb/tuberculosis-fact-sheet-jamaica/",
+      "http": 200,
+      "destination": "https://hstu.moh.gov.jm/information-on-hiv-sti-tb/tuberculosis-fact-sheet-jamaica/",
+      "issue": ""
+    },
+    {
+      "url": "https://hstu.moh.gov.jm/treatment-sites-and-locations/",
+      "http": 200,
+      "destination": "https://hstu.moh.gov.jm/treatment-sites-and-locations/",
+      "issue": ""
+    },
+    {
+      "url": "https://jamaicasocietyfortheblind.com/programmes",
+      "http": 200,
+      "destination": "https://jamaicasocietyfortheblind.com/programmes",
+      "issue": ""
+    },
+    {
+      "url": "https://jamdeaf.org.jm/services",
+      "http": 200,
+      "destination": "https://jamdeaf.org.jm/services",
+      "issue": ""
+    },
+    {
+      "url": "https://jasforlife.org/what-we-do/treatment/",
+      "http": 200,
+      "destination": "https://jasforlife.org/cgi-sys/suspendedpage.cgi",
+      "issue": "suspension page"
+    },
+    {
+      "url": "https://jasforlife.org/wp-content/uploads/2024/02/Annual-Report-2021.pdf",
+      "http": 200,
+      "destination": "https://jasforlife.org/cgi-sys/suspendedpage.cgi",
+      "issue": "suspension page"
+    },
+    {
+      "url": "https://jcf.gov.jm/contact/",
+      "http": 200,
+      "destination": "https://jcf.gov.jm/contact/",
+      "issue": ""
+    },
+    {
+      "url": "https://jcpd.gov.jm/contact/",
+      "http": 200,
+      "destination": "https://jcpd.gov.jm/contact/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/36-inmates-get-birth-certificates-under-operation-birthright/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/36-inmates-get-birth-certificates-under-operation-birthright/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/authorities-urge-citizens-to-take-action-against-domestic-violence/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/authorities-urge-citizens-to-take-action-against-domestic-violence/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/features/rescue-is-only-the-beginning-for-victims-of-human-trafficking/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/features/rescue-is-only-the-beginning-for-victims-of-human-trafficking/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/features/st-elizabeth-infirmary-providing-care-and-hope-for-jamaicas-vulnerable/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/features/st-elizabeth-infirmary-providing-care-and-hope-for-jamaicas-vulnerable/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/information/get-the-facts/aiding-the-ailing-government-provisions-for-medical-needs/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/information/get-the-facts/aiding-the-ailing-government-provisions-for-medical-needs/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/jcpd-to-strengthen-public-education-programme/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/jcpd-to-strengthen-public-education-programme/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/oca-improves-24-hour-helpline-initiative/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/oca-improves-24-hour-helpline-initiative/",
+      "issue": ""
+    },
+    {
+      "url": "https://jis.gov.jm/western-regional-shelter-to-support-gender-based-violence-victims-with-transitional-care/",
+      "http": 200,
+      "destination": "https://jis.gov.jm/western-regional-shelter-to-support-gender-based-violence-victims-with-transitional-care/",
+      "issue": ""
+    },
+    {
+      "url": "https://localauthorities.gov.jm/administration/%E2%80%8Binfirmary",
+      "issue": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://localauthorities.gov.jm/administration/%E2%80%8Binfirmary-0",
+      "issue": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://localauthorities.gov.jm/administration/poor-relief-department",
+      "issue": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://localauthorities.gov.jm/minor-water-supply/minor-water-supply",
+      "issue": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://localauthorities.gov.jm/st-thomas-infirmary",
+      "issue": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://mcges.gov.jm/",
+      "http": 200,
+      "destination": "https://mcges.gov.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://megid.gov.jm/new-social-housing-programme/",
+      "http": 200,
+      "destination": "https://megid.gov.jm/new-social-housing-programme/",
+      "issue": ""
+    },
+    {
+      "url": "https://mlss.gov.jm/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://mlss.gov.jm/contact-us-3/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://mlss.gov.jm/departments/national-council-for-senior-citizens/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://mlss.gov.jm/departments/path/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://mlss.gov.jm/wp-content/uploads/2024/04/Revised-Official-NCSC-Senior-Citizen-ID-Application-form.pdf",
+      "http": 200,
+      "destination": "https://mlss.gov.jm/wp-content/uploads/2024/04/Revised-Official-NCSC-Senior-Citizen-ID-Application-form.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://moh.gov.jm/wp-content/uploads/2016/05/Linkage-to-Care-protocol.pdf",
+      "http": 200,
+      "destination": "https://moh.gov.jm/wp-content/uploads/2016/05/Linkage-to-Care-protocol.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://moj.gov.jm/services",
+      "issue": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://moj.gov.jm/sites/default/files/Sectoral%20Presentations/MOJ%20Sectoral%20Presentation%202025.pdf",
+      "issue": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://moj.gov.jm/sites/default/files/publication/documnet/CITIZENS%20CHARTER%20BOOKLET%202024.pdf",
+      "issue": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://moj.gov.jm/victim-services-division",
+      "issue": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://my.jcpd.gov.jm/benefits",
+      "http": 200,
+      "destination": "https://my.jcpd.gov.jm/benefits",
+      "issue": ""
+    },
+    {
+      "url": "https://my.jcpd.gov.jm/grants",
+      "http": 200,
+      "destination": "https://my.jcpd.gov.jm/grants",
+      "issue": ""
+    },
+    {
+      "url": "https://ncda.org.jm/",
+      "http": 200,
+      "destination": "https://ncda.org.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://ncda.org.jm/contact/",
+      "http": 200,
+      "destination": "https://ncda.org.jm/contact/",
+      "issue": ""
+    },
+    {
+      "url": "https://ncda.org.jm/services/",
+      "http": 200,
+      "destination": "https://ncda.org.jm/services/",
+      "issue": ""
+    },
+    {
+      "url": "https://ncdip.moh.gov.jm/non-communicable-disease/sickle-cell-disease/",
+      "http": 200,
+      "destination": "https://ncdip.moh.gov.jm/non-communicable-disease/sickle-cell-disease/",
+      "issue": ""
+    },
+    {
+      "url": "https://nht.gov.jm/contact",
+      "http": 200,
+      "destination": "https://nht.gov.jm/contact",
+      "issue": ""
+    },
+    {
+      "url": "https://nira.gov.jm/birth-certificate/",
+      "http": 200,
+      "destination": "https://nira.gov.jm/birth-certificate/",
+      "issue": ""
+    },
+    {
+      "url": "https://nira.gov.jm/docs/applying-for-a-birth-certificate/",
+      "http": 200,
+      "destination": "https://nira.gov.jm/docs/applying-for-a-birth-certificate/",
+      "issue": ""
+    },
+    {
+      "url": "https://nira.gov.jm/docs/contact-nira-support/",
+      "http": 200,
+      "destination": "https://nira.gov.jm/docs/contact-nira-support/",
+      "issue": ""
+    },
+    {
+      "url": "https://nira.gov.jm/wp-content/uploads/2026/01/NIRA-Late-Registration.pdf",
+      "http": 200,
+      "destination": "https://nira.gov.jm/wp-content/uploads/2026/01/NIRA-Late-Registration.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://nprp.pioj.gov.jm/poverty-programmes/",
+      "http": 200,
+      "destination": "https://nprp.pioj.gov.jm/poverty-programmes/",
+      "issue": ""
+    },
+    {
+      "url": "https://opd.gov.jm/",
+      "http": 200,
+      "destination": "https://opd.gov.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://opd.gov.jm/complaint-process-overview",
+      "http": 200,
+      "destination": "https://opd.gov.jm/complaint-process-overview",
+      "issue": ""
+    },
+    {
+      "url": "https://opm.gov.jm/participate/access-to-information/",
+      "http": 200,
+      "destination": "https://opm.gov.jm/participate/access-to-information/",
+      "issue": ""
+    },
+    {
+      "url": "https://our.org.jm/consumer-information/how-to-submit-an-appeal/",
+      "http": 200,
+      "destination": "https://our.org.jm/consumer-information/how-to-submit-an-appeal/",
+      "issue": ""
+    },
+    {
+      "url": "https://portlandmc.gov.jm/st-thomas-infirmary",
+      "issue": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://rada.gov.jm/",
+      "http": 200,
+      "destination": "https://rada.gov.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://sdc.gov.jm/service/community-development/",
+      "http": 200,
+      "destination": "https://sdc.gov.jm/service/community-development/",
+      "issue": ""
+    },
+    {
+      "url": "https://stjamesmc.gov.jm/administration/infirmary",
+      "issue": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://stjamesmc.gov.jm/outdoor-services",
+      "issue": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://supportjamaica.gov.jm/parish-manager",
+      "http": 200,
+      "destination": "https://supportjamaica.gov.jm/parish-manager",
+      "issue": ""
+    },
+    {
+      "url": "https://womenscentreja.com/",
+      "http": 200,
+      "destination": "https://womenscentreja.com/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.aidshealth.org/global/Jamaica/",
+      "http": 200,
+      "destination": "https://www.aidshealth.org/global/Jamaica/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.autismjamaica.org/about-us",
+      "http": 200,
+      "destination": "https://www.autismjamaica.org/about-us",
+      "issue": ""
+    },
+    {
+      "url": "https://www.ecj.com.jm/contact/",
+      "http": 200,
+      "destination": "https://www.ecj.com.jm/contact/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.gov.jm/government-services",
+      "http": 200,
+      "destination": "https://www.gov.jm/government-services",
+      "issue": ""
+    },
+    {
+      "url": "https://www.heart-nsta.org/contact/",
+      "http": 200,
+      "destination": "https://www.heart-nsta.org/contact/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
+      "http": 200,
+      "destination": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.jamaicatax.gov.jm/",
+      "http": 200,
+      "destination": "https://www.jamaicatax.gov.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.jareachtorecovery.com/about-us",
+      "http": 200,
+      "destination": "https://www.jareachtorecovery.com/about-us",
+      "issue": ""
+    },
+    {
+      "url": "https://www.jbdc.net/contact-us/",
+      "http": 200,
+      "destination": "https://www.jbdc.net/contact-us/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.kidneykidsja.com/contact-us",
+      "http": 200,
+      "destination": "https://www.kidneykidsja.com/contact-us",
+      "issue": ""
+    },
+    {
+      "url": "https://www.kidneykidsja.com/index.php",
+      "http": 200,
+      "destination": "https://www.kidneykidsja.com/index.php",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/2023/09/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/2023/09/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/kitchen-and-dining-hall-to-be-built-at-st-james-infirmary-montego-bay/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/kitchen-and-dining-hall-to-be-built-at-st-james-infirmary-montego-bay/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/local-government-securing-our-less-fortunate/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/local-government-securing-our-less-fortunate/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/local_govt_entity/the-board-of-supervision/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/local_govt_entity/the-board-of-supervision/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/minister-mckenzie-pledges-upgrades-to-clarendon-drop-in-centre/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/minister-mckenzie-pledges-upgrades-to-clarendon-drop-in-centre/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/projects/page/9/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/projects/page/9/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/02/MLGD-Newsletter-Feb-2021.pdf",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/02/MLGD-Newsletter-Feb-2021.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/05/2021-Sec.-Presentaion-with-cover.pdf",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/05/2021-Sec.-Presentaion-with-cover.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2024/11/Citizens-Charter.pdf",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2024/11/Citizens-Charter.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2025/08/NEWSLETTER-2025-2026.pdf",
+      "http": 200,
+      "destination": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2025/08/NEWSLETTER-2025-2026.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.mcges.gov.jm/index.php/gender",
+      "http": 200,
+      "destination": "https://www.mcges.gov.jm/index.php/gender",
+      "issue": ""
+    },
+    {
+      "url": "https://www.mlss.gov.jm/departments/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.mlss.gov.jm/departments/national-council-for-senior-citizens/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.mlss.gov.jm/departments/national-insurance-scheme/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.mlss.gov.jm/departments/path/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.mlss.gov.jm/departments/rehabilitation/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.mlss.gov.jm/departments/social-intervention-programme/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.mlss.gov.jm/departments/steps-to-work/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.mlss.gov.jm/parish-offices/",
+      "issue": "The read operation timed out"
+    },
+    {
+      "url": "https://www.moh.gov.jm/",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/contact-us/",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/contact-us/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/emergency-disaster-management-and-special-services/enabling-environment-in-health-and-client-service-division/",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/emergency-disaster-management-and-special-services/enabling-environment-in-health-and-client-service-division/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/enhancing-health-care-service-delivery-ehcsd/",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/enhancing-health-care-service-delivery-ehcsd/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/mental-health-unit/",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/mental-health-unit/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/mental-health-wellness/",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/mental-health-wellness/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/programmes-policies/adolescent-health-unit/",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/programmes-policies/adolescent-health-unit/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/wp-content/uploads/2025/06/MOH-Report-20242025_4_2-FinCropmarks_compressed.pdf",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/wp-content/uploads/2025/06/MOH-Report-20242025_4_2-FinCropmarks_compressed.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.moh.gov.jm/wp-content/uploads/2025/11/CHDP-Passport-Book-V15-SAMPLE-WEB.pdf",
+      "http": 200,
+      "destination": "https://www.moh.gov.jm/wp-content/uploads/2025/11/CHDP-Passport-Book-V15-SAMPLE-WEB.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.mtw.gov.jm/ita/",
+      "http": 200,
+      "destination": "https://www.mtw.gov.jm/ita/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.mustardseed.com/where-we-serve/jamaica/",
+      "http": 200,
+      "destination": "https://www.mustardseed.com/where-we-serve/jamaica/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nerha.gov.jm/contact",
+      "http": 200,
+      "destination": "https://www.nerha.gov.jm/contact",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nhf.org.jm/",
+      "http": 200,
+      "destination": "https://www.nhf.org.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nhf.org.jm/benefits-search/?category=diagnostic",
+      "http": 200,
+      "destination": "https://www.nhf.org.jm/benefits-search/?category=diagnostic",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nhf.org.jm/jadep-programme/",
+      "http": 200,
+      "destination": "https://www.nhf.org.jm/jadep-programme/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+      "http": 200,
+      "destination": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nhf.org.jm/persons-living-with-disabilities/",
+      "http": 200,
+      "destination": "https://www.nhf.org.jm/persons-living-with-disabilities/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+      "http": 200,
+      "destination": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nht.gov.jm/",
+      "http": 200,
+      "destination": "https://www.nht.gov.jm/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.nht.gov.jm/sites/default/files/documents/NHT%20Policy%20Booklet%20E-Mail_1.pdf",
+      "http": 200,
+      "destination": "https://www.nht.gov.jm/sites/default/files/documents/NHT%20Policy%20Booklet%20E-Mail_1.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.paho.org/en/news/9-4-2026-hurricane-melissa-sparks-push-protect-hiv-services-jamaica",
+      "http": 200,
+      "destination": "https://www.paho.org/en/news/9-4-2026-hurricane-melissa-sparks-push-protect-hiv-services-jamaica",
+      "issue": ""
+    },
+    {
+      "url": "https://www.pica.gov.jm/contact-us/",
+      "http": 200,
+      "destination": "https://www.pica.gov.jm/contact-us/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.pica.gov.jm/faqs/1000",
+      "http": 200,
+      "destination": "https://www.pica.gov.jm/faqs/1000",
+      "issue": ""
+    },
+    {
+      "url": "https://www.pioj.gov.jm/product/living-in-jamaica-a-guide-to-services-and-support/",
+      "http": 200,
+      "destination": "https://www.pioj.gov.jm/product/living-in-jamaica-a-guide-to-services-and-support/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.srha.gov.jm/contact.php",
+      "http": 200,
+      "destination": "https://www.srha.gov.jm/contact.php",
+      "issue": ""
+    },
+    {
+      "url": "https://www.unaids.org/sites/default/files/country/documents/JAM_2017_countryreport.pdf",
+      "http": 200,
+      "destination": "https://www.unaids.org/sites/default/files/country/documents/JAM_2017_countryreport.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.unaids.org/sites/default/files/country/documents/ce_JM_Narrative_Report%5B1%5D.pdf",
+      "http": 200,
+      "destination": "https://www.unaids.org/sites/default/files/country/documents/ce_JM_Narrative_Report%5B1%5D.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.unicef.org/jamaica/documents/directory-services-children-families-1",
+      "http": 200,
+      "destination": "https://www.unicef.org/jamaica/documents/directory-services-children-families-1",
+      "issue": ""
+    },
+    {
+      "url": "https://www.unicef.org/jamaica/media/1466/file/Directory%20of%20Services%20for%20Children.pdf",
+      "http": 200,
+      "destination": "https://www.unicef.org/jamaica/media/1466/file/Directory%20of%20Services%20for%20Children.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.unicef.org/jamaica/media/3306/file/Directory%20of%20Services%20for%20Children%20%26%20Families.pdf%20.pdf",
+      "http": 200,
+      "destination": "https://www.unicef.org/jamaica/media/3306/file/Directory%20of%20Services%20for%20Children%20%26%20Families.pdf%20.pdf",
+      "issue": ""
+    },
+    {
+      "url": "https://www.wrha.gov.jm/contact-us/",
+      "http": 200,
+      "destination": "https://www.wrha.gov.jm/contact-us/",
+      "issue": ""
+    },
+    {
+      "url": "https://dcs.gov.jm/learn-about-correcti/rehabilitation-programmes-government-docs-initiative/",
+      "issue": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "url": "https://web.archive.org/web/20210902174910/https://localauthorities.gov.jm/administration/poor-relief-department",
+      "http": 200,
+      "destination": "https://web.archive.org/web/20210902174910/https://localauthorities.gov.jm/administration/poor-relief-department",
+      "issue": ""
+    },
+    {
+      "url": "https://web.archive.org/web/20260718111753/https://stjamesmc.gov.jm/outdoor-services",
+      "http": 200,
+      "destination": "https://web.archive.org/web/20260718111753/https://stjamesmc.gov.jm/outdoor-services",
+      "issue": ""
+    },
+    {
+      "url": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
+      "http": 200,
+      "destination": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.jbdc.net/services/business-advisory-services/",
+      "http": 200,
+      "destination": "https://www.jbdc.net/services/business-advisory-services/",
+      "issue": ""
+    },
+    {
+      "url": "https://www.rada.gov.jm/index.php/frequently-asked-questions",
+      "http": 200,
+      "destination": "https://www.rada.gov.jm/index.php/frequently-asked-questions",
+      "issue": ""
+    }
+  ],
+  "completedAt": "2026-11-29T13:22:03.698886+00:00"
+}

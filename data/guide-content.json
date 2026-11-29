@@ -4021,6 +4021,20 @@
       "category": "Empowerment",
       "benefits": "Contact RADA for agricultural extension enquiries. This manual entry is an enquiry pathway. No joint RADA/JBDC grant or funding entitlement has been verified.",
       "target": "Agricultural and small-business enquiries."
+    },
+    {
+      "category": "Cash Assistance",
+      "programme": "NIS",
+      "programmeId": "jm-sp-0005",
+      "benefits": "MLSS administers Jamaica’s contributory National Insurance Scheme.",
+      "target": "Confirm requirements for the specific benefit with the provider."
+    },
+    {
+      "category": "Housing Support",
+      "programme": "National Housing Trust (NHT)",
+      "programmeId": "jm-sp-0006",
+      "benefits": "The National Housing Trust publishes housing and mortgage services. The appropriate product depends on the applicant’s circumstances.",
+      "target": "Confirm requirements for the specific benefit with the provider."
     }
   ],
   "documents": [
