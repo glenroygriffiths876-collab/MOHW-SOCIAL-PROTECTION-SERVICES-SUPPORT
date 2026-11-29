@@ -154,7 +154,7 @@ function buildDecision(){
    return;
   }
   else if(b.id==='dc-directory'){goServices('programmes','programmes');return;}
-  else if(b.id==='dc-referral'){openNative('referrals');const select=$('#rgService');if(select && dcRoute){const o=[...select.options].find(o=>o.value===dcRoute.name || o.text===dcRoute.name);if(o){select.value=o.value;select.dispatchEvent(new Event('change',{bubbles:true}));}}return;}
+  else if(b.id==='dc-referral'){openNative('referrals');const select=$('#refgen-programme');if(select && dcRoute){const o=[...select.options].find(o=>o.value===dcRoute.name || o.text===dcRoute.name);if(o){select.value=o.value;select.dispatchEvent(new Event('change',{bubbles:true}));}}return;}
   else if(b.id==='dc-reset'){choices.clear();barriers.clear();dcStage=1;dcRoute=null;dcQuery='';dcParish='';$('#dc-safety').open=false;}
   else if(b.id==='dc-retry'){location.reload();return;}else return;
   paintDecisionResults();$('#dc-heading')?.focus();

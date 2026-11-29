@@ -173,10 +173,13 @@ async def exercise(browser, base, size, axe):
         await visible("#dc-query")
         await loc("#dc-query").fill("disability")
         await click("#dc-list button")
+        await click('#dc-content [data-dc-stage="2"]')
+        route = await loc("[data-dc-route]").get_attribute("data-dc-route")
         await click("[data-dc-route]")
         await visible("#dc-referral")
         await click("#dc-referral")
         await visible("#view-referrals.active")
+        assert await loc("#refgen-programme").input_value() == route
     async def manual():
         await goto("manual")
         await loc("#manual-book canvas").wait_for(timeout=65000)

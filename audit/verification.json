@@ -48,6 +48,14 @@
         "locator": "Application, documentation and payment sections",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "agency",
+        "value": "MLSS",
+        "sourceUrl": "https://mlss.gov.jm/departments/path/",
+        "locator": "Programme of Advancement Through Health and Education",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -79,7 +87,7 @@
     "id": "jm-sp-0002",
     "name": "Local Government Assistance",
     "origin": "manual",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "bbbd251ebbde",
       "020919afaa21"
@@ -92,6 +100,14 @@
         "locator": "Indoor Poor Relief Programme",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -102,7 +118,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -139,6 +154,22 @@
         "locator": "ONLINE APPLICATIONS",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "forms",
+        "value": "https://apply.heart-nta.org/",
+        "sourceUrl": "https://apply.heart-nta.org/",
+        "locator": "Online Applications Portal",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "agency",
+        "value": "HEART/NSTA Trust",
+        "sourceUrl": "https://apply.heart-nta.org/",
+        "locator": "ONLINE APPLICATIONS",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -151,7 +182,6 @@
       "documents",
       "application",
       "referral",
-      "forms",
       "amount",
       "fees",
       "frequency",
@@ -223,14 +253,15 @@
     "origin": "manual",
     "status": "partially-verified",
     "sourceIds": [
-      "5f395edeb7f3"
+      "5f395edeb7f3",
+      "6c99f1f845df"
     ],
     "publishedClaims": [
       {
         "field": "scope",
         "value": "MLSS administers Jamaica’s contributory National Insurance Scheme.",
-        "sourceUrl": "https://mlss.gov.jm/",
-        "locator": "National Insurance Scheme",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -262,7 +293,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0006",
@@ -328,17 +359,46 @@
         "locator": "New Social Housing Programme",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "Apply at the constituency office.",
+        "sourceUrl": "https://megid.gov.jm/new-social-housing-programme/",
+        "locator": "Documentation Required for Applications",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "documents",
+        "value": "The programme lists a completed form, certified identification and TRN copies, a supporting letter and evidence of permission to occupy or ownership of the land. Fire and disaster cases require the relevant official report.",
+        "sourceUrl": "https://megid.gov.jm/new-social-housing-programme/",
+        "locator": "Documentation Required for Applications",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "legislation",
+        "value": "The ministry identifies the Housing Act as the basis for implementation.",
+        "sourceUrl": "https://megid.gov.jm/new-social-housing-programme/",
+        "locator": "Implementation modalities",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "targetPopulation",
+        "value": "The programme addresses poor housing conditions among disadvantaged households.",
+        "sourceUrl": "https://megid.gov.jm/new-social-housing-programme/",
+        "locator": "Programme introduction",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "targetPopulation",
       "eligibility",
       "exclusions",
-      "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -352,7 +412,6 @@
       "email",
       "openingHours",
       "accessibility",
-      "legislation",
       "alternatives",
       "publicationDate"
     ],
@@ -497,16 +556,25 @@
     "id": "jm-sp-0011",
     "name": "RHA Diagnostic Support",
     "origin": "manual",
-    "status": "unverified",
+    "status": "partially-verified",
     "sourceIds": [
-      "0c98b7ec50b0"
+      "0c98b7ec50b0",
+      "f780a789dcb5"
     ],
-    "publishedClaims": [],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "The Ministry’s Enhancing Health Care Service Delivery project includes diagnostic radiology for public patients. Ask the treating facility about referral and current provision. A patient cash subsidy has not been established.",
+        "sourceUrl": "https://www.moh.gov.jm/enhancing-health-care-service-delivery-ehcsd/",
+        "locator": "Project overview",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      }
+    ],
     "unconfirmedFields": [
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
@@ -530,7 +598,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The ministry contact directory identifies health offices. It does not establish diagnostic subsidies."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0012",
@@ -1045,6 +1113,22 @@
         "locator": "Assistive Aid Grant",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-05"
+      },
+      {
+        "field": "amount",
+        "value": "JCPD lists a grant ceiling of J$300,000. The portal showed intake closed on the review date.",
+        "sourceUrl": "https://my.jcpd.gov.jm/grants",
+        "locator": "Assistive Aid Grant",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "agency",
+        "value": "Jamaica Council for Persons with Disabilities",
+        "sourceUrl": "https://my.jcpd.gov.jm/grants",
+        "locator": "Assistive Aid Grant",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1056,7 +1140,6 @@
       "application",
       "referral",
       "forms",
-      "amount",
       "fees",
       "frequency",
       "duration",
@@ -1114,6 +1197,22 @@
         "locator": "Economic Empowerment Grant",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-05"
+      },
+      {
+        "field": "amount",
+        "value": "JCPD lists J$200,000 to J$400,000. The portal showed intake closed on the review date.",
+        "sourceUrl": "https://my.jcpd.gov.jm/grants",
+        "locator": "Economic Empowerment Grant",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "agency",
+        "value": "Jamaica Council for Persons with Disabilities",
+        "sourceUrl": "https://my.jcpd.gov.jm/grants",
+        "locator": "Economic Empowerment Grant",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1125,7 +1224,6 @@
       "application",
       "referral",
       "forms",
-      "amount",
       "fees",
       "frequency",
       "duration",
@@ -1159,6 +1257,22 @@
         "locator": "dispensing",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "fees",
+        "value": "NHF lists a dispensing charge of J$40 per item, capped at J$240 for six or more items.",
+        "sourceUrl": "https://www.nhf.org.jm/jadep-programme/",
+        "locator": "About JADEP",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "agency",
+        "value": "National Health Fund",
+        "sourceUrl": "https://www.nhf.org.jm/jadep-programme/",
+        "locator": "dispensing",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1173,7 +1287,6 @@
       "referral",
       "forms",
       "amount",
-      "fees",
       "frequency",
       "duration",
       "geographicCoverage",
@@ -1207,6 +1320,22 @@
         "locator": "Electrocardiogram",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "amount",
+        "value": "Published NHF subsidy: J$1,750 per test.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Electrocardiogram",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "frequency",
+        "value": "Once per year.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Electrocardiogram",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
       }
     ],
     "unconfirmedFields": [
@@ -1220,9 +1349,7 @@
       "application",
       "referral",
       "forms",
-      "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
@@ -1255,6 +1382,22 @@
         "locator": "Echocardiogram",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "amount",
+        "value": "Published NHF subsidy: J$7,500 per test.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Echocardiogram",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "frequency",
+        "value": "Once per year.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Echocardiogram",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
       }
     ],
     "unconfirmedFields": [
@@ -1268,9 +1411,7 @@
       "application",
       "referral",
       "forms",
-      "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
@@ -1303,6 +1444,22 @@
         "locator": "Mammogram",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "amount",
+        "value": "Published NHF subsidy: J$3,000 per test.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Mammogram",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "frequency",
+        "value": "Once per year.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Mammogram",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
       }
     ],
     "unconfirmedFields": [
@@ -1316,9 +1473,7 @@
       "application",
       "referral",
       "forms",
-      "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
@@ -1351,6 +1506,22 @@
         "locator": "Pap Smear",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "amount",
+        "value": "Published NHF subsidy: J$1,300 per test.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Pap Smear",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "frequency",
+        "value": "Once every three years.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Pap Smear",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
       }
     ],
     "unconfirmedFields": [
@@ -1364,9 +1535,7 @@
       "application",
       "referral",
       "forms",
-      "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
@@ -1399,6 +1568,14 @@
         "locator": "Prostate Specific Antigen",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "amount",
+        "value": "Published NHF subsidy: J$1,920 per test.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Prostate Specific Antigen",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
       }
     ],
     "unconfirmedFields": [
@@ -1412,7 +1589,6 @@
       "application",
       "referral",
       "forms",
-      "amount",
       "fees",
       "frequency",
       "duration",
@@ -1447,6 +1623,14 @@
         "locator": "HbA1c",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "frequency",
+        "value": "Up to four tests per year.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "HbA1c",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
       }
     ],
     "unconfirmedFields": [
@@ -1462,7 +1646,6 @@
       "forms",
       "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
@@ -1495,6 +1678,14 @@
         "locator": "Receptor Studies",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "amount",
+        "value": "Published NHF subsidy: J$12,500 per test.",
+        "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+        "locator": "Breast Cancer Receptor Studies",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2026-12-28"
       }
     ],
     "unconfirmedFields": [
@@ -1508,7 +1699,6 @@
       "application",
       "referral",
       "forms",
-      "amount",
       "fees",
       "frequency",
       "duration",
@@ -1771,14 +1961,15 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "63010f16c14f"
+      "63010f16c14f",
+      "6c99f1f845df"
     ],
     "publishedClaims": [
       {
         "field": "scope",
         "value": "NIS includes a retirement benefit subject to contribution and other conditions.",
-        "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
-        "locator": "Retirement",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -1810,7 +2001,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0038",
@@ -1826,7 +2017,7 @@
         "field": "scope",
         "value": "NIS provides an invalidity benefit subject to the scheme’s qualifying conditions.",
         "sourceUrl": "https://www.mlss.gov.jm/departments/",
-        "locator": "Invalidity",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -1858,7 +2049,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0039",
@@ -1866,14 +2057,15 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "63010f16c14f"
+      "63010f16c14f",
+      "6c99f1f845df"
     ],
     "publishedClaims": [
       {
         "field": "scope",
         "value": "NIS lists benefits for qualifying surviving spouses.",
-        "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
-        "locator": "Widow",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -1905,7 +2097,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0040",
@@ -1913,14 +2105,15 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "63010f16c14f"
+      "63010f16c14f",
+      "6c99f1f845df"
     ],
     "publishedClaims": [
       {
         "field": "scope",
         "value": "MLSS describes a funeral grant payable when the deceased or their spouse meets scheme conditions.",
-        "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
-        "locator": "Funeral Grant",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -1952,7 +2145,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0041",
@@ -1960,14 +2153,15 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "63010f16c14f"
+      "63010f16c14f",
+      "6c99f1f845df"
     ],
     "publishedClaims": [
       {
         "field": "scope",
         "value": "NIS lists maternity benefits for eligible insured domestic workers.",
-        "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
-        "locator": "Maternity",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -1999,7 +2193,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0042",
@@ -2015,7 +2209,7 @@
         "field": "scope",
         "value": "NIS lists benefits for employment-related injuries.",
         "sourceUrl": "https://www.mlss.gov.jm/departments/",
-        "locator": "Employment Injury",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -2047,7 +2241,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0043",
@@ -2055,14 +2249,15 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "63010f16c14f"
+      "63010f16c14f",
+      "6c99f1f845df"
     ],
     "publishedClaims": [
       {
         "field": "scope",
         "value": "NIS lists provision for qualifying orphans.",
-        "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
-        "locator": "Orphan",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -2094,7 +2289,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0044",
@@ -2102,14 +2297,15 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "63010f16c14f"
+      "63010f16c14f",
+      "6c99f1f845df"
     ],
     "publishedClaims": [
       {
         "field": "scope",
         "value": "NIS lists a special child benefit subject to the scheme’s qualifying conditions.",
-        "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
-        "locator": "Special Child",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -2141,7 +2337,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0045",
@@ -2157,7 +2353,7 @@
         "field": "scope",
         "value": "MLSS describes NI Gold health coverage for NIS pensioners.",
         "sourceUrl": "https://www.mlss.gov.jm/departments/",
-        "locator": "Gold",
+        "locator": "MLSS National Insurance Scheme, benefit descriptions",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -2189,7 +2385,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0046",
@@ -3421,23 +3617,54 @@
     "id": "jm-sp-0072",
     "name": "Access to Information",
     "origin": "supplementary",
-    "status": "unverified",
+    "status": "partially-verified",
     "sourceIds": [
-      "3e8ac9862e19"
+      "3e8ac9862e19",
+      "a539c3c70671"
     ],
-    "publishedClaims": [],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "The Office of the Prime Minister publishes a process to request official documents under the Access to Information Act.",
+        "sourceUrl": "https://opm.gov.jm/participate/access-to-information/",
+        "locator": "Form 1",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "Use a separate form for each official document requested from the authority.",
+        "sourceUrl": "https://opm.gov.jm/participate/access-to-information/",
+        "locator": "Online Request for Access to Information",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "forms",
+        "value": "https://opm.gov.jm/participate/access-to-information/",
+        "sourceUrl": "https://opm.gov.jm/participate/access-to-information/",
+        "locator": "Form 1",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "legislation",
+        "value": "Access to Information Act, 2002 and Access to Information Regulations, 2003.",
+        "sourceUrl": "https://opm.gov.jm/participate/access-to-information/",
+        "locator": "Access To Information Act",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      }
+    ],
     "unconfirmedFields": [
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
-      "forms",
       "amount",
       "fees",
       "frequency",
@@ -3449,12 +3676,11 @@
       "email",
       "openingHours",
       "accessibility",
-      "legislation",
       "alternatives",
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The inspected material did not establish this specific service. Further evidence or direct agency confirmation is required."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0073",
@@ -6642,16 +6868,25 @@
     "id": "jm-sp-0141",
     "name": "JASL Peer Support Groups",
     "origin": "supplementary",
-    "status": "unverified",
+    "status": "historical",
     "sourceIds": [
-      "2294c0a93e7e"
+      "2294c0a93e7e",
+      "dc204324e2e2"
     ],
-    "publishedClaims": [],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Jamaica’s 2017 HIV country report documented JASL peer support groups. Current meetings require direct confirmation.",
+        "sourceUrl": "https://www.unaids.org/sites/default/files/country/documents/JAM_2017_countryreport.pdf",
+        "locator": "2017 country report, printed p. 84",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      }
+    ],
     "unconfirmedFields": [
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
@@ -6675,7 +6910,7 @@
       "publicationDate"
     ],
     "reviewedOn": "2026-11-28",
-    "reason": "The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only."
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
   },
   {
     "id": "jm-sp-0142",
@@ -7201,7 +7436,7 @@
     "id": "jm-sp-0153",
     "name": "Parish Poor Relief Department – Monthly monetary assistance",
     "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
       "020919afaa21"
@@ -7214,6 +7449,14 @@
         "locator": "a stipend",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -7224,7 +7467,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -7249,7 +7491,7 @@
     "id": "jm-sp-0154",
     "name": "Parish Poor Relief Department – School and examination expense assistance",
     "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
       "020919afaa21"
@@ -7262,6 +7504,14 @@
         "locator": "school and examination fees",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -7272,7 +7522,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -7297,95 +7546,17 @@
     "id": "jm-sp-0155",
     "name": "Parish Poor Relief Department – School transport assistance",
     "origin": "supplementary",
-    "status": "unverified",
-    "sourceIds": [
-      "6bf7cd48d12f"
-    ],
-    "publishedClaims": [],
-    "unconfirmedFields": [
-      "officialName",
-      "administeringAgency",
-      "operationalStatus",
-      "scope",
-      "targetPopulation",
-      "eligibility",
-      "exclusions",
-      "documents",
-      "application",
-      "referral",
-      "forms",
-      "amount",
-      "fees",
-      "frequency",
-      "duration",
-      "geographicCoverage",
-      "parishAccess",
-      "address",
-      "telephone",
-      "email",
-      "openingHours",
-      "accessibility",
-      "legislation",
-      "alternatives",
-      "publicationDate"
-    ],
-    "reviewedOn": "2026-11-28",
-    "reason": "The official municipal page was indexed but unavailable on opening. The separately opened government article did not substantiate this particular benefit."
-  },
-  {
-    "id": "jm-sp-0156",
-    "name": "Parish Poor Relief Department – School uniform and book assistance",
-    "origin": "supplementary",
-    "status": "unverified",
-    "sourceIds": [
-      "6bf7cd48d12f"
-    ],
-    "publishedClaims": [],
-    "unconfirmedFields": [
-      "officialName",
-      "administeringAgency",
-      "operationalStatus",
-      "scope",
-      "targetPopulation",
-      "eligibility",
-      "exclusions",
-      "documents",
-      "application",
-      "referral",
-      "forms",
-      "amount",
-      "fees",
-      "frequency",
-      "duration",
-      "geographicCoverage",
-      "parishAccess",
-      "address",
-      "telephone",
-      "email",
-      "openingHours",
-      "accessibility",
-      "legislation",
-      "alternatives",
-      "publicationDate"
-    ],
-    "reviewedOn": "2026-11-28",
-    "reason": "The official municipal page was indexed but unavailable on opening. The separately opened government article did not substantiate this particular benefit."
-  },
-  {
-    "id": "jm-sp-0157",
-    "name": "Parish Poor Relief Department – Food and special needs assistance",
-    "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
-      "020919afaa21"
+      "405e5d0bbe46"
     ],
     "publishedClaims": [
       {
         "field": "scope",
-        "value": "The Board described food assistance.",
-        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
-        "locator": "food and special needs",
+        "value": "The ministry’s 2021 presentation documented school transport assistance through Poor Relief. Confirm current arrangements locally.",
+        "sourceUrl": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/05/2021-Sec.-Presentaion-with-cover.pdf",
+        "locator": "Education of Poor Children",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
       }
@@ -7399,6 +7570,109 @@
       "exclusions",
       "documents",
       "application",
+      "referral",
+      "forms",
+      "amount",
+      "fees",
+      "frequency",
+      "duration",
+      "geographicCoverage",
+      "parishAccess",
+      "address",
+      "telephone",
+      "email",
+      "openingHours",
+      "accessibility",
+      "legislation",
+      "alternatives",
+      "publicationDate"
+    ],
+    "reviewedOn": "2026-11-28",
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
+  },
+  {
+    "id": "jm-sp-0156",
+    "name": "Parish Poor Relief Department – School uniform and book assistance",
+    "origin": "supplementary",
+    "status": "historical",
+    "sourceIds": [
+      "6bf7cd48d12f",
+      "405e5d0bbe46"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "The ministry’s 2021 presentation described assistance with books and uniforms through Poor Relief. Confirm current availability locally.",
+        "sourceUrl": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/05/2021-Sec.-Presentaion-with-cover.pdf",
+        "locator": "Education of Poor Children",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      }
+    ],
+    "unconfirmedFields": [
+      "officialName",
+      "administeringAgency",
+      "operationalStatus",
+      "targetPopulation",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "application",
+      "referral",
+      "forms",
+      "amount",
+      "fees",
+      "frequency",
+      "duration",
+      "geographicCoverage",
+      "parishAccess",
+      "address",
+      "telephone",
+      "email",
+      "openingHours",
+      "accessibility",
+      "legislation",
+      "alternatives",
+      "publicationDate"
+    ],
+    "reviewedOn": "2026-11-28",
+    "reason": "Published description reviewed. Confirm the present intake arrangements with the agency."
+  },
+  {
+    "id": "jm-sp-0157",
+    "name": "Parish Poor Relief Department – Food and special needs assistance",
+    "origin": "supplementary",
+    "status": "historical",
+    "sourceIds": [
+      "6bf7cd48d12f",
+      "020919afaa21"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "The Board described food assistance.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "food and special needs",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      }
+    ],
+    "unconfirmedFields": [
+      "officialName",
+      "administeringAgency",
+      "operationalStatus",
+      "targetPopulation",
+      "eligibility",
+      "exclusions",
+      "documents",
       "referral",
       "forms",
       "amount",
@@ -7423,7 +7697,7 @@
     "id": "jm-sp-0158",
     "name": "Parish Poor Relief Department – Medical transport assistance",
     "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
       "020919afaa21"
@@ -7436,6 +7710,14 @@
         "locator": "transportation to hospitals",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -7446,7 +7728,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -7471,7 +7752,7 @@
     "id": "jm-sp-0159",
     "name": "Parish Poor Relief Department – Bedding and clothing assistance",
     "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
       "020919afaa21"
@@ -7484,6 +7765,14 @@
         "locator": "bedding and clothing",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -7494,7 +7783,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -7519,7 +7807,7 @@
     "id": "jm-sp-0160",
     "name": "Parish Poor Relief Department – Medication and hospital fee assistance",
     "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
       "020919afaa21"
@@ -7532,6 +7820,14 @@
         "locator": "paying hospital fees",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -7542,7 +7838,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -7606,7 +7901,7 @@
     "id": "jm-sp-0162",
     "name": "Parish Poor Relief Department – Rental assistance",
     "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
       "020919afaa21"
@@ -7619,6 +7914,14 @@
         "locator": "rental cost",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -7629,7 +7932,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -7654,7 +7956,7 @@
     "id": "jm-sp-0163",
     "name": "Parish Poor Relief Department – Burial assistance",
     "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
       "020919afaa21"
@@ -7667,6 +7969,14 @@
         "locator": "costs associated with burial",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -7677,7 +7987,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",
@@ -7702,7 +8011,7 @@
     "id": "jm-sp-0164",
     "name": "Parish Poor Relief Department – Counselling",
     "origin": "supplementary",
-    "status": "partially-verified",
+    "status": "historical",
     "sourceIds": [
       "6bf7cd48d12f",
       "020919afaa21"
@@ -7715,6 +8024,14 @@
         "locator": "trained counselors",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "application",
+        "value": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+        "sourceUrl": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+        "locator": "How to access Poor Relief, May 25 2022",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -7725,7 +8042,6 @@
       "eligibility",
       "exclusions",
       "documents",
-      "application",
       "referral",
       "forms",
       "amount",

@@ -6942,5 +6942,131 @@
     "before": "Contact provider to confirm current access.",
     "after": "Confirm current arrangements with the provider.",
     "reason": "Evidence-scoped replacement or unsupported detail withheld."
+  },
+  {
+    "id": "jm-sp-0011",
+    "field": "support",
+    "before": "The ministry contact directory identifies health offices. It does not establish diagnostic subsidies.",
+    "after": "The Ministry’s Enhancing Health Care Service Delivery project includes diagnostic radiology for public patients. Ask the treating facility about referral and current provision. A patient cash subsidy has not been established.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0072",
+    "field": "support",
+    "before": "The inspected material did not establish this specific service. Further evidence or direct agency confirmation is required.",
+    "after": "The Office of the Prime Minister publishes a process to request official documents under the Access to Information Act.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0072",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "Use a separate form for each official document requested from the authority.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0141",
+    "field": "support",
+    "before": "The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+    "after": "Jamaica’s 2017 HIV country report documented JASL peer support groups. Current meetings require direct confirmation.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0155",
+    "field": "support",
+    "before": "The official municipal page was indexed but unavailable on opening. The separately opened government article did not substantiate this particular benefit.",
+    "after": "The ministry’s 2021 presentation documented school transport assistance through Poor Relief. Confirm current arrangements locally.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0156",
+    "field": "support",
+    "before": "The official municipal page was indexed but unavailable on opening. The separately opened government article did not substantiate this particular benefit.",
+    "after": "The ministry’s 2021 presentation described assistance with books and uniforms through Poor Relief. Confirm current availability locally.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0002",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0153",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0154",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0157",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0158",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0159",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0160",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0162",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0163",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0164",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "JIS reported that applicants approach the municipal Inspector of Poor. A local officer assesses the case for the Poor Relief Committee. Confirm the current intake process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0007",
+    "field": "process",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "Apply at the constituency office.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0007",
+    "field": "bring",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "The programme lists a completed form, certified identification and TRN copies, a supporting letter and evidence of permission to occupy or ownership of the land. Fire and disaster cases require the relevant official report.",
+    "reason": "Further field-specific publication review."
   }
 ]

@@ -5,7 +5,8 @@
     "reviewedOn": "2026-11-28",
     "sha256": "a83895ef637249361af8509fe6c56749157df1ba1127ca54be750fa012ebcd6d",
     "extractedCharacters": 13691,
-    "accessStatus": "content-inspected"
+    "accessStatus": "content-inspected",
+    "publicationDate": "2022-05-25"
   },
   {
     "id": "04505dc9c999",
@@ -1266,6 +1267,30 @@
     "title": "SafeSpot child and youth counselling",
     "reviewedOn": "2026-11-28",
     "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "f780a789dcb5",
+    "url": "https://www.moh.gov.jm/enhancing-health-care-service-delivery-ehcsd/",
+    "reviewedOn": "2026-11-28",
+    "sha256": "4be573e9e4aa6ea1bffd295a5d140ec1024755843e2e9a677e2122083ba3fc3f",
+    "extractedCharacters": 4032,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "a539c3c70671",
+    "url": "https://opm.gov.jm/participate/access-to-information/",
+    "reviewedOn": "2026-11-28",
+    "sha256": "958f8b987266aca166888211238e60fcd45c3810f44e33413ce9a4d3156df2a7",
+    "extractedCharacters": 9616,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "dc204324e2e2",
+    "url": "https://www.unaids.org/sites/default/files/country/documents/JAM_2017_countryreport.pdf",
+    "reviewedOn": "2026-11-28",
+    "sha256": "33b73f40a26afe04af2a1b6a5d1d33e549123563aac9f753925780183466356f",
+    "extractedCharacters": 278470,
     "accessStatus": "content-inspected"
   }
 ]

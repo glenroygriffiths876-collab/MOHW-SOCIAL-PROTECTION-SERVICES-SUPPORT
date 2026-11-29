@@ -193,7 +193,10 @@
     fetch('data/guide-content.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(g=>{
       for(const p of g.programmes){
         const meta=g.serviceMetadata?.[p.name];
-        if(meta?.publicationStatus === 'quarantined' || !(liveClaims(meta).some(c=>['existence','scope'].includes(c.field))))continue;
+        const claims=liveClaims(meta);
+        if (meta?.verification?.status==='historical' || meta?.publicationStatus==='quarantined' ||
+            claims.some(c=>c.field==='status' && /closed|suspended|discontinued/i.test(c.value)) ||
+            !claims.some(c=>['existence','scope'].includes(c.field))) continue;
         byName.set(p.name,meta);program.add(new Option(p.name,p.name));
       }
       if(!byName.size)note.textContent='No current evidence-backed service listings are available here. Enter an independently confirmed receiving organisation.';
