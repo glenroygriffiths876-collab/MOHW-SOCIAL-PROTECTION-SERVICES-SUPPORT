@@ -1392,5 +1392,59 @@
     "extractedCharacters": 170061,
     "accessStatus": "content-inspected; contextual evidence only",
     "publicationDate": null
+  },
+  {
+    "id": "9eb3684d9339",
+    "url": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
+    "title": "JASL treatment and psychosocial services",
+    "reviewedOn": "2026-11-29",
+    "publicationDate": null,
+    "archivedOn": "2026-08-08",
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "b19c4f3f013f",
+    "url": "https://web.archive.org/web/20260718111753/https://stjamesmc.gov.jm/outdoor-services",
+    "title": "St. James Municipal Corporation outdoor Poor Relief services",
+    "reviewedOn": "2026-11-29",
+    "publicationDate": null,
+    "archivedOn": "2026-07-18",
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "ae2548c1b8c4",
+    "url": "https://web.archive.org/web/20210902174910/https://localauthorities.gov.jm/administration/poor-relief-department",
+    "title": "Local Authorities of Jamaica Poor Relief Department",
+    "reviewedOn": "2026-11-29",
+    "publicationDate": null,
+    "archivedOn": "2021-09-02",
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "5befce8bcb22",
+    "url": "https://dcs.gov.jm/learn-about-correcti/rehabilitation-programmes-government-docs-initiative/",
+    "title": "DCS Government Docs Initiative",
+    "reviewedOn": "2026-11-29",
+    "publicationDate": null,
+    "archivedOn": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "5c98770bb136",
+    "url": "https://www.rada.gov.jm/index.php/frequently-asked-questions",
+    "title": "RADA frequently asked questions",
+    "reviewedOn": "2026-11-29",
+    "publicationDate": null,
+    "archivedOn": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "7f9ac4d765a7",
+    "url": "https://www.jbdc.net/services/business-advisory-services/",
+    "title": "JBDC business advisory services",
+    "reviewedOn": "2026-11-29",
+    "publicationDate": null,
+    "archivedOn": null,
+    "accessStatus": "content-inspected"
   }
 ]

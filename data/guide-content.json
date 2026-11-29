@@ -97,11 +97,11 @@
       "id": "jm-sp-0007"
     },
     {
-      "name": "Grants (RADA / JBDC)",
+      "name": "Agricultural extension and small-business advice (RADA / JBDC)",
       "where": "Confirm current arrangements with the provider.",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
-      "support": "An agency listing does not establish a joint RADA/JBDC grant.",
+      "support": "Contact RADA for agricultural extension enquiries. This manual entry is an enquiry pathway. No joint RADA/JBDC grant or funding entitlement has been verified.",
       "id": "jm-sp-0008"
     },
     {
@@ -1149,7 +1149,7 @@
       "where": "Confirm current arrangements with the provider.",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
-      "support": "The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+      "support": "JASL’s August 2026 archived service page listed nutrition counselling and care packages. Confirm current provision with a treatment site.",
       "id": "jm-sp-0139"
     },
     {
@@ -1157,7 +1157,7 @@
       "where": "Confirm current arrangements with the provider.",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
-      "support": "The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+      "support": "JASL listed a travel stipend and basic living support in August 2026. The publication gives no amount or current application window.",
       "id": "jm-sp-0140"
     },
     {
@@ -1325,7 +1325,7 @@
       "where": "Confirm current arrangements with the provider.",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
-      "support": "The official municipal page was indexed but unavailable on opening. The separately opened government article did not substantiate this particular benefit.",
+      "support": "The archived municipal directory described optical and dental assistance through Poor Relief. Parish intake, fees and availability need confirmation.",
       "id": "jm-sp-0161"
     },
     {
@@ -1469,7 +1469,7 @@
       "where": "Confirm current arrangements with the provider.",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
-      "support": "A JIS report documents Operation Birthright for inmates, but does not establish the separately named DCS initiative.",
+      "support": "DCS reported helping people in custody obtain birth certificates, TRNs and driver’s permits in 2024. Current arrangements must be confirmed through the facility.",
       "id": "jm-sp-0179"
     },
     {
@@ -1901,7 +1901,7 @@
       "where": "Confirm current arrangements with the provider.",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
-      "support": "The inspected material did not establish this specific service. Further evidence or direct agency confirmation is required.",
+      "support": "The St. James municipal publication described provision of mobility aids, including crutches and wheelchairs, in July 2026. Confirm available stock and the assessment process.",
       "id": "jm-sp-0233"
     },
     {
@@ -3144,14 +3144,14 @@
       "category": "Health Support",
       "programme": "JASL Nutritional Support",
       "programmeId": "jm-sp-0139",
-      "benefits": "The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+      "benefits": "JASL’s August 2026 archived service page listed nutrition counselling and care packages. Confirm current provision with a treatment site.",
       "target": "Confirm with the provider."
     },
     {
       "category": "Health Support",
       "programme": "JASL Travel and Basic Living Support",
       "programmeId": "jm-sp-0140",
-      "benefits": "The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+      "benefits": "JASL listed a travel stipend and basic living support in August 2026. The publication gives no amount or current application window.",
       "target": "Confirm with the provider."
     },
     {
@@ -3298,7 +3298,7 @@
       "category": "Cash Assistance",
       "programme": "Parish Poor Relief Department – Optical and dental assistance",
       "programmeId": "jm-sp-0161",
-      "benefits": "The official municipal page was indexed but unavailable on opening. The separately opened government article did not substantiate this particular benefit.",
+      "benefits": "The archived municipal directory described optical and dental assistance through Poor Relief. Parish intake, fees and availability need confirmation.",
       "target": "Confirm with the provider."
     },
     {
@@ -3424,7 +3424,7 @@
       "category": "Justice & Safety Support",
       "programme": "Department of Correctional Services – Government Documents Initiative – identification support",
       "programmeId": "jm-sp-0179",
-      "benefits": "A JIS report documents Operation Birthright for inmates, but does not establish the separately named DCS initiative.",
+      "benefits": "DCS reported helping people in custody obtain birth certificates, TRNs and driver’s permits in 2024. Current arrangements must be confirmed through the facility.",
       "target": "Confirm with the provider."
     },
     {
@@ -3802,7 +3802,7 @@
       "category": "Disability Support",
       "programme": "St. James Poor Relief – assistive devices",
       "programmeId": "jm-sp-0233",
-      "benefits": "The inspected material did not establish this specific service. Further evidence or direct agency confirmation is required.",
+      "benefits": "The St. James municipal publication described provision of mobility aids, including crutches and wheelchairs, in July 2026. Confirm available stock and the assessment process.",
       "target": "Confirm with the provider."
     },
     {
@@ -4014,6 +4014,13 @@
       "programmeId": "jm-sp-0263",
       "benefits": "The Ministry’s 2023 care model describes rehabilitation, primarily for spinal cord injuries, at this centre. Ask the treating team about current referral arrangements.",
       "target": "Confirm with the provider."
+    },
+    {
+      "programmeId": "jm-sp-0008",
+      "programme": "Agricultural extension and small-business advice (RADA / JBDC)",
+      "category": "Empowerment",
+      "benefits": "Contact RADA for agricultural extension enquiries. This manual entry is an enquiry pathway. No joint RADA/JBDC grant or funding entitlement has been verified.",
+      "target": "Agricultural and small-business enquiries."
     }
   ],
   "documents": [
@@ -5211,34 +5218,6 @@
       ],
       "recordType": "programme",
       "sourceType": "Ministry guide with independent field review"
-    },
-    "Grants (RADA / JBDC)": {
-      "agency": "Rural Agricultural Development Authority (RADA) · Jamaica Business Development Corporation (JBDC)",
-      "contactAgencies": [
-        "Rural Agricultural Development Authority",
-        "Jamaica Business Development Corporation"
-      ],
-      "officialUrl": "https://rada.gov.jm/",
-      "verificationStatus": "unverified · An agency listing does not establish a joint RADA/JBDC grant.",
-      "verification": {
-        "existence": "unverified",
-        "eligibility": "unverified",
-        "availability": "unverified",
-        "contacts": "unverified",
-        "parishAccess": "unverified",
-        "sourceUrl": "https://rada.gov.jm/",
-        "sourceType": "Ministry guide with independent field review",
-        "auditDate": "2026-11-28",
-        "lastVerified": null,
-        "definitiveEligibilityAllowed": false,
-        "status": "unverified",
-        "reviewDueOn": "2027-02-26"
-      },
-      "id": "jm-sp-0008",
-      "publishedClaims": [],
-      "recordType": "programme",
-      "sourceType": "Ministry guide with independent field review",
-      "publicationStatus": "confirmation-required"
     },
     "CHASE / Compassionate Medical Assistance": {
       "agency": "Culture, Health, Arts, Sports and Education (CHASE) Fund",
@@ -6938,6 +6917,14 @@
           "locator": "drop-in centre",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Local Government and Rural Development (MLGRD) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "drop-in centre",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -6974,6 +6961,14 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "shelter facility",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Local Government and Rural Development (MLGRD) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "shelter facility",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7012,6 +7007,14 @@
           "locator": "transitional home",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Local Government and Rural Development (MLGRD) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "transitional home",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7048,6 +7051,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Poor Relief Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Poor Relief Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Poor Relief Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Local Government and Rural Development (MLGRD) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Poor Relief Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7086,6 +7105,22 @@
           "locator": "Food Supply Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Food Supply Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Food Supply Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Food For The Poor for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Food Supply Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7122,6 +7157,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Fishing Village Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Fishing Village Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Fishing Village Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Food For The Poor for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Fishing Village Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7160,6 +7211,22 @@
           "locator": "Housing Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Housing Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Housing Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Food For The Poor for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Housing Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7196,6 +7263,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Welfare Services",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Welfare Services",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Welfare Services",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists The Salvation Army for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Welfare Services",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7234,6 +7317,22 @@
           "locator": "School Feeding Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "School Feeding Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "School Feeding Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Education, Youth and Information (MOEYI) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "School Feeding Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7270,6 +7369,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Career Advancement Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Career Advancement Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Career Advancement Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Education, Youth and Information (MOEYI) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Career Advancement Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7308,6 +7423,22 @@
           "locator": "Early Stimulation Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Early Stimulation Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Early Stimulation Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Early Stimulation Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7344,6 +7475,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Child labour prevention initiatives",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Child labour prevention initiatives",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Child labour prevention initiatives",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Child labour prevention initiatives",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7382,6 +7529,22 @@
           "locator": "High School Diploma Equivalency Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "High School Diploma Equivalency Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "High School Diploma Equivalency Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists HEART Trust/NSTA for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "High School Diploma Equivalency Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7418,6 +7581,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "NVQJ Certification Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "NVQJ Certification Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "NVQJ Certification Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists HEART/NSTA Trust for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "NVQJ Certification Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7456,6 +7635,22 @@
           "locator": "Labour Market Information System",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Labour Market Information System",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Labour Market Information System",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Labour Market Information System",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7492,6 +7687,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Overseas Employment Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Overseas Employment Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Overseas Employment Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Overseas Employment Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7530,6 +7741,22 @@
           "locator": "Labour Relations Department",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Labour Division/Labour Relations Department",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Labour Relations Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Labour Relations Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7552,7 +7779,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7566,6 +7793,30 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Business Incubator Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "eligibility",
+          "value": "JBDC describes business assessments for established businesses registered with the Companies Office of Jamaica. Other advisory services have different entry points.",
+          "sourceUrl": "https://www.jbdc.net/services/business-advisory-services/",
+          "locator": "Business Assessments",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Business Support to MSMEs/ Business Incubator Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Business Incubator Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Jamaica Business Development Corporation (JBDC) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Business Incubator Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7604,6 +7855,22 @@
           "locator": "Grants and Loans to MSMEs",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Grants and Loans to MSMEs",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Grants and Loans to MSMEs",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Development Bank of Jamaica (DBJ) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Grants and Loans to MSMEs",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7626,7 +7893,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7640,6 +7907,30 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Extension Services",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "1-888-275-7232 (published RADA enquiry line; operation unconfirmed).",
+          "sourceUrl": "https://www.rada.gov.jm/index.php/frequently-asked-questions",
+          "locator": "Does RADA have a toll free number?",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Extension Services",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Extension Services",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Rural Agricultural Development Authority (RADA) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Extension Services",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -7678,6 +7969,22 @@
           "locator": "Local Economic Development Support Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Local Economic Development Support Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Local Economic Development Support Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Social Development Commission (SDC) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Local Economic Development Support Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -7714,6 +8021,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Land Administration and Management Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Land Administration and Management Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Land Administration and Management Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists National Land Agency for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Land Administration and Management Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -8516,6 +8839,22 @@
           "locator": "Early Childhood Education Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Early Childhood Education Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Early Childhood Education Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Early Childhood Commission for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Early Childhood Education Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -8552,6 +8891,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Child Find Project",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "The Child Find Project",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Child Find Project",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Education, Youth and Information (MOEYI) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Child Find Project",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -8590,6 +8945,22 @@
           "locator": "Abilities Foundation",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Skills Training  and Certification for Persons with Disabilities",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Abilities Foundation",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Abilities Foundation for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Abilities Foundation",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -8626,6 +8997,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Parents Support Initiatives",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Parents Support Initiatives",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Parents Support Initiatives",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists National Parenting Support Commission (NPSC) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Parents Support Initiatives",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -8664,6 +9051,22 @@
           "locator": "Students Loan and Grant Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Students Loan and Grant Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Students Loan and Grant Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Student’s Loan Bureau (SLB) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Students Loan and Grant Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -8700,6 +9103,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Social Services and Home Economic Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Social Services and Home Economic Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Social Services and Home Economic Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Rural Agricultural Development Agency (RADA) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Social Services and Home Economic Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -8738,6 +9157,22 @@
           "locator": "Support to Banana Farmers",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Support to Banana Farmers",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Support to Banana Farmers",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Banana Board for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Support to Banana Farmers",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -8774,6 +9209,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Social Enterprise/ Entrepreneurship",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Social Enterprise/ Entrepreneurship",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Social Enterprise/ Entrepreneurship",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Jamaica National (JN) Foundation for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Social Enterprise/ Entrepreneurship",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -8812,6 +9263,14 @@
           "locator": "Canadian Farm Work Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Canadian Farm Work Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -8848,6 +9307,14 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "US Farm Work Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "US Farm Work Programme",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -8886,6 +9353,14 @@
           "locator": "Hotel Work Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Hotel Work Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -8922,6 +9397,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Sexual and Reproductive Health Services",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Sexual and Reproductive Health Services",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Sexual and Reproductive Health Services",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Health & Wellness (MOH&W) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Sexual and Reproductive Health Services",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -8960,6 +9451,22 @@
           "locator": "Teenage Pregnancy Clinic",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Teenage Pregnancy Clinic",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Teenage Pregnancy Clinic",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Health & Wellness (MOH&W) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Teenage Pregnancy Clinic",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -8996,6 +9503,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "School Suspension Intervention",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "School Suspension Intervention Programme/ Conflict Resolution",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "School Suspension Intervention",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Dispute Resolution Foundation for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "School Suspension Intervention",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -9034,6 +9557,22 @@
           "locator": "Youth Development, Parenting and Mentorship",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Youth Development, Parenting and Mentorship Programmes",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Youth Development, Parenting and Mentorship",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists International Youth Fellowship for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Youth Development, Parenting and Mentorship",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -9070,6 +9609,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Regularization of Informal Settlements",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Regularization of Informal Settlements",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Regularization of Informal Settlements",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Housing Agency of Jamaica (HAJ) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Regularization of Informal Settlements",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -9108,6 +9663,22 @@
           "locator": "Primary Health Care Services",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Primary Health Care Services",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Primary Health Care Services",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Ministry of Health & Wellness (MOH&W) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Primary Health Care Services",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -9145,6 +9716,22 @@
           "locator": "Community Renewal Programme",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Community Renewal Programme",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Community Renewal Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Planning Institute of Jamaica (PIOJ) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Community Renewal Programme",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "service-pathway"
@@ -9181,6 +9768,22 @@
           "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
           "locator": "Basic Needs Trust Fund",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "registryName",
+          "value": "Basic Needs Trust Fund",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Basic Needs Trust Fund",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "listedProvider",
+          "value": "PIOJ lists Jamaica Social Investment Fund (JSIF) for this entry. Confirm the current responsible office.",
+          "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+          "locator": "Basic Needs Trust Fund",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -10268,55 +10871,71 @@
     },
     "JASL Nutritional Support": {
       "agency": "Jamaica AIDS Support for Life",
-      "officialUrl": "https://jasforlife.org/what-we-do/treatment/",
+      "officialUrl": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
       "recordType": "service",
       "parish": null,
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
-      "verificationStatus": "unverified · The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+      "verificationStatus": "Historical publication · current intake and availability require confirmation.",
       "verification": {
-        "existence": "unverified",
+        "existence": "historical",
         "availability": "unverified",
         "eligibility": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://jasforlife.org/what-we-do/treatment/",
-        "auditDate": "2026-11-28",
+        "sourceUrl": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "unverified",
+        "status": "historical",
         "sourceType": "Supplementary research",
         "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0139",
-      "publishedClaims": [],
-      "publicationStatus": "confirmation-required"
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "JASL’s August 2026 archived service page listed nutrition counselling and care packages. Confirm current provision with a treatment site.",
+          "sourceUrl": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
+          "locator": "Psychosocial Services",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        }
+      ]
     },
     "JASL Travel and Basic Living Support": {
       "agency": "Jamaica AIDS Support for Life",
-      "officialUrl": "https://jasforlife.org/what-we-do/treatment/",
+      "officialUrl": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
       "recordType": "service",
       "parish": null,
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
-      "verificationStatus": "unverified · The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+      "verificationStatus": "Historical publication · current intake and availability require confirmation.",
       "verification": {
-        "existence": "unverified",
+        "existence": "historical",
         "availability": "unverified",
         "eligibility": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://jasforlife.org/what-we-do/treatment/",
-        "auditDate": "2026-11-28",
+        "sourceUrl": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "unverified",
+        "status": "historical",
         "sourceType": "Supplementary research",
         "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0140",
-      "publishedClaims": [],
-      "publicationStatus": "confirmation-required"
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "JASL listed a travel stipend and basic living support in August 2026. The publication gives no amount or current application window.",
+          "sourceUrl": "https://web.archive.org/web/20260808192538/https://jasforlife.org/what-we-do/treatment/",
+          "locator": "Psychosocial Services",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        }
+      ]
     },
     "JASL Peer Support Groups": {
       "agency": "Jamaica AIDS Support for Life",
@@ -11040,28 +11659,44 @@
     },
     "Parish Poor Relief Department – Optical and dental assistance": {
       "agency": "Parish Poor Relief Department",
-      "officialUrl": "https://localauthorities.gov.jm/administration/poor-relief-department",
+      "officialUrl": "https://web.archive.org/web/20210902174910/https://localauthorities.gov.jm/administration/poor-relief-department",
       "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
-      "verificationStatus": "unverified · The official municipal page was indexed but unavailable on opening. The separately opened government article did not substantiate this particular benefit.",
+      "verificationStatus": "Historical publication · current intake and availability require confirmation.",
       "verification": {
-        "existence": "unverified",
+        "existence": "historical",
         "availability": "unverified",
         "eligibility": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://localauthorities.gov.jm/administration/poor-relief-department",
-        "auditDate": "2026-11-28",
+        "sourceUrl": "https://web.archive.org/web/20210902174910/https://localauthorities.gov.jm/administration/poor-relief-department",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "unverified",
+        "status": "historical",
         "sourceType": "Supplementary research",
         "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0161",
-      "publishedClaims": [],
-      "publicationStatus": "confirmation-required"
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "The archived municipal directory described optical and dental assistance through Poor Relief. Parish intake, fees and availability need confirmation.",
+          "sourceUrl": "https://web.archive.org/web/20210902174910/https://localauthorities.gov.jm/administration/poor-relief-department",
+          "locator": "Medical Assistance",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "parishAccess",
+          "value": "St. James described optical and dental care for clients in need in its July 2026 publication. Confirm current access.",
+          "sourceUrl": "https://web.archive.org/web/20260718111753/https://stjamesmc.gov.jm/outdoor-services",
+          "locator": "Medical Assistance",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        }
+      ]
     },
     "Parish Poor Relief Department – Rental assistance": {
       "agency": "Parish Poor Relief Department",
@@ -11650,28 +12285,36 @@
     },
     "Department of Correctional Services – Government Documents Initiative – identification support": {
       "agency": "Department of Correctional Services",
-      "officialUrl": "https://dcs.gov.jm/learn-about-correcti/government-documents-initiative/",
+      "officialUrl": "https://dcs.gov.jm/learn-about-correcti/rehabilitation-programmes-government-docs-initiative/",
       "recordType": "service-pathway",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
-      "verificationStatus": "unverified · A JIS report documents Operation Birthright for inmates, but does not establish the separately named DCS initiative.",
+      "verificationStatus": "Historical publication · current intake and availability require confirmation.",
       "verification": {
-        "existence": "unverified",
+        "existence": "historical",
         "availability": "unverified",
         "eligibility": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://dcs.gov.jm/learn-about-correcti/government-documents-initiative/",
-        "auditDate": "2026-11-28",
+        "sourceUrl": "https://dcs.gov.jm/learn-about-correcti/rehabilitation-programmes-government-docs-initiative/",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "unverified",
+        "status": "historical",
         "sourceType": "Supplementary research",
         "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0179",
-      "publishedClaims": [],
-      "publicationStatus": "confirmation-required"
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "DCS reported helping people in custody obtain birth certificates, TRNs and driver’s permits in 2024. Current arrangements must be confirmed through the facility.",
+          "sourceUrl": "https://dcs.gov.jm/learn-about-correcti/rehabilitation-programmes-government-docs-initiative/",
+          "locator": "Rehabilitation Programmes: Government Docs Initiative",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        }
+      ]
     },
     "Planning Institute of Jamaica – Returned migrant reintegration guide": {
       "agency": "Planning Institute of Jamaica",
@@ -13450,29 +14093,37 @@
     },
     "St. James Poor Relief – assistive devices": {
       "agency": "St. James Municipal Corporation",
-      "officialUrl": "https://stjamesmc.gov.jm/outdoor-services",
+      "officialUrl": "https://web.archive.org/web/20260718111753/https://stjamesmc.gov.jm/outdoor-services",
       "recordType": "service-pathway",
       "parish": "St. James",
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved manual content",
-      "verificationStatus": "unverified · The inspected material did not establish this specific service. Further evidence or direct agency confirmation is required.",
+      "verificationStatus": "Historical publication · current intake and availability require confirmation.",
       "verification": {
-        "existence": "unverified",
+        "existence": "historical",
         "availability": "unverified",
         "eligibility": "unverified",
         "contacts": "unverified",
         "parishAccess": "unverified",
-        "sourceUrl": "https://stjamesmc.gov.jm/outdoor-services",
+        "sourceUrl": "https://web.archive.org/web/20260718111753/https://stjamesmc.gov.jm/outdoor-services",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
-        "status": "unverified",
+        "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "reviewDueOn": "2027-02-26"
       },
       "id": "jm-sp-0233",
-      "publishedClaims": [],
-      "publicationStatus": "confirmation-required"
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "The St. James municipal publication described provision of mobility aids, including crutches and wheelchairs, in July 2026. Confirm available stock and the assessment process.",
+          "sourceUrl": "https://web.archive.org/web/20260718111753/https://stjamesmc.gov.jm/outdoor-services",
+          "locator": "Assistance to the Disabled",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        }
+      ]
     },
     "MLSS relief coordination office – Kingston & St. Andrew": {
       "agency": "Ministry of Labour and Social Security",
@@ -14812,6 +15463,55 @@
         "status": "historical",
         "reviewDueOn": "2026-12-28"
       }
+    },
+    "Agricultural extension and small-business advice (RADA / JBDC)": {
+      "agency": "RADA and JBDC enquiries",
+      "contactAgencies": [
+        "Rural Agricultural Development Authority",
+        "Jamaica Business Development Corporation"
+      ],
+      "officialUrl": "https://www.rada.gov.jm/index.php/frequently-asked-questions",
+      "verificationStatus": "partially-verified · Published description reviewed. Confirm the present intake arrangements with the agency.",
+      "verification": {
+        "existence": "partially-verified",
+        "eligibility": "unverified",
+        "availability": "unverified",
+        "contacts": "unverified",
+        "parishAccess": "unverified",
+        "sourceUrl": "https://www.rada.gov.jm/index.php/frequently-asked-questions",
+        "sourceType": "Ministry guide with independent field review",
+        "auditDate": "2026-11-29",
+        "lastVerified": null,
+        "definitiveEligibilityAllowed": false,
+        "status": "partially-verified",
+        "reviewDueOn": "2027-02-26"
+      },
+      "id": "jm-sp-0008",
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "Contact RADA for agricultural extension enquiries. This manual entry is an enquiry pathway. No joint RADA/JBDC grant or funding entitlement has been verified.",
+          "sourceUrl": "https://www.rada.gov.jm/index.php/frequently-asked-questions",
+          "locator": "What is RADA?; multiple contact points",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "alternatives",
+          "value": "JBDC offers business consultations and assessments. Ask JBDC which advisory service fits the enterprise.",
+          "sourceUrl": "https://www.jbdc.net/services/business-advisory-services/",
+          "locator": "Business Advisory Services",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        }
+      ],
+      "recordType": "service-pathway",
+      "sourceType": "Ministry guide with independent field review",
+      "guideName": "Grants (RADA / JBDC)",
+      "relatedProgrammeIds": [
+        "jm-sp-0065",
+        "jm-sp-0063"
+      ]
     }
   },
   "quickContacts": [
@@ -15203,7 +15903,7 @@
   },
   "verificationPolicy": {
     "version": 1,
-    "auditDate": "2026-11-28",
+    "auditDate": "2026-11-29",
     "fullyVerifiedCount": 0,
     "reviewIntervalDays": 90,
     "requiredFields": [

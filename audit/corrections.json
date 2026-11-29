@@ -7089,5 +7089,54 @@
     "before": "The government describes CHASE medical assistance for eligible requests. Confirm the specific treatment and funding availability before referral.",
     "after": "JIS described financial help through CHASE for people unable to afford medical treatment. Confirm current intake, treatments and funding.",
     "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0139",
+    "field": "support",
+    "before": "The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+    "after": "JASL’s August 2026 archived service page listed nutrition counselling and care packages. Confirm current provision with a treatment site.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0140",
+    "field": "support",
+    "before": "The JASL provider page returned an account-suspension notice. The separate ministry directory confirms treatment sites only.",
+    "after": "JASL listed a travel stipend and basic living support in August 2026. The publication gives no amount or current application window.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0161",
+    "field": "support",
+    "before": "The official municipal page was indexed but unavailable on opening. The separately opened government article did not substantiate this particular benefit.",
+    "after": "The archived municipal directory described optical and dental assistance through Poor Relief. Parish intake, fees and availability need confirmation.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0179",
+    "field": "support",
+    "before": "A JIS report documents Operation Birthright for inmates, but does not establish the separately named DCS initiative.",
+    "after": "DCS reported helping people in custody obtain birth certificates, TRNs and driver’s permits in 2024. Current arrangements must be confirmed through the facility.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0233",
+    "field": "support",
+    "before": "The inspected material did not establish this specific service. Further evidence or direct agency confirmation is required.",
+    "after": "The St. James municipal publication described provision of mobility aids, including crutches and wheelchairs, in July 2026. Confirm available stock and the assessment process.",
+    "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0008",
+    "field": "name",
+    "before": "Grants (RADA / JBDC)",
+    "after": "Agricultural extension and small-business advice (RADA / JBDC)",
+    "reason": "The guide groups two agencies. Published sources support two separate advice routes. A joint grant has not been established."
+  },
+  {
+    "id": "jm-sp-0008",
+    "field": "support",
+    "before": "An agency listing does not establish a joint RADA/JBDC grant.",
+    "after": "Contact RADA for agricultural extension enquiries. This manual entry is an enquiry pathway. No joint RADA/JBDC grant or funding entitlement has been verified.",
+    "reason": "Further field-specific publication review."
   }
 ]

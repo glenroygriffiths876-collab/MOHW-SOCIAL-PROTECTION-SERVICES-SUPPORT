@@ -201,12 +201,11 @@
   },
   {
     "id": "jm-sp-0008",
-    "name": "Grants (RADA / JBDC)",
+    "name": "Agricultural extension and small-business advice (RADA / JBDC)",
     "fields": [
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
@@ -226,7 +225,6 @@
       "openingHours",
       "accessibility",
       "legislation",
-      "alternatives",
       "publicationDate"
     ]
   },
@@ -1827,7 +1825,6 @@
       "administeringAgency",
       "operationalStatus",
       "targetPopulation",
-      "eligibility",
       "exclusions",
       "documents",
       "application",
@@ -4103,7 +4100,6 @@
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
@@ -4134,7 +4130,6 @@
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
@@ -4154,8 +4149,8 @@
       "openingHours",
       "accessibility",
       "legislation",
-      "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "alternatives"
     ]
   },
   {
@@ -4759,7 +4754,6 @@
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
@@ -4772,7 +4766,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "parishAccess",
       "address",
       "telephone",
       "email",
@@ -5297,7 +5290,6 @@
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
@@ -6918,7 +6910,6 @@
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "scope",
       "targetPopulation",
       "eligibility",
       "exclusions",
