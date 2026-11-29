@@ -7138,5 +7138,82 @@
     "before": "An agency listing does not establish a joint RADA/JBDC grant.",
     "after": "Contact RADA for agricultural extension enquiries. This manual entry is an enquiry pathway. No joint RADA/JBDC grant or funding entitlement has been verified.",
     "reason": "Further field-specific publication review."
+  },
+  {
+    "id": "jm-sp-0234",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "108 Harbour Street, Kingston (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0235",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "Shop 4-6, Morant Bay Plaza, Wharf Road, Morant Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0236",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "28 Harbour Street, Port Antonio (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0237",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "51 Stennett Street, Port Maria P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0238",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "4 Windsor Road, St. Ann’s Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0239",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "4 King Street, Falmouth P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0240",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "4 Sam Sharpe Square, Montego Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0241",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "Shop #4, Uptown Shopping Centre, Mosely Drive, Lucea P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0243",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "Shop 24, Mandeville Plaza, Mandeville P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0244",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "6B Manchester Avenue, May Pen P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
+  },
+  {
+    "id": "jm-sp-0245",
+    "field": "where",
+    "before": "Confirm current arrangements with the provider.",
+    "after": "10 Hanover Street, Spanish Town P.O. (historical disaster coordination listing; confirm the current office before travel).",
+    "reason": "Public coordination office row inspected; current operation unconfirmed."
   }
 ]

@@ -16,13 +16,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -510,18 +509,16 @@
       "forms",
       "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -533,25 +530,22 @@
       "operationalStatus",
       "targetPopulation",
       "eligibility",
-      "exclusions",
       "documents",
       "application",
       "referral",
       "forms",
       "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -563,25 +557,22 @@
       "operationalStatus",
       "targetPopulation",
       "eligibility",
-      "exclusions",
       "documents",
       "application",
       "referral",
       "forms",
       "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -591,7 +582,6 @@
       "officialName",
       "administeringAgency",
       "operationalStatus",
-      "targetPopulation",
       "eligibility",
       "exclusions",
       "documents",
@@ -600,18 +590,16 @@
       "forms",
       "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -633,7 +621,6 @@
       "parishAccess",
       "address",
       "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
@@ -660,7 +647,6 @@
       "parishAccess",
       "address",
       "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
@@ -688,13 +674,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -716,13 +702,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -744,13 +730,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -772,13 +758,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -800,13 +786,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -829,13 +815,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -858,13 +844,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -887,13 +873,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -917,13 +903,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -947,13 +932,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -977,13 +961,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1007,13 +990,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1037,13 +1019,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1067,13 +1048,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1097,13 +1077,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1127,13 +1106,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1154,13 +1132,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1183,13 +1160,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1212,13 +1188,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1241,13 +1216,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1270,13 +1244,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1298,13 +1271,12 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -1897,13 +1869,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -2284,13 +2256,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ]
   },
   {
@@ -6952,7 +6924,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -6981,7 +6952,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7010,7 +6980,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7039,7 +7008,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7068,7 +7036,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7097,7 +7064,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7126,7 +7092,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7155,7 +7120,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7213,7 +7177,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7242,7 +7205,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -7271,7 +7233,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",

@@ -1906,7 +1906,7 @@
     },
     {
       "name": "MLSS relief coordination office – Kingston & St. Andrew",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "108 Harbour Street, Kingston (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for Kingston & St. Andrew. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1914,7 +1914,7 @@
     },
     {
       "name": "MLSS relief coordination office – St. Thomas",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "Shop 4-6, Morant Bay Plaza, Wharf Road, Morant Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for St. Thomas. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1922,7 +1922,7 @@
     },
     {
       "name": "MLSS relief coordination office – Portland",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "28 Harbour Street, Port Antonio (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for Portland. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1930,7 +1930,7 @@
     },
     {
       "name": "MLSS relief coordination office – St. Mary",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "51 Stennett Street, Port Maria P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for St. Mary. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1938,7 +1938,7 @@
     },
     {
       "name": "MLSS relief coordination office – St. Ann",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "4 Windsor Road, St. Ann’s Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for St. Ann. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1946,7 +1946,7 @@
     },
     {
       "name": "MLSS relief coordination office – Trelawny",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "4 King Street, Falmouth P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for Trelawny. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1954,7 +1954,7 @@
     },
     {
       "name": "MLSS relief coordination office – St. James",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "4 Sam Sharpe Square, Montego Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for St. James. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1962,7 +1962,7 @@
     },
     {
       "name": "MLSS relief coordination office – Hanover",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "Shop #4, Uptown Shopping Centre, Mosely Drive, Lucea P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for Hanover. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1978,7 +1978,7 @@
     },
     {
       "name": "MLSS relief coordination office – Manchester",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "Shop 24, Mandeville Plaza, Mandeville P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for Manchester. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1986,7 +1986,7 @@
     },
     {
       "name": "MLSS relief coordination office – Clarendon",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "6B Manchester Avenue, May Pen P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for Clarendon. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -1994,7 +1994,7 @@
     },
     {
       "name": "MLSS relief coordination office – St. Catherine",
-      "where": "Confirm current arrangements with the provider.",
+      "where": "10 Hanover Street, Spanish Town P.O. (historical disaster coordination listing; confirm the current office before travel).",
       "bring": "Confirm current arrangements with the provider.",
       "process": "Confirm current arrangements with the provider.",
       "support": "The hurricane relief directory lists a parish coordination contact for St. Catherine. Confirm the current relief intake before travelling. Current service arrangements require confirmation.",
@@ -4896,11 +4896,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://mlss.gov.jm/departments/path/",
         "sourceType": "Ministry guide with independent field review",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -4954,6 +4954,22 @@
           "sourceUrl": "https://mlss.gov.jm/departments/path/",
           "locator": "Programme of Advancement Through Health and Education",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -5616,11 +5632,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/steps-to-work/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -5634,6 +5650,22 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/steps-to-work/",
           "locator": "Steps to Work",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -5653,16 +5685,16 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
         "status": "partially-verified",
-        "reviewDueOn": "2027-02-26"
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0018",
       "publishedClaims": [
@@ -5672,6 +5704,30 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
           "locator": "Rehabilitation Assistance Grant",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "frequency",
+          "value": "MLSS describes this as one-off assistance.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+          "locator": "Rehabilitation grants, introductory paragraph",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -5691,16 +5747,16 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
         "status": "partially-verified",
-        "reviewDueOn": "2027-02-26"
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0019",
       "publishedClaims": [
@@ -5710,6 +5766,38 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
           "locator": "Compassionate Assistance Grant",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "frequency",
+          "value": "MLSS describes this as one-off assistance.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+          "locator": "Rehabilitation grants, introductory paragraph",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "exclusions",
+          "value": "MLSS describes this grant for applicants without insurance who cannot access assistance through another scheme.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+          "locator": "Compassionate Assistance Grant",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -5729,16 +5817,16 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
         "status": "partially-verified",
-        "reviewDueOn": "2027-02-26"
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0020",
       "publishedClaims": [
@@ -5748,6 +5836,38 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
           "locator": "Emergency Assistance Grant",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "frequency",
+          "value": "MLSS describes this as one-off assistance.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+          "locator": "Rehabilitation grants, introductory paragraph",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "exclusions",
+          "value": "MLSS describes this grant for uninsured people affected by disaster.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+          "locator": "Emergency Assistance Grant",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -5767,16 +5887,16 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "sourceReviewedOn": "2026-11-28",
         "status": "partially-verified",
-        "reviewDueOn": "2027-02-26"
+        "reviewDueOn": "2026-12-28"
       },
       "id": "jm-sp-0021",
       "publishedClaims": [
@@ -5786,6 +5906,38 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
           "locator": "Education and Social Intervention",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "frequency",
+          "value": "MLSS describes this as one-off assistance.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+          "locator": "Rehabilitation grants, introductory paragraph",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "targetPopulation",
+          "value": "Children whose attendance is affected because the household cannot afford school essentials.",
+          "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+          "locator": "Education and Social Intervention Grant",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -5809,7 +5961,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://my.jcpd.gov.jm/grants",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -5864,6 +6016,14 @@
           "locator": "Assistive Aid Grant",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "jcpd@jcpd.gov.jm (general enquiries).",
+          "sourceUrl": "https://jcpd.gov.jm/contact/",
+          "locator": "Contact JCPD",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -5886,7 +6046,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://my.jcpd.gov.jm/grants",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -5941,6 +6101,14 @@
           "locator": "Economic Empowerment Grant",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "jcpd@jcpd.gov.jm (general enquiries).",
+          "sourceUrl": "https://jcpd.gov.jm/contact/",
+          "locator": "Contact JCPD",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -5959,11 +6127,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/jadep-programme/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -5994,6 +6162,14 @@
           "locator": "dispensing",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6012,11 +6188,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6047,6 +6223,14 @@
           "locator": "Electrocardiogram",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6065,11 +6249,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6100,6 +6284,14 @@
           "locator": "Echocardiogram",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6118,11 +6310,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6153,6 +6345,14 @@
           "locator": "Mammogram",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6171,11 +6371,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6206,6 +6406,14 @@
           "locator": "Pap Smear",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6224,11 +6432,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6251,6 +6459,14 @@
           "locator": "Prostate Specific Antigen",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6269,11 +6485,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6296,6 +6512,14 @@
           "locator": "HbA1c",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6314,11 +6538,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6341,6 +6565,14 @@
           "locator": "Breast Cancer Receptor Studies",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6359,11 +6591,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6377,6 +6609,22 @@
           "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
           "locator": "Social Pension Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -6396,11 +6644,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6414,6 +6662,22 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/",
           "locator": "appeal",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -6433,11 +6697,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/path/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6451,6 +6715,22 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/path/",
           "locator": "Tertiary",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -6470,11 +6750,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/social-intervention-programme/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6488,6 +6768,22 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/social-intervention-programme/",
           "locator": "Social Intervention Programme",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -6507,11 +6803,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6525,6 +6821,22 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
           "locator": "National Insurance Scheme: benefits and claims",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -6544,11 +6856,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6562,6 +6874,22 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
           "locator": "National Insurance Scheme: benefits and claims",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -6581,11 +6909,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6599,6 +6927,22 @@
           "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
           "locator": "National Insurance Scheme: benefits and claims",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -6618,11 +6962,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6661,6 +7005,22 @@
           "locator": "Funeral Grant FAQs, section 6",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6679,11 +7039,11 @@
         "existence": "partially-verified",
         "eligibility": "published information only",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6706,6 +7066,22 @@
           "locator": "Benefits provided",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6724,11 +7100,11 @@
         "existence": "partially-verified",
         "eligibility": "published information only",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6751,6 +7127,22 @@
           "locator": "Benefits provided",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6769,11 +7161,11 @@
         "existence": "partially-verified",
         "eligibility": "published information only",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6796,6 +7188,22 @@
           "locator": "Benefits provided",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6814,11 +7222,11 @@
         "existence": "partially-verified",
         "eligibility": "published information only",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6841,6 +7249,22 @@
           "locator": "Benefits provided",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6859,11 +7283,11 @@
         "existence": "partially-verified",
         "eligibility": "published information only",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6894,6 +7318,22 @@
           "locator": "NI Gold",
           "reviewedOn": "2026-11-28",
           "expiresOn": "2026-12-28"
+        },
+        {
+          "field": "email",
+          "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+          "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+          "locator": "Contact Us, Social Security Division",
+          "reviewedOn": "2026-11-29",
+          "expiresOn": "2027-02-26"
         }
       ],
       "recordType": "benefit"
@@ -6916,7 +7356,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -6961,7 +7401,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7006,7 +7446,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7051,7 +7491,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7104,7 +7544,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7157,7 +7597,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7210,7 +7650,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7263,7 +7703,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7316,7 +7756,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7369,7 +7809,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7422,7 +7862,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7475,7 +7915,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7528,7 +7968,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7581,7 +8021,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7634,7 +8074,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7687,7 +8127,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7740,7 +8180,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7854,7 +8294,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -7903,7 +8343,7 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
@@ -7968,7 +8408,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -8021,7 +8461,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -8464,11 +8904,11 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "Published only; not call-tested",
         "parishAccess": "unverified",
         "sourceUrl": "https://www.nhf.org.jm/persons-living-with-disabilities/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -8482,6 +8922,14 @@
           "sourceUrl": "https://www.nhf.org.jm/persons-living-with-disabilities/",
           "locator": "disabilities",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "phone",
+          "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+          "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+          "locator": "Customer Care Department",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ],
@@ -8838,7 +9286,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -8891,7 +9339,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -8944,7 +9392,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -8997,7 +9445,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9050,7 +9498,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9103,7 +9551,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9156,7 +9604,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9209,7 +9657,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9262,7 +9710,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9307,7 +9755,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9352,7 +9800,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9397,7 +9845,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9450,7 +9898,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9503,7 +9951,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9556,7 +10004,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9609,7 +10057,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9662,7 +10110,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9715,7 +10163,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -9768,7 +10216,7 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
@@ -14159,7 +14607,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14179,6 +14627,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: Kingston & St. Andrew",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "108 Harbour Street, Kingston (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, Kingston & St. Andrew row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14203,7 +14659,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14223,6 +14679,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: St. Thomas",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "Shop 4-6, Morant Bay Plaza, Wharf Road, Morant Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, St. Thomas row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14247,7 +14711,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14267,6 +14731,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: Portland",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "28 Harbour Street, Port Antonio (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, Portland row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14291,7 +14763,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14311,6 +14783,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: St. Mary",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "51 Stennett Street, Port Maria P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, St. Mary row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14335,7 +14815,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14355,6 +14835,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: St. Ann",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "4 Windsor Road, St. Ann’s Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, St. Ann row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14379,7 +14867,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14399,6 +14887,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: Trelawny",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "4 King Street, Falmouth P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, Trelawny row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14423,7 +14919,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14443,6 +14939,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: St. James",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "4 Sam Sharpe Square, Montego Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, St. James row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14467,7 +14971,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14487,6 +14991,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: Hanover",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "Shop #4, Uptown Shopping Centre, Mosely Drive, Lucea P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, Hanover row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14555,7 +15067,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14575,6 +15087,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: Manchester",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "Shop 24, Mandeville Plaza, Mandeville P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, Manchester row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14599,7 +15119,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14619,6 +15139,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: Clarendon",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "6B Manchester Avenue, May Pen P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, Clarendon row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]
@@ -14643,7 +15171,7 @@
         "sourcePublishedOn": "2025-11-08",
         "status": "historical",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-28",
+        "auditDate": "2026-11-29",
         "parishAccess": "published information only",
         "reviewDueOn": "2027-02-26"
       },
@@ -14663,6 +15191,14 @@
           "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
           "locator": "Directory parish row: St. Catherine",
           "reviewedOn": "2026-11-28",
+          "expiresOn": "2027-02-26"
+        },
+        {
+          "field": "address",
+          "value": "10 Hanover Street, Spanish Town P.O. (historical disaster coordination listing; confirm the current office before travel).",
+          "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+          "locator": "Published hurricane response directory, St. Catherine row",
+          "reviewedOn": "2026-11-29",
           "expiresOn": "2027-02-26"
         }
       ]

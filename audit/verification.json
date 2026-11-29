@@ -6,7 +6,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "82ff1bc88292",
-      "23f30518b5ed"
+      "23f30518b5ed",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -56,6 +57,22 @@
         "locator": "Programme of Advancement Through Health and Education",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -72,15 +89,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "programme"
@@ -973,7 +989,8 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "180b6eeafbb4"
+      "180b6eeafbb4",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -983,6 +1000,30 @@
         "locator": "Rehabilitation Assistance Grant",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "frequency",
+        "value": "MLSS describes this as one-off assistance.",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+        "locator": "Rehabilitation grants, introductory paragraph",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -998,22 +1039,20 @@
       "forms",
       "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
+    "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
   },
   {
@@ -1022,7 +1061,8 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "180b6eeafbb4"
+      "180b6eeafbb4",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -1032,6 +1072,38 @@
         "locator": "Compassionate Assistance Grant",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "frequency",
+        "value": "MLSS describes this as one-off assistance.",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+        "locator": "Rehabilitation grants, introductory paragraph",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "exclusions",
+        "value": "MLSS describes this grant for applicants without insurance who cannot access assistance through another scheme.",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+        "locator": "Compassionate Assistance Grant",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1040,29 +1112,26 @@
       "operationalStatus",
       "targetPopulation",
       "eligibility",
-      "exclusions",
       "documents",
       "application",
       "referral",
       "forms",
       "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
+    "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
   },
   {
@@ -1071,7 +1140,8 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "180b6eeafbb4"
+      "180b6eeafbb4",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -1081,54 +1151,37 @@
         "locator": "Emergency Assistance Grant",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
-      }
-    ],
-    "unconfirmedFields": [
-      "officialName",
-      "administeringAgency",
-      "operationalStatus",
-      "targetPopulation",
-      "eligibility",
-      "exclusions",
-      "documents",
-      "application",
-      "referral",
-      "forms",
-      "amount",
-      "fees",
-      "frequency",
-      "duration",
-      "geographicCoverage",
-      "parishAccess",
-      "address",
-      "telephone",
-      "email",
-      "openingHours",
-      "accessibility",
-      "legislation",
-      "alternatives",
-      "publicationDate"
-    ],
-    "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
-    "recordType": "benefit"
-  },
-  {
-    "id": "jm-sp-0021",
-    "name": "Education and Social Intervention Grant",
-    "origin": "supplementary",
-    "status": "partially-verified",
-    "sourceIds": [
-      "180b6eeafbb4"
-    ],
-    "publishedClaims": [
+      },
       {
-        "field": "scope",
-        "value": "MLSS describes help for children whose school attendance is affected by inability to afford uniforms, books or other essentials.",
+        "field": "frequency",
+        "value": "MLSS describes this as one-off assistance.",
         "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
-        "locator": "Education and Social Intervention",
-        "reviewedOn": "2026-11-28",
+        "locator": "Rehabilitation grants, introductory paragraph",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "exclusions",
+        "value": "MLSS describes this grant for uninsured people affected by disaster.",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+        "locator": "Emergency Assistance Grant",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -1138,6 +1191,84 @@
       "operationalStatus",
       "targetPopulation",
       "eligibility",
+      "documents",
+      "application",
+      "referral",
+      "forms",
+      "amount",
+      "fees",
+      "duration",
+      "geographicCoverage",
+      "parishAccess",
+      "address",
+      "openingHours",
+      "accessibility",
+      "legislation",
+      "alternatives",
+      "publicationDate",
+      "phoneOperation"
+    ],
+    "reviewedOn": "2026-11-29",
+    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
+    "reviewDueOn": "2026-12-28",
+    "recordType": "benefit"
+  },
+  {
+    "id": "jm-sp-0021",
+    "name": "Education and Social Intervention Grant",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "180b6eeafbb4",
+      "directory-19f1e5d01eaf"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "MLSS describes help for children whose school attendance is affected by inability to afford uniforms, books or other essentials.",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+        "locator": "Education and Social Intervention",
+        "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "frequency",
+        "value": "MLSS describes this as one-off assistance.",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+        "locator": "Rehabilitation grants, introductory paragraph",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "targetPopulation",
+        "value": "Children whose attendance is affected because the household cannot afford school essentials.",
+        "sourceUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+        "locator": "Education and Social Intervention Grant",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      }
+    ],
+    "unconfirmedFields": [
+      "officialName",
+      "administeringAgency",
+      "operationalStatus",
+      "eligibility",
       "exclusions",
       "documents",
       "application",
@@ -1145,22 +1276,20 @@
       "forms",
       "amount",
       "fees",
-      "frequency",
       "duration",
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
+    "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
   },
   {
@@ -1169,7 +1298,8 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "a2b029a00464"
+      "a2b029a00464",
+      "directory-be0ee7524d59"
     ],
     "publishedClaims": [
       {
@@ -1219,6 +1349,14 @@
         "locator": "Assistive Aid Grant",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "jcpd@jcpd.gov.jm (general enquiries).",
+        "sourceUrl": "https://jcpd.gov.jm/contact/",
+        "locator": "Contact JCPD",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1237,14 +1375,13 @@
       "parishAccess",
       "address",
       "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-05",
     "recordType": "benefit"
@@ -1255,7 +1392,8 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "a2b029a00464"
+      "a2b029a00464",
+      "directory-be0ee7524d59"
     ],
     "publishedClaims": [
       {
@@ -1305,6 +1443,14 @@
         "locator": "Economic Empowerment Grant",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "jcpd@jcpd.gov.jm (general enquiries).",
+        "sourceUrl": "https://jcpd.gov.jm/contact/",
+        "locator": "Contact JCPD",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1323,14 +1469,13 @@
       "parishAccess",
       "address",
       "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-05",
     "recordType": "benefit"
@@ -1341,7 +1486,8 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "fdbbd255a8a2"
+      "fdbbd255a8a2",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -1367,6 +1513,14 @@
         "locator": "dispensing",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1386,15 +1540,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -1406,7 +1560,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "33337324e5af",
-      "d8935652f609"
+      "d8935652f609",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -1432,6 +1587,14 @@
         "locator": "Electrocardiogram",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1450,15 +1613,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -1470,7 +1633,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "33337324e5af",
-      "d8935652f609"
+      "d8935652f609",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -1496,6 +1660,14 @@
         "locator": "Echocardiogram",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1514,15 +1686,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -1534,7 +1706,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "33337324e5af",
-      "d8935652f609"
+      "d8935652f609",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -1560,6 +1733,14 @@
         "locator": "Mammogram",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1578,15 +1759,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -1598,7 +1779,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "33337324e5af",
-      "d8935652f609"
+      "d8935652f609",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -1624,6 +1806,14 @@
         "locator": "Pap Smear",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1642,15 +1832,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -1662,7 +1852,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "33337324e5af",
-      "d8935652f609"
+      "d8935652f609",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -1680,6 +1871,14 @@
         "locator": "Prostate Specific Antigen",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1699,15 +1898,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -1719,7 +1918,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "33337324e5af",
-      "d8935652f609"
+      "d8935652f609",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -1737,6 +1937,14 @@
         "locator": "HbA1c",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1756,15 +1964,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -1776,7 +1984,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "33337324e5af",
-      "d8935652f609"
+      "d8935652f609",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -1794,6 +2003,14 @@
         "locator": "Breast Cancer Receptor Studies",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -1813,15 +2030,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -1833,7 +2050,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "6c99f1f845df",
-      "63010f16c14f"
+      "63010f16c14f",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -1842,6 +2060,22 @@
         "sourceUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
         "locator": "Social Pension Programme",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -1863,15 +2097,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -1882,7 +2115,8 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "6c99f1f845df"
+      "6c99f1f845df",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -1891,6 +2125,22 @@
         "sourceUrl": "https://www.mlss.gov.jm/departments/",
         "locator": "appeal",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -1912,15 +2162,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -1932,7 +2181,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "6c99f1f845df",
-      "23f30518b5ed"
+      "23f30518b5ed",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -1941,6 +2191,22 @@
         "sourceUrl": "https://www.mlss.gov.jm/departments/path/",
         "locator": "Tertiary",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -1962,15 +2228,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "benefit"
@@ -1982,7 +2247,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "6c99f1f845df",
-      "488a85a10830"
+      "488a85a10830",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -1991,6 +2257,22 @@
         "sourceUrl": "https://www.mlss.gov.jm/departments/steps-to-work/",
         "locator": "Steps to Work",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -2012,15 +2294,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -2032,7 +2313,8 @@
     "status": "partially-verified",
     "sourceIds": [
       "6c99f1f845df",
-      "8309c3159d7d"
+      "8309c3159d7d",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2041,6 +2323,22 @@
         "sourceUrl": "https://www.mlss.gov.jm/departments/social-intervention-programme/",
         "locator": "Social Intervention Programme",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -2062,15 +2360,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -2083,7 +2380,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2092,6 +2390,22 @@
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "locator": "National Insurance Scheme: benefits and claims",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -2113,15 +2427,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2027-02-26",
     "recordType": "benefit"
@@ -2134,7 +2447,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2143,6 +2457,22 @@
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "locator": "National Insurance Scheme: benefits and claims",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -2164,15 +2494,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2027-02-26",
     "recordType": "benefit"
@@ -2185,7 +2514,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2194,6 +2524,22 @@
         "sourceUrl": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
         "locator": "National Insurance Scheme: benefits and claims",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -2215,15 +2561,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2027-02-26",
     "recordType": "benefit"
@@ -2236,7 +2581,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2270,6 +2616,22 @@
         "locator": "Funeral Grant FAQs, section 6",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -2287,15 +2649,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -2308,7 +2669,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2326,6 +2688,22 @@
         "locator": "Benefits provided",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -2345,15 +2723,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2027-02-26",
     "recordType": "benefit"
@@ -2366,7 +2743,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2384,6 +2762,22 @@
         "locator": "Benefits provided",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -2403,15 +2797,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2027-02-26",
     "recordType": "benefit"
@@ -2424,7 +2817,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2442,6 +2836,22 @@
         "locator": "Benefits provided",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -2461,15 +2871,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2027-02-26",
     "recordType": "benefit"
@@ -2482,7 +2891,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2500,6 +2910,22 @@
         "locator": "Benefits provided",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -2519,15 +2945,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2027-02-26",
     "recordType": "benefit"
@@ -2540,7 +2965,8 @@
     "sourceIds": [
       "63010f16c14f",
       "6c99f1f845df",
-      "directory-9cb3876bdbb2"
+      "directory-9cb3876bdbb2",
+      "directory-19f1e5d01eaf"
     ],
     "publishedClaims": [
       {
@@ -2566,6 +2992,22 @@
         "locator": "NI Gold",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2026-12-28"
+      },
+      {
+        "field": "email",
+        "value": "clientcare@mlss.gov.jm (MLSS general enquiries).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-676-5629 (Social Security Division office; published, call handling unconfirmed).",
+        "sourceUrl": "https://mlss.gov.jm/contact-us-3/",
+        "locator": "Contact Us, Social Security Division",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -2584,15 +3026,14 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
-      "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "Published description reviewed. Confirm the present intake arrangements with the agency.",
     "reviewDueOn": "2026-12-28",
     "recordType": "benefit"
@@ -2649,7 +3090,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -2706,7 +3147,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -2763,7 +3204,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -2828,7 +3269,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -2893,7 +3334,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -2958,7 +3399,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3023,7 +3464,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3088,7 +3529,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3153,7 +3594,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3218,7 +3659,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3283,7 +3724,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3348,7 +3789,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3413,7 +3854,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3478,7 +3919,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3543,7 +3984,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3608,7 +4049,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3673,7 +4114,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3811,7 +4252,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -3877,13 +4318,13 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
     "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
@@ -3950,7 +4391,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -4015,7 +4456,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -4542,7 +4983,8 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "4771c6450595"
+      "4771c6450595",
+      "directory-d06480670624"
     ],
     "publishedClaims": [
       {
@@ -4551,6 +4993,14 @@
         "sourceUrl": "https://www.nhf.org.jm/persons-living-with-disabilities/",
         "locator": "disabilities",
         "reviewedOn": "2026-11-28",
+        "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-1106 (NHF customer care; published, call handling unconfirmed).",
+        "sourceUrl": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+        "locator": "Customer Care Department",
+        "reviewedOn": "2026-11-29",
         "expiresOn": "2027-02-26"
       }
     ],
@@ -4572,15 +5022,15 @@
       "geographicCoverage",
       "parishAccess",
       "address",
-      "telephone",
       "email",
       "openingHours",
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "phoneOperation"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5086,7 +5536,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5151,7 +5601,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5216,7 +5666,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5281,7 +5731,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5346,7 +5796,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5411,7 +5861,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5476,7 +5926,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5541,7 +5991,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5598,7 +6048,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5655,7 +6105,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5712,7 +6162,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5777,7 +6227,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5842,7 +6292,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5907,7 +6357,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -5972,7 +6422,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -6037,7 +6487,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -6102,7 +6552,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -6167,7 +6617,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -6232,7 +6682,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "service-pathway"
@@ -12602,6 +13052,14 @@
         "locator": "Directory parish row: Kingston & St. Andrew",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "108 Harbour Street, Kingston (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, Kingston & St. Andrew row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -12620,7 +13078,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -12629,7 +13086,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -12658,6 +13115,14 @@
         "locator": "Directory parish row: St. Thomas",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "Shop 4-6, Morant Bay Plaza, Wharf Road, Morant Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, St. Thomas row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -12676,7 +13141,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -12685,7 +13149,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -12714,6 +13178,14 @@
         "locator": "Directory parish row: Portland",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "28 Harbour Street, Port Antonio (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, Portland row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -12732,7 +13204,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -12741,7 +13212,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -12770,6 +13241,14 @@
         "locator": "Directory parish row: St. Mary",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "51 Stennett Street, Port Maria P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, St. Mary row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -12788,7 +13267,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -12797,7 +13275,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -12826,6 +13304,14 @@
         "locator": "Directory parish row: St. Ann",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "4 Windsor Road, St. Ann’s Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, St. Ann row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -12844,7 +13330,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -12853,7 +13338,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -12882,6 +13367,14 @@
         "locator": "Directory parish row: Trelawny",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "4 King Street, Falmouth P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, Trelawny row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -12900,7 +13393,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -12909,7 +13401,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -12938,6 +13430,14 @@
         "locator": "Directory parish row: St. James",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "4 Sam Sharpe Square, Montego Bay P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, St. James row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -12956,7 +13456,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -12965,7 +13464,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -12994,6 +13493,14 @@
         "locator": "Directory parish row: Hanover",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "Shop #4, Uptown Shopping Centre, Mosely Drive, Lucea P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, Hanover row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -13012,7 +13519,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -13021,7 +13527,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -13106,6 +13612,14 @@
         "locator": "Directory parish row: Manchester",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "Shop 24, Mandeville Plaza, Mandeville P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, Manchester row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -13124,7 +13638,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -13133,7 +13646,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -13162,6 +13675,14 @@
         "locator": "Directory parish row: Clarendon",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "6B Manchester Avenue, May Pen P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, Clarendon row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -13180,7 +13701,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -13189,7 +13709,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
@@ -13218,6 +13738,14 @@
         "locator": "Directory parish row: St. Catherine",
         "reviewedOn": "2026-11-28",
         "expiresOn": "2027-02-26"
+      },
+      {
+        "field": "address",
+        "value": "10 Hanover Street, Spanish Town P.O. (historical disaster coordination listing; confirm the current office before travel).",
+        "sourceUrl": "https://supportjamaica.gov.jm/parish-manager",
+        "locator": "Published hurricane response directory, St. Catherine row",
+        "reviewedOn": "2026-11-29",
+        "expiresOn": "2027-02-26"
       }
     ],
     "unconfirmedFields": [
@@ -13236,7 +13764,6 @@
       "frequency",
       "duration",
       "geographicCoverage",
-      "address",
       "telephone",
       "email",
       "openingHours",
@@ -13245,7 +13772,7 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2027-02-26",
     "recordType": "referral office"
