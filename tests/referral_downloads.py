@@ -29,6 +29,14 @@ def exercise(page, base, width, folder):
 
     form = page.locator("#refgen-form")
     form.wait_for(state="visible",timeout=8000)
+    # Exercise the same directory lookup and client-side form used on the live Hub.
+    page.locator('#refgen-programme option[value="PATH"]').wait_for(state='attached')
+    options = page.locator('#refgen-programme option').all_text_contents()
+    assert 'JCPD Economic Empowerment Grant' not in options
+    assert 'JASL Travel and Basic Living Support' not in options
+    page.locator('#refgen-programme').select_option('PATH')
+    assert 'family head' in form.locator('[name=bring]').input_value().lower()
+    assert 'mlss' in form.locator('[name=agency]').input_value().lower()
     for kind in ["referral","summary"]:
         page.locator(f'[data-refgen-mode="{kind}"]').click()
         for name,value in {"client":"FictionalQAmarker","agency":"Example Intake",

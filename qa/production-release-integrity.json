@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-29T13:25:08.126078+00:00",
+  "site": "https://socialsupport.beginningconcepts.org/",
+  "files": [
+    {
+      "path": "index.html",
+      "http": 200,
+      "expected": "d84db48bd0cec2d1b4b10dbd8a499e4ebf2fb5be9d88b77aa562605c5ca7d77c",
+      "observed": "d84db48bd0cec2d1b4b10dbd8a499e4ebf2fb5be9d88b77aa562605c5ca7d77c",
+      "matched": true
+    },
+    {
+      "path": "data/guide-content.json",
+      "http": 200,
+      "expected": "335cfac365464f77303e2b966666884fb0c50284c5bf340102cbb4665ea365b9",
+      "observed": "335cfac365464f77303e2b966666884fb0c50284c5bf340102cbb4665ea365b9",
+      "matched": true
+    },
+    {
+      "path": "assets/app.js",
+      "http": 200,
+      "expected": "c436e3cd6eaaba9b6c781ff6b991d4089c3db2c2ee41c4d75ab3039f4f7ec2e4",
+      "observed": "c436e3cd6eaaba9b6c781ff6b991d4089c3db2c2ee41c4d75ab3039f4f7ec2e4",
+      "matched": true
+    },
+    {
+      "path": "assets/gia-next.js",
+      "http": 200,
+      "expected": "034619ffc313880711ee910792dfe799fe52b1e01427a719f26e25b0612939db",
+      "observed": "034619ffc313880711ee910792dfe799fe52b1e01427a719f26e25b0612939db",
+      "matched": true
+    },
+    {
+      "path": "assets/approved-design.js",
+      "http": 200,
+      "expected": "edca1059cc08f67220fb638f096dcfeabeb6336f2880f9aee55c7bc69757e0de",
+      "observed": "edca1059cc08f67220fb638f096dcfeabeb6336f2880f9aee55c7bc69757e0de",
+      "matched": true
+    },
+    {
+      "path": "assets/clean-interiors.js",
+      "http": 200,
+      "expected": "fc463ac269db2a980cd674c8f725f669b6db431964f2875d2cb783f98e8443da",
+      "observed": "fc463ac269db2a980cd674c8f725f669b6db431964f2875d2cb783f98e8443da",
+      "matched": true
+    },
+    {
+      "path": "assets/referral-documents-enhanced.js",
+      "http": 200,
+      "expected": "f58becac1016821e93fc291736f183b37a54a23dccacc9aaa73bfe9b0d7388bb",
+      "observed": "f58becac1016821e93fc291736f183b37a54a23dccacc9aaa73bfe9b0d7388bb",
+      "matched": true
+    },
+    {
+      "path": "service-worker.js",
+      "http": 200,
+      "expected": "c605cdac5b95744471ffef681035f91b367c3130d9606a44c32bd400b06b4377",
+      "observed": "c605cdac5b95744471ffef681035f91b367c3130d9606a44c32bd400b06b4377",
+      "matched": true
+    }
+  ],
+  "codeAndDataCommit": "c7e8b33133b38e546c2b80a041e160c408e62116"
+}
