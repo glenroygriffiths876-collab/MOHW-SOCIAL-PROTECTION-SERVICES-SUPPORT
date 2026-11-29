@@ -1,0 +1,135 @@
+[
+  {
+    "reason": "No exact programme or supported component mapping",
+    "record": {
+      "category": "Cash Assistance",
+      "programme": "Rehabilitation Grants",
+      "benefits": "One-off grants for compassionate aid, education, or disaster relief and micro – business grants.",
+      "target": "Funeral assistance, medical emergencies, minor home repairs, victims of disasters, needy students, indigent."
+    }
+  },
+  {
+    "reason": "No exact programme or supported component mapping",
+    "record": {
+      "category": "Education & Youth",
+      "programme": "Jamaican Foundation for Lifelong Learning",
+      "benefits": "Free continuing education",
+      "target": "Jamaican citizens of any age who want additional support"
+    }
+  },
+  {
+    "reason": "No exact programme or supported component mapping",
+    "record": {
+      "category": "Housing Support",
+      "programme": "NHT Home Grant",
+      "benefits": "Provides up to $3.5 million in non-repayable, direct financial assistance to offset costs when buying, building, or repairing a home.",
+      "target": "Low-income NHT contributors earning up to $30,000.99 weekly who do not currently own a home."
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "Rehabilitation Grants",
+    "record": {
+      "agency": "Ministry of Labour and Social Security (MLSS)",
+      "contactAgencies": [
+        "Ministry of Labour and Social Security"
+      ],
+      "officialUrl": "https://mlss.gov.jm/"
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "Social Pension",
+    "record": {
+      "agency": "Ministry of Labour and Social Security (MLSS)",
+      "contactAgencies": [
+        "Ministry of Labour and Social Security"
+      ],
+      "officialUrl": "https://mlss.gov.jm/"
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "Jamaica Drug for Elderly Programme",
+    "record": {
+      "agency": "National Health Fund (NHF)",
+      "contactAgencies": [
+        "National Health Fund"
+      ],
+      "officialUrl": "https://www.nhf.org.jm/"
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "School Feeding",
+    "record": {
+      "agency": "School Feeding Programme",
+      "contactAgencies": []
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "Jamaican Foundation for Lifelong Learning",
+    "record": {
+      "agency": "Jamaican Foundation for Lifelong Learning",
+      "contactAgencies": []
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "Social Intervention Programme (SIP)",
+    "record": {
+      "agency": "Ministry of Labour and Social Security (MLSS)",
+      "contactAgencies": [
+        "Ministry of Labour and Social Security"
+      ],
+      "officialUrl": "https://mlss.gov.jm/"
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "Economic Empowerment Grant",
+    "record": {
+      "agency": "Ministry of Labour and Social Security (MLSS)",
+      "contactAgencies": [
+        "Ministry of Labour and Social Security"
+      ],
+      "officialUrl": "https://mlss.gov.jm/"
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "NCDA Counselling and Treatment Support",
+    "record": {
+      "agency": "National Council on Drug Abuse (NCDA)",
+      "contactAgencies": [
+        "National Council on Drug Abuse"
+      ],
+      "officialUrl": "https://ncda.org.jm/"
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "NHT Home Grant",
+    "record": {
+      "agency": "National Housing Trust (NHT)",
+      "contactAgencies": [
+        "National Housing Trust"
+      ],
+      "officialUrl": "https://www.nht.gov.jm/",
+      "logoUrl": "https://jis.gov.jm/media/2025/09/NHT-Logo-e1756835690206-1200x825.jpeg",
+      "logoSourceUrl": "https://jis.gov.jm/features/positive-feedback-to-expanded-national-housing-trust-benefits/"
+    }
+  },
+  {
+    "reason": "Legacy metadata outside canonical directory",
+    "key": "MLSS Emergency Assistance",
+    "record": {
+      "agency": "Ministry of Labour and Social Security (MLSS)",
+      "contactAgencies": [
+        "Ministry of Labour and Social Security"
+      ],
+      "officialUrl": "https://mlss.gov.jm/"
+    }
+  }
+]

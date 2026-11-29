@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "020919afaa21",
+    "url": "https://jis.gov.jm/more-programmes-to-assist-the-needy/",
+    "reviewedOn": "2026-11-28",
+    "sha256": "a83895ef637249361af8509fe6c56749157df1ba1127ca54be750fa012ebcd6d",
+    "extractedCharacters": 13691,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "04505dc9c999",
+    "url": "https://www.localgovjamaica.gov.jm/minister-mckenzie-pledges-upgrades-to-clarendon-drop-in-centre/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.localgovjamaica.gov.jm/minister-mckenzie-pledges-upgrades-to-clarendon-drop-in-centre/",
+    "sha256": "1627ad845db8cdcf5988d1e5b464164501c3a7c991968e8350a06add545dc9dc",
+    "title": "MINISTER MCKENZIE PLEDGES UPGRADES TO CLARENDON DROP-IN CENTRE – Ministry of Local Government & Community Development",
+    "extractedCharacters": 2158,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "05aaf124dc1b",
+    "url": "https://www.nht.gov.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.nht.gov.jm/",
+    "sha256": "351014648abcf359b3c636143081082e38f1de17e908692c71b65d219e32baf5",
+    "title": "Home | National Housing Trust",
+    "extractedCharacters": 3712,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "0840d45b275f",
+    "url": "https://nira.gov.jm/wp-content/uploads/2026/01/NIRA-Late-Registration.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://nira.gov.jm/wp-content/uploads/2026/01/NIRA-Late-Registration.pdf",
+    "sha256": "599885c1a4acb3a432ff86599bbc38c2eeea40db1dbe82538e9b7c5c52ffdd41",
+    "title": "PDF",
+    "extractedCharacters": 2897,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "09ae1ad51d47",
+    "url": "https://dcs.gov.jm/learn-about-correcti/government-documents-initiative/",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 503: Service Unavailable",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "0c98b7ec50b0",
+    "url": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.moh.gov.jm/contact-us/",
+    "sha256": "44452063d697c12696061c1ef5e577f51a4ec8fe717780063d16190718e7fc6b",
+    "title": "Contact Us  – Ministry of Health & Wellness, Jamaica ",
+    "extractedCharacters": 2423,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "0ccc0e368806",
+    "url": "https://bjdc.mfaft.gov.jm/pdf/NIRA.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://bjdc.mfaft.gov.jm/pdf/NIRA.pdf",
+    "sha256": "29c3085ad137c7cb040a12f23abbfec912fff5a38a26b6af3b4f2383eb46a09f",
+    "title": "PDF",
+    "extractedCharacters": 5376,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "13075ebc086d",
+    "url": "https://www.nht.gov.jm/sites/default/files/documents/NHT%20Policy%20Booklet%20E-Mail_1.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.nht.gov.jm/sites/default/files/documents/NHT%20Policy%20Booklet%20E-Mail_1.pdf",
+    "sha256": "0c8355cce3d41b4b90f17002f9daf675ac57df02e5dd4eec4fb66a8dd91fa74f",
+    "title": "PDF",
+    "extractedCharacters": 7804,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "17fe7084db50",
+    "url": "https://www.gov.jm/government-services",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.gov.jm/government-services",
+    "sha256": "d26ae4c39654110fa99d8521c66561e813a57586a0e940c9a3fde2595a8fbc6a",
+    "title": "Government of Jamaica Portal - GOV.JM | Government Services ",
+    "extractedCharacters": 30228,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "180b6eeafbb4",
+    "url": "https://www.mlss.gov.jm/departments/rehabilitation/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mlss.gov.jm/departments/rehabilitation/",
+    "sha256": "b31e80e288c0386884d075f260809f49e31bed7e6d7cecedfb6cc566aead8a58",
+    "title": "Rehabilitation – Ministry of Labour and Social Security",
+    "extractedCharacters": 3234,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "18e280047f79",
+    "url": "https://moj.gov.jm/victim-services-division",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 503: Service Unavailable",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "2294c0a93e7e",
+    "url": "https://jasforlife.org/what-we-do/treatment/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://jasforlife.org/cgi-sys/suspendedpage.cgi",
+    "sha256": "97ac4f38cc93f99c33c0018ea756401268805eb195f29647137c3a6dd6011d59",
+    "title": "Account Suspended",
+    "extractedCharacters": 120,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "23f30518b5ed",
+    "url": "https://www.mlss.gov.jm/departments/path/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mlss.gov.jm/departments/path/",
+    "sha256": "a8a723111007a52a4f88f6a1d6197ff4d28bd74b7e68a0173172f4acff46ea62",
+    "title": "PATH – Ministry of Labour and Social Security",
+    "extractedCharacters": 7079,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "2b90e7e3a446",
+    "url": "https://mcges.gov.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://mcges.gov.jm/",
+    "sha256": "aea3313ab88c78fba198fc4e6e89860a934fce1d230d62dace30a80800a510e7",
+    "title": "Home",
+    "extractedCharacters": 3302,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "3260a22acba8",
+    "url": "https://digitallibrary.un.org/record/4094554/files/A_HRC_WG.6_50_JAM_1-EN.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://digitallibrary.un.org/nanna/record/4094554/files/A_HRC_WG.6_50_JAM_1-EN.pdf?withWatermark=0&withMetadata=0&registerDownload=1&version=1",
+    "sha256": "589685b7eb0fa995c5f269917ea1bf3f0f7275e8d0cd291405d2f0278622ca27",
+    "title": "PDF",
+    "extractedCharacters": 78462,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "33337324e5af",
+    "url": "https://www.nhf.org.jm/benefits-search/?category=diagnostic",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.nhf.org.jm/benefits-search/?category=diagnostic",
+    "sha256": "98f7f5a451f272caf704c79e70ecd33c6e850111c9fb0c4b5e61b4109dca6e97",
+    "title": "Benefits Search - National Health Fund Jamaica",
+    "extractedCharacters": 1234,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "365c2868640b",
+    "url": "https://chase.org.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://chase.org.jm/",
+    "sha256": "437d86ad1da88453d79bce9523bc980314bf5c05e804fe3f13f6d167bc7d4980",
+    "title": "CHASE Fund – Working For you",
+    "extractedCharacters": 5367,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "3d544182d11c",
+    "url": "https://childprotection.gov.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://childprotection.gov.jm/",
+    "sha256": "a25fb2182815b10baf2e8e9b5052465779f3770821097c845a789aa4591c32a4",
+    "title": "Protecting Children, Empowering Families, Securing the Future",
+    "extractedCharacters": 0,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "3e86a600c6d7",
+    "url": "https://jis.gov.jm/36-inmates-get-birth-certificates-under-operation-birthright/",
+    "reviewedOn": "2026-11-28",
+    "sha256": "6295bb03e5b725559cc231aa7bca47235a2681aefe4c6720515be8ac477c1d0c",
+    "extractedCharacters": 12819,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "3e8ac9862e19",
+    "url": "https://moj.gov.jm/services",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 503: Service Unavailable",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "3fa1e554c99e",
+    "url": "https://moh.gov.jm/wp-content/uploads/2016/05/Linkage-to-Care-protocol.pdf",
+    "reviewedOn": "2026-11-28",
+    "sha256": "32ec63d6890064fa65a032c60b0990d89aab6373a75ddd823342e9092e3976f2",
+    "extractedCharacters": 70053,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "3feed57fbd1c",
+    "url": "https://jis.gov.jm/western-regional-shelter-to-support-gender-based-violence-victims-with-transitional-care/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://jis.gov.jm/western-regional-shelter-to-support-gender-based-violence-victims-with-transitional-care/",
+    "sha256": "60c87b388df24fd01a952393dbbf62a11ffad7d89b8286ee47820259473024af",
+    "title": "Western Regional Shelter to Support Gender-based Violence Victims With Transitional Care – Jamaica Information Service",
+    "extractedCharacters": 1998,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "405e5d0bbe46",
+    "url": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/05/2021-Sec.-Presentaion-with-cover.pdf",
+    "reviewedOn": "2026-11-28",
+    "sha256": "49a65937371771f3dd2013c900bd34a19201b26e4ca836e4fa74c5252385f78e",
+    "extractedCharacters": 56589,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "4193697f4a8f",
+    "url": "https://stjamesmc.gov.jm/outdoor-services",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 500: Internal Server Error",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "45c3016dc947",
+    "url": "https://ncda.org.jm/services/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://ncda.org.jm/services/",
+    "sha256": "8efdeaffb43caee8ce82ba37ce2f04e060e56e0794c5b8e13bdccdaa1ec4b734",
+    "title": "Services - National Council on Drug Abuse",
+    "extractedCharacters": 2480,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "4771c6450595",
+    "url": "https://www.nhf.org.jm/persons-living-with-disabilities/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.nhf.org.jm/persons-living-with-disabilities/",
+    "sha256": "52019ccfeb77e35c33b391ace0e95ee7816f7ebe538876f180699c93bba8c054",
+    "title": "Persons Living with Disabilities - National Health Fund Jamaica",
+    "extractedCharacters": 2211,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "488a85a10830",
+    "url": "https://www.mlss.gov.jm/departments/steps-to-work/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mlss.gov.jm/departments/steps-to-work/",
+    "sha256": "57b16ca9a1b49aa1b12158c7210bfec5640f627fd8f6959d2b68c7fb57568257",
+    "title": "Steps to Work – Ministry of Labour and Social Security",
+    "extractedCharacters": 2092,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "4b5097f6de89",
+    "url": "https://supportjamaica.gov.jm/parish-manager",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://supportjamaica.gov.jm/parish-manager",
+    "sha256": "b0f406b5108913fa70018c2ac0bc6555ffa5c3077080c4c8bf82a15bd1006dcf",
+    "title": "Hurricane Melissa USA Drop Off Locations – Official Relief Requirements",
+    "extractedCharacters": 1555,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "4ddefd79cfad",
+    "url": "https://www.unicef.org/jamaica/media/1466/file/Directory%20of%20Services%20for%20Children.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.unicef.org/jamaica/media/1466/file/Directory%20of%20Services%20for%20Children.pdf",
+    "sha256": "89c67d3e1df59423e0067bc20b1566395623a82a7ba45e08d3c466c2fb075dd7",
+    "title": "PDF",
+    "extractedCharacters": 515604,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "4f11c46a9705",
+    "url": "https://jis.gov.jm/features/st-elizabeth-infirmary-providing-care-and-hope-for-jamaicas-vulnerable/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://jis.gov.jm/features/st-elizabeth-infirmary-providing-care-and-hope-for-jamaicas-vulnerable/",
+    "sha256": "0ad8d2c82b2cb2de6b31c3c652f477f87347d243d5d4cac230472848f08f772d",
+    "title": "St. Elizabeth Infirmary: Providing Care and Hope for Jamaica’s Vulnerable – Jamaica Information Service",
+    "extractedCharacters": 6266,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "519ac3c7a3da",
+    "url": "https://www.moh.gov.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.moh.gov.jm/",
+    "sha256": "37b05098d6a31ae22ef19ca3def4be2508a79f996819b267bc9e4aa5e532b372",
+    "title": "Ministry of Health & Wellness, Jamaica",
+    "extractedCharacters": 1528,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "53a9039afbf0",
+    "url": "https://www.moh.gov.jm/mental-health-wellness/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.moh.gov.jm/mental-health-wellness/",
+    "sha256": "0b79b108deaf51fab665aae001be001a5993da576e56cb29364cdb7c4fecfa7c",
+    "title": "Mental Health  – Ministry of Health & Wellness, Jamaica ",
+    "extractedCharacters": 386,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "55aac62848a2",
+    "url": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/02/MLGD-Newsletter-Feb-2021.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2021/02/MLGD-Newsletter-Feb-2021.pdf",
+    "sha256": "c936d2c64f58358d2b68d4ed549d61bf40953ec14a291f37115b77743fb0b94a",
+    "title": "PDF",
+    "extractedCharacters": 28966,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "57e3e712441e",
+    "url": "https://jis.gov.jm/jcpd-to-strengthen-public-education-programme/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://jis.gov.jm/jcpd-to-strengthen-public-education-programme/",
+    "sha256": "64f9dafbb430ec8baa92a920edb82f6923739f2a13fedd6b12b70aa8ba1b86a6",
+    "title": "JCPD to Strengthen Public Education Programme – Jamaica Information Service",
+    "extractedCharacters": 2808,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "5f395edeb7f3",
+    "url": "https://mlss.gov.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://mlss.gov.jm/",
+    "sha256": "5b3d48e8932125496dc8f94aa37b22315b2181a4a1cbfbbf826531eeb56b0b03",
+    "title": "Ministry of Labour and Social Security – Government",
+    "extractedCharacters": 4616,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "63010f16c14f",
+    "url": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.issa.int/sites/default/files/documents/2024-10/Jamaica.pdf",
+    "sha256": "6cb0575faedab389d4dd3007ddc71e65bca26ac871ed02a74a0f9c5bdd828bcc",
+    "title": "PDF",
+    "extractedCharacters": 50188,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "650a90d5a3a3",
+    "url": "https://www.autismjamaica.org/about-us",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.autismjamaica.org/about-us",
+    "sha256": "30fbbbbac4e1ae9acac7175ebc02a21a660b5e4ebdff0292eea4d61298d5b0ab",
+    "title": "About Us | Jamaica Autism Support Association",
+    "extractedCharacters": 2108,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "683adafb5f27",
+    "url": "https://www.mustardseed.com/where-we-serve/jamaica/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mustardseed.com/where-we-serve/jamaica/",
+    "sha256": "f5232e73da7a1cf9e30d70a19db38ba8a9a9ba19e3eee0a27f1e3bbb142b1d68",
+    "title": "Jamaica - Mustard Seed Communities",
+    "extractedCharacters": 9827,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "69fe3ccd2cb8",
+    "url": "https://jamdeaf.org.jm/services",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://jamdeaf.org.jm/services",
+    "sha256": "74f79515931619477f8dab747650497a7cc076e95c4bd4b7d4bc37dbcf6082a8",
+    "title": "Services — The Jamaica Association for the Deaf",
+    "extractedCharacters": 5102,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "6bf7cd48d12f",
+    "url": "https://localauthorities.gov.jm/administration/poor-relief-department",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 500: Internal Server Error",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "6c99f1f845df",
+    "url": "https://www.mlss.gov.jm/departments/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mlss.gov.jm/departments/",
+    "sha256": "01b169b56a71428ffe859387041bdaf6e0c3c65c7ac156f2c27fdc6f9cca3f1d",
+    "title": "Departments – Ministry of Labour and Social Security",
+    "extractedCharacters": 60445,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "6ff76737a2e1",
+    "url": "https://ncda.org.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://ncda.org.jm/",
+    "sha256": "79d6674eec5f06e4b14f3a19a00e6ef4b694d4aecafd1496179ec7fba7932feb",
+    "title": "Home - National Council on Drug Abuse",
+    "extractedCharacters": 4661,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "741e5b8bcd77",
+    "url": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.localgovjamaica.gov.jm/local-government-minister-announces-j600-million-programme-to-relocate-and-rebuild-infirmaries-damaged-by-hurricane-melissa/",
+    "sha256": "39b3fe5d3ef11930073dfcf569e649bce7c603580a087ee519054b5f3e5d61ca",
+    "title": "LOCAL GOVERNMENT MINISTER ANNOUNCES J$600 MILLION PROGRAMME TO RELOCATE AND REBUILD INFIRMARIES DAMAGED BY HURRICANE MELISSA – Ministry of Local Government & Community Development",
+    "extractedCharacters": 2702,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "74b70a564ec8",
+    "url": "https://www.localgovjamaica.gov.jm/projects/page/9/",
+    "reviewedOn": "2026-11-28",
+    "sha256": "188fe1a296df6b0da12782375ce663b91709583fe4f0278603c5b5231818f912",
+    "extractedCharacters": 4198,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "762efe31264c",
+    "url": "https://childprotection.gov.jm/mission-vision-core-values/clients/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://childprotection.gov.jm/mission-vision-core-values/clients/",
+    "sha256": "f6d6a414c0bb6aad4958de8357f491d8d58d58505624fdaf14712f6ed933b99d",
+    "title": "Our Clients",
+    "extractedCharacters": 764,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "7c833957fb64",
+    "url": "https://www.moh.gov.jm/programmes-policies/adolescent-health-unit/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.moh.gov.jm/programmes-policies/adolescent-health-unit/",
+    "sha256": "366bff027b1be9f7ada364a940091753deba1399108c0fdb6aff13709b1ff95e",
+    "title": "Adolescent Health  – Ministry of Health & Wellness, Jamaica ",
+    "extractedCharacters": 4450,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "80bcbd185ba4",
+    "url": "https://ncdip.moh.gov.jm/non-communicable-disease/sickle-cell-disease/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://ncdip.moh.gov.jm/non-communicable-disease/sickle-cell-disease/",
+    "sha256": "9e74bbe3056ba7d9e71b992ff3daae3a3716fb7100eb0d7b78e555074818cc85",
+    "title": "Sickle Cell Disease - Non-Communicable Disease & Injury Prevention and Control",
+    "extractedCharacters": 3976,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "82ff1bc88292",
+    "url": "https://mlss.gov.jm/departments/path/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://mlss.gov.jm/departments/path/",
+    "sha256": "d02e3e8f422e90bc1abe0dc58140c868bbc2ce99e394626e3d3493a57e016b60",
+    "title": "PATH – Ministry of Labour and Social Security",
+    "extractedCharacters": 7079,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "8309c3159d7d",
+    "url": "https://www.mlss.gov.jm/departments/social-intervention-programme/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mlss.gov.jm/departments/social-intervention-programme/",
+    "sha256": "df037043a81742b1a680d4bd4735034d1d1079aafc743c93fec269192ba1129b",
+    "title": "Social Intervention Programme – Ministry of Labour and Social Security",
+    "extractedCharacters": 3505,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "83b6ef588398",
+    "url": "https://womenscentreja.com/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://womenscentreja.com/",
+    "sha256": "086f16b9819cfe65c087cb00925d2a10d60de331a24ea8f2e7a9213f43a4a7d5",
+    "title": "Women's Centre of Jamaica Foundation",
+    "extractedCharacters": 1681,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "8dbcfba56eaa",
+    "url": "https://www.mlss.gov.jm/departments/national-council-for-senior-citizens/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mlss.gov.jm/departments/national-council-for-senior-citizens/",
+    "sha256": "7162044eade0579a729ea49e0ffd09147e08d47d60de28a7a50beef4ef426b98",
+    "title": "National Council for Senior Citizens – Ministry of Labour and Social Security",
+    "extractedCharacters": 5333,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "9ce11ef99750",
+    "url": "https://www.pioj.gov.jm/product/living-in-jamaica-a-guide-to-services-and-support/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.pioj.gov.jm/product/living-in-jamaica-a-guide-to-services-and-support/",
+    "sha256": "e699d1936dcfe6fd660f65cadaf5af10d4ba1b308310eba24fffdc076115463b",
+    "title": "Living in Jamaica: A Guide to Services and Support - The Planning Institute of Jamaica",
+    "extractedCharacters": 882,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "a2b029a00464",
+    "url": "https://my.jcpd.gov.jm/grants",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://my.jcpd.gov.jm/grants",
+    "sha256": "ecb2f2eb3473c25e638d98bea00e792c7d61c7fb51d9ef874b2edba372cd51e3",
+    "title": "Grants | JCPD",
+    "extractedCharacters": 7859,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "a3ca93d826ec",
+    "url": "https://www.paho.org/en/news/9-4-2026-hurricane-melissa-sparks-push-protect-hiv-services-jamaica",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.paho.org/en/news/9-4-2026-hurricane-melissa-sparks-push-protect-hiv-services-jamaica",
+    "sha256": "77f1ead1822830d559ae9c3ab6225bb696f10fefeec09020f521c8c9cdfe9c26",
+    "title": "Hurricane Melissa Sparks Push to Protect HIV Services in Jamaica - PAHO/WHO | Pan American Health Organization",
+    "extractedCharacters": 5348,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "ab87ff71750f",
+    "url": "https://moj.gov.jm/sites/default/files/publication/documnet/CITIZENS%20CHARTER%20BOOKLET%202024.pdf",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 503: Service Unavailable",
+    "title": "MOJ Citizens’ Charter 2024, Victim Services Branch",
+    "alternateContentInspected": true,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "b14eeccf086e",
+    "url": "https://localauthorities.gov.jm/administration/%E2%80%8Binfirmary-0",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 500: Internal Server Error",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "b53a216b05ee",
+    "url": "https://www.moh.gov.jm/emergency-disaster-management-and-special-services/enabling-environment-in-health-and-client-service-division/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.moh.gov.jm/emergency-disaster-management-and-special-services/enabling-environment-in-health-and-client-service-division/",
+    "sha256": "732005e9bd8a1ec715a9f2a16aab780b6ad6a24394d419bdee8b11d421962b91",
+    "title": "Enabling Environment in Health and Client Service Division  – Ministry of Health & Wellness, Jamaica ",
+    "extractedCharacters": 3277,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "bbbd251ebbde",
+    "url": "https://www.localgovjamaica.gov.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.localgovjamaica.gov.jm/",
+    "sha256": "6e0f23224c9865ff10393c1c4bc3ed5ac8aa83b4aa5f0f42129736de94941ca6",
+    "title": "Ministry of Local Government & Community Development",
+    "extractedCharacters": 4956,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "bd3b4cfaf09c",
+    "url": "https://ecc.gov.jm/html/wp-content/uploads/2022/03/Directory-of-Services-for-Children-Families.pdf-.pdf",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 404: Not Found",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "bfab715add39",
+    "url": "https://rada.gov.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://rada.gov.jm/",
+    "sha256": "2689861d002fc49f915d620eecec64008e8fea2d0508c0d5aad39c10b660840c",
+    "title": "Home | Rural Agricultural Development Authority | Daudo - Responsive Multipurpose Business Drupal Theme",
+    "extractedCharacters": 3517,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "c1b3a3613d9c",
+    "url": "https://portlandmc.gov.jm/st-thomas-infirmary",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 500: Internal Server Error",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "c7bef86f4d2a",
+    "url": "https://nprp.pioj.gov.jm/poverty-programmes/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+    "sha256": "e0d9729179a40e5a8a7308405685cb44fb422709763fbbdfc686cea7f81f49f8",
+    "title": "Poverty Programmes & Registry - National Poverty Reduction Programme",
+    "extractedCharacters": 24194,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "c86f0ff28862",
+    "url": "https://www.unicef.org/jamaica/documents/directory-services-children-families-1",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.unicef.org/jamaica/documents/directory-services-children-families-1",
+    "sha256": "9064cce8dd355e01d07fc27cab54f40b490737d42a1d038ace519abb133f8821",
+    "title": "Directory of Services for Children & Families | UNICEF Jamaica",
+    "extractedCharacters": 1568,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "cc3619f82d3e",
+    "url": "https://jis.gov.jm/features/rescue-is-only-the-beginning-for-victims-of-human-trafficking/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://jis.gov.jm/features/rescue-is-only-the-beginning-for-victims-of-human-trafficking/",
+    "sha256": "4fe578c780ed1d481480697e8becee477df9dd21596c15aca98705b396a06965",
+    "title": "Rescue is Only the Beginning for Victims of Human Trafficking – Jamaica Information Service",
+    "extractedCharacters": 8177,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "d174ac4ed6fe",
+    "url": "https://jis.gov.jm/information/get-the-facts/aiding-the-ailing-government-provisions-for-medical-needs/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://jis.gov.jm/information/get-the-facts/aiding-the-ailing-government-provisions-for-medical-needs/",
+    "sha256": "85698a0548eae72bd247619e914ab8e64f3c377ffa4d10279e8b0bae1f44f8a1",
+    "title": "Aiding The Ailing: Government Provisions for Medical Needs – Jamaica Information Service",
+    "extractedCharacters": 2612,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "d4dbbb40b855",
+    "url": "https://localauthorities.gov.jm/administration/%E2%80%8Binfirmary",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 500: Internal Server Error",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "d55212c0ffb8",
+    "url": "https://www.nhf.org.jm/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.nhf.org.jm/",
+    "sha256": "101906b9db9c1acc53bd074458e1b2bae9306eabe3d1e7dc5de4be9889564f8f",
+    "title": "National Health Fund Jamaica - NHF is Here for Health, NHF is Here for You.",
+    "extractedCharacters": 2884,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "d61a11fdbe2b",
+    "url": "https://foodforthepoorja.org/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://foodforthepoorja.org/",
+    "sha256": "373c5e98c6c73ce26bd1b53669da29fae1f16c30fdcb90746ed74424f47bc336",
+    "title": "Food For The Poor Jamaica",
+    "extractedCharacters": 20507,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "d63fc66f485e",
+    "url": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
+    "sha256": "3890eb40363a80c5373e72fedf81023828efa870f84fafc82660652388ff8e6f",
+    "title": "Drop-in Centers and Transitional Facilities and Night Shelters – Ministry of Local Government & Community Development",
+    "extractedCharacters": 1194,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "d77148db404e",
+    "url": "https://megid.gov.jm/new-social-housing-programme/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://megid.gov.jm/new-social-housing-programme/",
+    "sha256": "9df503e1bd2f66801f89a125bfc41562e9f2aa6b40ae64a3a67e8148dba3d61f",
+    "title": "New Social Housing Programme - Ministry of Economic Growth and Infrastructure Development (MEGID)",
+    "extractedCharacters": 2532,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "d8935652f609",
+    "url": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.nhf.org.jm/screening-diagnostics-covered/",
+    "sha256": "e927ce14a195ef69e0a37532118e29f3fac0d748b4ba4064e33d25e2cd142855",
+    "title": "Screening & Diagnostics Covered - National Health Fund Jamaica",
+    "extractedCharacters": 1728,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "db3f53e855c7",
+    "url": "https://www.mlss.gov.jm/departments/national-insurance-scheme/",
+    "reviewedOn": "2026-11-28",
+    "retrievalError": "HTTP Error 500: Internal Server Error",
+    "accessStatus": "retrieval-error"
+  },
+  {
+    "id": "df85f4c03c5b",
+    "url": "https://jasforlife.org/wp-content/uploads/2024/02/Annual-Report-2021.pdf",
+    "reviewedOn": "2026-11-28",
+    "sha256": "97ac4f38cc93f99c33c0018ea756401268805eb195f29647137c3a6dd6011d59",
+    "extractedCharacters": 102,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "e7fec442e2df",
+    "url": "https://www.localgovjamaica.gov.jm/kitchen-and-dining-hall-to-be-built-at-st-james-infirmary-montego-bay/",
+    "reviewedOn": "2026-11-28",
+    "sha256": "e2fd1e6286f1f435010e9d5b55babbbca548a73b9be276740703837ffb9d42ea",
+    "extractedCharacters": 5576,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "f32101af9bfe",
+    "url": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2025/08/NEWSLETTER-2025-2026.pdf",
+    "reviewedOn": "2026-11-28",
+    "sha256": "c712762bfe5f38d72573de6f4a901fe31e8307b763945dd15cca1351dde3edb4",
+    "extractedCharacters": 30813,
+    "accessStatus": "retrieved; no profile claim accepted from this source"
+  },
+  {
+    "id": "f407cb981b52",
+    "url": "https://nira.gov.jm/birth-certificate/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://nira.gov.jm/birth-certificate/",
+    "sha256": "883474a86261792c8c85fb50617dedc9954ba3afbfe291691de90e596306d880",
+    "title": "Birth Certificate - NIRA",
+    "extractedCharacters": 8296,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "f435e5c71fcc",
+    "url": "https://apply.heart-nta.org/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://apply.heart-nta.org/",
+    "sha256": "4f6d18fcaf8083c250b552bfad478a7f3c861442141714ea344727cfead96a89",
+    "title": "\n\tLanding Page\n",
+    "extractedCharacters": 2157,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "f70279dd0d8d",
+    "url": "https://www.moh.gov.jm/wp-content/uploads/2025/06/MOH-Report-20242025_4_2-FinCropmarks_compressed.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.moh.gov.jm/wp-content/uploads/2025/06/MOH-Report-20242025_4_2-FinCropmarks_compressed.pdf",
+    "sha256": "4fbfed647faa327a9715600711dbbc5e3041f21552e927aff0845a325ea72faf",
+    "title": "PDF",
+    "extractedCharacters": 186602,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "f841238046a3",
+    "url": "https://my.jcpd.gov.jm/benefits",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://my.jcpd.gov.jm/benefits",
+    "sha256": "b4fd163e3be00cc47f30d72c1359c44c5a17e16aa8675636399f458dd7e56cb5",
+    "title": "Benefits | JCPD",
+    "extractedCharacters": 1292,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "f893fd813ad0",
+    "url": "https://www.localgovjamaica.gov.jm/local-government-securing-our-less-fortunate/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.localgovjamaica.gov.jm/local-government-securing-our-less-fortunate/",
+    "sha256": "5785ac09cb67fdae85e8b44d2893fd6eaabdc1a7271cb464da6498f42a968b0b",
+    "title": "LOCAL GOVERNMENT SECURING OUR LESS FORTUNATE – Ministry of Local Government & Community Development",
+    "extractedCharacters": 3751,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "f90457869a78",
+    "url": "https://www.localgovjamaica.gov.jm/2023/09/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.localgovjamaica.gov.jm/2023/09/",
+    "sha256": "bc93b12a6c975bdea477225780e6ae0a04b1e6eb6dfb045c90f9862067f307e3",
+    "title": "September 2023 – Ministry of Local Government & Community Development",
+    "extractedCharacters": 12955,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "f9130a40a01c",
+    "url": "https://jamaicasocietyfortheblind.com/programmes",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://jamaicasocietyfortheblind.com/programmes",
+    "sha256": "ec5d9f8482673f34ce743d5165d77c5bbd78bb1f95e3e73bf7431cae64fa51b0",
+    "title": "Programmes",
+    "extractedCharacters": 2262,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "fce178932cc7",
+    "url": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2024/11/Citizens-Charter.pdf",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.localgovjamaica.gov.jm/wp-content/uploads/2024/11/Citizens-Charter.pdf",
+    "sha256": "8631f0b7102f7d5e6f4f257d9169ac716f961c597a45adc44718e18bb70bb001",
+    "title": "PDF",
+    "extractedCharacters": 42824,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "fdbbd255a8a2",
+    "url": "https://www.nhf.org.jm/jadep-programme/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.nhf.org.jm/jadep-programme/",
+    "sha256": "3c4a949d586815620b863435ba25041d3100790fcc849ef395533197e42a4374",
+    "title": "JADEP Program - National Health Fund Jamaica",
+    "extractedCharacters": 3452,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "ff28998b535d",
+    "url": "https://www.moh.gov.jm/mental-health-unit/",
+    "reviewedOn": "2026-11-28",
+    "httpStatus": 200,
+    "finalUrl": "https://www.moh.gov.jm/mental-health-unit/",
+    "sha256": "0cf9d162beaa62adc2678dba38a4554c5cf9a9eb44476691f603d6c844245c24",
+    "title": "Mental Health Unit  – Ministry of Health & Wellness, Jamaica ",
+    "extractedCharacters": 2750,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "1f009ecbe3f9",
+    "url": "https://hstu.moh.gov.jm/treatment-sites-and-locations/",
+    "reviewedOn": "2026-11-28",
+    "title": "MOHW treatment site directory",
+    "alternateContentInspected": true,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "7b513b58e354",
+    "url": "https://www.unicef.org/jamaica/media/3306/file/Directory%20of%20Services%20for%20Children%20%26%20Families.pdf%20.pdf",
+    "reviewedOn": "2026-11-28",
+    "title": "2021 Directory of Services for Children and Families",
+    "alternateContentInspected": true,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "1b11468ef99a",
+    "url": "https://stjamesmc.gov.jm/administration/infirmary",
+    "reviewedOn": "2026-11-28",
+    "title": "Municipal page describing Clarendon Infirmary",
+    "alternateContentInspected": true,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "0fbfb5e810ee",
+    "url": "https://localauthorities.gov.jm/st-thomas-infirmary",
+    "reviewedOn": "2026-11-28",
+    "title": "St. Thomas Infirmary",
+    "alternateContentInspected": true,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "expansion-ncsc",
+    "title": "MLSS • National Council for Senior Citizens",
+    "url": "https://mlss.gov.jm/departments/national-council-for-senior-citizens/",
+    "locator": "List of services, items 1–9",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-card",
+    "title": "MLSS • Senior Citizens Identification Card Application Form",
+    "url": "https://mlss.gov.jm/wp-content/uploads/2024/04/Revised-Official-NCSC-Senior-Citizen-ID-Application-form.pdf",
+    "locator": "page 1 application and certification",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-hiv",
+    "title": "MOHW • Treatment Sites and Locations",
+    "url": "https://hstu.moh.gov.jm/treatment-sites-and-locations/",
+    "locator": "parish and treatment site table",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-ahf",
+    "title": "AHF • Jamaica",
+    "url": "https://www.aidshealth.org/global/Jamaica/",
+    "locator": "Jamaica programme, opening paragraphs",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-tb",
+    "title": "MOHW • Tuberculosis Fact Sheet – Jamaica",
+    "url": "https://hstu.moh.gov.jm/information-on-hiv-sti-tb/tuberculosis-fact-sheet-jamaica/",
+    "locator": "question 5",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-renal",
+    "title": "Jamaica Kidney Kids Foundation",
+    "url": "https://www.kidneykidsja.com/index.php",
+    "locator": "Who We Are",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-renal-contact",
+    "title": "Jamaica Kidney Kids Foundation • Contact Us",
+    "url": "https://www.kidneykidsja.com/contact-us",
+    "locator": "main organisation listing",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-directory",
+    "title": "Fight for Peace / UNICEF • Directory of Services for Children and Families",
+    "url": "https://www.unicef.org/jamaica/media/3306/file/Directory%20of%20Services%20for%20Children%20%26%20Families.pdf%20.pdf",
+    "locator": "third edition, alphabetical entries and parish index",
+    "publicationDate": "2021",
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-peer",
+    "title": "Jamaica Reach to Recovery • About Us",
+    "url": "https://www.jareachtorecovery.com/about-us",
+    "locator": "Our History, Our Branches",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-our",
+    "title": "OUR • How to Submit an Appeal",
+    "url": "https://our.org.jm/consumer-information/how-to-submit-an-appeal/",
+    "locator": "steps 1–3 and contact information",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-opd",
+    "title": "Public Defender • Complaint Process Overview",
+    "url": "https://opd.gov.jm/complaint-process-overview",
+    "locator": "complaint steps and office addresses",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-role",
+    "title": "Office of the Public Defender",
+    "url": "https://opd.gov.jm/",
+    "locator": "Role of the Office",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-water",
+    "title": "Local Authorities of Jamaica • Minor Water Supply",
+    "url": "https://localauthorities.gov.jm/minor-water-supply/minor-water-supply",
+    "locator": "St. Elizabeth minor water supply",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-sdc",
+    "title": "Social Development Commission • Community Development",
+    "url": "https://sdc.gov.jm/service/community-development/",
+    "locator": "community planning section",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-model",
+    "title": "MOHW • Primary & Secondary Care Model for Jamaica",
+    "url": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+    "locator": "printed page 40, specialist hospitals",
+    "publicationDate": "2023",
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "expansion-nis",
+    "title": "MLSS • N.I.S. Parish Offices",
+    "url": "https://www.mlss.gov.jm/parish-offices/",
+    "locator": "13 distinct office headings serving 14 named parishes",
+    "publicationDate": null,
+    "reviewedOn": "2026-11-28",
+    "accessStatus": "content-inspected",
+    "operationalConfirmation": false
+  },
+  {
+    "id": "directory-855a28b8d5ca",
+    "url": "https://www.mcges.gov.jm/index.php/gender",
+    "title": "Bureau of Gender Affairs",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-42257ee42cdd",
+    "url": "https://chase.org.jm/contact-us/",
+    "title": "Culture, Health, Arts, Sports, and Education Fund (CHASE) Fund",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-30b965dcb3c4",
+    "url": "https://www.ecj.com.jm/contact/",
+    "title": "Electoral Office of Jamaica",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-79653745eb90",
+    "url": "https://www.heart-nsta.org/contact/",
+    "title": "HEART/NSTA Trust",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-1e81c92907fc",
+    "url": "https://www.mtw.gov.jm/ita/",
+    "title": "Island Traffic Authority (ITA) / TAJ",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-3cb059f76960",
+    "url": "https://www.jbdc.net/contact-us/",
+    "title": "Jamaica Business Development Corporation (JBDC)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-be0ee7524d59",
+    "url": "https://jcpd.gov.jm/contact/",
+    "title": "Jamaica Council for Persons with Disabilities (JCPD)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-19f1e5d01eaf",
+    "url": "https://mlss.gov.jm/contact-us-3/",
+    "title": "Ministry of Labour and Social Security (MLSS)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-b88f81b5b633",
+    "url": "https://www.localgovjamaica.gov.jm/local_govt_entity/the-board-of-supervision/",
+    "title": "Ministry of Local Government and Community Development (MLGCD) – Board of Supervision Parish Poor Relief Department",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-22d6fe6399d9",
+    "url": "https://ncda.org.jm/contact/",
+    "title": "National Council on Drug Abuse (NCDA)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-d06480670624",
+    "url": "https://www.nhf.org.jm/location/national-health-fund-customer-care-dept/",
+    "title": "National Health Fund (NHF)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-51c2e43fd608",
+    "url": "https://nht.gov.jm/contact",
+    "title": "National Housing Trust (NHT)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-e220b61d066e",
+    "url": "https://www.nerha.gov.jm/contact",
+    "title": "Northeast Regional Health Authority (NERHA)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-d226edb8e708",
+    "url": "https://www.pica.gov.jm/contact-us/",
+    "title": "Passport, Immigration and Citizenship Agency (PICA)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-01d4808a75db",
+    "url": "https://nira.gov.jm/docs/contact-nira-support/",
+    "title": "National Identification and Registration Authority (NIRA)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-436153a3122f",
+    "url": "https://www.srha.gov.jm/contact.php",
+    "title": "Southern Regional Health Authority (SRHA)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-3df55d175a7f",
+    "url": "https://www.jamaicatax.gov.jm/",
+    "title": "Tax Administration Jamaica (TAJ)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-fe857ffa540a",
+    "url": "https://www.wrha.gov.jm/contact-us/",
+    "title": "Western Regional Health Authority (WRHA)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-23acc4264391",
+    "url": "https://nira.gov.jm/docs/applying-for-a-birth-certificate/",
+    "title": "Birth Certificate",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-9cb3876bdbb2",
+    "url": "https://www.mlss.gov.jm/departments/national-insurance-scheme/1000/",
+    "title": "NIS Number/Card",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-993f96a5dc7b",
+    "url": "https://www.pica.gov.jm/faqs/1000",
+    "title": "Passport (Not free Identification)",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-19346badd4d4",
+    "url": "https://jcf.gov.jm/contact/",
+    "title": "Police emergency",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-58c2a9d96408",
+    "url": "https://www.moh.gov.jm/wp-content/uploads/2025/11/CHDP-Passport-Book-V15-SAMPLE-WEB.pdf",
+    "title": "Fire emergency",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-b389c153bbbc",
+    "url": "https://jis.gov.jm/authorities-urge-citizens-to-take-action-against-domestic-violence/",
+    "title": "Domestic violence support for women",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-4f41d56dcdab",
+    "url": "https://moj.gov.jm/sites/default/files/Sectoral%20Presentations/MOJ%20Sectoral%20Presentation%202025.pdf",
+    "title": "Victim Services for people affected by crime",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "directory-7912b525bec9",
+    "url": "https://jis.gov.jm/oca-improves-24-hour-helpline-initiative/",
+    "title": "SafeSpot child and youth counselling",
+    "reviewedOn": "2026-11-28",
+    "publicationDate": null,
+    "accessStatus": "content-inspected"
+  }
+]
