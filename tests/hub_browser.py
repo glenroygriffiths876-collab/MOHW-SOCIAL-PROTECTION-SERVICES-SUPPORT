@@ -78,6 +78,27 @@ async def exercise(browser, base, size, axe):
         await visible("#ae-home .ae-role-card")
         assert await page.locator("#ae-home .ae-role-card").count() == 2
         await scan("adaptive-welcome")
+        # Check the exact large-text regression on the role cards, then restore the preference.
+        await click("#ad-header .ad-access")
+        await visible("#p2-access-dialog[open]")
+        await click('[data-ax-pref="size"][data-ax-value="xlarge"]')
+        assert await loc(".ax-done").is_visible()
+        await click(".ax-done")
+        metrics = await loc("#ae-home .ae-role-card .ae-role-copy").evaluate("""el => {
+            const title = el.querySelector('strong'), desc = el.querySelector('.ae-role-description');
+            return {width:el.clientWidth, titleWidth:title.getBoundingClientRect().width,
+              font:parseFloat(getComputedStyle(title).fontSize),
+              descFont:parseFloat(getComputedStyle(desc).fontSize),
+              layout:getComputedStyle(el).flexDirection,
+              overflow:document.documentElement.scrollWidth-innerWidth};
+        }""")
+        assert metrics["layout"] == "column" and metrics["titleWidth"] >= 140, metrics
+        assert metrics["font"] >= 26 and metrics["descFont"] >= 20, metrics
+        assert metrics["overflow"] <= 2, metrics
+        await scan("adaptive-welcome-extra-large")
+        await click("#ad-header .ad-access")
+        await click('[data-ax-pref="size"][data-ax-value="normal"]')
+        await click(".ax-done")
         await click("#ae-home .ae-role-card:first-child")
         assert await loc("#ae-home h1").inner_text() == "What do you need help with?"
         assert await page.locator("#ae-home .ae-need:visible").count() == 6
@@ -139,12 +160,14 @@ async def exercise(browser, base, size, axe):
         await click('#ad-menu [data-ad-nav="about"]')
         assert not await loc("#ad-menu").is_visible()
     async def feedback():
-        await click('#ad-action-dock [data-ad-action="feedback"]')
+        await click("#hub-more-toggle")
+        await click('#hub-more-items [data-ad-action="feedback"]')
         await visible("#guideMessageDialog[open]")
         await page.keyboard.press("Escape")
         assert not await loc("#guideMessageDialog").is_visible()
     async def share():
-        await click('#ad-action-dock [data-ad-action="share"]')
+        await click("#hub-more-toggle")
+        await click('#hub-more-items [data-ad-action="share"]')
         await visible("#guideShareDialog[open]")
         target = await loc("#guideShareUrl").inner_text()
         await page.keyboard.press("Escape")
