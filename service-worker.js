@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-patwa-1";
+const CACHE="mohw-social-support-welcome-hero-1";
 const shell=[
   "./",
   "index.html",
@@ -43,7 +43,7 @@ const shell=[
   "assets/referral-generator-preview.js?v=draft-form-5",
   "assets/referral-documents-enhanced.js?v=audited-referral-9",
   "assets/deaf-access-preview.js?v=compact-support-12",
-  "assets/adaptive-experiences.js?v=hub-2",
+  "assets/adaptive-experiences.js?v=welcome-hero-1",
   "assets/hub.css?v=locator-blue-1",
   "assets/hub-shell.js?v=1"
 ];
