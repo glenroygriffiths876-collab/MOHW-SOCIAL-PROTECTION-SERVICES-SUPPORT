@@ -314,8 +314,9 @@
   function alternateRoutes(){
     const query=state.originalQuestion||"";
     const scored=state.results.length?state.results:(query?scoreServices(query):[]);
-    const seen=new Set([state.selected?.id]);
-    const originalNumbers=new Set((state.selected?.contacts||[]).filter(currentContact).flatMap(c=>publicNumbers(c.details)).map(n=>n.replace(/^1(?=\d{10}$)/,"")));
+    const primary=state.selected||scored[0]?.service;
+    const seen=new Set([primary?.id]);
+    const originalNumbers=new Set((primary?.contacts||[]).filter(currentContact).flatMap(c=>publicNumbers(c.details)).map(n=>n.replace(/^1(?=\d{10}$)/,"")));
     const choices=[];
     for(const entry of scored){
       const v=entry.service;
