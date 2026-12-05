@@ -493,17 +493,26 @@
   function quickConnections(){
     const topics=[...new Set(state.topicIds||[])].sort((a,b)=>NEED_ORDER.indexOf(a)-NEED_ORDER.indexOf(b));
     const seen=new Set(),links=[];
-    const candidates=topics.length>1?topics.map(id=>{
-      const t=TOPICS.find(x=>x.id===id);
-      return {label:t?.label,results:scoreServices(t?.terms||"")};
-    }):[{label:"Start here",results:state.results}];
+    const question=contextualText(state.originalQuestion||state.question);
+    const routes={
+      food:["Parish Poor Relief Department – Food and special needs assistance","Poor Relief Programme"],
+      housing:/homeless|nowhere|shelter|sleeping/.test(question.toLowerCase())?["Homeless drop-in services","Homeless shelter services","Poor Relief Programme"]:["Parish Poor Relief Department – Rental assistance","Poor Relief Programme"],
+      health:/medicine|medication|insulin|prescription|tablets|pills/i.test(question)?["NHF","Parish Poor Relief Department – Medication and hospital fee assistance"]:["Primary Health Care Services"],
+      transport:["Parish Poor Relief Department – Medical transport assistance","Poor Relief Programme"],
+      income:["Emergency Assistance Grant","PATH","Parish Poor Relief Department – Monthly monetary assistance"],
+      disability:["JCPD Assistive Aid Grant"],
+      family:["School Feeding Programme","Parish Poor Relief Department – School uniform and book assistance"],
+      wellbeing:["Community Mental Health Clinics"],
+      jobs:["HEART / NSTA","Labour Market Information System"]
+    };
+    const candidates=topics.map(id=>({label:TOPICS.find(x=>x.id===id)?.label,results:(routes[id]||[]).map(name=>catalog.find(v=>v.name===name)).filter(Boolean).map(service=>({service}))}));
     for(const group of candidates){
       for(const entry of group.results.slice(0,4)){
         const v=entry.service;
         const c=(v.contacts||[]).filter(currentContact).find(c=>publicNumbers(c.details).length);
         if(!c)continue;
         const n=publicNumbers(c.details)[0],dedup=n.replace(/^1(?=\d{10}$)/,"");
-        if(seen.has(dedup))break;
+        if(seen.has(dedup))continue;
         seen.add(dedup);
         links.push(callCard(c.agency,n,c.officialUrl||c.sourceUrl,group.label+" · published agency enquiry; ask about the appropriate local service."));
         break;
