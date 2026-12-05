@@ -1,4 +1,4 @@
-const CACHE='mohw-social-support-hub-4';
+const CACHE='mohw-social-support-hub-5';
 const shell=[
   "./",
   "index.html",
@@ -6,6 +6,7 @@ const shell=[
   "support-plan.html",
   "manifest.webmanifest",
   "data/guide-content.json",
+  "data/service-locations.json",
   "assets/app-icon.svg",
   "assets/mohw-official-logo.png",
   "assets/gia-avatar.jpg",
@@ -37,13 +38,13 @@ const shell=[
   "assets/gia-next.js?v=adaptive-role-1",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
-  "assets/approved-design.js?v=hub-1",
+  "assets/approved-design.js?v=locator-blue-1",
   "assets/clean-interiors.js?v=hub-3",
   "assets/referral-generator-preview.js?v=draft-form-5",
   "assets/referral-documents-enhanced.js?v=audited-referral-9",
   "assets/deaf-access-preview.js?v=compact-support-12",
   "assets/adaptive-experiences.js?v=hub-2",
-  "assets/hub.css?v=3",
+  "assets/hub.css?v=locator-blue-1",
   "assets/hub-shell.js?v=1"
 ];
 self.addEventListener('install',event=>event.waitUntil((async()=>{

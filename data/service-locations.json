@@ -1,0 +1,4223 @@
+{
+  "source": "WRHA Manual Resource Hub data-hospitals-v5.js plus published agency listings",
+  "coordinatePolicy": "No verified facility coordinates in this initial import. Google Maps name and locality search only. Police, fire and court coverage is partial.",
+  "records": [
+    {
+      "id": "wrha-hospital-1",
+      "name": "Cornwall Regional Hospital",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "876-952-5100",
+      "sourceUrl": "https://www.wrha.gov.jm/contact-us/",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-2",
+      "name": "Noel Holmes Hospital",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "876-956-2540",
+      "sourceUrl": "https://www.wrha.gov.jm/contact-us/",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-3",
+      "name": "Falmouth Public General Hospital",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "876-954-3250",
+      "sourceUrl": "https://www.wrha.gov.jm/contact-us/",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-4",
+      "name": "Savanna-La-Mar Public General Hospital",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "876-955-2533",
+      "sourceUrl": "https://www.wrha.gov.jm/contact-us/",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-5",
+      "name": "Annotto Bay Hospital",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "876-613-8300",
+      "sourceUrl": "https://www.nerha.gov.jm/hospitals",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-6",
+      "name": "Port Maria Hospital",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/hospitals",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-7",
+      "name": "Port Antonio Hospital",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/hospitals",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-8",
+      "name": "St. Ann’s Bay Regional Hospital",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/hospitals",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-9",
+      "name": "Alexandria Community Hospital",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/hospitals",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-10",
+      "name": "May Pen Hospital",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2024/09/Ven-List-Book-2020.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-11",
+      "name": "Chapleton Community Hospital",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2024/09/Ven-List-Book-2020.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-12",
+      "name": "Mandeville Regional Hospital",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2024/09/Ven-List-Book-2020.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-13",
+      "name": "Percy Junor Hospital",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2024/09/Ven-List-Book-2020.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-14",
+      "name": "Black River Hospital",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2024/09/Ven-List-Book-2020.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-15",
+      "name": "Kingston Public Hospital",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-16",
+      "name": "Victoria Jubilee Hospital",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-17",
+      "name": "Bellevue Hospital",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-18",
+      "name": "Bustamante Hospital for Children",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-19",
+      "name": "National Chest Hospital",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-20",
+      "name": "Hope Institute",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-21",
+      "name": "Sir John Golding Rehabilitation Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-22",
+      "name": "Spanish Town Hospital",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-23",
+      "name": "Linstead Hospital",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-hospital-24",
+      "name": "Princess Margaret Hospital",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "hospital",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/wp-content/uploads/2023/05/Primary%20%26%20Secondary%20Care%20Model%20for%20Jamaica-%20Print%20Ready.pdf",
+      "sourceNote": "Public hospital directory; confirm current services with the authority",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-1",
+      "name": "Askenish Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Askenish P.O.",
+      "phone": "876-774-8270",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-3",
+      "name": "Cacoon/Nyerere Farm Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Cacoon, Ken Jones P.O.",
+      "phone": "876-405-5484",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-4",
+      "name": "Cascade Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Cascade P.O.",
+      "phone": "876-694-0186",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-5",
+      "name": "Cave Valley Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Cave Valley, Green Island P.O.",
+      "phone": "876-609-0302",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-6",
+      "name": "Chester Castle Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Chester Castle P.O.",
+      "phone": "876-694-1335",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-7",
+      "name": "Copse Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Copse P.A.",
+      "phone": "876-912-0164",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-8",
+      "name": "Dias Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Dias P.O.",
+      "phone": "876-956-8928",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-9",
+      "name": "Grange (Kendal) Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Grange, Cessnock P.O.",
+      "phone": "876-956-0485",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-10",
+      "name": "Great Valley Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Great Valley P.O.",
+      "phone": "876-774-8649",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-11",
+      "name": "Green Island Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Green Island P.O.",
+      "phone": "876-956-9232",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-12",
+      "name": "Hopewell Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Hopewell P.O.",
+      "phone": "876-956-5297",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-13",
+      "name": "Kingsvale Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Kingsvale P.A.",
+      "phone": "876-956-8902",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-14",
+      "name": "Logwood Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Logwood, Santoy P.A.",
+      "phone": "876-609-5337",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-15",
+      "name": "Lucea Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Fort Charlotte Dr., Lucea P.O.",
+      "phone": "876-956-2704",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-16",
+      "name": "Maryland Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Maryland P.O.",
+      "phone": "876-774-8910",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-17",
+      "name": "Mount Peto Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Mount Peto P.O.",
+      "phone": "876-774-9121",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-18",
+      "name": "Mountpelier Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Mountpelier, Sandy Bay P.O.",
+      "phone": "876-953-6416",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-19",
+      "name": "Ramble Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Ramble P.O.",
+      "phone": "876-774-8426",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-20",
+      "name": "Sandy Bay Health Centre",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "healthCentre",
+      "address": "Sandy Bay P.O.",
+      "phone": "876-953-5964",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/hanover/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-21",
+      "name": "Adelphi Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Adelphi P.O.",
+      "phone": "876-912-1747",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-22",
+      "name": "Barrett Town Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Barrett Town, Little River P.O.",
+      "phone": "876-953-7881",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-23",
+      "name": "Cambridge Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Cambridge P.O.",
+      "phone": "876-912-2384",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-24",
+      "name": "Catadupa Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Catadupa P.O.",
+      "phone": "876-312-8466",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-25",
+      "name": "Catherine Hall Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Westgreen, Catherine Hall, Montego Bay P.O.",
+      "phone": "876-952-0396",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-26",
+      "name": "Flankers Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Flankers P.O.",
+      "phone": "876-940-6045",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-27",
+      "name": "Garlands Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Garlands P.O.",
+      "phone": "876-312-8697",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-28",
+      "name": "Glendevon Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Glendevon P.A.",
+      "phone": "876-971-6365",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-29",
+      "name": "Goodwill Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Goodwill, Montego Bay 2 P.O.",
+      "phone": "876-776-4527",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-30",
+      "name": "Granville Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Granville Dr., Granville P.O.",
+      "phone": "876-979-9548",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-31",
+      "name": "Green Pond Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Greenpond",
+      "phone": "876-971-9778",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-32",
+      "name": "John's Hall Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Johns Hall P.O.",
+      "phone": "876-771-4331",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-33",
+      "name": "Lottery Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Lottery P.O.",
+      "phone": "876-312-8598",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-34",
+      "name": "Maroon Town Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Maroon Town P.O.",
+      "phone": "876-912-5510",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-35",
+      "name": "Montego Bay Comprehensive Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Creek Street, Montego Bay P.O.",
+      "phone": "876-979-7820",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-36",
+      "name": "Mount Carey Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Montpelier P.O.",
+      "phone": "876-912-6234",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-37",
+      "name": "Mount Salem Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Montego Bay 2 P.O.",
+      "phone": "876-979-6015",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-38",
+      "name": "Roehampton Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Roehampton P.O.",
+      "phone": "876-312-8664",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-39",
+      "name": "Salt Spring Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Salt Spring P.O.",
+      "phone": "876-771-4608",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-40",
+      "name": "Somerton Health Centre",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "healthCentre",
+      "address": "Somerton P.O.",
+      "phone": "876-912-7651",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/st-james/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-41",
+      "name": "Albert Town Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Albert Town P.O.",
+      "phone": "876-771-8568",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-42",
+      "name": "Bounty Hall Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Bounty Hall P.A.",
+      "phone": "876-954-6584",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-43",
+      "name": "Bunker's Hill Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Bunker's Hill P.O.",
+      "phone": "876-610-3796",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-44",
+      "name": "Clarks Town Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Clarks Town P.O.",
+      "phone": "876-954-1738",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-45",
+      "name": "Dewars/Duncans Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Duncans P.O.",
+      "phone": "876-954-9304",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-46",
+      "name": "Duanvale Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Duanvale P.O.",
+      "phone": "876-771-8411",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-47",
+      "name": "Falmouth Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "97 Cornwall Street, Falmouth P.O.",
+      "phone": "876-954-3250",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-48",
+      "name": "Jackson Town Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Jackson Town P.O.",
+      "phone": "876-610-4512",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-49",
+      "name": "Lowe River Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Albert Town",
+      "phone": "876-771-8568",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-50",
+      "name": "Rio Bueno Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Rio Bueno P.O.",
+      "phone": "876-954-0953",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-51",
+      "name": "Rock Spring Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Rock Spring P.A.",
+      "phone": "876-771-9340",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-52",
+      "name": "Sherwood Content Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Sherwood Content P.O.",
+      "phone": "876-771-9272",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-53",
+      "name": "Stewart Town Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Stewart Town P.O.",
+      "phone": "876-771-8376",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-54",
+      "name": "Troy Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Troy P.O.",
+      "phone": "876-771-8568",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-55",
+      "name": "Ulster Spring Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Ulster Spring P.O.",
+      "phone": "876-610-0378",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-56",
+      "name": "Wait-A-Bit Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Wait-A-Bit P.O.",
+      "phone": "876-771-9005",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-57",
+      "name": "Wakefield Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Wakefield P.O.",
+      "phone": "876-610-3050",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-58",
+      "name": "Warsop Health Centre",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "healthCentre",
+      "address": "Warsop P.O.",
+      "phone": "876-771-9022",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/trelawny/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-59",
+      "name": "Baulk Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Baulk P.A.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-60",
+      "name": "Beeston Spring Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Beeston Spring P.O.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-61",
+      "name": "Berkshire Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Berkshire P.O.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-62",
+      "name": "Bethel Town Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Bethel Town P.O.",
+      "phone": "876-957-2006",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-63",
+      "name": "Bluefields Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Bluefields P.O.",
+      "phone": "876-955-8285",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-64",
+      "name": "Cornwall Mountain Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Cornwall Mountain P.O.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-65",
+      "name": "Darliston Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Darliston P.O.",
+      "phone": "876-955-0204",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-66",
+      "name": "Delveland Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Delveland P.A.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-67",
+      "name": "Georges Plain Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Georges Plain P.A.",
+      "phone": "876-955-6761",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-68",
+      "name": "Grange Hill Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Grange Hill P.O.",
+      "phone": "876-955-1458",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-69",
+      "name": "Jerusalem Mountain Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Jerusalem Mountain P.O.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-70",
+      "name": "Lamb's River Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Lamb's River P.O.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-71",
+      "name": "Little London Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Little London P.O.",
+      "phone": "876-955-7296",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-72",
+      "name": "Negril Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Negril P.O.",
+      "phone": "876-957-4926",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-73",
+      "name": "New Works Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "New Works P.A.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-74",
+      "name": "Petersfield Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Petersfield P.O.",
+      "phone": "876-987-5750",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-75",
+      "name": "Savanna-la-mar Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Savanna-la-mar P.O.",
+      "phone": "876-955-2218",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-76",
+      "name": "St. Leonard's Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "St. Leonards P.O.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-77",
+      "name": "Whitehouse Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Whitehouse P.O.",
+      "phone": "876-963-5210",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-78",
+      "name": "Williamsfield Health Centre",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "healthCentre",
+      "address": "Williamsfield P.O.",
+      "phone": "",
+      "sourceUrl": "https://www.wrha.gov.jm/health-facilities/westmoreland/",
+      "sourceNote": "WRHA published directory",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-79",
+      "name": "Denham Town Health Centre",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-80",
+      "name": "East Queen Street Health Centre",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-81",
+      "name": "Comprehensive Health Centre",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-82",
+      "name": "Rollington Town Health Centre",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-83",
+      "name": "Gordon Town Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-84",
+      "name": "Jamaica College Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-85",
+      "name": "Edna Manley Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-86",
+      "name": "Stony Hill Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-87",
+      "name": "Lawrence Tavern Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-88",
+      "name": "Duhaney Park Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-89",
+      "name": "Drewsland Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-90",
+      "name": "Sligoville Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-91",
+      "name": "Red Hills Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-92",
+      "name": "Sunrise Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-93",
+      "name": "Maxfield Park Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-94",
+      "name": "Oakglades Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-95",
+      "name": "Seaview Gardens Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-96",
+      "name": "Hagley Park Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-97",
+      "name": "Chin Loy Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-98",
+      "name": "Nannyville Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-99",
+      "name": "Harbour View Health Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW combined Kingston & St Andrew dental-services facility list; individual parish attribution requires confirmation",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-100",
+      "name": "Greater Portmore Health Centre",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-101",
+      "name": "Bridgeport Health Centre",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-102",
+      "name": "St. Jago Park Health Centre",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-103",
+      "name": "Kitson Town Health Centre",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-104",
+      "name": "Sydenham Health Centre",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-105",
+      "name": "Old Harbour Health Centre",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-106",
+      "name": "Bog Walk Health Centre",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-107",
+      "name": "Yallahs Health Centre",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-108",
+      "name": "Seaforth Health Centre",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-109",
+      "name": "Morant Bay Health Centre",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-110",
+      "name": "Isaac Barrant Health Centre",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-111",
+      "name": "Port Antonio Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-112",
+      "name": "Buff Bay Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-113",
+      "name": "Port Maria Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-114",
+      "name": "Annotto Bay Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-115",
+      "name": "Highgate Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-116",
+      "name": "Brown's Town Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-117",
+      "name": "St. Ann's Bay Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-118",
+      "name": "Ocho Rios Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-119",
+      "name": "Bohemia Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-120",
+      "name": "Clarkesonville Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-121",
+      "name": "Stepney Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-122",
+      "name": "Muirhouse Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-123",
+      "name": "Cascade Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-124",
+      "name": "Higgins Land Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-125",
+      "name": "Bamboo Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-126",
+      "name": "Watt Town Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-127",
+      "name": "Sturge Town Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-128",
+      "name": "Gibraltar Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-129",
+      "name": "Madras Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-130",
+      "name": "Claremont Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-131",
+      "name": "Moneague Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "Official NERHA/MOHW listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-132",
+      "name": "Spalding Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-133",
+      "name": "Moravia Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-134",
+      "name": "Aenon Town Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-135",
+      "name": "Alston Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-136",
+      "name": "Cumberland Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-137",
+      "name": "Frankfield Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-138",
+      "name": "James Hill Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-139",
+      "name": "Crooked River Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-140",
+      "name": "Kellits Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-141",
+      "name": "Crofts Hill Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-142",
+      "name": "Colonel Ridge Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-143",
+      "name": "Brandon Hill Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-144",
+      "name": "Reckford Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-145",
+      "name": "Thompson Town Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-146",
+      "name": "Mocho Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-147",
+      "name": "Leicesterfield Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-148",
+      "name": "Darlow Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-149",
+      "name": "Chapleton Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-150",
+      "name": "Rock River Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-151",
+      "name": "Pennants Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-152",
+      "name": "Main Street Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-153",
+      "name": "Sandy Bay Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-154",
+      "name": "Halse Hall Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-155",
+      "name": "May Pen (Denbigh) Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-156",
+      "name": "York Town Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-157",
+      "name": "Toll Gate Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-158",
+      "name": "Lionel Town Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-159",
+      "name": "Raymonds Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-160",
+      "name": "Mitchell Town Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-161",
+      "name": "Rocky Point Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-162",
+      "name": "Race Course Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-163",
+      "name": "Milk River Health Centre",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-164",
+      "name": "Mandeville Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-165",
+      "name": "Royal Flat Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-166",
+      "name": "Lincoln Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-167",
+      "name": "Porus Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-168",
+      "name": "Bellefield Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-169",
+      "name": "Bombay Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-170",
+      "name": "Broad-leaf Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-171",
+      "name": "Harmons Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-172",
+      "name": "Cross Keys Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-173",
+      "name": "Downs Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-174",
+      "name": "Newport Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-175",
+      "name": "Pratville Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-176",
+      "name": "Old England Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/healthhc.php",
+      "sourceNote": "Official SRHA listed — directory sample",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-177",
+      "name": "Junction Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-178",
+      "name": "Southfield Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-179",
+      "name": "Black River Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-180",
+      "name": "Maggotty Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-181",
+      "name": "Santa Cruz Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-182",
+      "name": "Balaclava Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.moh.gov.jm/health-centre-dental-services/",
+      "sourceNote": "MOHW dental-services list — not exhaustive",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-183",
+      "name": "Borobridge Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-184",
+      "name": "Beecher Town Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-185",
+      "name": "McNie Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-186",
+      "name": "Blackstonedge Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-187",
+      "name": "Bensonton Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-188",
+      "name": "Jeffreyville Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-189",
+      "name": "Exchange Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-190",
+      "name": "Walkerswood Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-191",
+      "name": "Lime Hall Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-192",
+      "name": "Runaway Bay Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-193",
+      "name": "Queenhyte Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-194",
+      "name": "Steer Town Health Centre",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-centres",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-195",
+      "name": "Retreat Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-196",
+      "name": "Gayle Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-197",
+      "name": "Oracabessa Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-198",
+      "name": "Islington Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-199",
+      "name": "Caron Hall Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-200",
+      "name": "Castleton Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-201",
+      "name": "Enfield Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-202",
+      "name": "Long Road Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-203",
+      "name": "Rock River Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-204",
+      "name": "Fellowship Hall Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-205",
+      "name": "Belfield Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-206",
+      "name": "Windsor Castle Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-207",
+      "name": "Oxford Health Centre",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-208",
+      "name": "Hope Bay Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-209",
+      "name": "Fruitful Vale Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-210",
+      "name": "Manchioneal Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-211",
+      "name": "Mount Pleasant Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-212",
+      "name": "Fairy Hill Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-213",
+      "name": "Bangor Ridge Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-214",
+      "name": "Cascade Health Centre",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.nerha.gov.jm/health-promotion",
+      "sourceNote": "NERHA published facility or programme schedule; current operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-215",
+      "name": "Aberdeen Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-216",
+      "name": "Fyffes Pen Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-217",
+      "name": "Prospect Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-218",
+      "name": "New Market Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-219",
+      "name": "Springfield Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-220",
+      "name": "Ginger Hill Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-221",
+      "name": "Middle Quarters Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-222",
+      "name": "Malvern Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-223",
+      "name": "Portsea Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-224",
+      "name": "Pepper Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-225",
+      "name": "Myersville Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-226",
+      "name": "Braes River Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-227",
+      "name": "Lacovia Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-228",
+      "name": "Burnt Savannah Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-229",
+      "name": "Bellevue Health Centre",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-230",
+      "name": "Mile Gully Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-231",
+      "name": "Harrywatch Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-232",
+      "name": "Christiana Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-233",
+      "name": "Devon Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA published facility listing — services operate from another site; confirm before visiting",
+      "locationVerified": false
+    },
+    {
+      "id": "wrha-f-234",
+      "name": "Craighead Health Centre",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "healthCentre",
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://www.srha.gov.jm/contact.php",
+      "sourceNote": "SRHA official health-centre district listing; exact operating status to verify",
+      "locationVerified": false
+    },
+    {
+      "id": "court-257",
+      "name": "St. Thomas Parish Court",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "court",
+      "address": "Church Street, Morant Bay",
+      "phone": "876-982-1711",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-258",
+      "name": "Portland Parish Court",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "court",
+      "address": "Bryan’s Bay, Port Antonio",
+      "phone": "876-993-2549",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-259",
+      "name": "St. Mary Parish Court",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "court",
+      "address": "Main Street, Port Maria",
+      "phone": "876-994-2238",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-260",
+      "name": "St. Ann Parish Court",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "court",
+      "address": "47 Main Street, St. Ann’s Bay",
+      "phone": "876-972-2303",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-261",
+      "name": "Trelawny Parish Court",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "court",
+      "address": "Duncans",
+      "phone": "876-954-2191",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-262",
+      "name": "St. James Parish Court",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "court",
+      "address": "Meaga Bay Road, Montego Bay",
+      "phone": "876-952-3323",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-263",
+      "name": "Hanover Parish Court",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "court",
+      "address": "Haughton Court, Lucea",
+      "phone": "876-956-2280",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-264",
+      "name": "Westmoreland Parish Court",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "court",
+      "address": "96 Great George Street, Savanna-la-Mar",
+      "phone": "876-955-2544",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-265",
+      "name": "St. Elizabeth Parish Court",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "court",
+      "address": "58 High Street, Black River",
+      "phone": "876-965-2259",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-266",
+      "name": "Manchester Parish Court",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "court",
+      "address": "2 Parks Crescent, Mandeville",
+      "phone": "876-962-2191",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-267",
+      "name": "Clarendon Parish Court",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "court",
+      "address": "Sevens Road, May Pen",
+      "phone": "876-986-2336",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-268",
+      "name": "St. Catherine Parish Court",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "court",
+      "address": "15½ White Church Street, Spanish Town",
+      "phone": "876-984-3037",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-269",
+      "name": "Yallahs Court",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "court",
+      "address": "Yallahs Main Road",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-270",
+      "name": "Cedar Valley Court",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "court",
+      "address": "Cedar Valley District",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-271",
+      "name": "Manchioneal Court",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "court",
+      "address": "Manchioneal",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-272",
+      "name": "Buff Bay Court",
+      "parishes": [
+        "Portland"
+      ],
+      "kind": "court",
+      "address": "Russel Avenue, Buff Bay",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-273",
+      "name": "Annotto Bay Court",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "court",
+      "address": "Annotto Bay",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-274",
+      "name": "Richmond Court",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "court",
+      "address": "Richmond",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-275",
+      "name": "Gayle Court",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "court",
+      "address": "Gayle",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-276",
+      "name": "Brown’s Town Court",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "court",
+      "address": "Court Street, Brown’s Town",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-277",
+      "name": "Claremont Court",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "court",
+      "address": "Claremont",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-278",
+      "name": "Falmouth Court",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "court",
+      "address": "Water Square, Falmouth",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-279",
+      "name": "Ulster Spring Court",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "court",
+      "address": "Ulster Spring",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-280",
+      "name": "Clarks Town Court",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "court",
+      "address": "Clarks Town",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-281",
+      "name": "Adelphi Court",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "court",
+      "address": "Adelphi",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-282",
+      "name": "Cambridge Court",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "court",
+      "address": "Cambridge",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-283",
+      "name": "Green Island Court",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "court",
+      "address": "Green Island",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-284",
+      "name": "Sandy Bay Court",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "court",
+      "address": "Sandy Bay",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-285",
+      "name": "Ramble Court",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "court",
+      "address": "Ramble",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-286",
+      "name": "Whithorn Court",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "court",
+      "address": "Whithorn",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-287",
+      "name": "Hendon Petty Session",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "court",
+      "address": "Hendon",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-288",
+      "name": "Balaclava Court",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "court",
+      "address": "Balaclava",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-289",
+      "name": "Santa Cruz Court",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "court",
+      "address": "Coke Drive, Santa Cruz",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-290",
+      "name": "Porus Court",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "court",
+      "address": "Porus",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-291",
+      "name": "Cross Keys Court",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "court",
+      "address": "Cross Keys District",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-292",
+      "name": "Spauldings Court",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "court",
+      "address": "Spaulding",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-293",
+      "name": "Christiana Court",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "court",
+      "address": "Christiana",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-294",
+      "name": "Cottage Court",
+      "parishes": [
+        "Manchester"
+      ],
+      "kind": "court",
+      "address": "Mile Gully",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-295",
+      "name": "Lionel Town Court",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "court",
+      "address": "Lionel Town",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-296",
+      "name": "Frankfield Court",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "court",
+      "address": "Frankfield",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-297",
+      "name": "Chapelton Court",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "court",
+      "address": "Chapelton",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-298",
+      "name": "Linstead Court",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "court",
+      "address": "1 Rodney Hall Road, Linstead",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-299",
+      "name": "Old Harbour Court",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "court",
+      "address": "1 East Street, Old Harbour",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-300",
+      "name": "Portmore Court",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "court",
+      "address": "Queens Park, 5 West, Greater Portmore",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-301",
+      "name": "Court of Appeal",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "court",
+      "address": "Public West Building, King Street",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/kingston-st-andrew-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-302",
+      "name": "Supreme Court",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "court",
+      "address": "Public East Building, King Street",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/kingston-st-andrew-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-303",
+      "name": "Corporate Area Parish Court – Criminal Division",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "court",
+      "address": "144 Maxfield Avenue, Kingston 10",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/kingston-st-andrew-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-304",
+      "name": "Corporate Area Parish Court – Civil Division",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "court",
+      "address": "Sutton Street",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/kingston-st-andrew-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-305",
+      "name": "Corporate Area Parish Court – Traffic Division",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "court",
+      "address": "36 Camp Road, Kingston 5",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/kingston-st-andrew-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "court-306",
+      "name": "Coroner’s Court",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "court",
+      "address": "119A Maxfield Avenue, Kingston 10",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/kingston-st-andrew-courts/",
+      "locationVerified": false
+    },
+    {
+      "id": "police-307",
+      "name": "Hayes Police Station",
+      "parishes": [
+        "Clarendon"
+      ],
+      "kind": "police",
+      "address": "Hayes Main Road",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-308",
+      "name": "Constant Spring Police Station",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "police",
+      "address": "2 Cassava Piece Road",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-309",
+      "name": "Matilda’s Corner Police Station",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "kind": "police",
+      "address": "101–103 Old Hope Road",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-310",
+      "name": "Alexandria Police Station",
+      "parishes": [
+        "St. Ann"
+      ],
+      "kind": "police",
+      "address": "Alexandria Main Road",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-311",
+      "name": "Greater Portmore Police Station",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "police",
+      "address": "Braeton Parkway",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-312",
+      "name": "Santa Cruz Police Station",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "police",
+      "address": "32 Coke Drive",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-313",
+      "name": "Gayle Police Station",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "police",
+      "address": "Gayle Main Road",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-314",
+      "name": "Morant Bay Police Station",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "police",
+      "address": "7 South Street",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-315",
+      "name": "Yallahs Police Station",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "police",
+      "address": "Market Road",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-316",
+      "name": "Negril Police Station",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "police",
+      "address": "Nompriel Main Road",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/wp-content/uploads/2021/11/DVIC-Locations-1.pdf",
+      "locationVerified": false
+    },
+    {
+      "id": "police-317",
+      "name": "Summit Police Station",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "police",
+      "address": "Summit, Montego Bay",
+      "phone": "",
+      "sourceUrl": "https://jcf.gov.jm/frequently-asked-questions/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-318",
+      "name": "Negril Fire Station",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "fire",
+      "address": "Negril",
+      "phone": "",
+      "sourceUrl": "https://jfb.gov.jm/department/ems/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-319",
+      "name": "Savanna-la-Mar Fire Station",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "kind": "fire",
+      "address": "Savanna-la-Mar",
+      "phone": "",
+      "sourceUrl": "https://jfb.gov.jm/department/ems/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-320",
+      "name": "Lucea Fire Station",
+      "parishes": [
+        "Hanover"
+      ],
+      "kind": "fire",
+      "address": "Lucea",
+      "phone": "",
+      "sourceUrl": "https://jfb.gov.jm/department/ems/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-321",
+      "name": "Falmouth Fire Station",
+      "parishes": [
+        "Trelawny"
+      ],
+      "kind": "fire",
+      "address": "Falmouth",
+      "phone": "",
+      "sourceUrl": "https://jfb.gov.jm/department/ems/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-322",
+      "name": "Linstead Fire Station",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "fire",
+      "address": "Linstead",
+      "phone": "",
+      "sourceUrl": "https://jfb.gov.jm/department/ems/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-323",
+      "name": "Black River Fire Station",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "kind": "fire",
+      "address": "Black River",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/prime-minister-reopens-rehabilitated-black-river-fire-station/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-324",
+      "name": "Montego Bay Fire Station",
+      "parishes": [
+        "St. James"
+      ],
+      "kind": "fire",
+      "address": "Montego Bay",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/prime-minister-reopens-rehabilitated-black-river-fire-station/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-325",
+      "name": "Old Harbour Fire Station",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "fire",
+      "address": "Old Harbour",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/prime-minister-reopens-rehabilitated-black-river-fire-station/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-326",
+      "name": "Port Maria Fire Station",
+      "parishes": [
+        "St. Mary"
+      ],
+      "kind": "fire",
+      "address": "Port Maria",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/prime-minister-reopens-rehabilitated-black-river-fire-station/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-327",
+      "name": "Yallahs Fire Station",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "kind": "fire",
+      "address": "Yallahs",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/prime-minister-reopens-rehabilitated-black-river-fire-station/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-328",
+      "name": "Waterford Fire Station",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "kind": "fire",
+      "address": "Waterford",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/jfb-to-launch-new-emergency-communication-centre/",
+      "locationVerified": false
+    },
+    {
+      "id": "fire-329",
+      "name": "York Park Fire Station",
+      "parishes": [
+        "Kingston"
+      ],
+      "kind": "fire",
+      "address": "York Park",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/jfb-to-launch-new-emergency-communication-centre/",
+      "locationVerified": false
+    }
+  ]
+}

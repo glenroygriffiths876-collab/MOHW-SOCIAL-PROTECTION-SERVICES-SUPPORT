@@ -6,8 +6,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const views=['about','services','referrals','decision','manual','programmes','categories','contacts'];
 const names={about:'Home',services:'Find services',referrals:'Referrals',decision:'Decision guide',manual:'Digital manual',programmes:'Programmes',categories:'Categories',contacts:'Contacts'};
 const coords={'Hanover':[18.44,-78.15],'St. James':[18.47,-77.92],'Westmoreland':[18.22,-78.13],'Trelawny':[18.49,-77.65],'St. Elizabeth':[18.04,-77.83],'Manchester':[18.04,-77.50],'Clarendon':[17.97,-77.24],'St. Ann':[18.43,-77.20],'St. Mary':[18.36,-76.89],'Portland':[18.18,-76.45],'St. Thomas':[17.88,-76.41],'St. Catherine':[17.99,-76.96],'St. Andrew':[18.02,-76.80],'Kingston':[17.97,-76.79]};
-const kindNames={mlss:'NIS offices',nht:'Housing',drugServ:'Medication',healthDept:'Health department'};
-let offices=[],map=null,markers=null,parish='all',kind='all',search='',expanded=false;
+const kindNames={mlss:'NIS offices',nht:'Housing',drugServ:'Medication',healthDept:'Health departments',healthCentre:'Health centres',hospital:'Hospitals',police:'Police stations',court:'Courts',fire:'Fire stations'};
+let offices=[],map=null,markers=null,parish='all',kind='all',search='',expanded=false,selectedOffice=null;
 const path={
  accessibility:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="6" r="1.2"/><path d="M5 10h14m-7 0v7m0 0-4 4m4-4 4 4"/>',
  play:'<path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/>',
@@ -81,37 +81,66 @@ function mountMap(){
  const e=document.createElement('section');e.className='ad-directory';e.id='ad-directory';
  e.innerHTML='<div class="ad-map-heading"><span>Explore Jamaica</span><h2>Find support across the island.</h2><p>Browse listed offices by parish or service type. Open directions for a specific address.</p></div>'+
  '<div class="ad-map-tabs" role="group" aria-label="List or map"><button class="selected" data-ad-map-mode="map" aria-pressed="true" type="button">'+svg('map')+' Map</button><button type="button" data-ad-map-mode="list" aria-pressed="false">'+svg('list')+' List</button></div>'+
- '<div class="ad-filters"><label>Parish<select id="ad-parish"><option value="all">All parishes</option></select></label><label>Service<select id="ad-kind"><option value="all">All services</option><option value="mlss">NIS offices</option><option value="nht">Housing</option><option value="drugServ">Medication</option><option value="healthDept">Health department</option></select></label></div>'+
+ '<div class="ad-filters"><label>Parish<select id="ad-parish"><option value="all">All parishes</option></select></label><label>Service<select id="ad-kind"><option value="all">All services</option><option value="mlss">NIS offices</option><option value="nht">Housing</option><option value="drugServ">Medication</option><option value="healthDept">Health departments</option><option value="healthCentre">Health centres</option><option value="hospital">Hospitals</option><option value="police">Police stations</option><option value="court">Courts</option><option value="fire">Fire stations</option></select></label></div>'+
  '<label class="ad-filter-search">'+svg('search')+'<input id="ad-search" type="search" placeholder="Search agency, parish or address" aria-label="Search office directory"></label>'+
- '<div id="ad-map-panel"><div id="ad-map" aria-label="Interactive Jamaica parish map"></div><div id="ad-map-fallback" hidden>Map tiles are unavailable. Please use the searchable office list. <a href="https://www.openstreetmap.org/#map=8/18.13/-77.30" target="_blank" rel="noopener noreferrer">Open OpenStreetMap</a></div><p>Map markers show approximate parish areas, not verified office entrances. © OpenStreetMap contributors.</p></div>'+
+ '<div id="ad-map-panel"><div id="ad-map" aria-label="Interactive Jamaica parish map"></div><div id="ad-map-fallback" hidden>Map tiles are unavailable. Please use the searchable office list. <a href="https://www.openstreetmap.org/#map=8/18.13/-77.30" target="_blank" rel="noopener noreferrer">Open OpenStreetMap</a></div><p>Numbered markers show parish groups. Selecting a facility shows its verified pin when available, or a clearly labelled parish-area marker. Tap the selected marker to search Google Maps.</p></div>'+
  '<div class="ad-offices-header"><h3 id="ad-offices-title">Listed offices</h3><span role="status" aria-live="polite" id="ad-office-count">Loading…</span></div>'+
  '<div id="ad-office-list" class="ad-office-list"></div><button type="button" id="ad-more-offices" hidden>Show more offices ↓</button>'+
  '<div class="ad-directory-links"><button data-ad-nav="programmes" type="button">Programmes →</button><button data-ad-nav="categories" type="button">Categories →</button><button data-ad-nav="contacts" type="button">Contacts →</button></div>'+
- '<p class="ad-directory-note">The working guide does not confirm office GPS coordinates, availability or opening hours. Check contact details and location directly with the agency before travelling.</p>';
+ '<p class="ad-directory-note">Listings are drawn from agency directories and may not reflect recent changes. Confirm the destination, intake and opening hours before travelling. Exact pins are shown only when coordinates have been verified.</p>';
  main.prepend(e);
- fetch('data/guide-content.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+ Promise.all([fetch('data/guide-content.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch('data/service-locations.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).catch(()=>null)]).then(([data,extra])=>{
   const today=new Date().toISOString().slice(0,10);
   offices=(data.parishOffices||[]).filter(o=>o.reviewedOn<=today && o.expiresOn>=today && /^https:\/\//.test(o.sourceUrl));
-  Object.keys(coords).sort().forEach(p=>$('#ad-parish').add(new Option(p,p)));
+  offices=offices.map((o,i)=>({...o,id:'office-'+i})).concat((extra?.records||[]).filter(o=>kindNames[o.kind]&&o.parishes?.every(p=>coords[p])&&/^https:\/\//.test(o.sourceUrl)));if(!extra){const note=$('.ad-directory-note');if(note)note.textContent+=' Additional facility listings could not be loaded. Reload when online.';} Object.keys(coords).sort().forEach(p=>$('#ad-parish').add(new Option(p,p)));
   renderOffices();if($('#view-services').classList.contains('active'))loadMap();
  }).catch(()=>{$('#ad-office-count').textContent='Office directory unavailable';$('#ad-office-list').innerHTML='<p>Try the Agency Contacts directory or reload the page.</p>';});
 }
 const filtered=()=>offices.filter(o=>(parish==='all'||o.parishes.includes(parish))&&(kind==='all'||kind===o.kind)&&(!search||[...o.parishes,o.name,o.address,kindNames[o.kind]].join(' ').toLowerCase().includes(search.toLowerCase())));
-const mapUrl=o=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(o.address+', Jamaica');
+const mapUrl=o=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([o.name,o.address,...o.parishes,'Jamaica'].filter(Boolean).join(', '));
 function renderOffices(){
- const list=filtered();$('#ad-office-count').textContent=list.length+' '+(list.length===1?'office':'offices');
- $('#ad-offices-title').textContent=parish==='all'?'Offices across Jamaica':parish+' office listings';
- $('#ad-office-list').innerHTML=list.length?list.slice(0,expanded?list.length:4).map(o=>'<article class="ad-office"><span class="ad-office-type">'+esc(o.parishes.join(' / '))+' • '+esc(kindNames[o.kind])+'</span><h4>'+esc(o.name)+'</h4><p>'+svg('pin')+esc(o.address)+'</p><div class="ad-office-buttons">'+(o.phone?'<a href="tel:'+esc(o.phone.replace(/[^\d+]/g,''))+'">'+esc(o.phone)+'</a>':'')+'<a target="_blank" rel="noopener noreferrer" href="'+esc(mapUrl(o))+'">Directions ↗</a><button type="button" data-ad-zoom="'+esc(parish==='all'?o.parishes[0]:parish)+'">View parish</button></div><small><a href="'+esc(o.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Published agency listing ↗</a> · Confirm local intake and hours before travelling.</small></article>').join(''):'<p class="ad-empty">No matching offices. Clear a filter or search another parish.</p>';
+ const list=filtered();$('#ad-office-count').textContent=list.length+' '+(list.length===1?'location':'locations');
+ $('#ad-offices-title').textContent=parish==='all'?'Facilities across Jamaica':parish+' facilities';
+ $('#ad-office-list').innerHTML=list.length?list.slice(0,expanded?list.length:4).map(o=>'<article class="ad-office"><span class="ad-office-type">'+esc(o.parishes.join(' / '))+' • '+esc(kindNames[o.kind])+'</span><h4>'+esc(o.name)+'</h4><p>'+svg('pin')+esc(o.address||'Street address not published')+'</p><div class="ad-office-buttons">'+(o.phone?'<a href="tel:'+esc(o.phone.replace(/[^\d+]/g,''))+'">'+esc(o.phone)+'</a>':'')+'<a target="_blank" rel="noopener noreferrer" href="'+esc(mapUrl(o))+'">Google Maps ↗</a><button type="button" data-ad-office="'+esc(o.id)+'">Show on map</button></div><small><a href="'+esc(o.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Published agency source ↗</a> · Confirm current location and hours before travelling.</small></article>').join(''):'<p class="ad-empty">No matching offices. Clear a filter or search another parish.</p>';
  $('#ad-more-offices').hidden=expanded||list.length<=4;$('#ad-more-offices').textContent='Show all '+list.length+' offices ↓';
  refreshPins(list);
 }
+function exactPoint(o){return o.locationVerified===true&&Number.isFinite(o.latitude)&&Number.isFinite(o.longitude)&&o.latitude>=17.6&&o.latitude<=18.6&&o.longitude>=-78.5&&o.longitude<=-76? [o.latitude,o.longitude]:null;}
+function motionOK(){return document.documentElement.dataset.motion==='full'&&!matchMedia('(prefers-reduced-motion: reduce)').matches;}
 function refreshPins(list){
  if(!map||!markers)return;markers.clearLayers();
+ const active=selectedOffice&&list.find(o=>o.id===selectedOffice.id);
+ if(active){
+  const exact=exactPoint(active),point=exact||coords[active.parishes[0]];if(!point)return;
+  const title=active.name+(exact?' — open Google Maps':' — approximate parish area; open Google Maps');
+  const marker=L.marker(point,{title,alt:title,icon:L.divIcon({className:'ad-pin-marker ad-selected-marker'+(exact?'':' ad-approx-marker'),html:'<span>'+svg('pin')+'</span>',iconAnchor:[22,46],iconSize:[44,50]})});
+  marker.addTo(markers);marker.on('click',()=>window.open(mapUrl(active),'_blank','noopener,noreferrer'));
+  marker.bindTooltip(esc(active.name)+(exact?'':' · parish area only'),{direction:'top',permanent:true,offset:[0,-45]});
+  return;
+ }
  const counts={};list.forEach(o=>o.parishes.forEach(p=>{if(parish==='all'||p===parish)counts[p]=(counts[p]||0)+1}));
  for(const p of Object.keys(counts)){const point=coords[p];if(!point)continue;
-  const marker=L.marker(point,{title:'View '+p+' office listings',icon:L.divIcon({className:'ad-pin-marker',html:'<span>'+svg('pin')+'</span>',iconAnchor:[22,46],iconSize:[44,50]})});
-  marker.bindPopup('<div class="ad-map-popup"><b>'+esc(p)+'</b><span>'+counts[p]+' listed offices</span><p>Approximate parish area</p><button type="button" data-ad-pop-parish="'+esc(p)+'">View listings →</button></div>');marker.addTo(markers);
+  const marker=L.marker(point,{title:p+' — '+counts[p]+' listed facilities',icon:L.divIcon({className:'ad-pin-marker ad-group-marker',html:'<span>'+counts[p]+'</span>',iconAnchor:[18,36],iconSize:[36,38]})});
+  marker.bindPopup('<div class="ad-map-popup"><b>'+esc(p)+'</b><span>'+counts[p]+' listed facilities</span><button type="button" data-ad-pop-parish="'+esc(p)+'">View listings →</button></div>');marker.addTo(markers);
  }
+}
+function fitResults(){
+ if(!map)return;
+ const list=filtered();if(list.length===1){selectedOffice=list[0];refreshPins(list);focusSelected();return;}
+ const points=[...new Set(list.flatMap(o=>o.parishes))].map(p=>coords[p]).filter(Boolean);
+ if(points.length===1)map.setView(points[0],10,{animate:motionOK()});
+ else if(points.length>1)map.fitBounds(points,{padding:[30,35],maxZoom:10,animate:motionOK()});
+}
+function focusSelected(){
+ if(!map||!selectedOffice)return;
+ const exact=exactPoint(selectedOffice),point=exact||coords[selectedOffice.parishes[0]];if(!point)return;
+ map.invalidateSize();if(motionOK())map.flyTo(point,exact?16:10,{duration:.55});else map.setView(point,exact?16:10,{animate:false});
+}
+function selectOffice(id){
+ const o=offices.find(x=>x.id===id);if(!o)return;selectedOffice=o;
+ $('#ad-map-panel').hidden=false;$$('[data-ad-map-mode]').forEach(b=>{const yes=b.dataset.adMapMode==='map';b.classList.toggle('selected',yes);b.setAttribute('aria-pressed',String(yes));});
+ loadMap();refreshPins(filtered());focusSelected();
+ $('#ad-map-panel').scrollIntoView({block:'start',behavior:motionOK()?'smooth':'instant'});
 }
 function loadMap(){
  if(!$('#view-services')?.classList.contains('active')||$('#ad-map-panel')?.hidden)return;
@@ -119,10 +148,10 @@ function loadMap(){
  if(typeof L==='undefined'){$('#ad-map').hidden=true;$('#ad-map-fallback').hidden=false;return;}
  try{map=L.map('ad-map',{zoomAnimation:false,fadeAnimation:false,markerZoomAnimation:false,scrollWheelZoom:false,minZoom:7,maxZoom:18}).setView([18.12,-77.30],8);
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
- markers=L.layerGroup().addTo(map);refreshPins(filtered());setTimeout(()=>map.invalidateSize(),250);}
+ markers=L.layerGroup().addTo(map);refreshPins(filtered());setTimeout(()=>{map.invalidateSize();if(selectedOffice)focusSelected();else fitResults();},250);}
  catch(e){console.warn(e);$('#ad-map').hidden=true;$('#ad-map-fallback').hidden=false;}
 }
-function focusParish(p){if(p!=='all'&&!coords[p])return;parish=p;$('#ad-parish').value=p;expanded=false;renderOffices();if(map){if(p==='all')map.setView([18.12,-77.30],8);else if(document.documentElement.dataset.motion==='full')map.flyTo(coords[p],10,{duration:.6});else map.setView(coords[p],10,{animate:false});}if(p!=='all')window.MOHWGIA?.setParish?.(p);}
+function focusParish(p){if(p!=='all'&&!coords[p])return;parish=p;selectedOffice=null;$('#ad-parish').value=p;expanded=false;renderOffices();if(map){if(p==='all')map.setView([18.12,-77.30],8);else if(document.documentElement.dataset.motion==='full')map.flyTo(coords[p],10,{duration:.6});else map.setView(coords[p],10,{animate:false});}if(p!=='all')window.MOHWGIA?.setParish?.(p);fitResults();}
 function decisionSelect(){
  const native=$('#decisionSituations');if(!native||$('#ad-decision-select'))return;const b=$$('button',native);if(!b.length)return;
  const wrap=document.createElement('label');wrap.className='ad-decision-chooser';wrap.innerHTML='<span>Select a situation</span><select id="ad-decision-select" aria-label="Select a situation"><option value="">Choose a situation</option>'+b.map((v,i)=>'<option value="'+i+'">'+esc(v.textContent.trim().replace(/\s+/g,' '))+'</option>').join('')+'</select>';native.before(wrap);native.classList.add('ad-hide-decision');
@@ -152,6 +181,7 @@ function listen(){
   const m=e.target.closest('[data-ad-menu]');if(m){setMenuOpen($('#ad-menu').hidden,m);return;}
   const mode=e.target.closest('[data-ad-map-mode]');if(mode){let show=mode.dataset.adMapMode==='map';$('#ad-map-panel').hidden=!show;$$('[data-ad-map-mode]').forEach(b=>{b.classList.toggle('selected',b===mode);b.setAttribute('aria-pressed',String(b===mode));});if(show)loadMap();return;}
   const pin=e.target.closest('[data-ad-pop-parish]');if(pin){focusParish(pin.dataset.adPopParish);$('#ad-offices-title')?.scrollIntoView({block:'nearest'});return;}
+  const office=e.target.closest('[data-ad-office]');if(office){selectOffice(office.dataset.adOffice);return;}
   const zoom=e.target.closest('[data-ad-zoom]');if(zoom){$('#ad-map-panel').hidden=false;$$('[data-ad-map-mode]').forEach(b=>b.classList.toggle('selected',b.dataset.adMapMode==='map'));loadMap();focusParish(zoom.dataset.adZoom);$('#ad-map-panel').scrollIntoView({block:'start',behavior:document.documentElement.dataset.motion==='full'?'smooth':'instant'});return;}
   if(e.target.closest('#ad-more-offices')){expanded=true;renderOffices();return;}
   if(e.target.closest('[data-ad-video-close]')){$('#ad-video-dialog')?.close();}
@@ -159,8 +189,8 @@ function listen(){
  $('#ad-video-dialog')?.addEventListener('click',e=>{if(e.target===$('#ad-video-dialog'))e.target.close();});
  $('#ad-video-dialog')?.addEventListener('close',()=>$('#ad-video')?.pause());
  $('#ad-parish')?.addEventListener('change',e=>focusParish(e.target.value));
- $('#ad-kind')?.addEventListener('change',e=>{kind=e.target.value;expanded=false;renderOffices();});
- $('#ad-search')?.addEventListener('input',e=>{search=e.target.value.trim();expanded=false;renderOffices();});
+ $('#ad-kind')?.addEventListener('change',e=>{kind=e.target.value;selectedOffice=null;expanded=false;renderOffices();fitResults();});
+ $('#ad-search')?.addEventListener('input',e=>{search=e.target.value.trim();selectedOffice=null;expanded=false;renderOffices();fitResults();});
  window.addEventListener('hashchange',state);
  window.addEventListener('resize',()=>{if(map&&$('#view-services')?.classList.contains('active'))map.invalidateSize();});
  const v=$('#view-services');if(v)new MutationObserver(()=>{if(v.classList.contains('active'))loadMap();}).observe(v,{attributes:true,attributeFilter:['class']});
