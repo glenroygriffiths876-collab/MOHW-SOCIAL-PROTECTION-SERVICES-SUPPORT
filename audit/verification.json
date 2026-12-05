@@ -4060,32 +4060,49 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "c7bef86f4d2a"
+      "legal-20261205-01",
+      "legal-20261205-02"
     ],
     "publishedClaims": [
       {
         "field": "scope",
-        "value": "PIOJ identifies an MLSS service for industrial relations.",
-        "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
-        "locator": "Labour Relations Department",
-        "reviewedOn": "2026-11-28",
-        "expiresOn": "2027-02-26"
+        "value": "Employment dispute guidance and conciliation, including dismissal and pay concerns. Unresolved disputes may be referred by the Minister to the Industrial Disputes Tribunal.",
+        "sourceUrl": "https://www.mlss.gov.jm/?s=redundancy",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       },
       {
-        "field": "registryName",
-        "value": "Labour Division/Labour Relations Department",
-        "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
-        "locator": "Labour Relations Department",
-        "reviewedOn": "2026-11-29",
-        "expiresOn": "2027-02-26"
+        "field": "application",
+        "value": "Contact Labour promptly and ask how to formally report the dispute; retain employment records and relevant communications if safe.",
+        "sourceUrl": "https://www.mlss.gov.jm/?s=redundancy",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       },
       {
-        "field": "listedProvider",
-        "value": "PIOJ lists Ministry of Labour and Social Security (MLSS) for this entry. Confirm the current responsible office.",
-        "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
-        "locator": "Labour Relations Department",
-        "reviewedOn": "2026-11-29",
-        "expiresOn": "2027-02-26"
+        "field": "agency",
+        "value": "Ministry of Labour and Social Security – Labour Division",
+        "sourceUrl": "https://www.mlss.gov.jm/?s=redundancy",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Government dispute-resolution referral; ask about fees and deadlines.",
+        "sourceUrl": "https://www.mlss.gov.jm/?s=redundancy",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-922-9500",
+        "sourceUrl": "https://www.mlss.gov.jm/community/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       }
     ],
     "unconfirmedFields": [
@@ -4112,11 +4129,13 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ],
-    "reviewedOn": "2026-11-29",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
+    "reviewedOn": "2026-12-05",
+    "reason": "Published evidence only; no operational confirmation.",
+    "reviewDueOn": "2027-03-05",
     "recordType": "service-pathway"
   },
   {
@@ -4402,32 +4421,57 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "c7bef86f4d2a"
+      "legal-20261205-03",
+      "legal-20261205-04"
     ],
     "publishedClaims": [
       {
         "field": "scope",
-        "value": "PIOJ lists a land tenure intervention administered by the National Land Agency.",
-        "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
-        "locator": "Land Administration and Management Programme",
-        "reviewedOn": "2026-11-28",
-        "expiresOn": "2027-02-26"
+        "value": "Land registration and titling information; the NLA is not a substitute for independent legal advice in a contested ownership dispute.",
+        "sourceUrl": "https://www.nla.gov.jm/land-titling",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       },
       {
-        "field": "registryName",
-        "value": "Land Administration and Management Programme",
-        "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
-        "locator": "Land Administration and Management Programme",
-        "reviewedOn": "2026-11-29",
-        "expiresOn": "2027-02-26"
+        "field": "application",
+        "value": "Contact the NLA for the appropriate land title pathway and consult an attorney about contested land ownership.",
+        "sourceUrl": "https://www.nla.gov.jm/land-titling",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       },
       {
-        "field": "listedProvider",
-        "value": "PIOJ lists National Land Agency for this entry. Confirm the current responsible office.",
-        "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
-        "locator": "Land Administration and Management Programme",
-        "reviewedOn": "2026-11-29",
-        "expiresOn": "2027-02-26"
+        "field": "agency",
+        "value": "National Land Agency",
+        "sourceUrl": "https://www.nla.gov.jm/land-titling",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Land registration may incur fees; confirm current charges.",
+        "sourceUrl": "https://www.nla.gov.jm/land-titling",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-750-5263",
+        "sourceUrl": "https://nla.gov.jm/contact-us",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "email",
+        "value": "asknla@nla.gov.jm",
+        "sourceUrl": "https://nla.gov.jm/contact-us",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       }
     ],
     "unconfirmedFields": [
@@ -4454,11 +4498,13 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ],
-    "reviewedOn": "2026-11-29",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
+    "reviewedOn": "2026-12-05",
+    "reason": "Published evidence only; no operational confirmation.",
+    "reviewDueOn": "2027-03-05",
     "recordType": "service-pathway"
   },
   {
@@ -4467,17 +4513,57 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "3e8ac9862e19",
-      "17fe7084db50"
+      "legal-20261205-05",
+      "legal-20261205-06"
     ],
     "publishedClaims": [
       {
         "field": "scope",
-        "value": "The government portal lists legal consultations and representation through the Legal Aid Council.",
-        "sourceUrl": "https://www.gov.jm/government-services",
-        "locator": "Legal Aid Council",
-        "reviewedOn": "2026-11-28",
-        "expiresOn": "2027-02-26"
+        "value": "Free public legal advice; criminal representation for eligible people of limited means. Free civil representation is not guaranteed.",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Call 888-JUSTICE for advice and assessment. If detained, request duty counsel at the police station; for a court matter ask the court office or Council about legal aid.",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Legal Aid Council",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Free advice; criminal representation subject to eligibility and exclusions.",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "888-587-8423",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "eligibility",
+        "value": "Duty counsel is available to detained persons, including those accused of excepted offences; court representation has separate criteria.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/duty-council-assignments",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       }
     ],
     "unconfirmedFields": [
@@ -4504,11 +4590,13 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ],
-    "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
+    "reviewedOn": "2026-12-05",
+    "reason": "Published evidence only; no operational confirmation.",
+    "reviewDueOn": "2027-03-05",
     "recordType": "service-pathway"
   },
   {
@@ -4517,17 +4605,49 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "3e8ac9862e19",
-      "ab87ff71750f"
+      "legal-20261205-07",
+      "legal-20261205-08"
     ],
     "publishedClaims": [
       {
         "field": "scope",
-        "value": "The Ministry’s justice charter lists restorative justice among its programmes.",
-        "sourceUrl": "https://moj.gov.jm/sites/default/files/publication/documnet/CITIZENS%20CHARTER%20BOOKLET%202024.pdf",
-        "locator": "Restorative Justice",
-        "reviewedOn": "2026-11-28",
-        "expiresOn": "2027-02-26"
+        "value": "Facilitated restorative justice for suitable disputes or offences; not emergency protection or independent legal representation.",
+        "sourceUrl": "https://moj.gov.jm/restorative-justice",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Contact the justice ministry to ask about suitability and a local centre. Do not use mediation as a substitute for safety in an abusive situation.",
+        "sourceUrl": "https://moj.gov.jm/restorative-justice",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Ministry of Justice and Constitutional Affairs",
+        "sourceUrl": "https://moj.gov.jm/restorative-justice",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Confirm programme arrangements.",
+        "sourceUrl": "https://moj.gov.jm/restorative-justice",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "888-587-8423",
+        "sourceUrl": "https://moj.gov.jm/get-in-touch",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       }
     ],
     "unconfirmedFields": [
@@ -4554,11 +4674,13 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ],
-    "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
+    "reviewedOn": "2026-12-05",
+    "reason": "Published evidence only; no operational confirmation.",
+    "reviewDueOn": "2027-03-05",
     "recordType": "service-pathway"
   },
   {
@@ -4617,17 +4739,49 @@
     "origin": "supplementary",
     "status": "partially-verified",
     "sourceIds": [
-      "3e8ac9862e19",
-      "ab87ff71750f"
+      "legal-20261205-09",
+      "legal-20261205-08"
     ],
     "publishedClaims": [
       {
         "field": "scope",
-        "value": "The government portal provides a route to information about expungement of criminal records.",
-        "sourceUrl": "https://moj.gov.jm/sites/default/files/publication/documnet/CITIZENS%20CHARTER%20BOOKLET%202024.pdf",
-        "locator": "Expungement",
-        "reviewedOn": "2026-11-28",
-        "expiresOn": "2027-02-26"
+        "value": "Application to have eligible criminal convictions expunged after applicable rehabilitation periods. Approval is not guaranteed.",
+        "sourceUrl": "https://moj.gov.jm/expungement-criminal-records",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Consult the official form and eligibility guidance; contact the ministry for clarification.",
+        "sourceUrl": "https://moj.gov.jm/expungement-criminal-records",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Ministry of Justice and Constitutional Affairs",
+        "sourceUrl": "https://moj.gov.jm/expungement-criminal-records",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Confirm current application requirements and fees.",
+        "sourceUrl": "https://moj.gov.jm/expungement-criminal-records",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "888-587-8423",
+        "sourceUrl": "https://moj.gov.jm/get-in-touch",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
       }
     ],
     "unconfirmedFields": [
@@ -4654,11 +4808,13 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ],
-    "reviewedOn": "2026-11-28",
-    "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
-    "reviewDueOn": "2027-02-26",
+    "reviewedOn": "2026-12-05",
+    "reason": "Published evidence only; no operational confirmation.",
+    "reviewDueOn": "2027-03-05",
     "recordType": "service-pathway"
   },
   {
@@ -14732,5 +14888,1177 @@
     "reviewedOn": "2026-11-28",
     "reviewDueOn": "2026-12-28",
     "recordType": "service-pathway"
+  },
+  {
+    "id": "jm-sp-0264",
+    "name": "Legal Aid Council – duty counsel for arrest and detention",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-06",
+      "legal-20261205-05"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Duty counsel for people detained or charged, including excepted offences. This is distinct from ongoing court representation.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/duty-council-assignments",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Ask the police station for duty counsel immediately. Relatives may contact the Council to ask how to obtain assistance.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/duty-council-assignments",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Legal Aid Council",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/duty-council-assignments",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Duty counsel scheme; ask about separate court representation eligibility.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/duty-council-assignments",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "888-587-8423",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0265",
+    "name": "Legal Aid Council – Mobile Justice Unit",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-10",
+      "legal-20261205-05"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Mobile legal consultation outreach. Dates and venues change; consult the current schedule.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/mobile-unit-schedule",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Call the Council before travelling to confirm the next clinic or telephone advice.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/mobile-unit-schedule",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Legal Aid Council",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/mobile-unit-schedule",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Free public legal advice; do not assume free representation.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/mobile-unit-schedule",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-948-6999",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/mobile-unit-schedule",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "888-587-8423",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0266",
+    "name": "Kingston Legal Aid Clinic",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-11",
+      "legal-20261205-05"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Court-listed legal assistance clinic. Ask about the types of matters accepted, current consultation fees and any means-tested assistance.",
+        "sourceUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Contact the Legal Aid Council for current clinic contact and intake arrangements before travelling.",
+        "sourceUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Kingston Legal Aid Clinic",
+        "sourceUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Fees and eligibility not confirmed; free representation is not guaranteed.",
+        "sourceUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "referral",
+        "value": "For current clinic numbers and intake, call the Legal Aid Council at 888-587-8423.",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0267",
+    "name": "Montego Bay Legal Aid Clinic",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-11",
+      "legal-20261205-05"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Court-listed legal assistance clinic. Ask about the types of matters accepted, current consultation fees and any means-tested assistance.",
+        "sourceUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Contact the Legal Aid Council for current clinic contact and intake arrangements before travelling.",
+        "sourceUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Montego Bay Legal Aid Clinic",
+        "sourceUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Fees and eligibility not confirmed; free representation is not guaranteed.",
+        "sourceUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "referral",
+        "value": "For current clinic numbers and intake, call the Legal Aid Council at 888-587-8423.",
+        "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0268",
+    "name": "Norman Manley Law School Legal Aid Clinic",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-12"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Supervised law students assist accepted clients with legal matters, document preparation and court work. A means test, case suitability and capacity assessment apply.",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Arrange an initial interview. New clients are normally accepted January–March and October–November; urgent or advanced cases may not be accepted.",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Norman Manley Law School Legal Aid Clinic",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "applicationLocation",
+        "value": "18 Gibraltar Hall Road, Mona, Kingston 7. Mon–Thu 8:30am–4:30pm; Fri 8:30am–4pm.",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Means-tested assistance; current fees and acceptance must be confirmed.",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-648-9140",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-648-5835",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "email",
+        "value": "legalaidclinic@nmlscle.com",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "whatsapp",
+        "value": "876-503-8885",
+        "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0269",
+    "name": "Justice centres – legal advice referral",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-13",
+      "legal-20261205-08"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Justice centres can connect people with Legal Aid Council consultations; confirm local access and current arrangements.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/latest-news/legal-aid-council-facilitating-consultations-telephone",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Call the national justice line for the appropriate parish centre or telephone consultation.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/latest-news/legal-aid-council-facilitating-consultations-telephone",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Ministry of Justice and Constitutional Affairs",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/latest-news/legal-aid-council-facilitating-consultations-telephone",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Free legal advice through the Council; other services may have separate conditions.",
+        "sourceUrl": "https://legalaidcouncil.moj.gov.jm/latest-news/legal-aid-council-facilitating-consultations-telephone",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "888-587-8423",
+        "sourceUrl": "https://moj.gov.jm/get-in-touch",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0270",
+    "name": "Family Court – maintenance, custody and protection orders",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-14",
+      "legal-20261205-15"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Court application guidance for family matters, including maintenance, custody and domestic violence protection or occupation order enquiries. Court staff cannot act as your lawyer.",
+        "sourceUrl": "https://www.supremecourt.gov.jm/content/frequently-asked-questions",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Contact the appropriate Family Court or Parish Court office for application procedures. If threatened or unsafe, seek emergency protection first.",
+        "sourceUrl": "https://www.supremecourt.gov.jm/content/frequently-asked-questions",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Court Administration Division",
+        "sourceUrl": "https://www.supremecourt.gov.jm/content/frequently-asked-questions",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Ask the court about applicable fees and any legal assistance.",
+        "sourceUrl": "https://www.supremecourt.gov.jm/content/frequently-asked-questions",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "referral",
+        "value": "Use the Family Court directory to find the relevant parish office; Kingston/St Andrew, St James, Hanover and Westmoreland telephone listings are included.",
+        "sourceUrl": "https://cad.gov.jm/family-courts/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0271",
+    "name": "Rent Services Unit / Rent Assessment Board",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-16",
+      "legal-20261205-17"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Guidance and dispute resolution for landlords and tenants, including arrears, deposits and illegal rent increases. Not a guarantee of representation or an immediate halt to eviction.",
+        "sourceUrl": "https://megid.gov.jm/landlords-and-tenants-encouraged-to-seek-help-early-in-disputes/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Contact the Unit early. Ask about the dispute procedure and applicable jurisdiction; seek legal advice promptly if there is a court notice or lockout.",
+        "sourceUrl": "https://megid.gov.jm/landlords-and-tenants-encouraged-to-seek-help-early-in-disputes/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Rent Services Unit",
+        "sourceUrl": "https://megid.gov.jm/landlords-and-tenants-encouraged-to-seek-help-early-in-disputes/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "applicationLocation",
+        "value": "25 Dominica Drive, Kingston. Hearings also reported in St. James, Westmoreland, St. Ann and Clarendon.",
+        "sourceUrl": "https://megid.gov.jm/landlords-and-tenants-encouraged-to-seek-help-early-in-disputes/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Confirm any applicable fees.",
+        "sourceUrl": "https://megid.gov.jm/landlords-and-tenants-encouraged-to-seek-help-early-in-disputes/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-352-3514",
+        "sourceUrl": "https://rentassessmentboardjm.com/contact/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-352-3558",
+        "sourceUrl": "https://rentassessmentboardjm.com/contact/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "email",
+        "value": "rentboard@megjc.gov.jm",
+        "sourceUrl": "https://rentassessmentboardjm.com/contact/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0272",
+    "name": "INDECOM – security force misconduct complaints",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-18",
+      "legal-20261205-19"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Independent investigation of complaints within INDECOM's remit concerning security forces and specified state agents. Not a general legal representation service.",
+        "sourceUrl": "https://www.indecom.gov.jm/report-an-incident",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Call or submit an incident report; follow the Commission's guidance about giving a formal statement.",
+        "sourceUrl": "https://www.indecom.gov.jm/report-an-incident",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "INDECOM",
+        "sourceUrl": "https://www.indecom.gov.jm/report-an-incident",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Complaint pathway; not a private attorney service.",
+        "sourceUrl": "https://www.indecom.gov.jm/report-an-incident",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-968-1932",
+        "sourceUrl": "https://www.indecom.gov.jm/contact-us",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-968-8875",
+        "sourceUrl": "https://www.indecom.gov.jm/contact-us",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "email",
+        "value": "info@indecom.gov.jm",
+        "sourceUrl": "https://www.indecom.gov.jm/contact-us",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "whatsapp",
+        "value": "876-553-0000",
+        "sourceUrl": "https://www.indecom.gov.jm/contact-us",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0273",
+    "name": "Jamaicans for Justice – human rights legal support",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-20",
+      "legal-20261205-21"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Pro bono advice primarily for low-income and marginalised people, human rights legal assistance and selected litigation, particularly involving public authorities.",
+        "sourceUrl": "https://jamaicansforjustice.org/redress-and-legal-services/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Contact JFJ through its office to submit a complaint and request assessment. Representation depends on case acceptance.",
+        "sourceUrl": "https://jamaicansforjustice.org/redress-and-legal-services/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Jamaicans for Justice",
+        "sourceUrl": "https://jamaicansforjustice.org/redress-and-legal-services/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Pro bono advice; representation not guaranteed.",
+        "sourceUrl": "https://jamaicansforjustice.org/redress-and-legal-services/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-615-5023",
+        "sourceUrl": "https://jamaicansforjustice.org/contact-us/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-755-4524",
+        "sourceUrl": "https://jamaicansforjustice.org/contact-us/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "whatsapp",
+        "value": "876-322-8205",
+        "sourceUrl": "https://jamaicansforjustice.org/contact-us/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0274",
+    "name": "JCPD – disability discrimination complaints",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-22",
+      "legal-20261205-23",
+      "directory-be0ee7524d59"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Disability discrimination complaints, investigation and conciliation, with referral to the Disabilities Rights Tribunal where appropriate.",
+        "sourceUrl": "https://jcpd.gov.jm/disability-rights/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Contact JCPD to lodge a complaint and ask about the applicable process.",
+        "sourceUrl": "https://jcpd.gov.jm/disability-rights/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Jamaica Council for Persons with Disabilities",
+        "sourceUrl": "https://jcpd.gov.jm/disability-rights/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Rights complaint pathway; confirm any applicable requirements.",
+        "sourceUrl": "https://jcpd.gov.jm/disability-rights/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-515-9069",
+        "sourceUrl": "https://jis.gov.jm/jcpd-head-office-relocation-under-way",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "email",
+        "value": "jcpd@jcpd.gov.jm",
+        "sourceUrl": "https://jis.gov.jm/jcpd-head-office-relocation-under-way",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "whatsapp",
+        "value": "876-447-0444",
+        "sourceUrl": "https://jcpd.gov.jm/contact/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0275",
+    "name": "Consumer Affairs Commission – consumer complaint resolution",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-24",
+      "legal-20261205-25"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Consumer complaint assistance and dispute resolution for goods and services within the Commission's remit.",
+        "sourceUrl": "https://www.consumeraffairsjamaica.gov.jm/portal/index.php/63-complaints",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Complain to the seller first if appropriate; if unresolved, submit a complaint to the Commission.",
+        "sourceUrl": "https://www.consumeraffairsjamaica.gov.jm/portal/index.php/63-complaints",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Consumer Affairs Commission",
+        "sourceUrl": "https://www.consumeraffairsjamaica.gov.jm/portal/index.php/63-complaints",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Complaint resolution, not private legal representation.",
+        "sourceUrl": "https://www.consumeraffairsjamaica.gov.jm/portal/index.php/63-complaints",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "phone",
+        "value": "876-906-5425",
+        "sourceUrl": "https://jis.gov.jm/features/cac-encourages-consumers-to-be-aware-of-their-basic-rights/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0276",
+    "name": "Administrator-General’s Department – intestate estate enquiries",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-26"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Estate administration assistance within the statutory remit, particularly estates involving minors when a parent dies without a will.",
+        "sourceUrl": "https://agd.gov.jm/app/uploads/2026/10/agd-eight-steps-to-helping-children-when-parents-die-without-a-will/index.html",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Obtain a Particulars form from the department in Kingston or Montego Bay and ask about your circumstances. Seek legal advice for contested inheritance.",
+        "sourceUrl": "https://agd.gov.jm/app/uploads/2026/10/agd-eight-steps-to-helping-children-when-parents-die-without-a-will/index.html",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Administrator-General’s Department",
+        "sourceUrl": "https://agd.gov.jm/app/uploads/2026/10/agd-eight-steps-to-helping-children-when-parents-die-without-a-will/index.html",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "cost",
+        "value": "Estate administration may involve fees; confirm with the department.",
+        "sourceUrl": "https://agd.gov.jm/app/uploads/2026/10/agd-eight-steps-to-helping-children-when-parents-die-without-a-will/index.html",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0277",
+    "name": "JASL – HIV-related discrimination and human rights",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-27"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "HIV-related discrimination enquiry and rights support through JASL. Contact its human rights team; case acceptance and representation are not guaranteed.",
+        "sourceUrl": "https://jasforlife.org/contact-us/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Jamaica AIDS Support for Life",
+        "sourceUrl": "https://jasforlife.org/contact-us/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Use the published human rights email or ask the treatment team for a confidential referral.",
+        "sourceUrl": "https://jasforlife.org/contact-us/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "email",
+        "value": "Humanrights@jasforlife.org",
+        "sourceUrl": "https://jasforlife.org/contact-us/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0278",
+    "name": "UNHCR – asylum information and referral in Jamaica",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-28"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Information about the Jamaican government asylum procedure and possible local referral organisations. UNHCR does not decide the claim.",
+        "sourceUrl": "https://help.unhcr.org/caribbean/asylum/local-government/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "UNHCR",
+        "sourceUrl": "https://help.unhcr.org/caribbean/asylum/local-government/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Use the Jamaica instructions and official UNHCR contact link on the published page. Do not send sensitive identifying details through Gia.",
+        "sourceUrl": "https://help.unhcr.org/caribbean/asylum/local-government/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
+  },
+  {
+    "id": "jm-sp-0279",
+    "name": "JCF Domestic Violence Intervention Centres",
+    "origin": "supplementary",
+    "status": "partially-verified",
+    "sourceIds": [
+      "legal-20261205-29"
+    ],
+    "publishedClaims": [
+      {
+        "field": "scope",
+        "value": "Police domestic violence intervention and referral; not legal representation. Call police 119 if there is immediate danger and it is safe to do so.",
+        "sourceUrl": "https://jcf.gov.jm/domestic-violence-intervention-centers/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "agency",
+        "value": "Jamaica Constabulary Force",
+        "sourceUrl": "https://jcf.gov.jm/domestic-violence-intervention-centers/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      },
+      {
+        "field": "application",
+        "value": "Use the published intervention centre directory or seek help from police. Ask the court office about protection orders when safe.",
+        "sourceUrl": "https://jcf.gov.jm/domestic-violence-intervention-centers/",
+        "locator": "Provider or official government service information",
+        "reviewedOn": "2026-12-05",
+        "expiresOn": "2027-03-05"
+      }
+    ],
+    "unconfirmedFields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ],
+    "reviewedOn": "2026-12-05",
+    "reviewDueOn": "2027-03-05",
+    "recordType": "service-pathway",
+    "reason": "Published evidence only; no operational confirmation."
   }
 ]
