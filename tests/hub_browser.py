@@ -68,6 +68,55 @@ async def exercise(browser, base, size, axe):
         return dict(http=resp.status, version=browser.version,
                     video_paused=await loc("#gia-inline-video").evaluate("v=>v.paused"),
                     video_autoplay=await loc("#gia-inline-video").evaluate("v=>v.autoplay"))
+    async def adaptive():
+        await visible("#ae-home .ae-role-card")
+        assert await page.locator("#ae-home .ae-role-card").count() == 2
+        await scan("adaptive-welcome")
+        await click("#ae-home .ae-role-card:first-child")
+        assert await loc("#ae-home h1").inner_text() == "What do you need help with?"
+        assert await page.locator("#ae-home .ae-need:visible").count() == 6
+        assert await page.evaluate("sessionStorage.getItem('mohw-interface-role')") == "client"
+        await scan("adaptive-citizen")
+        await click(".ae-top .ae-urgent")
+        await visible("#ae-emergency[open] a[href='tel:119']")
+        await click("#ae-emergency button:last-child")
+        await page.get_by_role("button",name="Create my support plan",exact=True).click()
+        await visible("#choices")
+        assert await loc("#choices input[value='food']").is_visible()
+        assert not await loc("#parish").is_visible()
+        await loc("#choices input[value='food']").check()
+        await page.get_by_role("button",name="Next",exact=True).click()
+        await visible("#parish")
+        await loc("#parish").select_option("Hanover")
+        await page.get_by_role("button",name="Next",exact=True).click()
+        await loc("#age").select_option("family")
+        await page.get_by_role("button",name="Next",exact=True).click()
+        await loc("#urgency").select_option("routine")
+        await click("#generate")
+        await visible("#result")
+        assert "PATH" in await loc("#content").inner_text()
+        await click("#reset")
+        assert not await loc("#result").is_visible()
+        await page.goto(base, wait_until="domcontentloaded")
+        await visible("#ae-switch")
+        page.once("dialog",lambda dialog: dialog.accept())
+        await click("#ae-switch")
+        await visible("#ae-home .ae-role-card")
+        await click("#ae-home .ae-role-card:nth-child(2)")
+        assert await page.locator("#ae-home .ae-task:visible").count() == 6
+        await scan("adaptive-professional")
+        await page.get_by_role("button",name="Assess support needs",exact=False).click()
+        await visible("#choices")
+        assert await loc("h1").inner_text() == "Assess support needs"
+        assert await loc("#parish").is_visible()
+        await page.goto(base,wait_until="domcontentloaded")
+        await visible("#ae-switch")
+        page.once("dialog",lambda dialog: dialog.accept())
+        await click("#ae-switch")
+        await visible("#ae-home .ae-role-card")
+        await page.get_by_role("button",name="Browse all sections instead").click()
+        await visible("#ad-home .ad-home-tiles")
+        return "Citizen plan, urgent help, role switching, professional screening, legacy navigation"
     async def goto(name):
         # Use the real visible home link, then the selected homepage tile.
         if not await loc("#ad-home").is_visible():
@@ -200,6 +249,12 @@ async def exercise(browser, base, size, axe):
         return dict(filename=download.suggested_filename,bytes=path.stat().st_size)
     await trial("home",home)
     if checks[0]["passed"]:
+        await trial("adaptive experience",adaptive)
+        if not checks[-1]["passed"]:
+            # Recover original browsing for independent regression checks, without hiding adaptive failures.
+            await page.goto(base,wait_until="domcontentloaded")
+            await page.evaluate("sessionStorage.setItem('mohw-interface-role','browse')")
+            await page.reload(wait_until="domcontentloaded")
         for label,fun in [("home accessibility",lambda:scan("home")),("main menu",menu),
                 ("feedback dialog",feedback),("share dialog",share),("Gia dialog",gia),
                 ("accessibility settings, keyboard, board",access)]:
