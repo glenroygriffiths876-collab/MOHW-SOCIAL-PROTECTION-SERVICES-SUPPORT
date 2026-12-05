@@ -168,14 +168,14 @@ html.ad-preview.p2-contrast #p2-access-dialog .ax-size button[aria-pressed=true]
 <script>
 (function(){
 const b=document.getElementById('gia-floating-global');
-b.addEventListener('click',()=>{if(window.MOHWGIA?.open)window.MOHWGIA.open();else document.getElementById('gia2Launcher')?.click()});
+b.addEventListener('click',()=>{window.MOHWAudio?.stop();window.speechSynthesis?.cancel();document.querySelectorAll('video,audio').forEach(m=>m.pause());if(window.MOHWGIA?.open)window.MOHWGIA.open();else document.getElementById('gia2Launcher')?.click()});
 function mount(){
 const hero=document.querySelector('#ad-home .ad-hero');if(!hero)return false;
 hero.classList.add('gia-inline-hero');hero.replaceChildren();
-const v=document.createElement('video');v.id='gia-inline-video';v.src='assets/gia-introduction.mp4';v.controls=true;v.playsInline=true;v.preload='auto';v.loop=false;v.setAttribute('aria-label','Gia welcome video');hero.append(v);const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');v.autoplay=!reducedMotion.matches;v.muted=true;reducedMotion.addEventListener('change',e=>{if(e.matches){v.autoplay=false;v.pause()}});
-let seen=false;
-function playFirst(){if(reducedMotion.matches||seen||!['','#about'].includes(location.hash))return;seen=true;v.muted=false;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{});const s=document.createElement('button');s.id='gia-inline-sound';s.type='button';s.textContent='Enable sound';s.onclick=()=>{v.muted=false;v.play().catch(()=>{});s.remove()};hero.append(s)});}
-v.addEventListener('ended',()=>{v.muted=true;document.getElementById('gia-inline-sound')?.remove()});
+const v=document.createElement('video');v.id='gia-inline-video';v.src='assets/gia-introduction.mp4';v.controls=true;v.playsInline=true;v.preload='metadata';v.loop=false;v.setAttribute('aria-label','Gia welcome video');hero.append(v);const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');v.autoplay=false;v.muted=true;reducedMotion.addEventListener('change',e=>{if(e.matches){v.autoplay=false;v.pause()}});
+let seen=false;try{seen=localStorage.getItem('mohw-gia-intro-seen')==='1'}catch{}
+const listen=document.createElement('button');listen.id='gia-inline-sound';listen.type='button';listen.textContent='Listen to GIA';listen.onclick=()=>{window.MOHWAudio?.stop();window.speechSynthesis?.cancel();v.muted=false;if(v.ended)v.currentTime=0;v.play().catch(()=>{});listen.hidden=true};hero.append(listen);v.addEventListener('pause',()=>{listen.hidden=false;listen.textContent=v.ended?'Replay GIA':'Listen to GIA'});function playFirst(){if(seen||!['','#about'].includes(location.hash))return;seen=true;try{localStorage.setItem('mohw-gia-intro-seen','1')}catch{}if(reducedMotion.matches)return;v.muted=true;v.play().catch(()=>{})}
+v.addEventListener('ended',()=>{v.muted=true;listen.hidden=false;listen.textContent='Replay GIA'});
 window.addEventListener('hashchange',()=>{if(!['','#about'].includes(location.hash))v.pause();else playFirst()});playFirst();return true;
 }
 document.addEventListener('DOMContentLoaded',()=>{if(mount())return;const o=new MutationObserver(()=>{if(mount())o.disconnect()});o.observe(document.body,{childList:true,subtree:true})},{once:true});
