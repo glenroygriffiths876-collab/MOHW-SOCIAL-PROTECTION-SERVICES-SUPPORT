@@ -1,4 +1,4 @@
-const CACHE='mohw-social-support-hub-8';
+const CACHE='mohw-social-support-hub-9';
 const shell=[
   "./",
   "index.html",
@@ -49,7 +49,8 @@ const shell=[
 ];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
- await cache.addAll(shell);
+ // Missing optional assets must never prevent the security update from activating.
+ await Promise.allSettled(shell.map(async path=>{const request=new Request(new URL(path,self.location.href),{cache:'reload'});const response=await fetch(request);if(response.ok)await cache.put(request,response)}));
  await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
@@ -59,7 +60,7 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
 self.addEventListener('message',event=>{if(event.data==='SPH_REVIEW_CACHE_CHECK')event.ports[0]?.postMessage('SPH_REVIEW_CACHE_SAFE_V1')});
 self.addEventListener('fetch',event=>{
  const request=event.request,url=new URL(request.url);
- if(url.pathname.startsWith('/review-api/')||url.pathname.endsWith('/review.html')||url.searchParams.get('review')==='1'||request.cache==='no-store')return;
+ if(url.pathname.startsWith('/review-api/')||url.pathname.endsWith('/review.html')||url.pathname.endsWith('/assets/stakeholder-review.js')||url.searchParams.get('review')==='1'||request.cache==='no-store')return;
  if(request.method!=='GET'||url.origin!==self.location.origin||request.headers.has('range')||url.pathname.endsWith('.mp4'))return;
  event.respondWith((async()=>{
   const cache=await caches.open(CACHE);
