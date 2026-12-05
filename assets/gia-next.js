@@ -404,7 +404,7 @@
   let cloudConsent=false;
   let aiEpoch=0;
   function viewHome(){
-    const prompt={services:"Which service or parish would you like help with?",referrals:"What kind of support are you preparing a referral for?",decision:"What would you like help choosing?",manual:"What support would you like to look up in the directory?"}[document.documentElement.dataset.adPage];
+    const prompt={services:"Which service or parish would you like help with?",referrals:"What kind of support are you preparing a referral for?",decision:"What would you like help choosing?",manual:"What support would you like to look up in the directory?"}[document.documentElement?.dataset?.adPage];
 
     return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (prompt || (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?"))+'</p></div>'+searchForm()+
       '<p class="gia2-simple-privacy">Type a general question without names or identifying details. Typed questions stay in this tab.</p>'+

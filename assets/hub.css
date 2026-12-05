@@ -99,3 +99,9 @@ html.p2-xlarge #ad-header .ad-wordmark{display:none!important}
 html.p2-xlarge #ae-home .ae-role-card{grid-template-columns:minmax(0,1fr)!important}
 html.p2-xlarge #ae-home .ae-role-card img{display:none}
 @media(max-width:600px){html.p2-xlarge #cr-services .cr-tabs,html.p2-xlarge #cr-referral .flagship-stage-map,html.p2-xlarge .ae-grid {grid-template-columns:minmax(0,1fr)!important}}
+html.ad-preview #main {min-height:calc(100svh - 4.6rem)!important}
+html.ad-preview #ad-header .ad-logo {aspect-ratio:3 / 1;object-fit:contain!important}
+html.ad-preview body #main{min-height:100svh!important}
+html.ad-preview body #gia-floating-global {width:3.5rem!important;height:3.5rem!important}
+
+::highlight(hub-reading-word){background:#153e4b;color:white;text-decoration:underline}

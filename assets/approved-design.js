@@ -40,9 +40,6 @@ function action(type){if(type==='gia'){if(window.MOHWGIA?.open)window.MOHWGIA.op
  const native=$('#guideActionDock [data-action="'+(type==='report'?'issue':type)+'"]');native?.click();
 }
 function mountHeader(){
- const h=document.createElement('header');h.className='ad-header';h.id='ad-header';
- h.innerHTML='<div class="ad-header-line"><a class="ad-brand" href="#about" data-ad-nav="about"><img src="assets/mohw-official-logo.png" alt="Ministry of Health & Wellness" class="ad-logo"><i aria-hidden="true"></i><span class="ad-wordmark">MOHW<strong>Social Support</strong></span></a><nav class="ad-desktop-nav" aria-label="Main pages">'+[['about','Home'],['services','Find Services'],['referrals','Referrals'],['decision','Decision Guide'],['manual','Manual']].map(([k,t])=>'<button type="button" data-ad-nav="'+k+'">'+t+'</button>').join('')+'</nav><div class="ad-header-buttons"><button type="button" class="ad-access" data-ad-action="access" aria-label="Accessibility and listening">'+svg('accessibility')+'</button><button class="ad-menu-button" type="button" data-ad-menu aria-label="More sections" aria-expanded="false">'+svg('menu')+'</button></div></div><nav id="ad-menu" class="ad-menu" aria-label="All guide sections" hidden>'+views.map(k=>'<button type="button" data-ad-nav="'+k+'">'+names[k]+' →</button>').join('')+'</nav>';
- document.querySelector('.topline').before(h);
  const back=document.createElement('nav');back.className='ad-backbar';back.id='ad-backbar';back.hidden=true;back.innerHTML='<button data-ad-nav="about" type="button">‹ Home</button><strong id="ad-page-name">Guide</strong><button type="button" data-ad-menu aria-label="Browse pages">'+svg('menu')+'</button>';
  $('#main').before(back);
 }
