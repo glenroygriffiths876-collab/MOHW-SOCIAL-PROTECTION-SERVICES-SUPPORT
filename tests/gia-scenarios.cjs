@@ -108,9 +108,7 @@ const legalCases=[
     "INDECOM – security force misconduct complaints",
     [
       "I have experienced police misconduct",
-      "Police lick mi",
       "I experienced police brutality",
-      "Police box mi",
       "I want to report police harassment",
       "Police mistreated me",
       "I need INDECOM",
@@ -221,5 +219,11 @@ const legalCases=[
   ]
 ];
 for(const [expected,questions] of legalCases)for(const q of questions)run(q,expected,a=>a.selected===expected||a.results.includes(expected));
+for(const q of ["Police lick mi","Police box mi","Police beat me"])run(q,{view:"urgent",INDECOM:true},a=>a.view==="urgent"&&/INDECOM/i.test(a.answer)&&content.innerHTML.includes('tel:8769681932'));
+for(const q of ["Mi man a threaten mi","My husband threatens to kill me","My partner is threatening me","My child is being abused"])run(q,{view:"urgent"},a=>a.view==="urgent"&&content.innerHTML.includes("tel:119"));
+run("Mi need a lawyer but mi nuh have no money",{phone:"8885878423"},a=>content.innerHTML.includes("tel:8885878423"));
+run("My employer refuses to pay me",{followUp:"A who mi fi call?"},a=>{api.handleAsk("A who mi fi call?");return api.state.selected?.name==="Labour Relations services"&&content.innerHTML.includes("tel:8769229500");});
+run("I need help with child custody",{parish:"Hanover"},a=>{api.handleAsk("Hanover");return api.state.parish==="Hanover"&&content.innerHTML.includes("tel:8769562576");});
+run("I need legal advice and food",{multiple:true},a=>a.topicIds.includes("legal")&&a.topicIds.includes("food"));
 if(process.argv.includes('--report'))fs.writeFileSync('audit/gia-scenarios.json',JSON.stringify(log,null,2)+'\n');
 console.log(log.length+' scenarios; '+log.filter(v=>v.passed).length+' passed');for(const x of log.filter(v=>!v.passed))console.log(x.question,x.actual.selected,x.actual.results);process.exitCode=log.some(v=>!v.passed)?1:0;
