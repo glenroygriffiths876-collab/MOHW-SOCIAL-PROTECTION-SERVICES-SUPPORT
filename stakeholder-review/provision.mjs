@@ -26,12 +26,12 @@ try{
  run(['d1','execute','REVIEW_DB','--remote','--config',config,'--file',join(dir,'schema.sql'),'--yes']);
  const info=JSON.parse(run(['d1','execute','REVIEW_DB','--remote','--config',config,'--command','SELECT COUNT(*) AS n FROM reviewers','--json'],true));
  if(info?.[0]?.results?.[0]?.n!==0)throw Error('Database is not empty; refusing first-admin bootstrap. Use the existing authorised administrator or approved recovery process.');
- // Fresh 256-bit one-time code; only its hash is written to the database.
- const code=randomBytes(32).toString('hex'),hash=createHash('sha256').update(code).digest('hex'),id=randomUUID(),expiry=Math.floor(Date.now()/1000)+7*86400;
+ // Fresh 256-bit reusable code; only its hash is written to the database.
+ const code=randomBytes(32).toString('hex'),hash=createHash('sha256').update(code).digest('hex'),id=randomUUID(),expiry=253402300799;
  const sql=join(scratch,'bootstrap.sql');
  writeFileSync(sql,"INSERT INTO reviewers(id,name,organisation,role) VALUES('"+id+"','Initial administrator','Beginning Concepts','admin');\nINSERT INTO invitations(hash,reviewer_id,expires) VALUES('"+hash+"','"+id+"',"+expiry+");\n",{mode:0o600,flag:'wx'});
  // Display the code before inserting so an interrupted deploy cannot strand the initial administrator.
- process.stdout.write('\nSave this one-time code privately now; do not paste it into ChatGPT or GitHub:\n'+code+'\n');
+ process.stdout.write('\nSave this reusable code privately now; do not paste it into ChatGPT or GitHub:\n'+code+'\n');
  run(['d1','execute','REVIEW_DB','--remote','--config',config,'--file',sql,'--yes']);
  run(['deploy','--config',config]);
  const origin=cfg.vars.REVIEW_ORIGIN;
