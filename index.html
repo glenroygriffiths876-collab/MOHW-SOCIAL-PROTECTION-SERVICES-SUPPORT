@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <script>document.documentElement.classList.add("ad-preview")</script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.10">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.11">
 <title>Social Protection Services Support Hub | Jamaica</title>
 <meta name="description" content="Find social support services, parish offices, referral guidance and the digital manual for Jamaica.">
 <meta name="application-name" content="MOHW Social Support"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MOHW Social Support"><meta property="og:type" content="website"><meta property="og:title" content="MOHW Social Support"><meta property="og:description" content="Find social protection services and referral information across Jamaica."><meta property="og:image" content="https://socialsupport.beginningconcepts.org/assets/mohw-official-logo.png"><meta property="og:url" content="https://socialsupport.beginningconcepts.org/">
@@ -171,7 +171,7 @@ html.ad-preview.p2-contrast #p2-access-dialog .ax-size button[aria-pressed=true]
 <!-- This independent preview deliberately does not install the production service worker. -->
 <script src="assets/manual-reader.js?v=hub-1" defer></script>
 <script src="assets/vendor/leaflet/leaflet.js" defer></script><script src="assets/approved-design.js?v=locator-national-3" defer></script><script src="assets/clean-interiors.js?v=hub-3" defer></script><script src="assets/referral-generator-preview.js?v=draft-form-5" defer></script><script src="assets/referral-documents-enhanced.js?v=audited-referral-9" defer></script><script src="assets/deaf-access-preview.js?v=compact-support-12" defer></script>
-<script src="assets/adaptive-experiences.js?v=hub-2" defer></script><style>
+<script src="assets/adaptive-experiences.js?v=welcome-hero-1" defer></script><style>
 #ad-action-dock .ad-gia-action,#gia2Launcher{display:none!important}
 #gia-floating-global{position:fixed!important;right:18px!important;bottom:calc(100px + env(safe-area-inset-bottom,0px))!important;z-index:2147483000!important;width:82px;height:82px;padding:5px;border:2px solid white;border-radius:50%;background:linear-gradient(145deg,#fff,#b7a8f3);box-shadow:0 8px 30px #17104c66;cursor:pointer;box-sizing:border-box}
 #gia-floating-global img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
@@ -406,4 +406,25 @@ document.addEventListener('click',function(e){
  }
 },true);
 </script>
+<style id="gia-welcome-hero">
+html.ad-preview body .ae-video-hero.ae-intro{display:block!important;position:relative!important;margin:0 0 18px!important;padding:0!important;border-radius:20px!important;overflow:hidden!important;background:#102650!important;color:white!important;box-shadow:0 8px 24px #132b5030!important;width:100%;max-width:100%;box-sizing:border-box}
+html.ad-preview body .ae-video-hero video{display:block!important;width:100%!important;max-width:none!important;height:auto!important;max-height:65dvh!important;aspect-ratio:16/9;object-fit:contain!important;background:#102650!important;margin:0!important;border-radius:0!important}
+html.ad-preview body .ae-hero-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px}
+html.ad-preview body .ae-hero-label{display:flex;flex-direction:column;min-width:0;gap:3px}
+html.ad-preview body .ae-hero-label strong{font-size:20px!important;line-height:1.25!important;color:inherit!important}
+html.ad-preview body .ae-hero-label small{font-size:14px!important;line-height:1.4!important;color:inherit!important}
+html.ad-preview body .ae-hero-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0}
+html.ad-preview body .ae-video-hero .ae-hero-buttons button{margin:0!important;min-height:44px!important;padding:9px 12px!important;border-radius:12px!important;font:700 14px/1.3 system-ui!important;white-space:normal!important;cursor:pointer}
+html.ad-preview body .ae-hero-sound{background:#fff!important;color:#15365f!important;border:1px solid #fff!important}
+html.ad-preview body .ae-hero-skip{background:transparent!important;color:white!important;border:1px solid #b5c7e3!important}
+html.ad-preview body .ae-hero-status{display:block;padding:0 14px 12px;font-size:13px!important;line-height:1.4!important;color:inherit!important}
+html.ad-preview body .ae-hero-status:empty{display:none!important}
+html.ad-preview body #ae-home .ae-editorial-header{scroll-margin-top:88px}
+html.ad-preview.p2-contrast body .ae-video-hero.ae-intro{background:#fff!important;color:#111!important;border:2px solid #111!important}
+html.ad-preview.p2-contrast body .ae-video-hero .ae-hero-buttons button{background:#fff!important;color:#111!important;border:2px solid #111!important}
+html.ad-preview:is(.p2-large,.p2-xlarge) body .ae-hero-label strong{font-size:var(--hub-heading-size)!important}
+html.ad-preview:is(.p2-large,.p2-xlarge) body .ae-hero-label small,html.ad-preview:is(.p2-large,.p2-xlarge) body .ae-hero-status{font-size:var(--hub-control-size)!important}
+html.ad-preview:is(.p2-large,.p2-xlarge) body .ae-video-hero .ae-hero-buttons button{font-size:var(--hub-control-size)!important}
+@media(max-width:480px){html.ad-preview body .ae-hero-controls{padding:10px 12px}html.ad-preview body .ae-hero-buttons{width:100%}html.ad-preview body .ae-hero-buttons button{flex:1 1 auto}}
+</style>
 </body></html>
