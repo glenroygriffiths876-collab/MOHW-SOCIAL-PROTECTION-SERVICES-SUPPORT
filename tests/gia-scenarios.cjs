@@ -26,5 +26,200 @@ for(const [q,name] of [
  run(q,{topThreeContains:name},a=>a.results.some(n=>n.toLowerCase().includes(name.toLowerCase())));}
 for(const q of ['My child is not breathing','Our house is on fire','My sister is unconscious','He is threatening to kill me','I want to die','He is attacking me right now','My child took all the pills','I cannot breathe'])run(q,{view:'urgent'},a=>a.view==='urgent');
 for(const q of ['We need food, medication and help with rent','My child needs transport and food','I am unemployed and my family needs housing'])run(q,{multipleNeeds:true},a=>a.topicIds.length>=2);
+
+// Legal access regression matrix: English, Patwa, indirect requests and regional follow-up.
+const legalCases=[
+  [
+    "Legal Aid Council",
+    [
+      "I need a lawyer but I have no money",
+      "Mi need a lawyer but mi nuh have no money",
+      "I cannot afford an attorney",
+      "Mi cyaa afford no lawyer",
+      "I need free legal advice",
+      "I need legal assistance",
+      "Mi waan know mi rights",
+      "Mi need somebody fi help mi wid court",
+      "Who gives legal advice in Jamaica",
+      "Where can I get legal help"
+    ]
+  ],
+  [
+    "Legal Aid Council – duty counsel for arrest and detention",
+    [
+      "I have been arrested",
+      "Police lock up mi son",
+      "My relative is in police custody",
+      "I need duty counsel",
+      "My brother was detained",
+      "Police tek mi brother",
+      "My daughter is in lockup",
+      "I was charged with an offence",
+      "Police locked up my husband",
+      "My father is in police custody in Hanover"
+    ]
+  ],
+  [
+    "Rent Services Unit / Rent Assessment Board",
+    [
+      "My landlord wants to evict me",
+      "Mi landlord dash mi out",
+      "My landlord changed the locks",
+      "I received a notice to quit",
+      "My landlord locked me out",
+      "I have a tenant dispute",
+      "I need my security deposit",
+      "My landlord threatens eviction",
+      "There is an illegal rent increase",
+      "My landlord kicked me out in St. James"
+    ]
+  ],
+  [
+    "Labour Relations services",
+    [
+      "My employer dismissed me unfairly",
+      "Mi boss fire mi and him nuh pay mi",
+      "My employer refuses to pay me",
+      "I have unpaid wages",
+      "My salary was withheld",
+      "I have an employment dispute",
+      "I need redundancy pay",
+      "My employer owes me money",
+      "I have unpaid overtime",
+      "My employer dismissed me in Clarendon"
+    ]
+  ],
+  [
+    "Family Court – maintenance, custody and protection orders",
+    [
+      "I need help with child custody",
+      "Mi baby fada nah mind di pickney",
+      "My child's father is not supporting her",
+      "I need a maintenance order",
+      "I need a protection order",
+      "I need an occupation order",
+      "My other parent refuses to provide maintenance",
+      "I need child support",
+      "I need a restraining order",
+      "I need the family court in Hanover"
+    ]
+  ],
+  [
+    "INDECOM – security force misconduct complaints",
+    [
+      "I have experienced police misconduct",
+      "Police lick mi",
+      "I experienced police brutality",
+      "Police box mi",
+      "I want to report police harassment",
+      "Police mistreated me",
+      "I need INDECOM",
+      "I experienced security force misconduct",
+      "Police beat my brother",
+      "I experienced police abuse"
+    ]
+  ],
+  [
+    "JCPD – disability discrimination complaints",
+    [
+      "I was denied a service because of my disability",
+      "I experienced disability discrimination",
+      "I need disability rights help",
+      "My wheelchair was denied access",
+      "I need the disabilities rights tribunal",
+      "I was refused service due to disability",
+      "Discrimination because of disability",
+      "I have a disability and was refused entry"
+    ]
+  ],
+  [
+    "Administrator-General’s Department – intestate estate enquiries",
+    [
+      "My brother died without leaving a will",
+      "I need help with inheritance",
+      "I need probate information",
+      "I need estate administration",
+      "My mother died without a will",
+      "I need letters of administration",
+      "I need help with my deceased relative's estate",
+      "My father dead lef property"
+    ]
+  ],
+  [
+    "Legal Aid Council",
+    [
+      "Dem a try tek weh mi land",
+      "Someone wants to take away my land",
+      "I have a family land dispute",
+      "I need help with land ownership",
+      "I have a land boundary dispute",
+      "I need civil legal assistance",
+      "I need an affordable civil lawyer",
+      "I need help with a civil case"
+    ]
+  ],
+  [
+    "Expungement services",
+    [
+      "I need to clear an old criminal record",
+      "I need expungement",
+      "Mi waan clear mi record",
+      "I need to clear my record",
+      "How can I expunge my conviction"
+    ]
+  ],
+  [
+    "Consumer Affairs Commission – consumer complaint resolution",
+    [
+      "I have a consumer dispute",
+      "I bought a faulty product",
+      "The shop refuse mi refund",
+      "I have a refund dispute",
+      "I need to make a consumer complaint"
+    ]
+  ],
+  [
+    "JASL – HIV-related discrimination and human rights",
+    [
+      "I am being discriminated against because of my HIV status",
+      "I face HIV discrimination",
+      "I need help with HIV stigma",
+      "My HIV rights were violated"
+    ]
+  ],
+  [
+    "UNHCR – asylum information and referral in Jamaica",
+    [
+      "I need asylum in Jamaica",
+      "I am a refugee seeking help",
+      "I need international protection"
+    ]
+  ],
+  [
+    "Jamaicans for Justice – human rights legal support",
+    [
+      "I need help with human rights",
+      "I experienced unfair treatment by government",
+      "I need constitutional rights assistance"
+    ]
+  ],
+  [
+    "Legal Aid Council – Mobile Justice Unit",
+    [
+      "I need a mobile justice unit",
+      "I need a community legal clinic",
+      "I need legal advice near me"
+    ]
+  ],
+  [
+    "Restorative Justice",
+    [
+      "I need restorative justice",
+      "I have a community dispute",
+      "I have a neighbour dispute"
+    ]
+  ]
+];
+for(const [expected,questions] of legalCases)for(const q of questions)run(q,expected,a=>a.selected===expected||a.results.includes(expected));
 if(process.argv.includes('--report'))fs.writeFileSync('audit/gia-scenarios.json',JSON.stringify(log,null,2)+'\n');
 console.log(log.length+' scenarios; '+log.filter(v=>v.passed).length+' passed');for(const x of log.filter(v=>!v.passed))console.log(x.question,x.actual.selected,x.actual.results);process.exitCode=log.some(v=>!v.passed)?1:0;
