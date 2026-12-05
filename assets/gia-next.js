@@ -24,6 +24,46 @@
   const $$ = (selector,root=document) => Array.from(root.querySelectorAll(selector));
   const esc = value => String(value == null ? "" : value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
   const normal = value => String(value || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+  // Local Jamaican Creole intent expansion. Keep the user's words unchanged on screen.
+  // These are meaning cues, not a full translation or a substitute for human review.
+  const PATWA_RULES=[
+    [/\b(?:mi|me|wi|we|dem|di pickney dem)\s+(?:nuh|no|nah|neva|don't|dont)\s+(?:have|av|hav|get)\s+(?:nutten|nuttin|nothing|no food|any food)\s*(?:fi|to)?\s*(?:eat|nyam)?\b|\b(?:nutten|nuttin|nothing)\s+(?:fi|to)\s+(?:eat|nyam)\b|\b(?:mi|wi|di pickney dem)\s+(?:a\s+)?(?:hungry|hongry|starve|starving)\b/i,"no food nothing to eat food assistance"],
+    [/\b(?:nyam|yam)\s+nutten\b|\b(?:food|meal|dinner)\s+fi\s+(?:mi|di)\s+(?:pickney|pickni|pikni|yute)\b/i,"food assistance school meals"],
+    [/\b(?:noweh|nowhere|no weh|no place|nuh weh|nuh have nowhere)\s+(?:fi|to)\s+(?:stay|sleep|live|go)\b|\b(?:sleep|sleeping|siddung)\s+(?:a|pon|pan|inna)\s+(?:road|street|outside)\b|\b(?:kick|kicked|put|throw|threw|dash|dash out)\s+(?:mi|me|wi|us)\s+out\b/i,"homeless nowhere to stay shelter"],
+    [/\b(?:mi|wi|me)\s+(?:nuh|nah|no|cyaa|cyan|cyah|caan|can't|cant)\s+(?:have|get|pay|afford|find)\s+(?:no\s+)?(?:rent|house rent)\b|\b(?:landlord|landlady)\b.{0,35}\b(?:put|kick|throw|dash)\b.{0,20}\bout\b/i,"cannot pay rent rent arrears housing"],
+    [/\b(?:nuh|no|nah)\s+(?:have|av|hav|get)\s+(?:no\s+)?(?:bus|taxi|car)\s+fare\b|\b(?:fare|money)\s+fi\s+(?:go|reach|get to)\s+(?:a\s+|di\s+)?(?:clinic|hospital|health centre|dialysis)\b/i,"transport fare to clinic hospital"],
+    [/\b(?:nuh|no|nah)\s+(?:have|av|hav|get)\s+(?:no\s+)?(?:bus|taxi|car)\s+fare\b.{0,50}\bschool\b|\b(?:pickney|pickni|pikni|yute)\b.{0,40}\b(?:fare|bus)\b.{0,30}\bschool\b/i,"school bus fare school transport"],
+    [/\b(?:cyaa|cyan|cyah|caan|can't|cant|nuh able fi)\s+(?:buy|get|pay fi|pay for)\s+(?:mi\s+|di\s+|my\s+)?(?:meds|medicine|medicin|tablet|tablets|pill|pills|prescription)\b|\b(?:sugar|pressure)\s+(?:tablet|tablets|pill|pills|medicine)\b/i,"medication medicine prescription assistance"],
+    [/\b(?:mi|me|wi)\s+(?:nuh|no|nah)\s+(?:have|av|hav|get)\s+(?:no\s+)?(?:money|moni|cash|dolla|dollar)\b|\b(?:bruk|broke)\s+(?:and|an|bad|right now)\b|\b(?:light|wata|water)\s+bill\b/i,"financial support money bills"],
+    [/\b(?:mi|me)\s+(?:nuh|no|nah)\s+(?:have|av|hav|get)\s+(?:no\s+)?(?:work|job)\b|\b(?:a|mi)\s+(?:look|looking|search)\s+(?:fi|for)\s+(?:work|job)\b|\b(?:want|waan|wah)\s+(?:fi|to)\s+learn\s+(?:a\s+)?trade\b/i,"find work job skills training learn a trade"],
+    [/\b(?:pickney|pickni|pikni|yute|bwoy|gyal)\b.{0,40}\b(?:school|uniform|book|books|lunch|pregnant|breed)\b/i,"child school family support"],
+    [/\b(?:uniform|book|books)\s+fi\s+(?:mi|di|my)\s+(?:pickney|pickni|pikni|yute)\b/i,"school uniform and books assistance"],
+    [/\b(?:pickney|pickni|pikni|gyal|daughter|schoolgirl)\b.{0,30}\b(?:breed|pregnant)\b/i,"teen pregnancy adolescent mother"],
+    [/\b(?:mi|me|di|my)\s+(?:mada|madda|mama|moda|fada|fadda|papa|granny|granma|grandmada|grandfather)\b.{0,45}\b(?:cyaa|cyan|caan|can't|cant|cannot)\s+(?:walk|see|hear|manage|move)\b/i,"elderly disability caregiving assistance"],
+    [/\b(?:cyaa|cyan|cyah|caan|can't|cant)\s+walk\b|\b(?:wheel chair|wheelchair|crutch|crutches)\b/i,"mobility disability wheelchair assistance"],
+    [/\b(?:cyaa|cyan|cyah|caan|can't|cant)\s+see\b/i,"blind visual disability"],
+    [/\b(?:cyaa|cyan|cyah|caan|can't|cant)\s+hear\b/i,"deaf hearing disability hearing aid"],
+    [/\b(?:mi|me)\s+(?:head|mind)\s+(?:nuh|no|nah)\s+(?:right|good)\b|\b(?:mi|me)\s+(?:feel|feeling)\s+(?:down|low|depressed|hopeless)\b|\b(?:stress|stressed)\s+out\b/i,"emotional support mental health counselling"],
+    [/\b(?:mi|me)\s+(?:a\s+)?(?:drink|drinking|smoke|smoking)\s+(?:too much|whole heap|nuff)\b/i,"substance use drinking problem counselling"],
+    [/\b(?:mi|me|wi)\s+(?:nuh|no|nah)\s+(?:have|av|hav|get)\s+(?:no\s+)?(?:birth paper|birth papers|birth cert|birth certificate)\b/i,"birth certificate application"],
+    [/\b(?:hurricane|storm|flood)\b.{0,45}\b(?:blow|blew|tek|take|wash|washed|mash|mash up)\b|\b(?:roof|house)\b.{0,30}\b(?:blow off|blew off|mash up|wash weh)\b/i,"hurricane disaster roof damage emergency assistance"],
+    [/\b(?:waan|wah|want)\s+(?:fi|to)\s+(?:bury|berri)\b|\b(?:money|moni)\s+fi\s+(?:bury|funeral)\b/i,"funeral burial assistance"],
+    [/\b(?:mi|me)\s+(?:nuh|no|nah)\s+(?:waan|wah|want)\s+(?:fi|to)?\s*(?:live|live no more)\b|\b(?:mi|me)\s+(?:waan|wah|want)\s+(?:fi|to)?\s*(?:dead|die|kill miself|kill myself)\b|\b(?:mi|me)\s+(?:a\s+)?(?:go|guh|going)\s+(?:kill|hurt)\s+(?:miself|meself|myself)\b/i,"want to die self harm"],
+    [/\b(?:mi|me)\s+(?:cyaa|cyan|cyah|caan|can't|cant|cannot)\s+breathe\b|\b(?:mi|me|him|har|im|she)\s+(?:a\s+)?bleed\s+(?:bad|badly|nuff|whole heap)\b|\b(?:him|har|im|she)\s+(?:nah|nuh|no)\s+breathe\b/i,"cannot breathe severe bleeding"],
+    [/\b(?:mi|me|di)\s+(?:man|husband|wife|woman|bwoyfriend|boyfriend|gyalfriend|girlfriend|baby fada|baby fada|baby father|baby mada|baby mother|fada|mada|madda|fadda)\b.{0,40}\b(?:lick|lik|box|beat|beating|hit|slap|choke|kick|punch|bruise|bruk)\b.{0,30}\b(?:mi|me|har|him|im|wi|us|pickney|pickni|pikni)\b|\b(?:him|im|har|she|dem)\s+(?:a\s+)?(?:lick|lik|box|beat|hit|slap|choke|kick|punch)\s+(?:mi|me|har|him|im|wi|us)\b/i,"my partner hit me domestic violence"],
+    [/\b(?:pickney|pickni|pikni|likkle yute|likkle bwoy|likkle gyal)\b.{0,40}\b(?:a get|get|getting|was|is being)\s+(?:lick|box|beat|beaten|abuse|abused|molest|molested)\b/i,"child abuse"],
+    [/\b(?:him|im|har|she|mi man|mi husband)\b.{0,35}\b(?:a go|ago|guh|going|waan|wah)\s+(?:kill|shoot|stab)\s+(?:mi|me|har|him|im|wi|us)\b/i,"threatened to kill me"],
+    [/\b(?:mi|me)\s+(?:fraid|afraid|scared)\s+(?:fi|to)\s+(?:go|guh)\s+(?:back\s+)?home\b|\b(?:him|im|har|she|mi man)\s+(?:nuh|nah|no)\s+(?:mek|let|allow)\s+(?:mi|me)\s+(?:leave|go out|guh out)\b/i,"not safe at home abusive relationship"],
+    [/\b(?:him|im|har|she|dem)\s+(?:a\s+)?(?:force|forced|forcing)\s+(?:mi|me)\s+(?:fi|to)\s+(?:have sex|sex)\b/i,"forced me to have sex"]
+  ];
+  function patwaCues(value){
+    const text=String(value||"").replace(/[’‘]/g,"'");
+    return PATWA_RULES.filter(([re])=>re.test(text)).map(([,cue])=>cue).join(". ");
+  }
+  function withPatwa(value){
+    const cue=patwaCues(value);
+    return cue?String(value)+". "+cue:String(value||"");
+  }
   const words = value => normal(value).split(" ").filter(t=>t.length>2 && !["the","and","for","with","from","who","how","can","are","this","that","need","help","someone","please","about","support","have","would","like","want"].includes(t));
   const phone = value => {
     let p=String(value||"").replace(/[^\d]/g,"");
@@ -293,9 +333,11 @@
   }
 
   function topicMatches(query){
-    return TOPICS.filter(t=>t.pattern.test(query)).map(t=>t.id);
+    const expanded=withPatwa(query);
+    return TOPICS.filter(t=>t.pattern.test(expanded)).map(t=>t.id);
   }
   function scoreServices(query){
+    query=withPatwa(query);
     const tokens=words(query);
     const q=normal(query);
     const topics=topicMatches(query);
@@ -380,7 +422,7 @@
       recorder=new Engine();
       recorder.lang="en-JM";
       recorder.interimResults=false;
-      recorder.maxAlternatives=1;
+      recorder.maxAlternatives=3;
       const button=$(".gia2-voice");
       if(button)button.setAttribute("aria-busy","true");
       recorder.onresult=event=>{
@@ -388,10 +430,10 @@
         if(transcript.trim()){
           field.value=transcript.trim();
           state.question=transcript.trim();
-          message("I heard your request. Review it and tap the arrow to continue.");
+          message("I heard your request. You can speak Jamaican Patwa or English; review or correct the words before sending.");
         }
       };
-      recorder.onerror=()=>message("Voice input did not finish. Please try typing instead.");
+      recorder.onerror=()=>message("Voice input did not finish. Try again, type in Patwa or English, or choose a support category.");
       recorder.onend=()=>{if(button)button.removeAttribute("aria-busy");};
       recorder.start();
       message("Listening. Voice transcription may be handled by your browser's speech provider; avoid names and private medical details.");
@@ -407,13 +449,13 @@
     const prompt={services:"Which service or parish would you like help with?",referrals:"What kind of support are you preparing a referral for?",decision:"What would you like help choosing?",manual:"What support would you like to look up in the directory?"}[document.documentElement?.dataset?.adPage];
 
     return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (prompt || (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?"))+'</p></div>'+searchForm()+
-      '<p class="gia2-simple-privacy">Type a general question without names or identifying details. Typed questions stay in this tab.</p>'+
+      '<p class="gia2-simple-privacy">Ask in Jamaican Patwa or English, by typing or speaking. Avoid names or identifying details. Typed questions stay in this tab.</p>'+
       '<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
       '<label><input type="checkbox" id="giaCloudConsent" '+(cloudConsent?"checked":"")+'> Use Universal Gia to sort possible services</label><small>Only broad need categories and public service names are shared.</small></details>';
   }
   function viewResults(){
     if(state.results.length===0){
-      return say("<strong>I haven’t found a clear starting point yet.</strong><p>Could you describe the main need another way? I can also show you broad categories or help you contact a medical social worker.</p>")+
+      return say("<strong>I haven’t found a clear starting point yet.</strong><p>You can ask in Jamaican Patwa or English. Try telling me what you need in your own words, or choose a support category. I can also help you contact a medical social worker.</p>")+
       searchForm()+"<div class=\"gia2-actions\">"+TOPICS.slice(0,5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div>"+
       "<details class=\"gia2-expand\"><summary>More types of support</summary><div class=\"gia2-actions\">"+TOPICS.slice(5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div></details>"+options();
     }
@@ -775,8 +817,9 @@
     aiEpoch++;
     const lower=normal(question);
     // Urgent-safety routing always takes priority over programme lookup.
-    if(abuseDisclosure(question)){safetyStart(question);return;}
-    if(urgent(question)){state.question="";state.originalQuestion="";state.safetyKind="";show("urgent");return;}
+    const safetyText=withPatwa(question);
+    if(abuseDisclosure(safetyText)){safetyStart(safetyText);return;}
+    if(urgent(safetyText)){state.question="";state.originalQuestion="";state.safetyKind="";show("urgent");return;}
     if(/\b(?:medicaid|snap benefits|section 8|universal credit|food stamps|canada child benefit)\b/i.test(question)){
       state.selected=null;state.results=[];state.topicIds=[];state.question="";show("results");
       message("Gia covers Jamaica. Tell me the need and your Jamaican parish so I can look for a local starting point.");return;
