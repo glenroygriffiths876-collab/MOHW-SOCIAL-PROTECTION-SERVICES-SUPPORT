@@ -29,3 +29,19 @@ Production acceptance requires Ministry-approved access and hosting, tested reco
 ## Single-link sharing instructions
 
 Share only https://socialsupport.beginningconcepts.org/ with stakeholders, plus their individual codes delivered privately. The first administrator uses the internal review page to activate the campaign. At official launch choose End development review, export the authorised register if needed, and verify the shared hub has no consultation controls. The administrative route remains private for records; it is not a public feedback feature.
+
+## Prepared provisioning shortcut (requires authorised Cloudflare login)
+
+The new `wrangler.example.json` restricts the Worker to the existing host's `/review-api/*` route. The public origin stays unchanged. Do not create a Worker Custom Domain for the entire hub. Confirm the domain already uses a suitable proxied DNS record and the route does not conflict with an existing Worker. Create a dedicated D1 database only after the Ministry's data governance approval and verification of the account's plan/limits.
+
+On an authorised administrator's computer with Node.js 22+ and Git:
+
+```sh
+git clone -b feature/private-stakeholder-review https://github.com/glenroygriffiths876-collab/MOHW-SOCIAL-PROTECTION-SERVICES-SUPPORT.git
+cd MOHW-SOCIAL-PROTECTION-SERVICES-SUPPORT/stakeholder-review
+npm install --no-save --no-package-lock wrangler
+npx wrangler login
+node provision.mjs YOUR_DEDICATED_D1_DATABASE_UUID
+````
+
+The helper applies the schema, refuses to bootstrap an administrator if the reviewer table is not empty, generates a single-use administrator code on the local computer, deploys the scoped route, and checks the closed campaign and unauthenticated endpoints. Keep the terminal private and save the generated code securely. Do not run this helper in a public or shared CI log. No secrets are committed. It never opens the campaign or merges the frontend PR. If interrupted after bootstrap, do not rerun against an existing populated database; copy the example config locally, supply the same database ID and approved account ID, and run `npx wrangler deploy --config <local-config>` after checking the existing database and route. The helper has not been executed against the live account. Complete the security/browser acceptance checklist before activating the campaign.
