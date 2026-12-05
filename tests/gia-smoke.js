@@ -26,7 +26,7 @@ const worker=fs.readFileSync(path.join(root,"service-worker.js"),"utf8");
 
 const marker='  document.addEventListener("DOMContentLoaded",async()=>{';
 assert(script.includes(marker),"GIA bootstrap marker must exist");
-const hook='  window.__GIA_TEST__={load:d=>{guide=d;catalog=buildCatalog(d)},state,handleAsk,act,validMapsLink,scoreServices,referralText,actionPlanText,barrierFor,barrierText,roadmapText,parishHelp};\n';
+const hook='  window.__GIA_TEST__={load:d=>{guide=d;catalog=buildCatalog(d)},state,handleAsk,act,validMapsLink,scoreServices,referralText,actionPlanText,barrierFor,barrierText,roadmapText,parishHelp,rankWithUniversalGia,setLocalOnly:v=>{localOnly=v;aiEpoch++}};\n';
 const source=script.replace(marker,hook+marker);
 const status={textContent:"",classList:{toggle(){}}};
 const content={classList:{toggle(){}},innerHTML:"",scrollTop:0,insertAdjacentHTML(_where,text){this.innerHTML+=text;}};
@@ -36,7 +36,9 @@ const opened=[];
 const window={open:url=>{opened.push(url);return{};},location:{href:"https://socialsupport.beginningconcepts.org/"},MOHW_CONFIG:{canonicalUrl:"https://socialsupport.beginningconcepts.org/"}};
 const document={addEventListener(){},querySelector:key=>nodes[key]||null};
 const navigator={clipboard:{writeText:async()=>{}}};
-vm.runInNewContext(source,{window,document,navigator,URL,console}, {filename:"assets/gia-next.js"});
+const calls=[];let mockReply="[0,2,1]",mockFail=false;
+const mockFetch=async(url,opts)=>{calls.push({url,opts});if(mockFail)throw Error("offline");return {ok:true,json:async()=>({reply:mockReply})};};
+vm.runInNewContext(source,{window,document,navigator,URL,console,fetch:mockFetch,AbortSignal}, {filename:"assets/gia-next.js"});
 const gia=window.__GIA_TEST__;
 gia.load(guide);
 
@@ -203,6 +205,38 @@ test("Original guide records preserved",()=>["PATH","NHF","NIS","Victim Services
 test("Directory-to-GIA deep link present",()=>app.includes("data-gia-referral")&&app.includes("window.MOHWGIA.openReferral"));
 test("New GIA included in site",()=>index.includes("assets/gia-next.js")&&index.includes("assets/gia-next.css"));
 test("New GIA included in offline cache",()=>worker.includes("gia-next.js")&&worker.includes("gia-next.css"));
+gia.act("start");
+test("One normal input, no separate AI upgrade",()=>content.innerHTML.includes("gia2SearchForm")&&!content.innerHTML.includes("Need a smarter interpretation")&&!content.innerHTML.includes("giaCloudConsent")&&content.innerHTML.includes("Privacy settings"));
+gia.handleAsk("Pot dry and mi bruk");
+test("Indirect Patwa hardship identifies food and income",()=>gia.state.topicIds.includes("food")&&gia.state.topicIds.includes("income"));
+gia.act("start");gia.handleAsk("I need food");gia.handleAsk("Also I have no money");
+test("Additive conversation retains previous need",()=>gia.state.topicIds.includes("food")&&gia.state.topicIds.includes("income"));
+gia.act("start");gia.handleAsk("I need help with food and rent");gia.handleAsk("Dem nah answer");
+test("Patwa no-answer follow-up retains context",()=>gia.state.view==="barrier"&&gia.state.barrier==="response"&&gia.state.originalQuestion.includes("food"));
+gia.act("start");gia.handleAsk("My cupboards are empty");
+test("No higher AI form on results",()=>!content.innerHTML.includes("gia2InterpretForm")&&!content.innerHTML.includes("Need a smarter interpretation"));
+async function cloudChecks(){
+  gia.act("start");gia.handleAsk("I need food and financial help");
+  const base=gia.scoreServices("food and financial help").slice(0,3).map(x=>({...x,score:100}));
+  assert(base.length===3);
+  const prep=()=>{gia.state.view="results";gia.state.topicIds=["food","income"];gia.state.originalQuestion="I need food and money in Hanover";gia.state.question=gia.state.originalQuestion;gia.state.results=base.slice();};
+  nodes["#gia2Dialog"]={open:true};
+  prep();await gia.rankWithUniversalGia();
+  test("Automatic ranking preserves top local result and permits close alternatives",()=>calls.length===1&&gia.state.results[0]===base[0]&&gia.state.results[1]===base[2]);
+  test("Cloud request contains only public categories and names, no raw text or parish",()=>{const payload=JSON.parse(calls[0].opts.body);return payload.history.length===0&&!payload.message.includes("I need food")&&!payload.message.includes("Hanover")&&calls[0].opts.credentials==="omit";});
+  prep();gia.state.topicIds=["food","legal"];await gia.rankWithUniversalGia();
+  test("Legal and sensitive routes do not call the cloud",()=>calls.length===1);
+  prep();gia.state.originalQuestion="I need food, phone 8765551234";await gia.rankWithUniversalGia();
+  test("Identifying patterns prevent cloud calls",()=>calls.length===1);
+  prep();gia.setLocalOnly(true);await gia.rankWithUniversalGia();
+  test("Local-only privacy preference blocks cloud",()=>calls.length===1);
+  gia.setLocalOnly(false);prep();mockReply="[0,0,2]";await gia.rankWithUniversalGia();
+  test("Malformed ranking is ignored",()=>calls.length===2&&gia.state.results[1]===base[1]);
+  prep();mockFail=true;await gia.rankWithUniversalGia();
+  test("Offline cloud failure leaves directory results intact",()=>calls.length===3&&gia.state.results[0]===base[0]&&gia.state.results[1]===base[1]);
+}
+cloudChecks().catch(error=>{tests.push(["Automatic cloud checks",false]);console.error(error);}).finally(()=>{
 const failures=tests.filter(([name,ok])=>!ok);
 process.stdout.write("GIA regression checks: "+(tests.length-failures.length)+"/"+tests.length+" passed.\n");
 if(failures.length)process.exitCode=1;
+});
