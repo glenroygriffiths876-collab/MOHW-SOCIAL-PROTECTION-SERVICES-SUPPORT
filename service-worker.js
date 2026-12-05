@@ -1,7 +1,8 @@
-const CACHE='mohw-social-support-hub-1';
+const CACHE='mohw-social-support-hub-2';
 const shell=[
   "./",
   "index.html",
+  "assets/hub-icons.svg",
   "support-plan.html",
   "manifest.webmanifest",
   "data/guide-content.json",

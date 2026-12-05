@@ -40,7 +40,7 @@ function makePlan(data, selected, parish, urgency, age, today, needs){
 const $=id=>document.getElementById(id);let data=null;
 function el(tag,text,parent){const x=document.createElement(tag);if(text)x.textContent=text;if(parent)parent.append(x);return x}
 function link(label,url,parent){if(!/^https:\/\//i.test(url||""))return;const x=el("a",label,parent);x.href=url;x.rel="noreferrer noopener";x.target="_blank";return x}
-for(const [key,label] of needs){let l=el("label","",$("choices"));l.className="choice";let i=el("input","",l);i.type="checkbox";i.name="need";i.value=key;el("span",label,l)}
+for(const [key,label] of needs){let l=el("label","",$("choices"));l.className="choice";let i=el("input","",l);i.type="checkbox";i.name="need";i.value=key;const symbol=({pregnancy:"child",childSafety:"abuse",deaf:"disability",blind:"disability",substance:"medicine",hiv:"medicine",unsure:"community"})[key]||key;l.insertAdjacentHTML("beforeend",'<svg class="hub-symbol" aria-hidden="true"><use href="assets/hub-icons.svg#'+symbol+'"></use></svg>');el("span",label,l)}
 for(const name of parishes){let o=el("option",name,$("parish"));o.value=name}
 let interfaceRole="";try{interfaceRole=sessionStorage.getItem("mohw-interface-role")||""}catch{}
 let wizardStep=0,showWizardStep=()=>{};

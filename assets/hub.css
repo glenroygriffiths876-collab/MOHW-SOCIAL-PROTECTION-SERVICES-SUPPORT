@@ -77,3 +77,25 @@ html.p2-xlarge #ad-header .ad-desktop-nav{display:none!important}
 html.p2-xlarge #ad-header .ad-menu-button{display:flex!important}
 @media(max-width:700px){html #ae-home .ae-grid:has(.ae-role-card){grid-template-columns:1fr;margin:1rem 0}.ae-grid .ae-role-card{min-height:8.3rem!important}html.ad-preview .cr-page .cr-hero{min-height:7rem}#ad-header .ad-header-line{min-height:3.5rem;gap:.5rem}#ad-header .ad-brand{gap:.5rem}html.ad-preview .cr-tabs>button{flex-direction:column}html.ad-preview #ad-home .ad-home-wrap{width:calc(100% - 1rem)}}
 @media(max-width:370px){#ad-header .ad-logo{max-width:7.5rem!important}#ad-header .ad-wordmark strong,#ad-header .ad-wordmark{font-size:.83rem!important}}
+.hub-symbol{display:inline-block;flex:none;width:2.3rem;height:2.3rem;padding:.45rem;color:var(--hub-sea);background:var(--hub-tint);border-radius:.65rem;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+#choices .hub-symbol{width:2rem;height:2rem}
+html #ae-home .ae-role-card:nth-child(2) .ae-card-arrow{background:transparent!important}
+html.ad-preview #cr-referral .flagship-workspace .cr-step-meta :is(strong,span){color:#d8ece9!important}
+html.ad-preview #cr-referral .flagship-stage-map button:not(.selected){background:#244e58;color:white;border-color:#6e9298}
+html.ad-preview #cr-referral .flagship-stage-map .selected b{color:var(--hub-ink)}
+html.ad-preview #cr-services .ad-pin-marker span{background:#0e625a!important;color:white!important;border-color:white!important}
+html.ad-preview #cr-services .ad-map-tabs .selected{background:var(--hub-sea)!important;color:white!important}
+html.p2-large body:has(#choices){font-size:1.25rem}
+html.p2-contrast body:has(#choices){--ink:#000;--line:#333;--accent:#003f40;--bg:#fff}
+html.p2-spacing body:has(#choices){letter-spacing:.1em;word-spacing:.14em;line-height:1.8}
+.hub-network{padding:.7rem 1rem;margin:0 auto;background:#fff1cf;color:#443416;text-align:center;font:600 1rem/1.45 var(--hub-font)}
+html.ad-preview #cr-referral .flagship-workspace .cr-draft-note{color:#d8ece9!important}
+html.p2-xlarge :is(#cr-services,#cr-referral,#cr-decision,#p2-access-dialog,#gia2Dialog,#programmeModal,#serviceModal) :is(p,li,select,input,button,summary,label,strong,small):not(.ax-close){font-size:max(1rem,1em)!important;line-height:1.45!important;overflow-wrap:anywhere}
+html.p2-xlarge #p2-access-dialog .ax-shell,html.p2-xlarge #gia2Dialog{overflow:auto!important;max-height:92dvh!important}
+html.p2-xlarge #p2-access-dialog :is(.ax-shell,.ax-panels,.ax-panel){height:auto!important}
+html.p2-xlarge #p2-access-dialog :is(.ax-switches,.ax-reading-actions),html.p2-xlarge #cr-services :is(#programmeCards,#contactCards,#categoryCards){grid-template-columns:minmax(0,1fr)!important}
+html.p2-xlarge #ad-header .ad-logo{max-width:32vw!important}
+html.p2-xlarge #ad-header .ad-wordmark{display:none!important}
+html.p2-xlarge #ae-home .ae-role-card{grid-template-columns:minmax(0,1fr)!important}
+html.p2-xlarge #ae-home .ae-role-card img{display:none}
+@media(max-width:600px){html.p2-xlarge #cr-services .cr-tabs,html.p2-xlarge #cr-referral .flagship-stage-map,html.p2-xlarge .ae-grid {grid-template-columns:minmax(0,1fr)!important}}
