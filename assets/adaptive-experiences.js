@@ -22,48 +22,64 @@ let introAttempted=false, introFinished=false, introCleanup=()=>{};
 function intro(parent=root){
  const panel=append("section","",parent,"ae-intro ae-video-hero");
  panel.setAttribute("aria-label","Welcome from Gia");
- const v=append("video","",panel);v.controls=true;v.playsInline=true;v.muted=true;v.defaultMuted=true;v.preload="metadata";v.poster="assets/gia-avatar.jpg";v.src="assets/gia-introduction.mp4";v.loop=false;
+ const v=append("video","",panel);
+ v.controls=true;v.playsInline=true;v.setAttribute("playsinline","");v.defaultMuted=true;v.muted=true;v.setAttribute("muted","");v.preload="auto";v.poster="assets/gia-avatar.jpg";v.src="assets/gia-introduction.mp4";v.loop=false;
  v.setAttribute("aria-label","Gia’s introduction to the Social Protection Hub");
  const tools=append("div","",panel,"ae-hero-controls");
  const label=append("div","",tools,"ae-hero-label");append("strong","Meet Gia",label);append("small","Your social support guide",label);
  const controls=append("div","",tools,"ae-hero-buttons");
- const sound=makeButton("Play with sound",()=>{window.MOHWAudio?.stop();window.speechSynthesis?.cancel();if(v.muted||v.ended){v.muted=false;v.currentTime=0;v.play().catch(()=>{status.textContent="Tap the video’s play button to start."})}else if(v.paused){v.play().catch(()=>{})}else{v.pause()}}, "ae-hero-sound");
  const status=append("span","",panel,"ae-hero-status");status.setAttribute("role","status");
- let interacted=false;
+ let interacted=false, pending=false, suspended=false, manuallyStarted=false, autoBlocked=false;
  function destination(){return root.hidden?home.querySelector(".ad-home-intro"):root.querySelector(".ae-editorial-header")}
  function advance(explicit=false){
-   introFinished=true;v.pause();
+   introFinished=true;suspended=true;v.pause();
    const target=destination();
    if(!target||!visibleHome()||(!explicit&&(interacted||!onScreen())))return;
    target.scrollIntoView({block:"start",behavior:document.documentElement.dataset.motion==="full"?"smooth":"auto"});
    if(explicit)target.querySelector("h1")?.focus({preventScroll:true});
  }
+ function onScreen(){const b=panel.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight&&b.width>0}
+ function visibleHome(){return panel.isConnected&&!document.hidden&&!document.documentElement.classList.contains("sr-gated")&&document.getElementById("view-about")?.classList.contains("active")&&!document.querySelector("dialog[open]")}
+ function motionOK(){return document.documentElement.dataset.motion==="full"&&!matchMedia("(prefers-reduced-motion: reduce)").matches}
+ function updateControls(){
+   sound.textContent=v.ended?"Replay with sound":v.muted?"Play with sound":v.paused?"Resume introduction":"Pause introduction";
+   status.textContent=v.ended?"Introduction complete. Continue below.":v.paused?(autoBlocked?"Tap Play with sound to start Gia’s introduction.":v.currentTime>0?"Introduction paused.":motionOK()?"Tap Play with sound to hear Gia.":"Play the introduction when you are ready."):(v.muted?"Playing silently. Tap Play with sound to hear Gia.":"");
+ }
+ const sound=makeButton("Play with sound",()=>{
+   window.MOHWAudio?.stop();window.speechSynthesis?.cancel();
+   manuallyStarted=true;autoBlocked=false;suspended=false;introAttempted=true;
+   if(v.muted||v.ended){if(v.ended||v.muted)v.currentTime=0;v.muted=false;v.play().catch(()=>{autoBlocked=true;updateControls()})}
+   else if(v.paused){v.play().catch(()=>{autoBlocked=true;updateControls()})}else{suspended=true;v.pause()}
+ }, "ae-hero-sound");
  const skip=makeButton("Skip intro",()=>advance(true),"ae-hero-skip");
  controls.append(sound,skip);
- function onScreen(){const b=panel.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight&&b.width>0}
- function visibleHome(){return panel.isConnected&&!document.hidden&&!document.documentElement.classList.contains("sr-gated")&&document.getElementById("view-about")?.classList.contains("active")&&!document.querySelector("dialog[open]")&&!!panel.getClientRects().length}
  function maybePlay(){
-   if(!visibleHome()||!onScreen()){v.pause();return}
-   if(document.documentElement.dataset.motion!=="full"||matchMedia("(prefers-reduced-motion: reduce)").matches){v.pause();return}
-   if(introAttempted||introFinished)return;
-   introAttempted=true;v.muted=true;
-   v.play().catch(()=>{status.textContent="Tap Play with sound or use the video controls to watch."});
+   if(!visibleHome()){if(!v.paused){suspended=true;v.pause()}return}
+   if(!motionOK()&&!manuallyStarted){if(!v.paused)v.pause();updateControls();return}
+   if(introFinished||suspended||introAttempted||pending||autoBlocked||!onScreen())return;
+   pending=true;v.muted=true;
+   v.play().then(()=>{introAttempted=true}).catch(err=>{if(err?.name!=="AbortError"){autoBlocked=true;updateControls()}}).finally(()=>{pending=false});
  }
- const userScroll=()=>{if(introAttempted&&!onScreen()){interacted=true;v.pause()}};
- const userAction=e=>{if(document.documentElement.classList.contains("sr-gated"))return;if(!panel.contains(e.target)){interacted=true;if(e.target.closest?.("button,a,input,select,textarea")){introAttempted=true;v.pause()}}};
- v.addEventListener("play",()=>{introAttempted=true;window.MOHWAudio?.stop();window.speechSynthesis?.cancel();sound.textContent=v.muted?"Play with sound":"Pause introduction";status.textContent=v.muted?"Playing silently. Tap Play with sound to hear Gia.":""});
- v.addEventListener("pause",()=>{sound.textContent=v.muted?"Play with sound":v.ended?"Replay introduction":"Resume introduction"});
- v.addEventListener("volumechange",()=>{sound.textContent=v.muted?"Play with sound":v.paused?"Resume introduction":"Pause introduction"});
- v.addEventListener("ended",()=>advance(false));
- v.addEventListener("error",()=>{status.textContent="The introduction is unavailable. Continue below to find support."});
- const observer=new MutationObserver(maybePlay);
+ const userScroll=()=>{if(!onScreen()&&!v.muted&&!v.paused){interacted=true;suspended=true;v.pause()}};
+ const userAction=e=>{
+   if(document.documentElement.classList.contains("sr-gated")||panel.contains(e.target))return;
+   if(e.target.closest?.("button,a,input,select,textarea")){interacted=true;suspended=true;v.pause()}
+ };
+ v.addEventListener("play",()=>{introAttempted=true;window.MOHWAudio?.stop();window.speechSynthesis?.cancel();updateControls()});
+ v.addEventListener("playing",updateControls);
+ v.addEventListener("pause",updateControls);
+ v.addEventListener("volumechange",updateControls);
+ v.addEventListener("ended",()=>{updateControls();advance(false)});
+ v.addEventListener("error",()=>{autoBlocked=true;status.textContent="The introduction is unavailable. Continue below to find support."});
+ const observer=new MutationObserver(()=>requestAnimationFrame(maybePlay));
  observer.observe(document.documentElement,{attributes:true,attributeFilter:["class","data-motion"]});
  observer.observe(document.getElementById("view-about"),{attributes:true,attributeFilter:["class"]});
- const dialogs=new MutationObserver(()=>{if(document.querySelector("dialog[open]")){introAttempted=true;v.pause()}});
+ const dialogs=new MutationObserver(()=>{if(document.querySelector("dialog[open]")){suspended=true;v.pause()}});
  dialogs.observe(document.body,{subtree:true,attributes:true,attributeFilter:["open"]});
+ const intersection=typeof IntersectionObserver==="function"?new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting))maybePlay()}):null;intersection?.observe(panel);
  window.addEventListener("scroll",userScroll,{passive:true});document.addEventListener("visibilitychange",maybePlay);document.addEventListener("click",userAction,true);
- introCleanup=()=>{v.pause();observer.disconnect();dialogs.disconnect();window.removeEventListener("scroll",userScroll);document.removeEventListener("visibilitychange",maybePlay);document.removeEventListener("click",userAction,true);panel.remove()};
- requestAnimationFrame(maybePlay);
+ introCleanup=()=>{v.pause();observer.disconnect();dialogs.disconnect();intersection?.disconnect();window.removeEventListener("scroll",userScroll);document.removeEventListener("visibilitychange",maybePlay);document.removeEventListener("click",userAction,true);panel.remove()};
+ updateControls();requestAnimationFrame(maybePlay);
  return panel;
 }
 function render(focus=false){if(!root)return;if(focus)introAttempted=true;introCleanup();introCleanup=()=>{};root.querySelector("video")?.pause();window.MOHWAudio?.stop();root.replaceChildren();if("speechSynthesis" in window)window.speechSynthesis.cancel();const active=role==="client"||role==="provider";
