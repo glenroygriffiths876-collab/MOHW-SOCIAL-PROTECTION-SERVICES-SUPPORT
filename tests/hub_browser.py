@@ -83,6 +83,15 @@ async def exercise(browser, base, size, axe):
         # This browser uses reduced motion, so the video should remain paused.
         assert await loc("#ae-home video").evaluate("v=>v.paused")
         assert await loc(".ae-hero-skip").is_visible()
+        hero_colours = await loc("#ae-home .ae-video-hero").evaluate("""el=>({
+            background:getComputedStyle(el).backgroundColor,
+            label:getComputedStyle(el.querySelector('.ae-hero-label strong')).color,
+            skip:getComputedStyle(el.querySelector('.ae-hero-skip')).color
+        })""")
+        assert hero_colours["background"] == "rgb(16, 38, 80)", hero_colours
+        assert hero_colours["label"] == "rgb(255, 255, 255)" and hero_colours["skip"] == "rgb(255, 255, 255)", hero_colours
+        assert await loc("#ae-home .ae-listen").evaluate("el=>getComputedStyle(el).justifyContent==='center'")
+
         await scan("adaptive-welcome")
         # Check the exact large-text regression on the role cards, then restore the preference.
         await click("#ad-header .ad-access")
