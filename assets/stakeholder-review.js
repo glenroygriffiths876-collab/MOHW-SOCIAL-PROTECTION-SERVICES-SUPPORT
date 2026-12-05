@@ -6,7 +6,27 @@ const statuses=['Submitted','Under review','Clarification requested','Accepted',
 const el=id=>document.getElementById(id);
 const params=new URLSearchParams(location.search);
 const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
-async function safeCache(){if(!navigator.serviceWorker?.controller)return;const worker=navigator.serviceWorker.controller;await new Promise((resolve,reject)=>{const channel=new MessageChannel();const timer=setTimeout(()=>{channel.port1.close();navigator.serviceWorker.getRegistration().then(r=>r?.update()).catch(()=>{});reject(new Error('A security update is required. Reload the hub and reopen this review page.'))},1200);channel.port1.onmessage=e=>{clearTimeout(timer);channel.port1.close();if(e.data==='SPH_REVIEW_CACHE_SAFE_V1')resolve();else reject(new Error('Reload the hub to apply the security update.'))};worker.postMessage('SPH_REVIEW_CACHE_CHECK',[channel.port2])})}
+let cacheCheck=null;
+function checkController(){
+ const worker=navigator.serviceWorker?.controller;
+ if(!worker)return Promise.resolve(true);
+ return new Promise(resolve=>{const channel=new MessageChannel();let timer;const done=ok=>{clearTimeout(timer);channel.port1.close();resolve(ok)};timer=setTimeout(()=>done(false),800);channel.port1.onmessage=e=>done(e.data==='SPH_REVIEW_CACHE_SAFE_V1');try{worker.postMessage('SPH_REVIEW_CACHE_CHECK',[channel.port2])}catch{done(false)}});
+}
+async function safeCache(){
+ if(!navigator.serviceWorker?.controller)return;
+ if(cacheCheck)return cacheCheck;
+ cacheCheck=(async()=>{
+  if(await checkController())return;
+  const sw=navigator.serviceWorker;
+  const registration=await sw.getRegistration();
+  if(!registration)throw Error('Open this page in a new browser tab and try again.');
+  // Update directly from the review page and retry after the new worker claims it.
+  registration.update().catch(()=>{});
+  for(let i=0;i<12;i++){await new Promise(resolve=>setTimeout(resolve,500));if(await checkController())return}
+  throw Error('The offline security update has not activated. Open the dashboard in a new private browser tab and try again.');
+ })();
+ try{await cacheCheck}finally{cacheCheck=null}
+}
 async function api(path,data){await safeCache();const res=await fetch('/review-api/'+path,{method:data===undefined?'GET':'POST',credentials:'same-origin',cache:'no-store',redirect:'error',headers:data===undefined?{}:{'Content-Type':'application/json'},body:data===undefined?undefined:JSON.stringify(data)});let obj;try{obj=await res.json()}catch{throw new Error('Private review service is not available. Contact the project administrator.')}if(!res.ok)throw new Error(obj.error||'Request failed');return obj}
 const option=(v,t=v)=>{const n=node('option',t);n.value=v;return n};
 const ref=id=>'SPH-'+String(id).padStart(6,'0');
