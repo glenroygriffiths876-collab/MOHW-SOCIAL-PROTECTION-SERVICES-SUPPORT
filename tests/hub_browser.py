@@ -77,6 +77,12 @@ async def exercise(browser, base, size, axe):
     async def adaptive():
         await visible("#ae-home .ae-role-card")
         assert await page.locator("#ae-home .ae-role-card").count() == 2
+        assert await page.locator("#ae-home .ae-video-hero video").count() == 1
+        assert await loc("#ae-home").evaluate("el=>el.firstElementChild.classList.contains('ae-video-hero')")
+        assert await loc("#ae-home video").evaluate("v=>v.muted && !v.loop && v.playsInline")
+        # This browser uses reduced motion, so the video should remain paused.
+        assert await loc("#ae-home video").evaluate("v=>v.paused")
+        assert await loc(".ae-hero-skip").is_visible()
         await scan("adaptive-welcome")
         # Check the exact large-text regression on the role cards, then restore the preference.
         await click("#ad-header .ad-access")
