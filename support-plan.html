@@ -42,15 +42,44 @@ function el(tag,text,parent){const x=document.createElement(tag);if(text)x.textC
 function link(label,url,parent){if(!/^https:\/\//i.test(url||""))return;const x=el("a",label,parent);x.href=url;x.rel="noreferrer noopener";x.target="_blank";return x}
 for(const [key,label] of needs){let l=el("label","",$("choices"));l.className="choice";let i=el("input","",l);i.type="checkbox";i.name="need";i.value=key;el("span",label,l)}
 for(const name of parishes){let o=el("option",name,$("parish"));o.value=name}
+let interfaceRole="";try{interfaceRole=sessionStorage.getItem("mohw-interface-role")||""}catch{}
+let wizardStep=0,showWizardStep=()=>{};
+if(interfaceRole==="provider"){
+  document.querySelector("h1").textContent="Assess support needs";
+  document.querySelector(".intro p").textContent="Select the person's needs and circumstances to prepare a multi-service support plan. Do not enter identifying or clinical details.";
+  document.querySelector("legend").textContent="1. What support does the person need?";
+  $("generate").textContent="Generate support plan";
+}else if(interfaceRole==="client"){
+  const form=$("form"),fieldset=form.querySelector("fieldset"),fields=form.querySelector(".fields"),steps=[fieldset,...fields.children];
+  const intro=form.querySelector("p");intro.textContent="Choose what you need help with. You do not need to give your name or ID.";
+  const help=el("p","Your answers are not saved by this tool. Print only if you want a copy. Leaving does not erase browser history.",form);
+  help.className="small";
+  const controls=form.querySelector(".actions");
+  const progress=el("p","",form);progress.setAttribute("role","status");form.insertBefore(progress,fieldset);
+  const back=el("button","Go back",controls);back.type="button";back.className="secondary";
+  const next=el("button","Next",controls);next.type="button";
+  const hear=el("button","Listen to this question",controls);hear.type="button";hear.className="secondary";
+  if(!("speechSynthesis" in window))hear.hidden=true;
+  const labels=["What do you need help with?","Which parish are you in? You can skip this.","Who needs help? You can skip this.","How soon do you need help?"];
+  const showMore=el("button","See more needs",fieldset);showMore.type="button";showMore.className="secondary";
+  let expanded=false;const common=new Set(["food","money","work","housing","medicine","child"]);
+  function showNeeds(){for(const row of $("choices").children){const box=row.querySelector("input");row.hidden=!expanded&&!common.has(box.value)&&!box.checked}showMore.textContent=expanded?"Show fewer needs":"See more needs"}
+  showMore.onclick=()=>{expanded=!expanded;showNeeds()};showNeeds();
+  showWizardStep=(n,focus=false)=>{wizardStep=Math.max(0,Math.min(3,n));steps.forEach((step,i)=>step.hidden=i!==wizardStep);fields.hidden=wizardStep===0;progress.textContent="Step "+(wizardStep+1)+" of 4 — "+labels[wizardStep];back.hidden=wizardStep===0;next.hidden=wizardStep===3;$("generate").hidden=wizardStep!==3;if(focus){const x=steps[wizardStep].querySelector("input:not([hidden]),select");x?.focus()}};
+  next.onclick=()=>showWizardStep(wizardStep+1,true);back.onclick=()=>showWizardStep(wizardStep-1,true);
+  hear.onclick=()=>{stop();const u=new SpeechSynthesisUtterance(labels[wizardStep]);u.lang="en-JM";window.speechSynthesis.speak(u)};
+  showWizardStep(0);
+}
+
 function stop(){if("speechSynthesis" in window)window.speechSynthesis.cancel()}
-function clear(){stop();$("form").reset();$("content").replaceChildren();$("result").hidden=true;$("status").textContent=data?"Choices cleared.": "Service directory unavailable."; $("choices").querySelector("input").focus()}
+function clear(){stop();$("form").reset();showWizardStep(0);$("content").replaceChildren();$("result").hidden=true;$("status").textContent=data?"Choices cleared.": "Service directory unavailable."; $("choices").querySelector("input").focus()}
 $("clear").onclick=clear;$("reset").onclick=clear;$("stop").onclick=stop;$("print").onclick=()=>window.print();
 if(!("speechSynthesis" in window)){ $("read").disabled=true;$("stop").disabled=true; }
 $("read").onclick=()=>{stop();const text=$("content").innerText;const chunks=text.match(/[^.!?\n]+[.!?]?/g)||[text];for(const chunk of chunks){let u=new SpeechSynthesisUtterance(chunk);u.lang="en-JM";window.speechSynthesis.speak(u)}};
 window.addEventListener("pagehide",()=>{stop();$("form").reset();$("content").replaceChildren();$("result").hidden=true});
 function invalidate(){stop();$("content").replaceChildren();$("result").hidden=true}
 $("form").addEventListener("change",invalidate);
-$("form").addEventListener("submit",e=>{e.preventDefault();if(!data)return;let selected=[...document.querySelectorAll("input[name=need]:checked")].map(x=>x.value);if(!selected.length&&$("urgency").value==="routine"){$("status").textContent="Choose at least one type of support.";return}stop();const today=new Date().toISOString().slice(0,10),parish=$("parish").value;const plan=makePlan(data,selected,parish,$("urgency").value,$("age").value,today,needs);const c=$("content");c.replaceChildren();el("p","This is a suggested starting point, not a benefit approval, eligibility decision or confirmation of current service availability. Supplementary services require Ministry review.",c);
+$("form").addEventListener("submit",e=>{e.preventDefault();if(!data)return;if(interfaceRole==="client"&&wizardStep!==3){showWizardStep(wizardStep+1,true);return}let selected=[...document.querySelectorAll("input[name=need]:checked")].map(x=>x.value);if(!selected.length&&$("urgency").value==="routine"){$("status").textContent="Choose at least one type of support.";showWizardStep(0,true);return}stop();const today=new Date().toISOString().slice(0,10),parish=$("parish").value;const plan=makePlan(data,selected,parish,$("urgency").value,$("age").value,today,needs);const c=$("content");c.replaceChildren();el("p","This is a suggested starting point, not a benefit approval, eligibility decision or confirmation of current service availability. Supplementary services require Ministry review.",c);
 if(plan.urgent||plan.routes.length){let u=el("section","",c);u.className="urgent";el("h3","First: immediate safety and urgent needs",u);el("p","If you are in immediate danger or have a medical emergency, seek emergency help now. Do not wait for a routine referral. For urgent food or shelter, contact a local public service provider today and ask what is available.",u);for(const r of plan.routes){let p=el("p","",u);el("strong",r.label+": "+r.number+" ",p);link("Published source",r.sourceUrl,p)}if(!plan.routes.length&&$("urgency").value==="danger")el("p","The current contact information is unavailable. Seek urgent in-person help if safe to do so.",u)}
 let count=0;for(const e of plan.entries){let s=el("section","",c);el("h3",e.label,s);if(!e.options.length){el("p","No current published match is available for this selection. Ask a public health facility or relevant agency for guidance.",s);continue}for(const o of e.options){if(o.repeat){el("p",o.name+" may also be relevant; see the earlier listing.",s);continue}count++;const a=el("article","",s);a.className="service";el("h4",o.name,a);el("p",o.agency||"",a);if(o.supplementary)el("p","Supplementary information — Ministry approval pending.",a);for(const f of o.claims){const names={scope:"About",description:"About",service:"About",support:"About",existence:"About",application:"How to start",documents:"Documents",eligibility:"Published eligibility",phone:"Published telephone",email:"Published email",address:"Published address",availability:"Published availability",intake:"Published intake",cost:"Published costs"};let p=el("p","",a);el("strong",(names[f.field]||"Published information")+": ",p);p.append(document.createTextNode(String(f.value)+" "));link("Source",f.sourceUrl,p)}el("p","Confirm requirements, intake, contact details and accessibility with the provider before travelling or sharing documents.",a)}}
 if(plan.offices.length){let s=el("section","",c);el("h3","Public enquiry points in "+parish,s);for(const o of plan.offices){let p=el("p",o.name+(o.address?" — "+o.address:"")+" ",s);link("Published listing",o.sourceUrl,p);if(o.address){p.append(document.createTextNode(" · "));link("Search directions (Google Maps)","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(o.name+" "+o.address+" Jamaica"),p)}}el("p","These are enquiry points, not confirmed service delivery locations.",s)}
