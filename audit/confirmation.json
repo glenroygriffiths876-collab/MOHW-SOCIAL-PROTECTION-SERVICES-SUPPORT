@@ -1786,7 +1786,9 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ]
   },
   {
@@ -1935,7 +1937,9 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ]
   },
   {
@@ -1965,7 +1969,9 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ]
   },
   {
@@ -1995,7 +2001,9 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ]
   },
   {
@@ -2055,7 +2063,9 @@
       "accessibility",
       "legislation",
       "alternatives",
-      "publicationDate"
+      "publicationDate",
+      "telephoneWorking",
+      "currentIntake"
     ]
   },
   {
@@ -7711,6 +7721,278 @@
       "accessibility",
       "policy",
       "alternatives"
+    ]
+  },
+  {
+    "id": "jm-sp-0264",
+    "name": "Legal Aid Council – duty counsel for arrest and detention",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0265",
+    "name": "Legal Aid Council – Mobile Justice Unit",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0266",
+    "name": "Kingston Legal Aid Clinic",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0267",
+    "name": "Montego Bay Legal Aid Clinic",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0268",
+    "name": "Norman Manley Law School Legal Aid Clinic",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0269",
+    "name": "Justice centres – legal advice referral",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0270",
+    "name": "Family Court – maintenance, custody and protection orders",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0271",
+    "name": "Rent Services Unit / Rent Assessment Board",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0272",
+    "name": "INDECOM – security force misconduct complaints",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0273",
+    "name": "Jamaicans for Justice – human rights legal support",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0274",
+    "name": "JCPD – disability discrimination complaints",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0275",
+    "name": "Consumer Affairs Commission – consumer complaint resolution",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0276",
+    "name": "Administrator-General’s Department – intestate estate enquiries",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0277",
+    "name": "JASL – HIV-related discrimination and human rights",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0278",
+    "name": "UNHCR – asylum information and referral in Jamaica",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
+    ]
+  },
+  {
+    "id": "jm-sp-0279",
+    "name": "JCF Domestic Violence Intervention Centres",
+    "fields": [
+      "operationalStatus",
+      "eligibility",
+      "exclusions",
+      "documents",
+      "fees",
+      "geographicCoverage",
+      "parishAccess",
+      "telephoneWorking",
+      "openingHours",
+      "accessibility",
+      "currentIntake"
     ]
   }
 ]
