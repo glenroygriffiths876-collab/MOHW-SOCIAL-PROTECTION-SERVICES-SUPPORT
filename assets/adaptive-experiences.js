@@ -18,31 +18,66 @@ function append(tag,text,parent,cls){const n=document.createElement(tag);if(cls)
 function roleCard(id,title,desc,image){const b=makeButton("",()=>changeRole(id),"ae-role-card");const picture=append("span","",b,"ae-role-photo");const img=append("img","",picture);img.src=image;img.alt="";img.decoding="async";const copy=append("span","",b,"ae-role-copy");const mark=append("span","",copy,"ae-role-mark");mark.innerHTML=svg(id==="client"?"child":"clipboard");append("strong",title,copy);append("span",desc,copy,"ae-role-description");const arrow=append("span","Continue",copy,"ae-card-arrow");arrow.setAttribute("aria-hidden","true");arrow.insertAdjacentHTML("beforeend",'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>');return b}
 function listen(){if(window.MOHWAudio?.readPage)window.MOHWAudio.readPage(root);}
 function updateMenus(){for(const b of document.querySelectorAll("#ad-header [data-ad-nav], #ad-menu [data-ad-nav]")){const id=b.dataset.adNav;if(!b.querySelector(".nav-label"))continue;if(!navOriginal.has(b))navOriginal.set(b,b.innerHTML);b.innerHTML=navOriginal.get(b);b.hidden=false;if(role==="client"){if(id==="referrals")b.hidden=true;else if(id==="decision")b.querySelector(".nav-label").textContent="Help me choose";else if(id==="manual")b.querySelector(".nav-label").textContent="Read the guide"}else if(role==="provider"){if(id==="decision")b.querySelector(".nav-label").textContent="Support pathways";else if(id==="referrals")b.querySelector(".nav-label").textContent="Prepare a referral"}}}
-function intro(){
- const panel=append("details","",root,"ae-intro");
- const summary=append("summary","Meet Gia, your guide",panel);
- const v=append("video","",panel);
- v.controls=true;v.playsInline=true;v.preload="none";v.poster="assets/gia-avatar.jpg";
+let introAttempted=false, introFinished=false, introCleanup=()=>{};
+function intro(parent=root){
+ const panel=append("section","",parent,"ae-intro ae-video-hero");
+ panel.setAttribute("aria-label","Welcome from Gia");
+ const v=append("video","",panel);v.controls=true;v.playsInline=true;v.muted=true;v.defaultMuted=true;v.preload="metadata";v.poster="assets/gia-avatar.jpg";v.src="assets/gia-introduction.mp4";v.loop=false;
  v.setAttribute("aria-label","Gia’s introduction to the Social Protection Hub");
- panel.addEventListener("toggle",()=>{
-   if(panel.open){if(!v.hasAttribute("src"))v.src="assets/gia-introduction.mp4"}
-   else v.pause();
- });
- const skip=makeButton("Skip introduction",()=>{v.pause();panel.open=false;summary.focus()},"ae-secondary");
- panel.append(skip);
+ const tools=append("div","",panel,"ae-hero-controls");
+ const label=append("div","",tools,"ae-hero-label");append("strong","Meet Gia",label);append("small","Your social support guide",label);
+ const controls=append("div","",tools,"ae-hero-buttons");
+ const sound=makeButton("Play with sound",()=>{window.MOHWAudio?.stop();window.speechSynthesis?.cancel();if(v.muted||v.ended){v.muted=false;v.currentTime=0;v.play().catch(()=>{status.textContent="Tap the video’s play button to start."})}else if(v.paused){v.play().catch(()=>{})}else{v.pause()}}, "ae-hero-sound");
+ const status=append("span","",panel,"ae-hero-status");status.setAttribute("role","status");
+ let interacted=false;
+ function destination(){return root.hidden?home.querySelector(".ad-home-intro"):root.querySelector(".ae-editorial-header")}
+ function advance(explicit=false){
+   introFinished=true;v.pause();
+   const target=destination();
+   if(!target||!visibleHome()||(!explicit&&(interacted||!onScreen())))return;
+   target.scrollIntoView({block:"start",behavior:document.documentElement.dataset.motion==="full"?"smooth":"auto"});
+   if(explicit)target.querySelector("h1")?.focus({preventScroll:true});
+ }
+ const skip=makeButton("Skip intro",()=>advance(true),"ae-hero-skip");
+ controls.append(sound,skip);
+ function onScreen(){const b=panel.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight&&b.width>0}
+ function visibleHome(){return panel.isConnected&&!document.hidden&&!document.documentElement.classList.contains("sr-gated")&&document.getElementById("view-about")?.classList.contains("active")&&!document.querySelector("dialog[open]")&&!!panel.getClientRects().length}
+ function maybePlay(){
+   if(!visibleHome()||!onScreen()){v.pause();return}
+   if(document.documentElement.dataset.motion!=="full"||matchMedia("(prefers-reduced-motion: reduce)").matches){v.pause();return}
+   if(introAttempted||introFinished)return;
+   introAttempted=true;v.muted=true;
+   v.play().catch(()=>{status.textContent="Tap Play with sound or use the video controls to watch."});
+ }
+ const userScroll=()=>{if(introAttempted&&!onScreen()){interacted=true;v.pause()}};
+ const userAction=e=>{if(!panel.contains(e.target)){interacted=true;if(e.target.closest?.("button,a,input,select,textarea")){introAttempted=true;v.pause()}}};
+ v.addEventListener("play",()=>{introAttempted=true;window.MOHWAudio?.stop();window.speechSynthesis?.cancel();sound.textContent=v.muted?"Play with sound":"Pause introduction";status.textContent=v.muted?"Playing silently. Tap Play with sound to hear Gia.":""});
+ v.addEventListener("pause",()=>{sound.textContent=v.muted?"Play with sound":v.ended?"Replay introduction":"Resume introduction"});
+ v.addEventListener("volumechange",()=>{sound.textContent=v.muted?"Play with sound":v.paused?"Resume introduction":"Pause introduction"});
+ v.addEventListener("ended",()=>advance(false));
+ v.addEventListener("error",()=>{status.textContent="The introduction is unavailable. Continue below to find support."});
+ const observer=new MutationObserver(maybePlay);
+ observer.observe(document.documentElement,{attributes:true,attributeFilter:["class","data-motion"]});
+ observer.observe(document.getElementById("view-about"),{attributes:true,attributeFilter:["class"]});
+ const dialogs=new MutationObserver(()=>{if(document.querySelector("dialog[open]")){introAttempted=true;v.pause()}});
+ dialogs.observe(document.body,{subtree:true,attributes:true,attributeFilter:["open"]});
+ window.addEventListener("scroll",userScroll,{passive:true});document.addEventListener("visibilitychange",maybePlay);document.addEventListener("click",userAction,true);
+ introCleanup=()=>{v.pause();observer.disconnect();dialogs.disconnect();window.removeEventListener("scroll",userScroll);document.removeEventListener("visibilitychange",maybePlay);document.removeEventListener("click",userAction,true);panel.remove()};
+ requestAnimationFrame(maybePlay);
  return panel;
 }
-function render(focus=false){if(!root)return;root.querySelector("video")?.pause();window.MOHWAudio?.stop();root.replaceChildren();if("speechSynthesis" in window)window.speechSynthesis.cancel();const active=role==="client"||role==="provider";
+function render(focus=false){if(!root)return;if(focus)introAttempted=true;introCleanup();introCleanup=()=>{};root.querySelector("video")?.pause();window.MOHWAudio?.stop();root.replaceChildren();if("speechSynthesis" in window)window.speechSynthesis.cancel();const active=role==="client"||role==="provider";
 for(const n of legacy)n.hidden=role!=="browse";root.hidden=role==="browse";const video=$("#gia-inline-video");if(video&&role!=="browse"){video.pause();video.preload="none"}
 updateMenus();const label=$("#ae-switch");if(label)label.textContent=active?(role==="client"?"I need help · Switch":"I’m helping someone · Switch"):"Choose how to use the hub";
-if(role==="browse")return;
+if(role==="browse"){if(!focus&&!introFinished){const hero=intro(home);home.prepend(hero)}return;}
 root.dataset.experience=role||"welcome";
+if(!focus&&!introFinished)intro();
 const header=append("div","",root,"ae-editorial-header");
 const eyebrow=append("div",role==="client"?"PERSONAL SUPPORT":role==="provider"?"FRONTLINE SUPPORT":"JAMAICA · SOCIAL PROTECTION SERVICES",header,"ae-eyebrow");const h=append("h1",role==="client"?"What do you need help with?":role==="provider"?"How would you like to help someone?":"How can we help you today?",header);h.tabIndex=-1;
 append("p",role==="client"?"Choose what is happening in your life. You can get help with more than one thing.":role==="provider"?"Find the right support and prepare the next steps.":"Find services in Jamaica for yourself, your family or someone in your care.",header,"ae-lead");
 if("speechSynthesis" in window){const bar=append("div","",root,"ae-listen");bar.append(makeButton("Listen",listen,"ae-small"),makeButton("Stop",()=>window.MOHWAudio?.stop(),"ae-small"))}
 const grid=append("div","",root,"ae-grid");
-if(!role){grid.append(roleCard("client","I need help","For myself or my family","assets/about-community.webp"),roleCard("provider","I’m helping someone","For healthcare workers and other people helping someone","assets/referral-support-journey.webp"));root.append(makeButton("Browse all sections instead",()=>changeRole("browse"),"ae-secondary"));intro()}
+if(!role){grid.append(roleCard("client","I need help","For myself or my family","assets/about-community.webp"),roleCard("provider","I’m helping someone","For healthcare workers and other people helping someone","assets/referral-support-journey.webp"));root.append(makeButton("Browse all sections instead",()=>changeRole("browse"),"ae-secondary"))}
 else if(role==="client"){for(const [id,title,k] of citizen){const b=makeButton("",()=>ask(title),"ae-need");const i=append("span","",b,"ae-task-icon");i.innerHTML=svg(k);append("strong",title,b);grid.append(b)}const row=append("div","",root,"ae-actions");row.append(makeButton("More things I need help with",goPlan),makeButton("I don't know where to start",()=>ask("I don't know where to start")),makeButton("Create my support plan",goPlan),makeButton("Find a service",()=>nav("services"),"ae-secondary"))}
 else{for(const [id,title,desc,k] of provider){const b=makeButton("",()=>id==="plan"?goPlan():nav(id),"ae-task");const i=append("span","",b,"ae-task-icon");i.innerHTML=svg(k);append("strong",title,b);append("small",desc,b);grid.append(b)}const row=append("div","",root,"ae-actions");row.append(makeButton("Ask GIA",()=>ask()),makeButton("Create a support plan",goPlan))}
 append("p","No account needed. Suggested services are starting points; the responsible organisation confirms eligibility and availability.",root,"ae-foot");if(focus)h.focus({preventScroll:true});
