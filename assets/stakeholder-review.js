@@ -83,7 +83,7 @@ function render(){
 }
 async function load(){items=(await api('feedback')).items;render()}
 function invite(code){el('sr-invite-code').value=code;show('sr-invitation',true);el('sr-invite-code').focus();el('sr-invite-code').select()}
-async function reviewers(){const list=(await api('reviewers')).items;const target=el('sr-reviewers');target.replaceChildren();for(const r of list){const row=node('div',undefined,'sr-item');row.append(node('p',r.name+' · '+r.organisation+' · '+r.role+(r.revoked?' · Revoked':'')));if(!r.revoked){const b=node('button','Issue new code');b.type='button';b.addEventListener('click',()=>run(async()=>invite((await api('reissue',{id:r.id})).code),b));row.append(b);const c=node('button','Revoke access');c.type='button';c.addEventListener('click',()=>run(async()=>{if(!confirm('Revoke access for '+r.name+'?'))return;await api('revoke',{id:r.id});await reviewers();msg('Access revoked.')},c));row.append(c)}target.append(row)}}
+async function reviewers(){const list=(await api('reviewers')).items;const target=el('sr-reviewers');target.replaceChildren();for(const r of list){const row=node('div',undefined,'sr-item');row.append(node('p',r.name+' · '+r.organisation+' · '+r.role+(r.revoked?' · Revoked':'')));if(!r.revoked){const b=node('button','Issue new code');b.disabled=user.reusableCodes!==true;b.type='button';b.addEventListener('click',()=>run(async()=>invite((await api('reissue',{id:r.id})).code),b));row.append(b);const c=node('button','Revoke access');c.type='button';c.addEventListener('click',()=>run(async()=>{if(!confirm('Revoke access for '+r.name+'?'))return;await api('revoke',{id:r.id});await reviewers();msg('Access revoked.')},c));row.append(c)}target.append(row)}}
 async function start(){
  try{user=await api('session')}catch(e){user=null;show('sr-workspace',false);show('sr-login',true);if(e.message!=='Sign in required')msg(e.message);return}
  show('sr-login',false);show('sr-workspace',true);el('sr-greeting').textContent='Welcome, '+user.name;el('sr-campaign').textContent=user.active?'Development review is open.':'Development review is closed.';
@@ -91,14 +91,14 @@ async function start(){
  el('sr-toggle').textContent=user.active?'End development review':'Open stakeholder review';
  el('sr-register-title').textContent=admin?'Consolidated feedback register':'My feedback';
  if(admin||user.active)await load();else{items=[];el('sr-items').replaceChildren()}
- if(admin)await reviewers();
+ if(admin){el('sr-invite-form').hidden=user.reusableCodes!==true;el('sr-code-policy').textContent=user.reusableCodes===true?'Access codes remain valid until you revoke them or end reviewer access.':'The Worker update is required before creating reusable access codes.';await reviewers();}
 }
 for(const [k,v] of Object.entries(sections)){el('sr-section').append(option(k,v));el('sr-filter').append(option(k,v))}
 for(const t of types)el('sr-category').append(option(t));if(sections[params.get('section')])el('sr-section').value=params.get('section');
 el('sr-search').addEventListener('input',render);el('sr-filter').addEventListener('change',render);
 form('sr-login-form',async(b,f)=>{await api('login',b);f.reset();msg('Signed in.');await start()});
 form('sr-feedback-form',async(b,f)=>{const r=await api('feedback',{...b,version:(params.get('version')||'').slice(0,100)});el('sr-comment').value='';el('sr-context').value='';await load();msg('Feedback received. Reference: '+r.reference)});
-form('sr-invite-form',async(b,f)=>{const r=await api('invite',b);f.reset();invite(r.code);await reviewers();msg('Invitation generated. Share privately.')});
+form('sr-invite-form',async(b,f)=>{if(user?.reusableCodes!==true)throw Error('Update the Worker before issuing access codes.');const r=await api('invite',b);f.reset();invite(r.code);await reviewers();msg('Invitation generated. Share privately.')});
 bind('sr-copy',async()=>{await navigator.clipboard.writeText(el('sr-invite-code').value);msg('Invitation code copied.')});
 bind('sr-toggle',async()=>{if(user.active&&!confirm('End development review? The button will disappear from the hub, reviewer access will be revoked for this campaign, and historical feedback will remain private.'))return;await api('campaign',{active:!user.active});await start();msg(user.active?'Campaign opened. The Stakeholder Review button is available on the shared hub link.':'Development review ended. The shared hub will no longer show the review button. Historical records remain private.')});
 bind('sr-logout',async()=>{await api('logout',{});items=[];el('sr-items').replaceChildren();el('sr-reviewers').replaceChildren();el('sr-invite-code').value='';show('sr-invitation',false);el('sr-feedback-form').reset();await start();msg('Signed out.')});
