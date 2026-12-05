@@ -105,3 +105,94 @@ html.ad-preview body #main{min-height:100svh!important}
 html.ad-preview body #gia-floating-global {width:3.5rem!important;height:3.5rem!important}
 
 ::highlight(hub-reading-word){background:#153e4b;color:white;text-decoration:underline}
+
+
+/* Flagship refinement 2026-12-05 — accessible, restrained editorial surfaces. */
+html.ad-preview:not(.p2-contrast) body #ae-home .ae-grid .ae-role-card{
+  background:linear-gradient(145deg,#fff 32%,#eef6f3)!important;color:var(--hub-ink)!important;
+  border:1px solid #c1d5d1!important;border-radius:1.25rem!important;box-shadow:0 8px 24px #143e4812!important;
+  padding:.55rem!important;column-gap:.25rem!important;overflow:hidden
+}
+html.ad-preview:not(.p2-contrast) body #ae-home .ae-grid .ae-role-card:nth-child(2){
+  background:linear-gradient(145deg,#fff 32%,#eaf2f6)!important
+}
+html.ad-preview:not(.p2-contrast) body #ae-home .ae-role-card :is(strong,span:not(.ae-card-arrow)){color:var(--hub-ink)!important}
+html.ad-preview:not(.p2-contrast) body #ae-home .ae-role-card .ae-card-arrow{
+  display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;
+  justify-self:start;max-width:calc(100% - 1rem);margin:.15rem .65rem .65rem!important;
+  padding:.55rem .85rem!important;min-height:2.4rem;background:var(--hub-sea)!important;
+  border-radius:.65rem!important;color:#fff!important;line-height:1.35;white-space:normal;text-align:center!important
+}
+html.ad-preview #ae-home .ae-role-card img{border-radius:.85rem!important;min-height:0}
+html.ad-preview #ae-home .ae-role-card strong{padding:.65rem .65rem .25rem}
+html.ad-preview #ae-home .ae-role-card span:not(.ae-card-arrow){padding:0 .65rem .5rem}
+html.ad-preview:not(.p2-contrast) #ae-home .ae-grid :is(.ae-need,.ae-task){
+  background:linear-gradient(155deg,#fff,#f6faf8)!important;border:1px solid var(--hub-line)!important;
+  border-radius:1rem!important;box-shadow:0 5px 18px #193c440a!important;
+  gap:.7rem;padding:clamp(.85rem,2vw,1.3rem)!important
+}
+html.ad-preview:not(.p2-contrast) #ae-home :is(.ae-need,.ae-task) .ae-task-icon{
+  background:linear-gradient(145deg,#e5f4ee,#d1e8e2)!important;color:#095b52!important;border:1px solid #c1dcd4;
+  width:2.9rem;height:2.9rem;border-radius:.85rem
+}
+html.ad-preview:not(.p2-contrast) .cr-page .cr-hero{
+  background:linear-gradient(115deg,#0c303e,#135a58 62%,#123c4b)!important;
+  background-size:160% 100%!important
+}
+html.ad-preview .cr-page .cr-hero-copy>svg{
+  box-sizing:border-box;width:2.65rem!important;height:2.65rem!important;padding:.55rem;
+  background:#ffffff18;border:1px solid #ffffff50;border-radius:.8rem;color:#fff!important
+}
+html.ad-preview:not(.p2-contrast) #cr-decision .dc-workspace{
+  background:#f1f6f4!important;border:1px solid var(--hub-line)!important;border-radius:1.25rem
+}
+html.ad-preview:not(.p2-contrast) #cr-decision #dc-list button{
+  display:grid!important;grid-template-columns:auto minmax(0,1fr);align-items:center!important;
+  gap:.75rem!important;min-height:4.5rem;border:1px solid #bacfc9!important;
+  background:#fff!important;padding:.85rem!important;box-shadow:0 4px 14px #153b440c!important
+}
+html.ad-preview #cr-decision #dc-list button .hub-symbol{width:2.65rem;height:2.65rem}
+html.ad-preview:not(.p2-contrast) #cr-decision #dc-list button[aria-pressed="true"]{
+  background:#e3f3ed!important;border:2px solid #14655c!important;
+  box-shadow:inset 0 0 0 1px #14655c!important
+}
+html.ad-preview:not(.p2-contrast) #cr-decision #dc-list button[aria-pressed="true"] .hub-symbol{background:#08665f;color:white}
+html.ad-preview:not(.p2-contrast) #cr-decision #dc-list button[aria-pressed="true"] strong::after{
+  content:"";display:inline-block;width:.5rem;height:.85rem;border:solid #08665f;border-width:0 2px 2px 0;
+  transform:rotate(45deg);margin-inline-start:.6rem;vertical-align:baseline
+}
+html.ad-preview:not(.p2-contrast) #cr-decision .dc-actions button{
+  background:linear-gradient(120deg,#0b625b,#123c4b)!important;border-radius:.85rem!important;
+  min-height:48px;box-shadow:0 5px 12px #133d4520
+}
+html.ad-preview:not(.p2-contrast) #cr-services :is(.programme-card,.category-card,.contact-card,.ad-office){
+  background:#fff!important;border:1px solid #c6d8d2!important;box-shadow:0 5px 20px #193c440b!important
+}
+html.ad-preview:not(.p2-contrast) #cr-services :is(.cr-tabs,.cr-subtabs) button.selected{box-shadow:0 3px 8px #08665f22}
+html.ad-preview:not(.p2-contrast) #cr-referral .flagship-stage-map button{border-radius:.75rem!important;min-height:48px}
+html:not(.p2-contrast) body:has(#choices) .panel{border-color:#c6d8d2;box-shadow:0 8px 25px #193c440c}
+html:not(.p2-contrast) body:has(#choices) .choice{border-radius:.85rem;border-color:#c6d8d2}
+html:not(.p2-contrast) body:has(#choices) .choice:has(input:checked){border-color:#14655c;background:#e3f3ed}
+@keyframes hub-editorial-ambient{from{background-position:0% 50%}to{background-position:100% 50%}}
+html.ad-preview:not(.p2-contrast)[data-motion="full"][data-ambient="on"] .view.active .cr-hero{
+  animation:hub-editorial-ambient 16s ease-in-out infinite alternate
+}
+@media(hover:hover) and (pointer:fine){
+  html.ad-preview:not(.p2-contrast)[data-motion="full"] :is(#ae-home .ae-grid button,#dc-list button,#cr-services .programme-card,#cr-services .category-card){
+    transition:transform .18s var(--hub-ease),box-shadow .18s var(--hub-ease),border-color .18s var(--hub-ease)
+  }
+  html.ad-preview:not(.p2-contrast)[data-motion="full"] :is(#ae-home .ae-grid button,#dc-list button):hover{
+    transform:translateY(-2px);border-color:#167267!important;box-shadow:0 9px 22px #193c441a!important
+  }
+}
+html.ad-preview[data-motion="full"] :is(#ae-home .ae-grid button,#dc-list button):active{transform:scale(.985)}
+@media(max-width:480px){
+  html.ad-preview #cr-decision #dc-list{grid-template-columns:minmax(0,1fr)!important}
+  html.ad-preview #ae-home .ae-role-card .ae-card-arrow{font-size:.9rem}
+}
+html.p2-xlarge #cr-decision #dc-list{grid-template-columns:minmax(0,1fr)!important}
+html.p2-contrast #cr-decision #dc-list button[aria-pressed="true"]{outline:3px solid currentColor!important;outline-offset:-4px!important}
+@media(prefers-reduced-motion:reduce){
+ html.ad-preview .view.active .cr-hero,html.ad-preview #ae-home::before{animation:none!important}
+}
+@media print{html.ad-preview .cr-page .cr-hero{animation:none!important}html body:has(#choices) .panel{box-shadow:none!important}}

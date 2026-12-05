@@ -5,7 +5,7 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const reduce=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const paths={chevron:'<path d="m9 5 7 7-7 7"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',pin:'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',alert:'<path d="M12 3 2 21h20L12 3Zm0 6v5m0 3v.1"/>',ear:'<path d="M7 16a5 5 0 1 1 8-4.2c-.5 2.2-2.4 2.5-2.7 4.7-.2 2-1.5 3.3-3.4 3.3"/><path d="M3.8 5a9 9 0 0 0 0 12m16.4-12a9 9 0 0 1 0 12"/>',book:'<path d="M12 6C8 3 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-6-1-10 2Zm0 0v15"/>',arrow:'<path d="M4 12h16m-7-7 7 7-7 7"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15m6-12v15"/>'};
+const paths={referral:'<path d="M5 3h10l4 4v14H5zM15 3v5h4M8 12h8m-8 4h5"/><path d="m14 17 2 2 4-4"/>',branch:'<circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a6 6 0 0 0 6 6v1m6-10v3a6 6 0 0 1-6 6"/>',chevron:'<path d="m9 5 7 7-7 7"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',pin:'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',alert:'<path d="M12 3 2 21h20L12 3Zm0 6v5m0 3v.1"/>',ear:'<path d="M7 16a5 5 0 1 1 8-4.2c-.5 2.2-2.4 2.5-2.7 4.7-.2 2-1.5 3.3-3.4 3.3"/><path d="M3.8 5a9 9 0 0 0 0 12m16.4-12a9 9 0 0 1 0 12"/>',book:'<path d="M12 6C8 3 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-6-1-10 2Zm0 0v15"/>',arrow:'<path d="M4 12h16m-7-7 7 7-7 7"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15m6-12v15"/>'};
 const icon=(id)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(paths[id]||paths.arrow)+'</svg>';
 let guide=null,activeStep=0,activeDecision=null,serviceTab='locations',browseMode='programmes';
 const referralTips=[
@@ -179,7 +179,7 @@ function updateStages(){
 }
 function paintDecisionList(){
  const list=$('#dc-list');if(!list)return;
- list.innerHTML=topics.map(([label],i)=>label.toLowerCase().includes(dcQuery.trim().toLowerCase())?'<button type="button" data-dc-situation="'+i+'" aria-pressed="'+choices.has(i)+'"><strong>'+E(label)+'</strong></button>':'').join('') || '<p>No matching needs. Try a broader term.</p>';
+ list.innerHTML=topics.map(([label],i)=>label.toLowerCase().includes(dcQuery.trim().toLowerCase())?'<button type="button" data-dc-situation="'+i+'" aria-pressed="'+choices.has(i)+'"><svg class="hub-symbol" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="assets/hub-icons.svg#'+['disaster','food','housing','medicine','disability','child','work','senior','abuse','mental','disaster','identity'][i]+'"></use></svg><strong>'+E(label)+'</strong></button>':'').join('') || '<p>No matching needs. Try a broader term.</p>';
 }
 function paintDecisionResults(){
  const root=$('#dc-content');if(!root||!guide)return;
