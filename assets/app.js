@@ -6,7 +6,7 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
 let data=null, selectedParish='ALL', programFilter='all', categoryFilter='all', mapFilter='all', serviceCatalog=[];
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=x=>String(x??'').toLowerCase();
-function showView(id){if(!NAV.includes(id))return;$$('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${id}`));$$('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id));history.replaceState(null,'',`#${id}`);window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});$('#mainNav').classList.remove('open');$('#menuToggle').setAttribute('aria-expanded','false')}
+function showView(id){if(!NAV.includes(id))return;$$('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${id}`));$$('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id));history.replaceState(null,'',`#${id}`);window.scrollTo({top:0,behavior:document.documentElement.dataset.motion!=='full'?'instant':'smooth'});$('#mainNav').classList.remove('open');$('#menuToggle').setAttribute('aria-expanded','false')}
 $$('[data-nav]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.nav)));
 $$('[data-card-nav]').forEach(c=>{const go=()=>showView(c.dataset.cardNav);c.addEventListener('click',go);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 $('#menuToggle').addEventListener('click',()=>{const n=$('#mainNav'),open=!n.classList.contains('open');n.classList.toggle('open',open);$('#menuToggle').setAttribute('aria-expanded',String(open))});
@@ -65,11 +65,20 @@ function drawReferrals(){
  }
  if(previous)previous.addEventListener('click',()=>showStep(active-1));
  if(next)next.addEventListener('click',()=>showStep(active===steps.length-1?0:active+1));
- $$('[data-ref-scroll]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.refScroll)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})));
- $$('[data-ref-step-jump]').forEach(button=>button.addEventListener('click',()=>{showStep(Number(button.dataset.refStepJump));document.getElementById('referralJourney')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}));
+ $$('[data-ref-scroll]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.refScroll)?.scrollIntoView({behavior:document.documentElement.dataset.motion!=='full'?'auto':'smooth',block:'start'})));
+ $$('[data-ref-step-jump]').forEach(button=>button.addEventListener('click',()=>{showStep(Number(button.dataset.refStepJump));document.getElementById('referralJourney')?.scrollIntoView({behavior:document.documentElement.dataset.motion!=='full'?'auto':'smooth',block:'start'})}));
  showStep(0);
 }
 
+const categorySymbols=[
+ [/cash|financial/i,'money'],[/housing/i,'housing'],[/psychosocial/i,'mental'],[/health/i,'medicine'],
+ [/disability/i,'disability'],[/senior/i,'senior'],[/child|family/i,'child'],[/education/i,'education'],
+ [/employ|skill/i,'work'],[/disaster|emergency/i,'disaster'],[/justice/i,'legal'],[/violence/i,'abuse']
+];
+function directoryIcon(category){
+ const symbol=category==='contact'?'contact':categorySymbols.find(([pattern])=>pattern.test(category))?.[1]||'community';
+ return '<svg class="hub-symbol" aria-hidden="true"><use href="assets/hub-icons.svg#'+symbol+'"></use></svg>';
+}
 function categoryOf(programme){
   return data.categories.find(row=>row.programme===programme)?.category || 'Other support';
 }
@@ -91,11 +100,11 @@ function evidenceMarkup(meta){
   const status=meta?.verification?.status==='historical'?'Historical evidence. Confirm current availability.':meta?.verificationStatus||'Agency confirmation required.';
   return '<section><h3>Evidence and access</h3><p>'+esc(status)+'</p>'+claims.map(c=>'<p><strong>'+esc(c.field)+'</strong> · '+esc(c.value)+' <a target="_blank" rel="noopener" href="'+esc(c.sourceUrl)+'">Source</a></p>').join('')+'</section>';
 }
-function renderProgrammes(){const q=norm($('#programmeSearch').value);const list=data.programmes.filter(p=>(programFilter==='all'||categoryOf(p.name)===programFilter)&&(!q||norm(Object.values(p).join(' ')).includes(q)));$('#programmeCount').textContent=`${list.length} programme profiles · manual and supplementary records`;$('#programmeCards').innerHTML=list.length?list.map((p,i)=>`<article class="programme-card"><div class="card-top"><span class="card-icon">${['◉','✚','⌂','♡','↗','▤'][i%6]}</span><span class="tag">${esc(categoryOf(p.name))}</span></div><h3>${esc(p.name)}</h3><p>${esc(p.support)}</p><button class="card-action" data-open-program="${data.programmes.indexOf(p)}">View full profile →</button></article>`).join(''):'<div class="empty-state">No programme matches this search. Try a broader term.</div>';$$('[data-open-program]').forEach(b=>b.addEventListener('click',()=>openProgramme(Number(b.dataset.openProgram))))}
+function renderProgrammes(){const q=norm($('#programmeSearch').value);const list=data.programmes.filter(p=>(programFilter==='all'||categoryOf(p.name)===programFilter)&&(!q||norm(Object.values(p).join(' ')).includes(q)));$('#programmeCount').textContent=`${list.length} programme profiles · manual and supplementary records`;$('#programmeCards').innerHTML=list.length?list.map((p,i)=>`<article class="programme-card">${directoryIcon(categoryOf(p.name))}<div class="card-top"><span class="card-icon">${['◉','✚','⌂','♡','↗','▤'][i%6]}</span><span class="tag">${esc(categoryOf(p.name))}</span></div><h3>${esc(p.name)}</h3><p>${esc(p.support)}</p><button class="card-action" data-open-program="${data.programmes.indexOf(p)}">View full profile →</button></article>`).join(''):'<div class="empty-state">No programme matches this search. Try a broader term.</div>';$$('[data-open-program]').forEach(b=>b.addEventListener('click',()=>openProgramme(Number(b.dataset.openProgram))))}
 function openProgramme(i){const p=data.programmes[i];$('#modalEyebrow').textContent=categoryOf(p.name)+' · Draft profile';$('#modalTitle').textContent=p.name;$('#modalBody').innerHTML=[['Where to go',p.where],['What to bring',p.bring],['The process',p.process],['Type of support',p.support]].map(([h,v])=>`<section><h3>${h}</h3><p>${esc(v)}</p></section>`).join('')+evidenceMarkup(data.serviceMetadata[p.name]);$('#programmeModal').showModal()}
 $('#modalClose').addEventListener('click',()=>$('#programmeModal').close());$('#programmeModal').addEventListener('click',e=>{if(e.target===$('#programmeModal'))$('#programmeModal').close()});$('#programmeSearch').addEventListener('input',renderProgrammes);
 function drawCategoryFilters(){const cats=['All',...new Set(data.categories.map(c=>c.category))];$('#categoryFilters').innerHTML=cats.map((c,i)=>`<button class="chip ${i===0?'active':''}" data-cat-filter="${esc(i===0?'all':c)}">${esc(i===0?'All categories':c)}</button>`).join('');$$('[data-cat-filter]').forEach(b=>b.addEventListener('click',()=>{categoryFilter=b.dataset.catFilter;$$('[data-cat-filter]').forEach(x=>x.classList.toggle('active',x===b));renderCategories()}))}
-function renderCategories(){const q=norm($('#categorySearch').value);const list=data.categories.filter(c=>(categoryFilter==='all'||c.category===categoryFilter)&&(!q||norm(Object.values(c).join(' ')).includes(q)));$('#categoryCount').textContent=`${list.length} listings across ${new Set(list.map(c=>c.category)).size} categories`;$('#categoryCards').innerHTML=list.length?list.map(c=>`<article class="category-card"><span class="tag">${esc(c.category)}</span><h3>${esc(c.programme)}</h3><p>${esc(c.benefits)}</p><span class="category-programme"><b>Intended group:</b> ${esc(c.target)}</span></article>`).join(''):'<div class="empty-state">No category listing matches this search.</div>'}
+function renderCategories(){const q=norm($('#categorySearch').value);const list=data.categories.filter(c=>(categoryFilter==='all'||c.category===categoryFilter)&&(!q||norm(Object.values(c).join(' ')).includes(q)));$('#categoryCount').textContent=`${list.length} listings across ${new Set(list.map(c=>c.category)).size} categories`;$('#categoryCards').innerHTML=list.length?list.map(c=>`<article class="category-card">${directoryIcon(c.category)}<span class="tag">${esc(c.category)}</span><h3>${esc(c.programme)}</h3><p>${esc(c.benefits)}</p><span class="category-programme"><b>Intended group:</b> ${esc(c.target)}</span></article>`).join(''):'<div class="empty-state">No category listing matches this search.</div>'}
 $('#categorySearch').addEventListener('input',renderCategories);
 let selectedDecisionSituation='';
 const decisionLabels={
@@ -186,7 +195,7 @@ function renderDecision(){
  }).join('');
 }
 $('#decisionSearch').addEventListener('input',renderDecision);
-$('#decisionSituations').addEventListener('click',e=>{const b=e.target.closest('[data-decision-situation]');if(!b)return;selectedDecisionSituation=b.dataset.decisionSituation;renderDecision();(!document.documentElement.classList.contains('dgo-active')&&$('#decisionResultsHeading').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}))});
+$('#decisionSituations').addEventListener('click',e=>{const b=e.target.closest('[data-decision-situation]');if(!b)return;selectedDecisionSituation=b.dataset.decisionSituation;renderDecision();(!document.documentElement.classList.contains('dgo-active')&&$('#decisionResultsHeading').scrollIntoView({behavior:document.documentElement.dataset.motion!=='full'?'instant':'smooth',block:'start'}))});
 $('#decisionReset').addEventListener('click',()=>{selectedDecisionSituation='';$('#decisionSearch').value='';renderDecision()});
 $('#decisionResultsHeading').addEventListener('click',e=>{if(e.target.closest('[data-decision-clear-selection]')){selectedDecisionSituation='';renderDecision()}else if(e.target.closest('[data-decision-clear-search]')){$('#decisionSearch').value='';renderDecision()}});
 $('#decisionCards').addEventListener('click',e=>{
@@ -199,7 +208,7 @@ $('#decisionCards').addEventListener('click',e=>{
   $$('[data-parish]').forEach(b=>b.classList.remove('active'));renderMapResults();
  }
 });
-function renderContacts(){const q=norm($('#contactSearch').value);const list=data.contacts.filter(c=>!q||norm(c.agency+' '+c.details).includes(q));$('#contactCards').innerHTML=list.length?list.map(c=>{const meta=metadataForContact(c);return `<article class="contact-card"><div class="card-top"><span class="service-logo">${logoMarkup({name:c.agency,agency:c.agency,meta:{}})}</span><span class="tag">Agency contact</span></div><h3>${esc(c.agency)}</h3><p class="contact-info">${esc(c.details)}</p>${socialLinksMarkup(meta.socialLinks)}<span class="verify-label">${c.officialUrl ? '<a href="'+esc(c.officialUrl)+'" target="_blank" rel="noopener">Published contact source</a> · Confirm before travel' : 'Agency confirmation required'}</span></article>`}).join(''):'<div class="empty-state">No agency matches this search.</div>';$('#hotlineList').innerHTML=`<div class="hotline-text">${esc(data.hotlines)}</div>`;$('#documentCards').innerHTML=data.documents.map(d=>`<article class="document-card"><h3>${esc(d.document)}</h3><dl><div><dt>Where to apply</dt><dd>${esc(d.where)}</dd></div><div><dt>Requirements</dt><dd>${esc(d.requirements)}</dd></div><div><dt>Process</dt><dd>${esc(d.process)}</dd></div><div><dt>Cost</dt><dd>${esc(d.cost)}</dd></div></dl><span class="verify-label">Draft · confirm current fees and requirements</span></article>`).join('')}
+function renderContacts(){const q=norm($('#contactSearch').value);const list=data.contacts.filter(c=>!q||norm(c.agency+' '+c.details).includes(q));$('#contactCards').innerHTML=list.length?list.map(c=>{const meta=metadataForContact(c);return `<article class="contact-card">${directoryIcon("contact")}<div class="card-top"><span class="service-logo">${logoMarkup({name:c.agency,agency:c.agency,meta:{}})}</span><span class="tag">Agency contact</span></div><h3>${esc(c.agency)}</h3><p class="contact-info">${esc(c.details)}</p>${socialLinksMarkup(meta.socialLinks)}<span class="verify-label">${c.officialUrl ? '<a href="'+esc(c.officialUrl)+'" target="_blank" rel="noopener">Published contact source</a> · Confirm before travel' : 'Agency confirmation required'}</span></article>`}).join(''):'<div class="empty-state">No agency matches this search.</div>';$('#hotlineList').innerHTML=`<div class="hotline-text">${esc(data.hotlines)}</div>`;$('#documentCards').innerHTML=data.documents.map(d=>`<article class="document-card"><h3>${esc(d.document)}</h3><dl><div><dt>Where to apply</dt><dd>${esc(d.where)}</dd></div><div><dt>Requirements</dt><dd>${esc(d.requirements)}</dd></div><div><dt>Process</dt><dd>${esc(d.process)}</dd></div><div><dt>Cost</dt><dd>${esc(d.cost)}</dd></div></dl><span class="verify-label">Draft · confirm current fees and requirements</span></article>`).join('')}
 $('#contactSearch').addEventListener('input',renderContacts);
 function serviceKey(value){
   const key=norm(value).replace(/[^a-z0-9]/g,'');
@@ -311,7 +320,7 @@ function renderMap(){
   $('#serviceModalBody').addEventListener('click',e=>{const button=e.target.closest('[data-gia-referral]');if(!button)return;$('#serviceModal').close();if(window.MOHWGIA?.openReferral)window.MOHWGIA.openReferral(button.dataset.giaReferral);else alert('GIA is unavailable. Please reload this page.');});
   $('#serviceModalClose').addEventListener('click',()=>$('#serviceModal').close());
   $('#serviceModal').addEventListener('click',e=>{if(e.target===$('#serviceModal'))$('#serviceModal').close()});
-  $('#showAgencyContacts').addEventListener('click',()=>{mapFilter='Agency contacts';$$('[data-map-filter]').forEach(x=>x.classList.toggle('active',x.dataset.mapFilter==='Agency contacts'));renderMapResults();$('#serviceResults').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})});
+  $('#showAgencyContacts').addEventListener('click',()=>{mapFilter='Agency contacts';$$('[data-map-filter]').forEach(x=>x.classList.toggle('active',x.dataset.mapFilter==='Agency contacts'));renderMapResults();$('#serviceResults').scrollIntoView({behavior:document.documentElement.dataset.motion!=='full'?'instant':'smooth',block:'start'})});
   renderMapResults();
 }
 function selectParish(parish){

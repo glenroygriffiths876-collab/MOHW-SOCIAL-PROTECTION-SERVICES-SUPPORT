@@ -404,7 +404,9 @@
   let cloudConsent=false;
   let aiEpoch=0;
   function viewHome(){
-    return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?")+'</p></div>'+searchForm()+
+    const prompt={services:"Which service or parish would you like help with?",referrals:"What kind of support are you preparing a referral for?",decision:"What would you like help choosing?",manual:"What support would you like to look up in the directory?"}[document.documentElement?.dataset?.adPage];
+
+    return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (prompt || (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?"))+'</p></div>'+searchForm()+
       '<p class="gia2-simple-privacy">Type a general question without names or identifying details. Typed questions stay in this tab.</p>'+
       '<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
       '<label><input type="checkbox" id="giaCloudConsent" '+(cloudConsent?"checked":"")+'> Use Universal Gia to sort possible services</label><small>Only broad need categories and public service names are shared.</small></details>';
@@ -692,7 +694,7 @@
     if(!guide){alert("GIA needs the guide data. Please refresh the page and try again.");return;}
     state.view=view;
     const dialog=$("#gia2Dialog");
-    if(!dialog.open)dialog.showModal();
+    if(!dialog.open){window.MOHWAudio?.stop();document.querySelectorAll("video,audio").forEach(media=>media.pause());dialog.showModal();}
     $("#gia2Launcher").setAttribute("aria-expanded","true");
     document.body.classList.add("gia2-open");
     render();
@@ -957,7 +959,7 @@
     document.body.append(button,dialog);
     button.addEventListener("click",()=>open());
     $("#gia2Close").addEventListener("click",()=>dialog.close());
-    dialog.addEventListener("close",()=>{cloudConsent=false;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");button.focus();});
+    dialog.addEventListener("close",()=>{cloudConsent=false;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");(document.getElementById("gia-floating-global")||button).focus();});
     dialog.addEventListener("submit",e=>{
       if(e.target.id!=="gia2SearchForm")return;
       e.preventDefault();
