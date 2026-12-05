@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <script>document.documentElement.classList.add("ad-preview")</script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.11">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.12">
 <title>Social Protection Services Support Hub | Jamaica</title>
 <meta name="description" content="Find social support services, parish offices, referral guidance and the digital manual for Jamaica.">
 <meta name="application-name" content="MOHW Social Support"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MOHW Social Support"><meta property="og:type" content="website"><meta property="og:title" content="MOHW Social Support"><meta property="og:description" content="Find social protection services and referral information across Jamaica."><meta property="og:image" content="https://socialsupport.beginningconcepts.org/assets/mohw-official-logo.png"><meta property="og:url" content="https://socialsupport.beginningconcepts.org/">
@@ -171,7 +171,7 @@ html.ad-preview.p2-contrast #p2-access-dialog .ax-size button[aria-pressed=true]
 <!-- This independent preview deliberately does not install the production service worker. -->
 <script src="assets/manual-reader.js?v=hub-1" defer></script>
 <script src="assets/vendor/leaflet/leaflet.js" defer></script><script src="assets/approved-design.js?v=locator-national-3" defer></script><script src="assets/clean-interiors.js?v=hub-3" defer></script><script src="assets/referral-generator-preview.js?v=draft-form-5" defer></script><script src="assets/referral-documents-enhanced.js?v=audited-referral-9" defer></script><script src="assets/deaf-access-preview.js?v=compact-support-12" defer></script>
-<script src="assets/adaptive-experiences.js?v=welcome-hero-1" defer></script><style>
+<script src="assets/adaptive-experiences.js?v=welcome-hero-2" defer></script><style>
 #ad-action-dock .ad-gia-action,#gia2Launcher{display:none!important}
 #gia-floating-global{position:fixed!important;right:18px!important;bottom:calc(100px + env(safe-area-inset-bottom,0px))!important;z-index:2147483000!important;width:82px;height:82px;padding:5px;border:2px solid white;border-radius:50%;background:linear-gradient(145deg,#fff,#b7a8f3);box-shadow:0 8px 30px #17104c66;cursor:pointer;box-sizing:border-box}
 #gia-floating-global img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
@@ -426,5 +426,29 @@ html.ad-preview:is(.p2-large,.p2-xlarge) body .ae-hero-label strong{font-size:va
 html.ad-preview:is(.p2-large,.p2-xlarge) body .ae-hero-label small,html.ad-preview:is(.p2-large,.p2-xlarge) body .ae-hero-status{font-size:var(--hub-control-size)!important}
 html.ad-preview:is(.p2-large,.p2-xlarge) body .ae-video-hero .ae-hero-buttons button{font-size:var(--hub-control-size)!important}
 @media(max-width:480px){html.ad-preview body .ae-hero-controls{padding:10px 12px}html.ad-preview body .ae-hero-buttons{width:100%}html.ad-preview body .ae-hero-buttons button{flex:1 1 auto}}
+</style>
+<style id="gia-hero-contrast-and-clearance">
+/* Match or exceed the specificity of older #ae-home introduction rules. */
+html.ad-preview body #ae-home .ae-video-hero.ae-intro,html.ad-preview body #ad-home .ae-video-hero.ae-intro{background:#102650!important;color:#fff!important;margin:0 0 20px!important;border-radius:18px!important}
+html.ad-preview body #ae-home .ae-video-hero .ae-hero-controls,html.ad-preview body #ad-home .ae-video-hero .ae-hero-controls{background:#102650!important;color:#fff!important}
+html.ad-preview body #ae-home .ae-video-hero :is(.ae-hero-label strong,.ae-hero-label small,.ae-hero-status),html.ad-preview body #ad-home .ae-video-hero :is(.ae-hero-label strong,.ae-hero-label small,.ae-hero-status){color:#fff!important}
+html.ad-preview body #ae-home .ae-video-hero .ae-hero-sound,html.ad-preview body #ad-home .ae-video-hero .ae-hero-sound{background:#fff!important;color:#15365f!important;border:1px solid #fff!important}
+html.ad-preview body #ae-home .ae-video-hero .ae-hero-skip,html.ad-preview body #ad-home .ae-video-hero .ae-hero-skip{background:#102650!important;color:#fff!important;border:1px solid #b5c7e3!important}
+html.ad-preview.p2-contrast body #ae-home .ae-video-hero.ae-intro,html.ad-preview.p2-contrast body #ad-home .ae-video-hero.ae-intro,html.ad-preview.p2-contrast body #ad-home .ae-video-hero :is(.ae-hero-controls,.ae-hero-label strong,.ae-hero-label small,.ae-hero-status,.ae-hero-buttons button){background:#fff!important;color:#111!important}
+html.ad-preview.p2-contrast body #ad-home .ae-video-hero .ae-hero-buttons button{border:2px solid #111!important}
+html.ad-preview body #ae-home .ae-listen{justify-content:center!important;gap:8px!important;flex-wrap:wrap!important}
+html.ad-preview body #ae-home .ae-listen button{min-height:48px!important;flex:0 1 auto;max-width:100%;white-space:normal!important}
+html.ad-preview{scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+html.ad-preview body #main :is(button,a,input,select,textarea){scroll-margin-bottom:100px}
+@media(max-width:600px){
+ html.ad-preview body #ae-home .ae-listen{padding-inline:clamp(42px,13vw,78px)!important}
+ html.ad-preview body #ae-home .ae-listen button{flex:1 1 92px;min-width:0!important;justify-content:center!important;padding:9px 6px!important}
+ html.ad-preview body .sr-development-entry{padding:8px 12px!important;margin:8px auto!important;gap:6px!important}
+ html.ad-preview body .sr-development-entry .sr-entry-copy small{display:none!important}
+ html.ad-preview body .sr-development-entry .sr-entry-kicker{display:none!important}
+ html.ad-preview body .sr-development-entry .sr-entry-copy strong{font-size:14px!important}
+ html.ad-preview body .sr-development-entry .sr-entry-actions{gap:6px!important}
+ html.ad-preview body .sr-development-entry .sr-entry-button{font-size:13px!important;min-height:44px!important;padding:7px 10px!important}
+}
 </style>
 </body></html>
