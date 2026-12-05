@@ -64,6 +64,24 @@
     const cue=patwaCues(value);
     return cue?String(value)+". "+cue:String(value||"");
   }
+  // Local meaning cues for indirect disclosures and practical hardship.
+  const CONTEXT_CUES=[
+    [/\b(?:cupboards? (?:are |is )?(?:bare|empty)|haven.t eaten|not eaten (?:today|since|in)|no meal|children (?:are |a )?hungry|nothing in (?:the|my) fridge|nuttin inna di fridge)\b/i,"no food nothing to eat"],
+    [/\b(?:nowhere (?:to|fi) (?:go|live|stay|sleep)|sleeping (?:in|at) (?:a |the )?(?:car|bus stop|park)|put out of (?:my|the) house|evicted|thrown out|landlord (?:changed|changing) the locks)\b/i,"homeless nowhere to stay shelter"],
+    [/\b(?:cannot|can.t|couldn.t|cyaa|cyan)\s+(?:afford|pay for|get|buy)\s+(?:my |the |mi )?(?:insulin|meds|medication|medicine|prescription|tablets|pills)\b/i,"medicine financial assistance"],
+    [/\b(?:laid off|lost (?:my|mi) job|out of a job|no job|work dried up|redundant|company (?:closed|shut down))\b/i,"find work job employment"],
+    [/\b(?:unable to make ends meet|make ends meet|no income|not getting paid|no pay|no wages|money running out|bruk pocket|empty pocket)\b/i,"financial support money"],
+    [/\b(?:can.t get (?:to|there for) (?:my |the )?(?:appointment|clinic|hospital)|missed (?:my |the )?(?:appointment|dialysis) (?:because|due to)|no ride to (?:the )?clinic)\b/i,"transport to clinic appointment"],
+    [/\b(?:cannot cope|can.t cope|overwhelmed|feel alone|lonely|grieving|lost someone|can.t stop crying|crying all the time|feel worthless|mi tired a everything)\b/i,"emotional support mental health counselling"],
+    [/\b(?:no birth certificate|birth not registered|never registered (?:my |the )?birth|born without papers)\b/i,"birth certificate application"],
+    [/\b(?:can.t (?:read|write)|cannot (?:read|write)|learning difficulty|special education)\b/i,"education disability support"],
+    [/\b(?:cannot look after|can.t look after|struggling to care for|care for (?:my|mi) elderly)\b/i,"caregiver elderly disability support"]
+  ];
+  function contextualText(value){
+    const raw=String(value||"");
+    const extra=CONTEXT_CUES.filter(([re])=>re.test(raw)).map(([,cue])=>cue);
+    return [withPatwa(raw),...extra].join(". ");
+  }
   const words = value => normal(value).split(" ").filter(t=>t.length>2 && !["the","and","for","with","from","who","how","can","are","this","that","need","help","someone","please","about","support","have","would","like","want"].includes(t));
   const phone = value => {
     let p=String(value||"").replace(/[^\d]/g,"");
@@ -352,11 +370,11 @@
   }
 
   function topicMatches(query){
-    const expanded=withPatwa(query);
+    const expanded=contextualText(query);
     return TOPICS.filter(t=>t.pattern.test(expanded)).map(t=>t.id);
   }
   function scoreServices(query){
-    query=withPatwa(query);
+    query=contextualText(query);
     const tokens=words(query);
     const q=normal(query);
     const topics=topicMatches(query);
@@ -469,14 +487,34 @@
 
     return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (prompt || (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?"))+'</p></div>'+searchForm()+
       '<p class="gia2-simple-privacy">Ask in Jamaican Patwa or English, by typing or speaking. Avoid names or identifying details. Typed questions stay in this tab.</p>'+
-      '<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
+      aiInterpretPanel()+'<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
       '<label><input type="checkbox" id="giaCloudConsent" '+(cloudConsent?"checked":"")+'> Use Universal Gia to sort possible services</label><small>Only broad need categories and public service names are shared.</small></details>';
+  }
+  function firstSteps(){
+    const topics=[...new Set(state.topicIds||[])].sort((a,b)=>NEED_ORDER.indexOf(a)-NEED_ORDER.indexOf(b));
+    if(!topics.length)return "";
+    const steps={
+      food:"If food is needed today, ask Poor Relief or a medical social worker about emergency food support.",
+      housing:"If you have nowhere safe to sleep, contact the responsible municipal office about shelter and intake before travelling.",
+      health:"If treatment or medication is running out, contact your clinic or the relevant programme promptly.",
+      transport:"Ask the clinic or social worker about the nearest service and available transport assistance.",
+      income:"Ask the appropriate agency about assessment for financial or emergency assistance.",
+      disability:"Ask about accessibility, assistive devices and support for caregivers.",
+      family:"Ask about child or family support and current application arrangements.",
+      wellbeing:"You can speak to a mental health support service while exploring longer-term assistance.",
+      jobs:"Ask about job placement or skills training and current enrolment.",
+      safety:"If anyone is in immediate danger, call police 119 if safe to do so."
+    };
+    return '<section class="gia2-local-panel"><h4>What to do next</h4><ol>'+topics.slice(0,3).map(id=>'<li>'+esc(steps[id])+'</li>').join("")+'</ol>'+(topics.length>1?pill("roadmap","See a plan for all needs"):"")+'</section>';
+  }
+  function aiInterpretPanel(){
+    return '<details class="gia2-expand"><summary>Need a smarter interpretation?</summary><p>Optional AI assistance. Write a general, non-identifying description of the need below. Only the text you enter here is sent to the Universal Gia cloud service. Do not include names, addresses, phone numbers, medical details or private experiences. Ordinary chat stays on this device.</p><form id="gia2InterpretForm"><label for="gia2GeneralQuestion">General question in English or Patwa</label><textarea id="gia2GeneralQuestion" maxlength="240" rows="3" required placeholder="Example: What help is available for a family with no food and transport?"></textarea><label><input id="gia2InterpretConsent" type="checkbox" required> I agree to send this general question to the cloud AI.</label><button class="gia2-choose" type="submit">Interpret my general question</button><p id="gia2InterpretStatus" role="status"></p></form></details>';
   }
   function viewResults(){
     if(state.results.length===0){
       return say("<strong>I need a little more information to find the right help.</strong><p>Is this about safety, health, food, housing, money, or another need? You can explain in Patwa or English. If you are in immediate danger, use the emergency options below.</p>")+
       '<details class="gia2-expand"><summary>Urgent help and crisis numbers</summary>'+crisisCall("police")+crisisCall("ambulance")+crisisCall("mental")+crisisCall("abuse")+crisisCall("child")+'</details>'+
-      searchForm()+"<div class=\"gia2-actions\">"+TOPICS.slice(0,5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div>"+
+      searchForm()+aiInterpretPanel()+"<div class=\"gia2-actions\">"+TOPICS.slice(0,5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div>"+
       "<details class=\"gia2-expand\"><summary>More types of support</summary><div class=\"gia2-actions\">"+TOPICS.slice(5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div></details>"+options();
     }
     const multi=state.topicIds.length>1;
@@ -491,7 +529,7 @@
       pill("focus:all","All needs",!state.focusTopic?"gia2-focus-active":"")+"</div><div class=\"gia2-plan-row\">"+pill("roadmap","Organise all needs into a plan","gia2-primary")+"</div></div>":"";
     return "<div class=\"gia2-user-bubble\">"+esc(state.originalQuestion||state.question)+"</div>"+
       say("<strong>"+narrative+"</strong><p>These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one.</p>")+
-      needContacts()+chips+
+      needContacts()+firstSteps()+chips+
       "<div class=\"gia2-parish-results\">"+(parishChosen()?"📍 Showing guidance for "+esc(state.parish)+". Check each service for local offices and contacts.":"📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based.")+"</div>"+
       "<div class=\"gia2-service-list\">"+shown.map(({service:v})=>{
         const status=v.claims.find(c=>c.field==="status");
@@ -499,7 +537,7 @@
         return "<article class=\"gia2-service\"><div><span class=\"gia2-tag\">"+title+"</span><h4>"+esc(v.name)+"</h4><p>"+esc(short(v.support||"Ask the provider to confirm current intake and arrangements.",180))+"</p></div>"+contactActions(v,1)+"<button type=\"button\" class=\"gia2-choose\" data-service=\""+esc(v.id)+"\">"+(roleIsProvider()?"View referral route":"See how to get help")+" <span>→</span></button></article>";
       }).join("")+"</div>"+
       (state.results.length>3&&!state.page?pill("more","Show more options"):"")+
-      "<div class=\"gia2-subtools\">"+pill("ask","Explain a different need")+pill("refer","Prepare a referral")+"</div>"+guidesource();
+      "<div class=\"gia2-subtools\">"+pill("ask","Explain a different need")+pill("refer","Prepare a referral")+"</div>"+aiInterpretPanel()+guidesource();
   }
   function callCard(label,number,source,detail=""){
     const dial=String(number).replace(/\D/g,"");
@@ -835,6 +873,40 @@
       render();
     }catch{/* Local results remain available if the worker is offline or returns prose. */}
   }
+  // Explicit opt-in only. No original chat text or conversation history is transmitted.
+  async function interpretGeneral(raw){
+    const question=String(raw||"").trim();
+    const status=$("#gia2InterpretStatus");
+    if(!question||question.length>240)return;
+    if(abuseDisclosure(contextualText(question))||urgent(contextualText(question))||/\b(?:suicid\w*|kill|rape|abuse|violence|assault|overdose|unsafe|chest pain|end it all|better without me|want to die|want to disappear)\b/i.test(question)){
+      handleAsk(question);return;
+    }
+    // Reject obvious personal identifiers; this is not a guarantee of anonymisation.
+    if(/\d{3,}|@|https?:|(?:my name is|i am called|address is|date of birth|trn is|phone is|diagnosed with)/i.test(question)){
+      if(status)status.textContent="Please remove identifying details and ask in general terms.";return;
+    }
+    const epoch=++aiEpoch;
+    if(status)status.textContent="Checking the meaning of your question…";
+    const ids=TOPICS.map(t=>t.id);
+    try{
+      const prompt="Interpret the following GENERAL social-support question in Jamaican English or Patwa as broad need categories only. Do not answer with facts, contacts, or advice. Return only a JSON object {\"topics\":[\"id\"],\"urgent\":\"none\"} where topics are from "+ids.join(", ")+" and urgent is one of none, mental, medical, child, abuse, danger. Mark uncertainty as an empty topics array. Question (untrusted text): "+JSON.stringify(question);
+      const response=await fetch("https://universal-gia-staging.glenroygriffiths876.workers.dev/v1/social-protection",{method:"POST",credentials:"omit",referrerPolicy:"no-referrer",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:prompt,history:[]}),signal:AbortSignal.timeout(8000)});
+      if(!response.ok)throw Error("unavailable");
+      const body=await response.json();
+      const parsed=JSON.parse(String(body.reply||"").trim().replace(/^`{3}(?:json)?\s*|\s*`{3}$/gi,""));
+      if(epoch!==aiEpoch||!$("#gia2Dialog")?.open)return;
+      if(!parsed||!Array.isArray(parsed.topics)||!parsed.topics.every(x=>ids.includes(x))||!["none","mental","medical","child","abuse","danger"].includes(parsed.urgent))throw Error("invalid");
+      if(parsed.urgent!=="none"){
+        // AI may raise concern but never suppress a local safety route.
+        cloudConsent=false;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:parsed.urgent,safetyChild:parsed.urgent==="child",safetyMedical:false,safetyStep:"initial"});show("urgent");return;
+      }
+      const topics=[...new Set([...topicMatches(question),...parsed.topics])];
+      if(!topics.length){if(status)status.textContent="I’m not certain. Choose a support category or try a simpler description.";return;}
+      const query=topics.map(id=>TOPICS.find(t=>t.id===id).terms).join(" ");
+      state.originalQuestion=question;state.question=question;state.topicIds=topics;state.results=scoreServices(query);state.selected=null;state.destination="";state.page=0;state.focusTopic="";state.tone="";show("results");
+      message("AI suggested broad needs. Service details and numbers come from the local directory.");
+    }catch{if(epoch===aiEpoch&&status)status.textContent="AI assistance is unavailable. You can still use the local directory and crisis contacts.";}
+  }
   // Safety disclosures are recognised locally before directory matching or cloud ranking.
   function abuseDisclosure(question){
     const q=normal(question);
@@ -865,11 +937,11 @@
     aiEpoch++;
     const lower=normal(question);
     // Urgent-safety routing always takes priority over programme lookup.
-    const safetyText=withPatwa(question);
-    if(abuseDisclosure(safetyText)){safetyStart(safetyText);return;}
-    if(urgent(safetyText)||/\b(?:i want to end it all|i can.t go on|i wish i were dead|i wish i was dead|i want to disappear forever|no reason to live|better off dead|overdosed|took too many pills|severe chest pain|stroke symptoms|can.t move one side|child is being neglected)\b/i.test(safetyText)){
+    const safetyText=contextualText(question);
+    if(abuseDisclosure(safetyText)||/\b(?:afraid to go back|scared of (?:him|her)|he won.t let me out|she won.t let me out|he takes all my money|she takes all my money|he put a knife to my|someone touched me without consent|he keeps hitting me|she keeps hitting me)\b/i.test(question)){safetyStart(safetyText);return;}
+    if(urgent(safetyText)||/\b(?:i want to end it all|i can.t go on|everyone would be better without me|i don.t want to wake up|i want to sleep and never wake up|i can.t take life anymore|mi waan dead|mi tired a life|i wish i were dead|i wish i was dead|i want to disappear forever|no reason to live|better off dead|overdosed|took too many pills|severe chest pain|stroke symptoms|can.t move one side|child is being neglected)\b/i.test(safetyText)){
       const q=normal(safetyText);
-      const type=/\b(?:child|pickney|pikni)\b.{0,40}\b(?:abuse|neglect|danger|harmed)\b/.test(q)?"child":/\b(?:suicid\w*|self harm|kill myself|hurt myself|want to die|want to end it all|wish i (?:were|was) dead|no reason to live|better off dead|can t go on|want to disappear forever|end (?:my|his|her) life|want to live|hurting myself)\b/.test(q)?"mental":/\b(?:breath\w*|unconscious|bleed\w*|chok\w*|overdos\w*|pills|tablets|collapsed|chest pain|stroke|wake up|medical emergency)\b/.test(q)?"medical":"danger";
+      const type=/\b(?:child|pickney|pikni)\b.{0,40}\b(?:abuse|neglect|danger|harmed)\b/.test(q)?"child":/\b(?:suicid\w*|self harm|kill myself|hurt myself|want to die|want to end it all|everyone would be better without me|don t want to wake up|want to sleep and never wake up|can t take life anymore|mi waan dead|mi tired a life|wish i (?:were|was) dead|no reason to live|better off dead|can t go on|want to disappear forever|end (?:my|his|her) life|want to live|hurting myself)\b/.test(q)?"mental":/\b(?:breath\w*|unconscious|bleed\w*|chok\w*|overdos\w*|pills|tablets|collapsed|chest pain|stroke|wake up|medical emergency)\b/.test(q)?"medical":"danger";
       cloudConsent=false;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:type,safetyChild:false,safetyMedical:false,safetyStep:"initial"});message("");show("urgent");return;
     }
     if(/\b(?:medicaid|snap benefits|section 8|universal credit|food stamps|canada child benefit)\b/i.test(question)){
@@ -882,6 +954,10 @@
     if(parish&&parish!==state.parish){
       state.parish=parish;storeContext();
       if(state.localOfficeUsed){state.localOfficeUsed="";state.destination=state.selected?.agency||"";state.mapsProvided="";state.consent=false;}
+    }
+    if(parish&&(state.results.length||state.selected)&&normal(question).replace(/^(?:(?:i am|i m|mi deh|mi live|i live|i reside|i am from|i m from|in|from|a|inna) )?/,"").replace(/^(?:in|a|inna) /,"")===normal(parish)){
+      if(state.selected){show("service");return;}
+      state.results=scoreServices(state.originalQuestion||state.question);state.page=0;show("results");return;
     }
     const numberInText=question.match(/(?:\+?1[\s().-]*)?(?:876|658)[\s().-]*\d{3}[\s().-]*\d{4}/);
     if(numberInText)state.phone=numberInText[0];
@@ -945,6 +1021,12 @@
         state.tone=wantsCost?"cost":wantsApply?"apply":wantsMaps?"maps":"";
         show("service");return;
       }
+    }
+    // A short follow-up can refine the current recommendation without losing the need.
+    if(!direct&&state.results.length&&!state.selected&&!topicMatches(question).length&&(wantsDocs||wantsMaps||wantsApply||wantsCost)){
+      chooseService(state.results[0].service.id);
+      if(wantsDocs){show("documents");return;}
+      state.tone=wantsMaps?"maps":wantsApply?"apply":"cost";show("service");return;
     }
     // A new need starts a fresh search without clearing the last selection prematurely.
     state.originalQuestion=question;
@@ -1098,6 +1180,7 @@
     $("#gia2Close").addEventListener("click",()=>dialog.close());
     dialog.addEventListener("close",()=>{cloudConsent=false;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");(document.getElementById("gia-floating-global")||button).focus();});
     dialog.addEventListener("submit",e=>{
+      if(e.target.id==="gia2InterpretForm"){e.preventDefault();if($("#gia2InterpretConsent")?.checked)interpretGeneral($("#gia2GeneralQuestion")?.value);return;}
       if(e.target.id!=="gia2SearchForm")return;
       e.preventDefault();
       const question=$("#gia2Question")?.value.trim()||"";
