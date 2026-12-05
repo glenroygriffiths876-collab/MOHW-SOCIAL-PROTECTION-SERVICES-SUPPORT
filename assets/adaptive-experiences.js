@@ -50,7 +50,7 @@ function intro(parent=root){
    v.play().catch(()=>{status.textContent="Tap Play with sound or use the video controls to watch."});
  }
  const userScroll=()=>{if(introAttempted&&!onScreen()){interacted=true;v.pause()}};
- const userAction=e=>{if(!panel.contains(e.target)){interacted=true;if(e.target.closest?.("button,a,input,select,textarea")){introAttempted=true;v.pause()}}};
+ const userAction=e=>{if(document.documentElement.classList.contains("sr-gated"))return;if(!panel.contains(e.target)){interacted=true;if(e.target.closest?.("button,a,input,select,textarea")){introAttempted=true;v.pause()}}};
  v.addEventListener("play",()=>{introAttempted=true;window.MOHWAudio?.stop();window.speechSynthesis?.cancel();sound.textContent=v.muted?"Play with sound":"Pause introduction";status.textContent=v.muted?"Playing silently. Tap Play with sound to hear Gia.":""});
  v.addEventListener("pause",()=>{sound.textContent=v.muted?"Play with sound":v.ended?"Replay introduction":"Resume introduction"});
  v.addEventListener("volumechange",()=>{sound.textContent=v.muted?"Play with sound":v.paused?"Resume introduction":"Pause introduction"});
