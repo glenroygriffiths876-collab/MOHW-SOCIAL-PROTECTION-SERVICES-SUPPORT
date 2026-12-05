@@ -23,3 +23,24 @@ html:is(.p2-large,.p2-xlarge) #ae-home :is(strong,small,span,.ae-lead,.ae-foot){
 html.p2-xlarge #ae-home .ae-grid{grid-template-columns:1fr}
 @media(prefers-reduced-motion:reduce){#ae-home *, .ae-top *,#ae-emergency *{transition:none!important;animation:none!important;transform:none!important}}
 html.p2-motion #ae-home *,html.p2-motion .ae-top *,html.p2-motion #ae-emergency *{transition:none!important;animation:none!important;transform:none!important}
+
+/* Flagship action system */
+html body :is(#ae-home,.ae-top,#ae-emergency) :is(.ae-button,.ae-small,.ae-secondary,.ae-urgent){display:inline-flex;align-items:center;justify-content:center;gap:.65rem;min-height:48px;padding:.75rem 1.1rem;border-radius:15px;font-weight:750;line-height:1.35;letter-spacing:.005em;box-shadow:0 4px 9px #14234b18,inset 0 1px 0 #ffffff30;transition:transform .18s ease,box-shadow .18s ease}
+html body :is(#ae-home,#ae-emergency) .ae-button{background:linear-gradient(135deg,#17676b,#103f50);color:#fff;border:1px solid #10454f}
+html body :is(#ae-home,.ae-top,#ae-emergency) :is(.ae-small,.ae-secondary){background:linear-gradient(145deg,#fff,#edf3f8);color:#163c51;border:1px solid #b9cad8}
+html body .ae-top .ae-urgent{background:linear-gradient(135deg,#a43c32,#77251f);color:#fff;border:1px solid #77251f}
+#ae-home .ae-listen button:first-child{background:#183b60;color:#fff;border-color:#183b60}
+#ae-home .ae-listen button:first-child::before{content:"";width:20px;height:20px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3 9v6h4l5 4V5L7 9H3zm13 0a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12'/%3E%3C/svg%3E") center/contain no-repeat}
+#ae-home .ae-listen button:nth-child(2)::before{content:"";width:12px;height:12px;border-radius:2px;background:currentColor}
+#ae-home>.ae-secondary{margin:.35rem .35rem .35rem 0}
+#ae-home .ae-grid .ae-role-card{border:1px solid #d1dce8;border-radius:22px;background:linear-gradient(150deg,#fff,#f2f7fa);box-shadow:0 8px 22px #17284c12}
+#ae-home .ae-grid .ae-role-card:nth-child(2){background:linear-gradient(150deg,#fff,#e9eefb)}
+#ae-home .ae-grid .ae-role-card .ae-card-arrow{display:block;width:100%;box-sizing:border-box;padding:.65rem .45rem;text-align:center;background:#176064;color:white!important;border-radius:12px;font-size:.95rem}
+#ae-home .ae-grid .ae-role-card:nth-child(2) .ae-card-arrow{background:#243e69}
+#ae-home .ae-intro .ae-actions{margin-top:12px}
+@media(hover:hover){html body :is(#ae-home,.ae-top,#ae-emergency) :is(.ae-button,.ae-small,.ae-secondary,.ae-urgent):hover{transform:translateY(-2px);box-shadow:0 8px 18px #14234b26}}
+html body :is(#ae-home,.ae-top,#ae-emergency) :is(.ae-button,.ae-small,.ae-secondary,.ae-urgent):active{transform:scale(.98);box-shadow:0 2px 4px #14234b20}
+@media(max-width:520px){#ae-home>.ae-secondary{width:100%;margin:.35rem 0}.ae-top #ae-switch{flex:1;min-width:0}.ae-top .ae-urgent{flex:none}}
+html.p2-contrast body :is(#ae-home,.ae-top,#ae-emergency) button,html.p2-contrast body #ae-home .ae-card-arrow{background:#fff!important;color:#000!important;border:2px solid #000!important}
+@media(prefers-reduced-motion:reduce){html body :is(#ae-home,.ae-top,#ae-emergency) button{transition:none!important;transform:none!important}}
+html.p2-motion body :is(#ae-home,.ae-top,#ae-emergency) button{transition:none!important;transform:none!important}
