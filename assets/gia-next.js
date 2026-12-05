@@ -1004,6 +1004,15 @@
       }
     });
     window.MOHWGIA={
+      setInterfaceRole:(role)=>{
+        if(!["","client","provider"].includes(role))return;
+        if(state.role!==role){
+          aiEpoch++;
+          Object.assign(state,{view:"home",question:"",tone:"",topicIds:[],results:[],page:0,selected:null,parish:"Not selected",destination:"",mapsProvided:"",phone:"",ready:new Set(),consent:false,outcome:"",next:"",followDate:"",sessionRef:"",lastSource:"",recipientMode:"client",customDocs:"",focusTopic:"",originalQuestion:"",guidePage:"",barrier:"",documentNotes:"",localOfficeUsed:"",role});
+          storeContext();
+          render();
+        }
+      },
       setParish:(parish)=>{
         if(!PARISHES.includes(parish)||parish==="Not selected")return;
         if(state.parish!==parish && state.localOfficeUsed){
