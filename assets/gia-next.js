@@ -1,4 +1,4 @@
-/* GIA 5.0: privacy-first guided social-support and referral companion.
+/* GIA 6.0: unified privacy-first guided social-support and referral companion.
  * Uses the November 2026 guide data. Does not determine eligibility, store case data,
  * authenticate users, contact agencies, send messages, or verify live availability.
  */
@@ -510,15 +510,15 @@
   function searchForm(){
     return "<form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><label class=\"gia2-visually-hidden\" for=\"gia2Question\">Ask GIA</label><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\"e.g. Help with transport to clinic\" value=\""+esc(state.question)+"\" required>"+voiceButton()+"<button class=\"gia2-send\" type=\"submit\" aria-label=\"Find support\">➜</button></form>";
   }
-  let cloudConsent=false;
+  let localOnly=false;
   let aiEpoch=0;
   function viewHome(){
     const prompt={services:"Which service or parish would you like help with?",referrals:"What kind of support are you preparing a referral for?",decision:"What would you like help choosing?",manual:"What support would you like to look up in the directory?"}[document.documentElement?.dataset?.adPage];
 
     return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (prompt || (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?"))+'</p></div>'+searchForm()+
-      '<p class="gia2-simple-privacy">Ask in Jamaican Patwa or English, by typing or speaking. Avoid names or identifying details. Typed questions stay in this tab.</p>'+
-      pill("urgent-menu","Urgent help and crisis numbers","gia2-primary")+aiInterpretPanel()+'<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
-      '<label><input type="checkbox" id="giaCloudConsent" '+(cloudConsent?"checked":"")+'> Use Universal Gia to sort possible services</label><small>Only broad need categories and public service names are shared.</small></details>';
+      '<p class="gia2-simple-privacy">Ask in Jamaican Patwa or English, by typing or speaking. Avoid names or identifying details. Typed questions stay in this tab. For general needs, Gia may automatically compare public service options using broad categories; private and urgent requests stay local.</p>'+
+      pill("urgent-menu","Urgent help and crisis numbers","gia2-primary")+'<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
+      '</details>'+privacyPanel();
   }
   function quickConnections(){
     const topics=[...new Set(state.topicIds||[])].sort((a,b)=>NEED_ORDER.indexOf(a)-NEED_ORDER.indexOf(b));
@@ -569,14 +569,14 @@
     };
     return '<section class="gia2-local-panel"><h4>What to do next</h4><ol>'+topics.slice(0,3).map(id=>'<li>'+esc(steps[id])+'</li>').join("")+'</ol>'+(topics.length>1?pill("roadmap","See a plan for all needs"):"")+'</section>';
   }
-  function aiInterpretPanel(){
-    return '<details class="gia2-expand"><summary>Need a smarter interpretation?</summary><p>Optional AI assistance. Write a general, non-identifying description of the need below. Only the text you enter here is sent to the Universal Gia cloud service. Do not include names, addresses, phone numbers, medical details or private experiences. Ordinary chat stays on this device.</p><form id="gia2InterpretForm"><label for="gia2GeneralQuestion">General question in English or Patwa</label><textarea id="gia2GeneralQuestion" maxlength="240" rows="3" required placeholder="Example: What help is available for a family with no food and transport?"></textarea><label><input id="gia2InterpretConsent" type="checkbox" required> I agree to send this general question to the cloud AI.</label><button class="gia2-choose" type="submit">Interpret my general question</button><p id="gia2InterpretStatus" role="status"></p></form></details>';
+  function privacyPanel(){
+    return '<details class="gia2-expand"><summary>Privacy settings</summary><p>Gia uses one assistant. General, non-sensitive requests may be compared automatically using only broad need labels and public service names. Your words, parish, phone number, role and conversation history are not sent by Gia. Voice transcription may use your browser’s speech provider.</p><label><input type="checkbox" id="gia2LocalOnly" '+(localOnly?"checked":"")+'> Keep all service matching on this device for this session</label></details>';
   }
   function viewResults(){
     if(state.results.length===0){
       return say("<strong>I need a little more information to find the right help.</strong><p>Is this about safety, health, food, housing, money, or another need? You can explain in Patwa or English. If you are in immediate danger, use the emergency options below.</p>")+
       '<details class="gia2-expand"><summary>Urgent help and crisis numbers</summary>'+crisisCall("police")+crisisCall("ambulance")+crisisCall("mental")+crisisCall("abuse")+crisisCall("child")+'</details>'+
-      searchForm()+aiInterpretPanel()+"<div class=\"gia2-actions\">"+TOPICS.slice(0,5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div>"+
+      searchForm()+privacyPanel()+"<div class=\"gia2-actions\">"+TOPICS.slice(0,5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div>"+
       "<details class=\"gia2-expand\"><summary>More types of support</summary><div class=\"gia2-actions\">"+TOPICS.slice(5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div></details>"+options();
     }
     const multi=state.topicIds.length>1;
@@ -599,7 +599,7 @@
         return "<article class=\"gia2-service\"><div><span class=\"gia2-tag\">"+title+"</span><h4>"+esc(v.name)+"</h4><p>"+esc(short(v.support||"Ask the provider to confirm current intake and arrangements.",180))+"</p></div>"+contactActions(v,1)+"<button type=\"button\" class=\"gia2-choose\" data-service=\""+esc(v.id)+"\">"+(roleIsProvider()?"View referral route":"See how to get help")+" <span>→</span></button></article>";
       }).join("")+"</div>"+
       (state.results.length>3&&!state.page?pill("more","Show more options"):"")+
-      "<div class=\"gia2-subtools\">"+pill("ask","Explain a different need")+pill("refer","Prepare a referral")+"</div>"+aiInterpretPanel()+guidesource();
+      "<div class=\"gia2-subtools\">"+pill("ask","Explain a different need")+pill("refer","Prepare a referral")+"</div>"+privacyPanel()+guidesource();
   }
   function callCard(label,number,source,detail=""){
     const dial=String(number).replace(/\D/g,"");
@@ -911,16 +911,24 @@
   }
   function show(view){state.view=view;render();}
   function chooseService(id){
+    aiEpoch++;
     const s=catalog.find(c=>c.id===id);
     if(!s)return;
     state.selected=s;state.ready=new Set();state.destination=s.kind==="decision"?"":(s.agency||s.name);state.mapsProvided="";state.consent=false;state.tone="";state.localOfficeUsed="";
     show("service");
   }
-  // Optional ranking shares only public service names and broad categories; never render generated prose.
+  // Automatic ranking shares only fixed broad categories and public directory names; never generated prose or original chat.
   async function rankWithUniversalGia(){
-    if(state.topicIds.includes("legal"))return;
-    if(!cloudConsent || state.view!=="results" || !state.topicIds.length || state.results.length<2)return;
-    const epoch=aiEpoch, candidates=state.results.slice(0,6), topics=state.topicIds.slice();
+    if(localOnly || state.view!=="results" || !$("#gia2Dialog")?.open || !state.topicIds.length || state.results.length<3)return;
+    // Sensitive and high-stakes requests must never use this cloud pathway.
+    const safeTopics=new Set(["food","housing","income","jobs"]);
+    if(state.topicIds.some(id=>!safeTopics.has(id)))return;
+    const original=state.originalQuestion||state.question;
+    if(/\b(?:child|children|pickney|baby|pregnan\w*|health|clinic|hospital|medical|medication|hiv|aids|disabil\w*|mental|abuse|violence|police|legal|court|arrest\w*|suicid\w*|kill|rape|threat\w*|assault\w*|unsafe|address|trn|passport|diagnos\w*)\b/i.test(original)||/\d{3,}|@|https?:/i.test(original))return;
+    if(state.topicIds.length===1 && state.results[2].score<state.results[0].score*0.85)return;
+    const epoch=aiEpoch, candidates=state.results.slice(0,6), topics=state.topicIds.slice(), parish=state.parish;
+    const eligible=candidates.slice(1).filter(v=>v.score>=candidates[0].score*0.85);
+    if(eligible.length<2)return;
     const message="Rank these public Jamaican service options for these broad needs: "+topics.join(", ")+
       ". Reply with a JSON array of the supplied integer positions only. "+
       candidates.map(({service},i)=>i+". "+service.name).join("; ");
@@ -932,47 +940,14 @@
       const body=await response.json(), order=JSON.parse(body.reply);
       if(!Array.isArray(order)||order.length!==candidates.length||new Set(order).size!==order.length||
         !order.every(i=>Number.isInteger(i)&&i>=0&&i<candidates.length))return;
-      if(epoch!==aiEpoch || state.view!=="results" || !$("#gia2Dialog")?.open || state.results[0]!==candidates[0])return;
+      if(epoch!==aiEpoch || localOnly || parish!==state.parish || state.view!=="results" || !$("#gia2Dialog")?.open || candidates.some((v,i)=>state.results[i]!==v))return;
       // Keep the highest-confidence local route first and allow sorting only among close alternatives.
-      const eligible=candidates.slice(1).filter(v=>v.score>=candidates[0].score*0.85);
       const sorted=order.map(i=>candidates[i]).filter(v=>eligible.includes(v));
       if(sorted.length<2 || sorted.every((v,i)=>v===eligible[i]))return;
+      if($("#gia2Question")?.value || $("#gia2Content")?.scrollTop>20 || $("#gia2Content")?.contains(document.activeElement))return;
       state.results=state.results.map(v=>eligible.includes(v)?sorted.shift():v);
       render();
     }catch{/* Local results remain available if the worker is offline or returns prose. */}
-  }
-  // Explicit opt-in only. No original chat text or conversation history is transmitted.
-  async function interpretGeneral(raw){
-    const question=String(raw||"").trim();
-    const status=$("#gia2InterpretStatus");
-    if(!question||question.length>240)return;
-    if(routeSafety(question)){aiEpoch++;return;}
-    if(/\b(?:suicid\w*|kill|rape|abuse|violence|assault|overdose|unsafe|chest pain|end it all|better without me|want to die|want to disappear)\b/i.test(question)){handleAsk(question);return;}
-    // Reject obvious personal identifiers; this is not a guarantee of anonymisation.
-    if(/\d{3,}|@|https?:|(?:my name is|i am called|address is|date of birth|trn is|phone is|diagnosed with)/i.test(question)){
-      if(status)status.textContent="Please remove identifying details and ask in general terms.";return;
-    }
-    const epoch=++aiEpoch;
-    if(status)status.textContent="Checking the meaning of your question…";
-    const ids=TOPICS.map(t=>t.id);
-    try{
-      const prompt="Interpret the following GENERAL social-support question in Jamaican English or Patwa as broad need categories only. Do not answer with facts, contacts, or advice. Return only a JSON object {\"topics\":[\"id\"],\"urgent\":\"none\"} where topics are from "+ids.join(", ")+" and urgent is one of none, mental, medical, child, abuse, danger. Mark uncertainty as an empty topics array. Question (untrusted text): "+JSON.stringify(question);
-      const response=await fetch("https://universal-gia-staging.glenroygriffiths876.workers.dev/v1/social-protection",{method:"POST",credentials:"omit",referrerPolicy:"no-referrer",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:prompt,history:[]}),signal:AbortSignal.timeout(8000)});
-      if(!response.ok)throw Error("unavailable");
-      const body=await response.json();
-      const parsed=JSON.parse(String(body.reply||"").trim().replace(/^`{3}(?:json)?\s*|\s*`{3}$/gi,""));
-      if(epoch!==aiEpoch||!$("#gia2Dialog")?.open)return;
-      if(!parsed||!Array.isArray(parsed.topics)||!parsed.topics.every(x=>ids.includes(x))||!["none","mental","medical","child","abuse","danger"].includes(parsed.urgent))throw Error("invalid");
-      if(parsed.urgent!=="none"){
-        // AI may raise concern but never suppress a local safety route.
-        cloudConsent=false;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:parsed.urgent,safetyChild:parsed.urgent==="child",safetyMedical:false,safetyStep:"initial"});show("urgent");return;
-      }
-      const topics=[...new Set([...topicMatches(question),...parsed.topics])];
-      if(!topics.length){if(status)status.textContent="I’m not certain. Choose a support category or try a simpler description.";return;}
-      const query=topics.map(id=>TOPICS.find(t=>t.id===id).terms).join(" ");
-      state.originalQuestion=question;state.question=question;state.topicIds=topics;state.results=scoreServices(query);state.selected=null;state.destination="";state.page=0;state.focusTopic="";state.tone="";show("results");
-      message("AI suggested broad needs. Service details and numbers come from the local directory.");
-    }catch{if(epoch===aiEpoch&&status)status.textContent="AI assistance is unavailable. You can still use the local directory and crisis contacts.";}
   }
   // Safety disclosures are recognised locally before directory matching or cloud ranking.
   function abuseDisclosure(question){
@@ -989,7 +964,7 @@
     const q=normal(question);
     const child=/\b(?:child abuse|my child|my children|my daughter|my son|the child|a child)\b/.test(q);
     const medical=/\b(?:chok(?:e|ed|ing)|strangl(?:e|ed|ing)|head injury|hit my head|hit me in the head|rape|raped|sexual assault|forced me to have sex|forced to have sex)\b/.test(q);
-    cloudConsent=false;
+    aiEpoch++;
     Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:"abuse",safetyChild:child,safetyMedical:medical,safetyStep:"initial"});
     message("");
     show("urgent");
@@ -1001,13 +976,13 @@
   function routeSafety(question){
     const safetyText=contextualText(question);
     if(/\b(?:police|officer|soldier)\b.{0,30}\b(?:lick|box|beat|hit|kick|shoot|attack)\w*\s+(?:mi|me|us)\b/i.test(question)){
-      cloudConsent=false;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:"policeMisconduct",safetyChild:false,safetyMedical:false,safetyStep:"initial"});message("");show("urgent");return true;
+      aiEpoch++;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:"policeMisconduct",safetyChild:false,safetyMedical:false,safetyStep:"initial"});message("");show("urgent");return true;
     }
     if(/\b(?:mi man|mi husband|mi boyfriend|mi partner|my husband|my boyfriend|my partner|my wife|mi wife)\b.{0,35}\b(?:threaten\w*|a threaten|a go kill|a guh kill)\b/i.test(safetyText)||abuseDisclosure(safetyText)||/\b(?:afraid to go back|scared of (?:him|her)|he won.t let me out|she won.t let me out|he takes all my money|she takes all my money|he put a knife to my|someone touched me without consent|he keeps hitting me|she keeps hitting me)\b/i.test(question)){safetyStart(safetyText);return true;}
     if(urgent(safetyText)||/\b(?:i want to end it all|i can.t go on|everyone would be better without me|i don.t want to wake up|i want to sleep and never wake up|i can.t take life anymore|mi waan dead|mi tired a life|i wish i were dead|i wish i was dead|i want to disappear forever|no reason to live|better off dead|overdosed|took too many pills|severe chest pain|stroke symptoms|can.t move one side|child is being neglected)\b/i.test(safetyText)){
       const q=normal(safetyText);
       const type=/\b(?:child|pickney|pikni)\b.{0,40}\b(?:abuse|neglect|danger|harmed)\b/.test(q)?"child":/\b(?:suicid\w*|self harm|kill myself|hurt myself|want to die|want to end it all|everyone would be better without me|don t want to wake up|want to sleep and never wake up|can t take life anymore|mi waan dead|mi tired a life|wish i (?:were|was) dead|no reason to live|better off dead|can t go on|want to disappear forever|end (?:my|his|her) life|want to live|hurting myself)\b/.test(q)?"mental":/\b(?:breath\w*|unconscious|bleed\w*|chok\w*|overdos\w*|pills|tablets|collapsed|chest pain|stroke|wake up|medical emergency)\b/.test(q)?"medical":"danger";
-      cloudConsent=false;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:type,safetyChild:false,safetyMedical:false,safetyStep:"initial"});message("");show("urgent");return true;
+      aiEpoch++;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:type,safetyChild:false,safetyMedical:false,safetyStep:"initial"});message("");show("urgent");return true;
     }
     return false;
   }
@@ -1109,6 +1084,7 @@
     state.results=scoreServices(question);
     state.page=0;state.selected=null;state.ready=new Set();state.destination="";
     show("results");
+    void rankWithUniversalGia();
   }
   function ensureServiceForReferral(){
     if(state.selected){show("refer");return;}
@@ -1180,6 +1156,7 @@
     try{window.print();}finally{document.body.classList.remove("gia2-print");pre.remove();}
   }
   function act(action){
+    aiEpoch++;
     preserveInputs();
     if(action.startsWith("safety:")){const step=action.slice(7);if(step==="exit"){ $("#gia2Dialog").close();return;}if(["safe","unsafe","unsure"].includes(step)){state.safetyStep=step;show("urgent");}return;}
     if(action==="start"){
@@ -1187,7 +1164,7 @@
       Object.assign(state,{safetyKind:"",safetyStep:"",safetyChild:false,safetyMedical:false,view:"home",question:"",tone:"",topicIds:[],results:[],page:0,selected:null,parish:state.parish,destination:"",mapsProvided:"",phone:"",ready:new Set(),consent:false,outcome:"",next:"",followDate:"",sessionRef:"",customDocs:"",focusTopic:"",originalQuestion:"",barrier:"",recipientMode:"client",localOfficeUsed:""});
       show("home");return;
     }
-    if(action==="urgent-menu"){cloudConsent=false;state.safetyKind="directory";state.question="";state.originalQuestion="";show("urgent");return;}
+    if(action==="urgent-menu"){aiEpoch++;state.safetyKind="directory";state.question="";state.originalQuestion="";show("urgent");return;}
     if(action==="ask"){state.question="";show("home");$("#gia2Question")?.focus();return;}
     if(action.startsWith("role:")){
       state.role=action.slice(5)==="provider"?"provider":"client";storeContext();render();return;
@@ -1252,17 +1229,14 @@
     document.body.append(button,dialog);
     button.addEventListener("click",()=>open());
     $("#gia2Close").addEventListener("click",()=>dialog.close());
-    dialog.addEventListener("close",()=>{cloudConsent=false;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");(document.getElementById("gia-floating-global")||button).focus();});
+    dialog.addEventListener("close",()=>{aiEpoch++;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");(document.getElementById("gia-floating-global")||button).focus();});
     dialog.addEventListener("submit",e=>{
-      if(e.target.id==="gia2InterpretForm"){e.preventDefault();if($("#gia2InterpretConsent")?.checked)interpretGeneral($("#gia2GeneralQuestion")?.value);return;}
       if(e.target.id!=="gia2SearchForm")return;
       e.preventDefault();
       const question=$("#gia2Question")?.value.trim()||"";
       if(!question)return;
       preserveInputs();
-      if(state.view==="home"&&$("#giaCloudConsent"))cloudConsent=$("#giaCloudConsent").checked;
       handleAsk(question);
-      if(state.view==="results")rankWithUniversalGia();
 
     });
     dialog.addEventListener("click",e=>{
@@ -1271,6 +1245,7 @@
       const action=e.target.closest("[data-action]");if(action)act(action.dataset.action);
     });
     dialog.addEventListener("change",e=>{
+      if(e.target.id==="gia2LocalOnly"){localOnly=e.target.checked;aiEpoch++;return;}
       if(e.target.id==="gia2Role"){
         preserveInputs();state.role=e.target.value;storeContext();render();return;
       }
