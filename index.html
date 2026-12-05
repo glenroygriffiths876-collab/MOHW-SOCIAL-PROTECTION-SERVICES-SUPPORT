@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <script>document.documentElement.classList.add("ad-preview")</script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.6">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.7">
 <title>Social Protection Services Support Hub | Jamaica</title>
 <meta name="description" content="Find social support services, parish offices, referral guidance and the digital manual for Jamaica.">
 <meta name="application-name" content="MOHW Social Support"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MOHW Social Support"><meta property="og:type" content="website"><meta property="og:title" content="MOHW Social Support"><meta property="og:description" content="Find social protection services and referral information across Jamaica."><meta property="og:image" content="https://socialsupport.beginningconcepts.org/assets/mohw-official-logo.png"><meta property="og:url" content="https://socialsupport.beginningconcepts.org/">
@@ -332,5 +332,58 @@ html.ad-preview body #p2-access-dialog .ax-footer .ax-done{grid-column:2}
 html.ad-preview body #p2-access-dialog .ax-footer>small{display:flex!important;grid-column:1/-1;grid-row:2;justify-content:center;white-space:normal!important;font-size:var(--ax-caption)!important;line-height:1.2!important;text-align:center}
 @media(max-width:480px){html.ad-preview body #p2-access-dialog :is(.ax-switches,.ax-reading-actions,.ax-support-cards){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important}}
 @media(max-height:480px){html.ad-preview body #p2-access-dialog .ax-footer>small{display:none!important}html.ad-preview body #p2-access-dialog .ax-head{padding:5px 10px!important}html.ad-preview body #p2-access-dialog .ax-tabs button{min-height:44px!important;flex-direction:row!important}html.ad-preview body #p2-access-dialog .ax-panels{padding:8px!important}}
+</style>
+<style id="hub-accessible-reflow">
+/* Scale text, not the entire layout: rem-based gutters, icons and fixed controls must not double.
+   Keep the browser's own text zoom available and allow enlarged text to reflow. */
+html.p2-xlarge{font-size:100%!important}
+html.p2-large{--hub-reading-size:20px;--hub-heading-size:27px;--hub-title-size:34px;--hub-control-size:18px}
+html.p2-xlarge{--hub-reading-size:23px;--hub-heading-size:30px;--hub-title-size:38px;--hub-control-size:20px}
+html:is(.p2-large,.p2-xlarge) body #main :is(p,li,dd,dt,label,summary,small),html:is(.p2-large,.p2-xlarge) body :is(#gia2Dialog,#programmeModal,#serviceModal,#guideMessageDialog,#guideShareDialog) :is(p,li,dd,dt,label,summary,small){font-size:var(--hub-reading-size)!important;line-height:1.5!important;overflow-wrap:break-word!important;word-break:normal!important}
+html:is(.p2-large,.p2-xlarge) body #main :is(button,input,select,textarea),html:is(.p2-large,.p2-xlarge) body :is(#gia2Dialog,#programmeModal,#serviceModal,#guideMessageDialog,#guideShareDialog) :is(button,input,select,textarea){font-size:var(--hub-control-size)!important;line-height:1.4!important;min-width:0;max-width:100%;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important}
+html:is(.p2-large,.p2-xlarge) body #main :is(h1,h2,h3,h4,strong),html:is(.p2-large,.p2-xlarge) body :is(#gia2Dialog,#programmeModal,#serviceModal) :is(h1,h2,h3,h4,strong){word-break:normal!important;overflow-wrap:break-word!important}
+html:is(.p2-large,.p2-xlarge) body #main .view h1{font-size:var(--hub-title-size)!important;line-height:1.2!important}
+html:is(.p2-large,.p2-xlarge) body #main .view h2{font-size:var(--hub-heading-size)!important;line-height:1.25!important}
+html:is(.p2-large,.p2-xlarge) body #main .view :is(h3,h4){font-size:var(--hub-reading-size)!important;line-height:1.3!important}
+html:is(.p2-large,.p2-xlarge) body #main .view :is(.programme-card,.category-card,.contact-card,.service-card,.ad-office,.cr-route,.dc-summary,.ae-grid button){min-width:0!important;max-width:100%;height:auto!important;overflow-wrap:break-word!important;word-break:normal!important}
+html:is(.p2-large,.p2-xlarge) body #main .view :is(.programme-card,.category-card,.contact-card,.service-card,.ad-office,.cr-route,.dc-summary) :is(strong,span,a){font-size:var(--hub-reading-size)!important;line-height:1.45!important;word-break:normal!important;overflow-wrap:break-word!important}
+html:is(.p2-large,.p2-xlarge) body #ae-home{font-size:var(--hub-reading-size)!important;padding:clamp(10px,3vw,24px)!important;min-width:0}
+html:is(.p2-large,.p2-xlarge) body #ae-home :is(.ae-lead,.ae-foot,.ae-need small,.ae-task small,.ae-need span:not(.ae-task-icon),.ae-task span:not(.ae-task-icon)){font-size:var(--hub-reading-size)!important;line-height:1.45!important;word-break:normal!important;overflow-wrap:break-word!important}
+html:is(.p2-large,.p2-xlarge) body #ae-home .ae-grid button strong{font-size:var(--hub-heading-size)!important;line-height:1.25!important;overflow-wrap:break-word!important}
+html:is(.p2-large,.p2-xlarge) body #ae-home[data-experience="welcome"] .ae-grid .ae-role-card{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important;min-height:0!important}
+html:is(.p2-large,.p2-xlarge) body #ae-home .ae-role-card .ae-role-photo{display:block!important;aspect-ratio:2.5/1!important}
+html:is(.p2-large,.p2-xlarge) body #ae-home .ae-role-card .ae-role-photo img{display:block!important}
+html:is(.p2-large,.p2-xlarge) body #ae-home .ae-role-card .ae-role-copy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:9px!important;padding:14px!important;min-width:0!important;width:100%!important;box-sizing:border-box}
+html:is(.p2-large,.p2-xlarge) body #ae-home .ae-role-card .ae-role-mark{width:44px!important;height:44px!important;padding:8px!important;flex:none!important}
+html:is(.p2-large,.p2-xlarge) body #ae-home .ae-role-card .ae-role-copy strong{font-size:var(--hub-heading-size)!important;padding:0!important;line-height:1.25!important;max-width:100%}
+html:is(.p2-large,.p2-xlarge) body #ae-home .ae-role-card .ae-role-description{font-size:var(--hub-reading-size)!important;padding:0!important;line-height:1.45!important;max-width:100%}
+html:is(.p2-large,.p2-xlarge) body #ae-home .ae-role-card .ae-card-arrow{font-size:var(--hub-control-size)!important;line-height:1.35!important;margin:4px 0 0!important;width:100%!important;padding:12px!important}
+html:is(.p2-large,.p2-xlarge) body #main .cr-page .cr-hero{height:auto!important;min-height:0!important}
+html:is(.p2-large,.p2-xlarge) body #main .cr-page .cr-hero-lead{font-size:var(--hub-reading-size)!important}
+html:is(.p2-large,.p2-xlarge) body #main .cr-page .cr-hero-copy{padding:16px!important;min-width:0}
+html:is(.p2-large,.p2-xlarge) body #main :is(.cr-ref-controls,.manual-tool,.manual-quick-actions,.manual-bottom,.p2-manual,.p2-actions,.ad-filters,.toolbar){flex-wrap:wrap!important;min-width:0!important;max-width:100%}
+html:is(.p2-large,.p2-xlarge) body #main :is(.cr-tabs,.flagship-stage-map,#referralStepNav,.dash-path,.manual-option-grid) button{height:auto!important;min-height:48px!important}
+html:is(.p2-large,.p2-xlarge) body #main .cr-tabs>button{font-size:var(--hub-control-size)!important}
+html:is(.p2-large,.p2-xlarge) body #main :is(.searchbox-light,.searchbox){height:auto!important;min-height:50px!important}
+html:is(.p2-large,.p2-xlarge) body #main :is(input,select,textarea){min-height:44px}
+html:is(.p2-large,.p2-xlarge) body #main :is(input[type=checkbox],input[type=radio]){min-height:0}
+html:is(.p2-large,.p2-xlarge) body #gia2Dialog :is(.gia2-user-bubble,.gia2-bubble,.gia2-fact,.gia2-expand){font-size:var(--hub-reading-size)!important;line-height:1.5!important;overflow-wrap:break-word!important}
+html:is(.p2-large,.p2-xlarge) body #gia2Dialog .gia2-inputbar{flex-wrap:wrap!important}
+html:is(.p2-large,.p2-xlarge) body #gia2Dialog .gia2-inputbar input{height:auto!important;min-height:48px!important;flex:1 1 150px!important}
+html:is(.p2-large,.p2-xlarge) body #gia2Dialog .gia2-feature-grid{grid-template-columns:minmax(0,1fr)!important}
+html.ad-preview body #gia-floating-global{width:62px!important;height:62px!important}
+html.ad-preview body #gia-floating-global span{font-size:12px!important;line-height:1.2!important;white-space:nowrap!important}
+@media(max-width:800px){
+ html:is(.p2-large,.p2-xlarge) body #main .view :is(.cr-page,.wrap,.manual-wrap){max-width:100%;min-width:0}
+ html:is(.p2-large,.p2-xlarge) body #ae-home[data-experience] .ae-grid,html:is(.p2-large,.p2-xlarge) body #main :is(#programmeCards,#categoryCards,#contactCards,.ad-office-list,#dc-list,.dc-routes,.manual-option-grid,.manual-bottom,.manual-welcome,.manual-intro,.cr-tabs,.flagship-stage-map,#referralStepNav,#decisionSituations,.dash-path){grid-template-columns:minmax(0,1fr)!important}
+ html:is(.p2-large,.p2-xlarge) body #main .cr-page .cr-hero{grid-template-columns:minmax(0,1fr)!important}
+ html:is(.p2-large,.p2-xlarge) body #main .cr-page .cr-hero img,html:is(.p2-large,.p2-xlarge) body #main .cr-page .cr-hero::after{display:none!important}
+ html:is(.p2-large,.p2-xlarge) body #main .cr-tabs>button{flex-direction:row!important;justify-content:flex-start!important;padding:12px!important}
+ html:is(.p2-large,.p2-xlarge) body #main .dash-path span:not(:last-child)::after{display:none!important}
+ html:is(.p2-large,.p2-xlarge) body #main #view-manual :is(.manual-welcome,.manual-intro){grid-template-columns:minmax(0,1fr)!important}
+ html:is(.p2-large,.p2-xlarge) body #main #view-manual .manual-book-cover{max-width:200px!important}
+ html:is(.p2-large,.p2-xlarge) body #main :is(.ad-filters,.cr-ref-controls,.manual-tool,.manual-quick-actions){height:auto!important}
+ html:is(.p2-large,.p2-xlarge) body #main :is(.ad-filters,.cr-ref-controls) > :is(button,label){flex:1 1 100%!important;max-width:100%}
+}
 </style>
 </body></html>
