@@ -95,6 +95,28 @@ for(const statement of ["Mi man lik mi","Mi baby fada box mi","Mi pickney a get 
  test("Patwa safety: "+statement,()=>gia.state.view==="urgent"&&gia.state.question==="");
 }
 gia.act("start");
+for(const [statement,kind,number] of [
+ ["I want to kill myself","mental","8886395433"],
+ ["Mi nuh waan live no more","mental","8886395433"],
+ ["I wish I were dead","mental","8886395433"],
+ ["I cannot breathe","medical","110"],
+ ["There is severe chest pain","medical","110"],
+ ["My husband hit me","abuse","8765530372"],
+ ["My child is being abused","abuse","211"],
+ ["My husband threatened to kill me","abuse","119"]
+]){
+ gia.act("start");gia.handleAsk(statement);
+ test("Contact-first crisis: "+statement,()=>gia.state.view==="urgent"&&gia.state.safetyKind===kind&&content.innerHTML.includes('href="tel:'+number+'"')&&gia.state.question==="");
+}
+gia.act("start");gia.handleAsk("PATH");
+test("PATH direct call link",()=>content.innerHTML.includes('href="tel:8766765629"'));
+gia.act("start");gia.handleAsk("NHF");
+test("NHF direct call link",()=>content.innerHTML.includes('href="tel:8769061106"'));
+gia.act("start");gia.handleAsk("I have no food to eat");
+test("Food assistance contact on first results",()=>content.innerHTML.includes('href="tel:8766187360"'));
+gia.handleAsk("Who can I call?");
+test("Short contact follow-up opens service",()=>gia.state.view==="service"&&content.innerHTML.includes('href="tel:'));
+gia.act("start");
 test("Google Maps URLs validated",()=>gia.validMapsLink("https://maps.app.goo.gl/abc")&&gia.validMapsLink("https://www.google.com/maps/place/Lucea"));
 test("Spoofed Maps URL rejected",()=>!gia.validMapsLink("https://google.evil/maps")&&!gia.validMapsLink("http://maps.app.goo.gl/abc"));
 gia.act("start");
