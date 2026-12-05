@@ -1,0 +1,25 @@
+{
+  "reviewedOn": "2026-12-05",
+  "counts": {
+    "hospital": 24,
+    "healthCentre": 233,
+    "court": 59,
+    "police": 176,
+    "fire": 33,
+    "municipal": 14,
+    "poorRelief": 13,
+    "homeless": 16,
+    "disability": 2
+  },
+  "coverageNote": "PCOA list covers five geographic police area commands; additional sites and current status remain to be reconciled. Fire telephone directory is dated 2022; some stations affected by Hurricane Melissa. Municipal corporations cover all 14 civil parishes (including KSAMC and Portmore). Other categories remain partial. Family Court directory added. Poor Relief municipal contact routes are not separate verified office addresses. Disability services are not comprehensive.",
+  "coordinatePolicy": "Coordinates have not been independently verified. Map parish groups are not facility locations. Google Maps searches by name and parish. Public directory records are source-linked, not confirmations of current operation.",
+  "healthBenchmark": "JIS 2022 reported 318 clinics and health centres; imported 233 not exhaustive.",
+  "healthSource": "https://jis.gov.jm/information/get-the-facts/healing-hands-goj-healthcare-options/",
+  "familyCourts": "https://cad.gov.jm/family-courts/",
+  "remaining": [
+    "Fetch official GIS feature coordinates (endpoint inaccessible in current research session).",
+    "Reconcile physical police station parishes vs police divisions and current status.",
+    "Find remaining health centres, fire stations, disability and welfare locations; confirm hurricane-related relocation.",
+    "Confirm precise addresses and phone numbers."
+  ]
+}

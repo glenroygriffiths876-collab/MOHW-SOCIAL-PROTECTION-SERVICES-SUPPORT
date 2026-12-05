@@ -1,4 +1,4 @@
-const CACHE='mohw-social-support-hub-6';
+const CACHE='mohw-social-support-hub-7';
 const shell=[
   "./",
   "index.html",
@@ -38,7 +38,7 @@ const shell=[
   "assets/gia-next.js?v=adaptive-role-1",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
-  "assets/approved-design.js?v=locator-national-2",
+  "assets/approved-design.js?v=locator-national-3",
   "assets/clean-interiors.js?v=hub-3",
   "assets/referral-generator-preview.js?v=draft-form-5",
   "assets/referral-documents-enhanced.js?v=audited-referral-9",

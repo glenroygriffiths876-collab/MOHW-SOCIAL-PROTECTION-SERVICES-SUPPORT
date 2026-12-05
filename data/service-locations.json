@@ -3413,7 +3413,8 @@
       "address": "Meaga Bay Road, Montego Bay",
       "phone": "876-952-3323",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-263",
@@ -3425,7 +3426,8 @@
       "address": "Haughton Court, Lucea",
       "phone": "876-956-2280",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-264",
@@ -3437,7 +3439,8 @@
       "address": "96 Great George Street, Savanna-la-Mar",
       "phone": "876-955-2544",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-265",
@@ -3641,7 +3644,8 @@
       "address": "Adelphi",
       "phone": "",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-282",
@@ -3653,7 +3657,8 @@
       "address": "Cambridge",
       "phone": "",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-283",
@@ -3665,7 +3670,8 @@
       "address": "Green Island",
       "phone": "",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-284",
@@ -3677,7 +3683,8 @@
       "address": "Sandy Bay",
       "phone": "",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-285",
@@ -3689,7 +3696,8 @@
       "address": "Ramble",
       "phone": "",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-286",
@@ -3701,7 +3709,8 @@
       "address": "Whithorn",
       "phone": "",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-287",
@@ -3713,7 +3722,8 @@
       "address": "Hendon",
       "phone": "",
       "sourceUrl": "https://cad.gov.jm/parish-courts/",
-      "locationVerified": false
+      "locationVerified": false,
+      "sourceNote": "Published CAD listing. Confirm current venue directly with CAD before travel."
     },
     {
       "id": "court-288",
@@ -5914,7 +5924,7 @@
       "address": "",
       "phone": "",
       "sourceUrl": "https://www.pcoa.gov.jm/background/tops-area-competition/",
-      "sourceNote": "PCOA geographical area directory; police division may differ from civil parish. Confirm current public intake.",
+      "sourceNote": "PCOA geographical area directory; police division may differ from civil parish. Confirm current public intake. Also search UWI Police Post; the identity of these names requires reconciliation.",
       "locationVerified": false
     },
     {
@@ -7113,8 +7123,257 @@
       "sourceUrl": "https://cad.gov.jm/kingston-st-andrew-courts/",
       "sourceNote": "Court Administration Division; some divisions share a building.",
       "locationVerified": false
+    },
+    {
+      "id": "court-national-551",
+      "kind": "court",
+      "name": "Kingston and St Andrew Family Court",
+      "parishes": [
+        "Kingston",
+        "St. Andrew"
+      ],
+      "address": "55A Duke Street, Kingston",
+      "phone": "876-922-0001",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "sourceNote": "Published Court Administration Division listing. Confirm current hearing venue; some western facilities were affected by Hurricane Melissa.",
+      "locationVerified": false
+    },
+    {
+      "id": "court-national-552",
+      "kind": "court",
+      "name": "St. James Family Court",
+      "parishes": [
+        "St. James"
+      ],
+      "address": "4 Kerr Crescent, Montego Bay",
+      "phone": "876-952-2062",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "sourceNote": "Published Court Administration Division listing. Confirm current hearing venue; some western facilities were affected by Hurricane Melissa. Confirm current venue directly with CAD before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "court-national-553",
+      "kind": "court",
+      "name": "Hanover Family Court",
+      "parishes": [
+        "Hanover"
+      ],
+      "address": "Watson Taylor Drive, Lucea",
+      "phone": "876-956-2576",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "sourceNote": "Published Court Administration Division listing. Confirm current hearing venue; some western facilities were affected by Hurricane Melissa. Confirm current venue directly with CAD before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "court-national-554",
+      "kind": "court",
+      "name": "Westmoreland Family Court",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "address": "26 Rose Street, Savanna-la-Mar",
+      "phone": "876-918-1934",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "sourceNote": "Published Court Administration Division listing. Confirm current hearing venue; some western facilities were affected by Hurricane Melissa. Confirm current venue directly with CAD before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "court-national-555",
+      "kind": "court",
+      "name": "Clarendon Family Court",
+      "parishes": [
+        "Clarendon"
+      ],
+      "address": "Chapleton District, Chapleton",
+      "phone": "",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "sourceNote": "Published Court Administration Division listing. Confirm current hearing venue; some western facilities were affected by Hurricane Melissa.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-556",
+      "kind": "poorRelief",
+      "name": "Portland Poor Relief — municipal contact route",
+      "parishes": [
+        "Portland"
+      ],
+      "address": "1 Gideon Avenue, Port Antonio",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-557",
+      "kind": "poorRelief",
+      "name": "Manchester Poor Relief — municipal contact route",
+      "parishes": [
+        "Manchester"
+      ],
+      "address": "32 Hargreaves Avenue, Mandeville",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-558",
+      "kind": "poorRelief",
+      "name": "Hanover Poor Relief — municipal contact route",
+      "parishes": [
+        "Hanover"
+      ],
+      "address": "Church Street, Lucea",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-559",
+      "kind": "poorRelief",
+      "name": "Clarendon Poor Relief — municipal contact route",
+      "parishes": [
+        "Clarendon"
+      ],
+      "address": "Sevens Road, May Pen",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-560",
+      "kind": "poorRelief",
+      "name": "Kingston & St Andrew Poor Relief — municipal contact route",
+      "parishes": [
+        "Kingston",
+        "St. Andrew"
+      ],
+      "address": "24 Church Street, Kingston",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-561",
+      "kind": "poorRelief",
+      "name": "Westmoreland Poor Relief — municipal contact route",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "address": "Great Georges Street, Savanna-la-Mar",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-562",
+      "kind": "poorRelief",
+      "name": "St. Elizabeth Poor Relief — municipal contact route",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "address": "58 High Street, Black River",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-563",
+      "kind": "poorRelief",
+      "name": "Trelawny Poor Relief — municipal contact route",
+      "parishes": [
+        "Trelawny"
+      ],
+      "address": "Water Square, Falmouth",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-564",
+      "kind": "poorRelief",
+      "name": "St. Catherine Poor Relief — municipal contact route",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "address": "Emancipation Square, Spanish Town",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-565",
+      "kind": "poorRelief",
+      "name": "St. Thomas Poor Relief — municipal contact route",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "address": "11 Church Street, Morant Bay",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-566",
+      "kind": "poorRelief",
+      "name": "St. Mary Poor Relief — municipal contact route",
+      "parishes": [
+        "St. Mary"
+      ],
+      "address": "Hodgson Street, Port Maria",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "poorRelief-national-567",
+      "kind": "poorRelief",
+      "name": "St. Ann Poor Relief — municipal contact route",
+      "parishes": [
+        "St. Ann"
+      ],
+      "address": "Main Street, St. Ann's Bay",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/persons-encouraged-to-use-drop-in-centres-to-feed-the-homeless/",
+      "sourceNote": "Poor Relief is provided through municipal corporations. This is the municipal corporation contact address, not a separately verified Poor Relief office entrance. Confirm intake and directions before travel.",
+      "locationVerified": false
+    },
+    {
+      "id": "disability-national-568",
+      "kind": "disability",
+      "name": "Jamaica Council for Persons with Disabilities — head office",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "address": "1C–1F Pawsey Road, Kingston 5",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/jcpd-announces-head-office-relocation",
+      "sourceNote": "2026 announced relocation; confirm current intake before travelling.",
+      "locationVerified": false
+    },
+    {
+      "id": "disability-national-569",
+      "kind": "disability",
+      "name": "Sir John Golding Rehabilitation Centre",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "address": "",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/information/get-the-facts/healing-hands-goj-healthcare-options/",
+      "sourceNote": "Specialist public rehabilitation hospital; also listed under hospitals.",
+      "locationVerified": false
     }
   ],
-  "coverageNote": "PCOA list covers five geographic police area commands; additional sites and current status remain to be reconciled. Fire telephone directory is dated 2022; some stations affected by Hurricane Melissa. Municipal corporations cover all 14 civil parishes (including KSAMC and Portmore). Other categories remain partial.",
+  "coverageNote": "PCOA list covers five geographic police area commands; additional sites and current status remain to be reconciled. Fire telephone directory is dated 2022; some stations affected by Hurricane Melissa. Municipal corporations cover all 14 civil parishes (including KSAMC and Portmore). Other categories remain partial. Family Court directory added. Poor Relief municipal contact routes are not separate verified office addresses. Disability services are not comprehensive.",
   "reviewedOn": "2026-12-05"
 }
