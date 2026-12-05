@@ -288,7 +288,7 @@ function contactMarkup(contact){
   const emails=[];
   let linked=text.replace(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi,email=>{const token='EMAILTOKEN'+emails.length+'TOKEN';emails.push(email);return token});
   linked=linked.replace(/(?:https?:\/\/)?(?:www\.)?[A-Z0-9.-]+\.(?:gov\.jm|org\.jm|com\.jm|gov|org|com)(?:\/[A-Z0-9._~:/?#\[\]@!$&'()*+,;=%-]*)?/gi,url=>{const href=url.startsWith('http')?url:'https://'+url;return '<a href="'+href+'" target="_blank" rel="noopener noreferrer">'+url+'</a>'});
-  linked=linked.replace(/(?:\+?1[\s.-]?)?\(?876\)?[\s.-]?\d{3}[\s.-]?\d{4}(?:-\d{1,2})?/g,phone=>'<a href="tel:'+phone.replace(/[^\d+]/g,'')+'">'+phone+'</a>');
+  linked=linked.replace(/(?:\+?1[\s.-]?)?\(?(?:876|658|888|800)\)?[\s.-]?\d{3}[\s.-]?\d{4}(?:-\d{1,2})?/g,phone=>'<a href="tel:'+phone.replace(/[^\d+]/g,'')+'">'+phone+'</a>');
   emails.forEach((email,i)=>{linked=linked.replace('EMAILTOKEN'+i+'TOKEN','<a href="mailto:'+email+'">'+email+'</a>')});
   return '<p class="linked-contact-details">'+linked.replace(/;\s*/g,'<br>')+'</p>';
 }
@@ -307,7 +307,7 @@ function renderMap(){
   serviceCatalog=buildServiceCatalog();
   const pf=$('#parishFilter');
   pf.innerHTML='<option value="ALL">All parishes</option>'+PARISHES.map(p=>'<option value="'+esc(p.name)+'">'+esc(p.name)+'</option>').join('');
-  const modes=['All support','Health','Cash & benefits','Housing','Skills & education','Family & youth','Wellbeing & safety','Community & other','Agency contacts'];
+  const modes=['All support','Health','Cash & benefits','Housing','Skills & education','Family & youth','Wellbeing & safety','Legal Advice, Rights & Justice','Community & other','Agency contacts'];
   $('#serviceFilters').innerHTML=modes.map((name,i)=>'<button class="chip '+(i===0?'active':'')+'" data-map-filter="'+esc(i===0?'all':name)+'" type="button">'+esc(name)+'</button>').join('');
   $$('[data-map-filter]').forEach(b=>b.addEventListener('click',()=>{mapFilter=b.dataset.mapFilter;$$('[data-map-filter]').forEach(x=>x.classList.toggle('active',x===b));renderMapResults()}));
   $('#parishPins').innerHTML=PARISHES.map((p,i)=>'<button class="parish-pin '+(selectedParish===p.name?'active':'')+'" data-parish="'+esc(p.name)+'" style="left:'+p.x+'%;top:'+p.y+'%;animation-delay:'+(i*24)+'ms" type="button" title="Select '+esc(p.name)+'" aria-label="Select '+esc(p.name)+' parish">'+esc(p.short)+'</button>').join('');
@@ -336,7 +336,8 @@ function renderMapResults(){
     const cats=s.categories||[];
     const categoryGroups={'Health':['Health Support','Healthcare','Disability Support'],'Cash & benefits':['Cash Assistance','Empowerment'],'Housing':['Housing Support'],'Skills & education':['Education & Youth','Skill Building','Education','Employment and Training'],'Family & youth':['Family & Children Youth Support','Senior Support','Child Protection and Family Support'],'Wellbeing & safety':['Psychosocial Support','Justice & Safety Support','Gender-Based Violence & Safety','Disaster & Emergency Relief','Disaster Relief'],'Community & other':['Other support']};
     const categoryOk=mapFilter==='all'||(mapFilter==='Agency contacts'?s.contacts.length>0:(categoryGroups[mapFilter]||[mapFilter]).some(c=>cats.includes(c)));
-    const searchable=[s.name,s.support,s.where,s.bring,s.process,s.agency,...s.aliases,...cats,...s.categoryRows.flatMap(r=>[r.programme,r.benefits,r.target]),...s.contacts.flatMap(c=>[c.agency,c.details])].join(' ');
+    const legalKeywords=cats.includes("Legal Advice, Rights & Justice")?({"Legal Aid Council":"lawyer attorney free legal advice cannot afford lawyer legal help","Legal Aid Council – duty counsel for arrest and detention":"arrest police custody detained lockup","Family Court – maintenance, custody and protection orders":"child support maintenance custody protection order occupation order domestic violence","Rent Services Unit / Rent Assessment Board":"eviction tenant landlord locks lockout rent increase","Labour Relations services":"employment rights unpaid wages unfair dismissal boss fired","Administrator-General’s Department – intestate estate enquiries":"inheritance probate deceased estate no will dead lef","Land tenure assistance pathway":"family land property land title","INDECOM – security force misconduct complaints":"police misconduct police brutality","JCPD – disability discrimination complaints":"disability discrimination accessibility","JASL – HIV-related discrimination and human rights":"HIV stigma discrimination","UNHCR – asylum information and referral in Jamaica":"refugee asylum immigration protection"}[s.name]||"legal advice rights justice"):"";
+    const searchable=[legalKeywords,s.name,s.support,s.where,s.bring,s.process,s.agency,...s.aliases,...cats,...s.categoryRows.flatMap(r=>[r.programme,r.benefits,r.target]),...s.contacts.flatMap(c=>[c.agency,c.details])].join(' ');
     return categoryOk&&(!q||norm(searchable).includes(q));
   });
   const status=selectedParish==='ALL'?'Browse national and parish-level routes in the guide.':selectedParish+' selected · this filters the search context but does not verify a local office or service location.';
@@ -389,5 +390,5 @@ function applyReviewDates(){
   const byId=new Map(data.programmes.map(p=>[p.id,p]));
   data.categories.forEach(c=>{const p=byId.get(c.programmeId);if(p)c.benefits=p.support;});
 }
-async function init(){try{const r=await fetch('data/guide-content.json?v=directory-8', {cache:'no-store'});if(!r.ok)throw Error('Content unavailable');data=await r.json();applyReviewDates();drawAbout();drawReferrals();drawProgramFilters();renderProgrammes();drawCategoryFilters();renderCategories();renderDecision();renderContacts();renderMap();renderDecision();let initial=location.hash.slice(1);if(['programmes','categories','contacts'].includes(initial))initial='services';showView(NAV.includes(initial)?initial:'about')}catch(e){console.error(e);$('#main').innerHTML='<div class="wrap page-content"><div class="empty-state"><b>Guide content could not be loaded.</b> Refresh the page or contact the site owner.</div></div>'}}
+async function init(){try{const r=await fetch('data/guide-content.json?v=legal-20261205', {cache:'no-store'});if(!r.ok)throw Error('Content unavailable');data=await r.json();applyReviewDates();drawAbout();drawReferrals();drawProgramFilters();renderProgrammes();drawCategoryFilters();renderCategories();renderDecision();renderContacts();renderMap();renderDecision();let initial=location.hash.slice(1);if(['programmes','categories','contacts'].includes(initial))initial='services';showView(NAV.includes(initial)?initial:'about')}catch(e){console.error(e);$('#main').innerHTML='<div class="wrap page-content"><div class="empty-state"><b>Guide content could not be loaded.</b> Refresh the page or contact the site owner.</div></div>'}}
 init();
