@@ -474,7 +474,8 @@
   }
   function viewResults(){
     if(state.results.length===0){
-      return say("<strong>I haven’t found a clear starting point yet.</strong><p>You can ask in Jamaican Patwa or English. Try telling me what you need in your own words, or choose a support category. I can also help you contact a medical social worker.</p>")+
+      return say("<strong>I need a little more information to find the right help.</strong><p>Is this about safety, health, food, housing, money, or another need? You can explain in Patwa or English. If you are in immediate danger, use the emergency options below.</p>")+
+      '<details class="gia2-expand"><summary>Urgent help and crisis numbers</summary>'+crisisCall("police")+crisisCall("ambulance")+crisisCall("mental")+crisisCall("abuse")+crisisCall("child")+'</details>'+
       searchForm()+"<div class=\"gia2-actions\">"+TOPICS.slice(0,5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div>"+
       "<details class=\"gia2-expand\"><summary>More types of support</summary><div class=\"gia2-actions\">"+TOPICS.slice(5).map(t=>pill("topic:"+t.id,t.label)).join("")+"</div></details>"+options();
     }
@@ -794,7 +795,7 @@
     content.classList.toggle("gia-conversation-mode",state.view==="home");content.scrollTop=0;
   }
   function open(view="home"){
-    if(!guide){alert("GIA needs the guide data. Please refresh the page and try again.");return;}
+    if(!guide){alert("The service directory is unavailable. For immediate danger call police 119; for ambulance call 110; mental health support 888-639-5433; domestic violence support 876-553-0372; child abuse reporting 211. Please refresh the page for other services.");return;}
     state.view=view;
     const dialog=$("#gia2Dialog");
     if(!dialog.open){window.MOHWAudio?.stop();document.querySelectorAll("video,audio").forEach(media=>media.pause());dialog.showModal();}
@@ -886,6 +887,10 @@
     if(numberInText)state.phone=numberInText[0];
     const direct=explicitService(question);
     const wantsContact=/\b(?:phone|telephone|number|contact|call|who can i call|who to call|who fi call|weh fi call|numba)\b/i.test(question);
+    if(wantsContact&&!direct&&/^(?:what(?: is| s)? (?:the|their|his|her) (?:phone )?number|(?:who|where) (?:can|should|do) i call|who (?:to|fi) call|weh fi call|(?:give|send|tell) me (?:the |a )?(?:phone )?number|(?:the |their )?(?:phone number|contact number|number|numba))$/.test(lower)){
+      const target=state.selected||state.results.find(x=>x.service.contacts?.some(c=>publicNumbers(c.details).length))?.service||state.results[0]?.service;
+      if(target){chooseService(target.id);return;}
+    }
     const wantsDocs=/\b(?:document|documents|paperwork|papers|bring|requirements|application form|birth certificate|trn|passport|national id|identification)\b/i.test(question);
     const obstacle=barrierFor(question);
     const wantsReferral=/\b(?:whats\s?app|send (?:this|that|it|information|referral)|message (?:her|him|them|the client)|share (?:this|it|that)|refer(?:ral)?)\b/i.test(question);
@@ -933,7 +938,7 @@
     if(wantsFollow && !/another service/.test(lower)){show("follow");return;}
     if(state.selected){
       state.question=question;
-      if(wantsContact){show("service");return;}
+      if(wantsContact&&!topicMatches(question).length){show("service");return;}
       if(wantsReferral){show("refer");return;}
       if(wantsDocs){show("documents");return;}
       if(wantsMaps||wantsCost||wantsApply||/^(tell me more|more details|how does it work|what about it)$/.test(lower)){
