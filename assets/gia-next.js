@@ -93,6 +93,14 @@
   }
   // Local meaning cues for indirect disclosures and practical hardship.
   const CONTEXT_CUES=[
+    [/\b(?:not a ting fi nyam|nuh got nutten fi nyam|nuh have a ting fi eat|pot empty|pot dry|nuttin inna di pot|no groceries|ran out of groceries|skipping meals)\b/i,"no food nothing to eat food assistance"],
+    [/\b(?:mi bruk|mi pockets? empty|nuh dollar|nuh have a cent|pay cheque done|paycheck gone|cannot stretch (?:my |the )?budget|light cut off|water cut off|utility disconnection)\b/i,"financial support money bills"],
+    [/\b(?:mi boss fire mi|boss fired me|lose mi work|lost mi work|work done|mi out a work|no work coming in)\b/i,"lost job employment financial support"],
+    [/\b(?:couch surfing|sofa surfing|sleep inna car|sleep pon di road|house insecure|no fixed address|cannot stay here much longer)\b/i,"homeless shelter housing"],
+    [/\b(?:landlord (?:a )?(?:put|dash|kick|throw) (?:mi|me|wi|us) out|rent due|behind on rent)\b/i,"rent housing"],
+    [/\b(?:cyaa find fare|nuh have fare|no fare fi go|no lift to the clinic|cannot get a ride)\b/i,"transport assistance"],
+    [/\b(?:what can i do to get by|things hard financially|things rough financially|hard times financially)\b/i,"financial support income"],
+
     [/\b(?:cupboards? (?:are |is )?(?:bare|empty)|haven.t eaten|not eaten (?:today|since|in)|no meal|children (?:are |a )?hungry|nothing in (?:the|my) fridge|nuttin inna di fridge)\b/i,"no food nothing to eat"],
     [/\b(?:nowhere (?:to|fi) (?:go|live|stay|sleep)|sleeping (?:in|at) (?:a |the )?(?:car|bus stop|park)|put out of (?:my|the) house|evicted|thrown out|landlord (?:changed|changing) the locks)\b/i,"homeless nowhere to stay shelter"],
     [/\b(?:cannot|can.t|couldn.t|cyaa|cyan)\s+(?:afford|pay for|get|buy)\s+(?:my |the |mi )?(?:insulin|meds|medication|medicine|prescription|tablets|pills)\b/i,"medicine financial assistance"],
@@ -291,7 +299,7 @@
     {id:"cost",label:"Cannot afford costs",pattern:/(?:cannot|can.t|unable to).{0,20}(?:pay|afford)|(?:no money|too expensive|cost too much|fees? too high)/i,
       advice:"Confirm every cost, any existing subsidy or fee-waiver arrangement, and whether the facility social worker can identify appropriate support. Do not promise funding.",
       questions:["What are the actual application, travel, and service costs?","Is any subsidy or fee reduction available for this situation?","Who can assess hardship and suggest another referral route?"]},
-    {id:"response",label:"Agency not responding",pattern:/(?:no response|not answering|phone unanswered|phone keeps ringing|no one answered|nobody answers|can't reach|cannot reach|contact not working|office closed|never called back)/i,
+    {id:"response",label:"Agency not responding",pattern:/(?:no response|not answering|phone unanswered|phone keeps ringing|no one answered|nobody answers|nobody answered|they don.t answer|dem nah answer|dem nuh answer|dem never answer|no answer|can't reach|cannot reach|contact not working|office closed|never called back)/i,
       advice:"Confirm the current phone number and hours through an official source. Document contact attempts in the approved record, try an alternative authorised channel, or ask the facility social worker to assist with escalation.",
       questions:["What are the current contact details and hours?","Is there another authorised telephone or email contact?","Who is the appropriate supervisor or referral contact for escalation?"]},
     {id:"unavailable",label:"Service unavailable",pattern:/(?:service unavailable|no space|no vacancies|not taking applicants|application refused|turned away|not eligible|rejected|not accepting|service not offered)/i,
@@ -303,12 +311,33 @@
   ];
   const barrierFor = (query) => BARRIERS.find(b=>b.pattern.test(query));
   const barrierById = id => BARRIERS.find(b=>b.id===id);
+  function alternateRoutes(){
+    const query=state.originalQuestion||"";
+    const scored=state.results.length?state.results:(query?scoreServices(query):[]);
+    const seen=new Set([state.selected?.id]);
+    const originalNumbers=new Set((state.selected?.contacts||[]).filter(currentContact).flatMap(c=>publicNumbers(c.details)).map(n=>n.replace(/^1(?=\d{10}$)/,"")));
+    const choices=[];
+    for(const entry of scored){
+      const v=entry.service;
+      if(seen.has(v.id)||v.kind==="agency"||protectedRoute(v))continue;
+      if(entry.score<scored[0].score*0.35)continue;
+      const contacts=(v.contacts||[]).filter(currentContact);
+      const c=contacts.find(c=>publicNumbers(c.details).some(n=>!originalNumbers.has(n.replace(/^1(?=\d{10}$)/,""))));
+      if(!c)continue;
+      const number=publicNumbers(c.details).find(n=>!originalNumbers.has(n.replace(/^1(?=\d{10}$)/,"")));
+      originalNumbers.add(number.replace(/^1(?=\d{10}$)/,""));seen.add(v.id);
+      choices.push('<article class="gia2-service"><h4>'+esc(v.name)+'</h4>'+callCard(c.agency,number,c.officialUrl||c.sourceUrl,"Ask whether this service can help with the original need.")+ '<button type="button" class="gia2-choose" data-service="'+esc(v.id)+'">Check this option</button></article>');
+      if(choices.length===2)break;
+    }
+    return choices.length?'<section class="gia2-local-panel"><h4>Other contacts to try</h4><p>These are possible alternatives from the directory, not confirmed substitutes.</p>'+choices.join("")+'</section>':"";
+  }
   function viewBarrier(){
     const b=barrierById(state.barrier);
     if(!b) return viewService();
     const name=state.selected?.name||"the service";
     return say("<strong>We can work around this step by step.</strong><p>"+esc(b.advice)+"</p>")+
       "<div class=\"gia2-barrier-panel\"><h4>"+esc(b.label)+" · "+esc(name)+"</h4><p>Questions to ask the receiving agency:</p><ol>"+b.questions.map(q=>"<li>"+esc(q)+"</li>").join("")+"</ol></div>"+
+      (["response","unavailable"].includes(b.id)?alternateRoutes():"")+
       "<div class=\"gia2-primary-actions\">"+pill("copyBarrier","Copy questions for agency","gia2-primary")+
       (state.selected?pill("refer","Prepare a referral"):pill("services","Browse services"))+
       pill("follow","Record follow-up")+"</div>"+
@@ -894,7 +923,7 @@
     $("#gia2Step").textContent=names[state.view]||"Here to help";
     content.innerHTML=state.view==="home"?viewHome():state.view==="results"?viewResults():state.view==="service"?viewService():
       state.view==="documents"?viewDocs():state.view==="refer"?viewRefer():state.view==="follow"?viewFollow():state.view==="urgent"?viewUrgent():state.view==="barrier"?viewBarrier():state.view==="roadmap"?viewRoadmap():viewHome();
-    if(["results","service"].includes(state.view)||(state.view==="documents"&&state.selected)){
+    if(["results","service","barrier","roadmap"].includes(state.view)||(state.view==="documents"&&state.selected)){
       if(!content.querySelector?.("#gia2SearchForm"))content.insertAdjacentHTML("beforeend","<div class=\"gia2-chat-follow\"><label for=\"gia2Question\">Another question? Just ask.</label><form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\"e.g. What documents do I bring?\" value=\"\">"+voiceButton()+"<button type=\"submit\" class=\"gia2-send\" aria-label=\"Ask GIA\">➜</button></form></div>");
     }
     content.classList.toggle("gia-conversation-mode",state.view==="home");content.scrollTop=0;
@@ -1017,6 +1046,7 @@
     }
     const wantsDocs=/\b(?:document|documents|paperwork|papers|bring|requirements|application form|birth certificate|trn|passport|national id|identification)\b/i.test(question);
     const obstacle=barrierFor(question);
+    if(obstacle&&["response","unavailable"].includes(obstacle.id)&&(state.selected||state.results.length)&&!direct&&!topicMatches(question).length){state.barrier=obstacle.id;show("barrier");return;}
     const wantsReferral=/\b(?:whats\s?app|send (?:this|that|it|information|referral)|message (?:her|him|them|the client)|share (?:this|it|that)|refer(?:ral)?)\b/i.test(question);
     const wantsFollow=/\b(?:follow[- ]?up|followup|check (?:again|on the referral)|what happened next)\b/i.test(question);
     const wantsMaps=/\b(?:where is|address|directions|location|map|nearest office|closest office)\b/i.test(question);
@@ -1070,6 +1100,9 @@
         show("service");return;
       }
     }
+    if((state.selected||state.results.length)&&/^(?:what else|what else can i do|any other options|another service|anyone else|who else can i call|a who else mi fi call|who else mi fi call|dem nah help|dem nuh help)$/.test(lower)){
+      state.barrier="unavailable";show("barrier");return;
+    }
     // A short follow-up can refine the current recommendation without losing the need.
     if(!direct&&state.results.length&&!state.selected&&!topicMatches(question).length&&(wantsDocs||wantsMaps||wantsApply||wantsCost)){
       chooseService(state.results[0].service.id);
@@ -1077,11 +1110,13 @@
       state.tone=wantsMaps?"maps":wantsApply?"apply":"cost";show("service");return;
     }
     // A new need starts a fresh search without clearing the last selection prematurely.
-    state.originalQuestion=question;
+    const additive=/^(?:also\b|and (?:also|i|mi|we|wi|my|me|the)\b|another thing\b|one more thing\b)/i.test(question)&&state.originalQuestion&&topicMatches(question).length;
+    const combined=additive?(state.originalQuestion+". "+question).slice(0,640):question;
+    state.originalQuestion=combined;
     state.question=question;
     state.tone="";state.focusTopic="";
-    state.topicIds=topicMatches(question);
-    state.results=scoreServices(question);
+    state.topicIds=topicMatches(combined);
+    state.results=scoreServices(combined);
     state.page=0;state.selected=null;state.ready=new Set();state.destination="";
     show("results");
     void rankWithUniversalGia();
