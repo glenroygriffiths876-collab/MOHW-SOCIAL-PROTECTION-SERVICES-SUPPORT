@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <script>document.documentElement.classList.add("ad-preview")</script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.7">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.8">
 <title>Social Protection Services Support Hub | Jamaica</title>
 <meta name="description" content="Find social support services, parish offices, referral guidance and the digital manual for Jamaica.">
 <meta name="application-name" content="MOHW Social Support"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MOHW Social Support"><meta property="og:type" content="website"><meta property="og:title" content="MOHW Social Support"><meta property="og:description" content="Find social protection services and referral information across Jamaica."><meta property="og:image" content="https://socialsupport.beginningconcepts.org/assets/mohw-official-logo.png"><meta property="og:url" content="https://socialsupport.beginningconcepts.org/">
@@ -386,4 +386,24 @@ html.ad-preview body #gia-floating-global span{font-size:12px!important;line-hei
  html:is(.p2-large,.p2-xlarge) body #main :is(.ad-filters,.cr-ref-controls) > :is(button,label){flex:1 1 100%!important;max-width:100%}
 }
 </style>
+<style id="hub-menu-alignment">
+html.ad-preview body #ad-menu.ad-menu{width:min(280px,calc(100vw - 24px))!important;padding:8px!important;gap:3px!important;box-sizing:border-box!important}
+html.ad-preview body #ad-menu.ad-menu>button{display:flex!important;justify-content:flex-start!important;align-items:center!important;gap:12px!important;min-height:48px!important;max-height:none!important;padding:10px 12px!important;text-align:left!important;white-space:normal!important}
+html.ad-preview body #ad-menu.ad-menu>button[hidden]{display:none!important}
+html.ad-preview body #ad-menu.ad-menu>button svg{flex:0 0 20px!important;width:20px!important;height:20px!important;max-width:20px!important;max-height:20px!important}
+html.ad-preview body #ad-menu.ad-menu>button .nav-label{flex:1 1 auto!important;min-width:0!important;margin:0!important;text-align:left!important;font-size:15px!important;line-height:1.35!important;overflow-wrap:break-word!important;word-break:normal!important}
+html.ad-preview.p2-large body #ad-menu.ad-menu>button .nav-label{font-size:18px!important}
+html.ad-preview.p2-xlarge body #ad-menu.ad-menu>button .nav-label{font-size:20px!important}
+html.ad-preview body #ad-menu.ad-menu>button[aria-current=page]{background:#eaf2fc!important;color:#174782!important}
+html.ad-preview.p2-contrast body #ad-menu.ad-menu>button[aria-current=page]{background:#000!important;color:#fff!important}
+</style>
+<script>
+document.addEventListener('click',function(e){
+ const menu=document.getElementById('ad-menu');
+ if(menu&&!menu.hidden&&!e.target.closest('#ad-menu,[data-ad-menu]')){
+  const trigger=document.querySelector('.ad-menu-button[aria-expanded="true"]');
+  if(trigger)trigger.click();
+ }
+},true);
+</script>
 </body></html>
