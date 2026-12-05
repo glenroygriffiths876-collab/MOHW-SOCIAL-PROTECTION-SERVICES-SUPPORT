@@ -1,0 +1,26 @@
+{
+  "name": "mohw-social-support-review",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "socialsupport.beginningconcepts.org/review-api/*",
+      "zone_name": "beginningconcepts.org"
+    }
+  ],
+  "vars": {
+    "REVIEW_ORIGIN": "https://socialsupport.beginningconcepts.org"
+  },
+  "d1_databases": [
+    {
+      "binding": "REVIEW_DB",
+      "database_name": "mohw-social-support-review",
+      "database_id": "REPLACE_WITH_APPROVED_D1_DATABASE_ID"
+    }
+  ],
+  "observability": {
+    "enabled": false
+  }
+}

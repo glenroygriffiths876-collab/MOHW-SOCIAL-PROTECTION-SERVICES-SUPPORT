@@ -1,4 +1,4 @@
-const CACHE='mohw-social-support-hub-7';
+const CACHE='mohw-social-support-hub-8';
 const shell=[
   "./",
   "index.html",
@@ -56,8 +56,10 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('mohw-social-support-')&&key!==CACHE)await caches.delete(key);
  await self.clients.claim();
 })()));
+self.addEventListener('message',event=>{if(event.data==='SPH_REVIEW_CACHE_CHECK')event.ports[0]?.postMessage('SPH_REVIEW_CACHE_SAFE_V1')});
 self.addEventListener('fetch',event=>{
  const request=event.request,url=new URL(request.url);
+ if(url.pathname.startsWith('/review-api/')||url.pathname.endsWith('/review.html')||url.searchParams.get('review')==='1'||request.cache==='no-store')return;
  if(request.method!=='GET'||url.origin!==self.location.origin||request.headers.has('range')||url.pathname.endsWith('.mp4'))return;
  event.respondWith((async()=>{
   const cache=await caches.open(CACHE);
