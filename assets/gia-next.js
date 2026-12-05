@@ -109,6 +109,25 @@
     return (meta.publishedClaims||[]).filter(c=>typeof c.value==="string" && /^https:\/\//.test(c.sourceUrl)
       && /^\d{4}-\d{2}-\d{2}$/.test(c.reviewedOn) && c.reviewedOn<=today && c.expiresOn>=today);
   }
+  // Direct contacts are restricted to source-backed, date-current public agency records.
+  function currentContact(c){
+    const today=new Date().toISOString().slice(0,10);
+    return /^https:\/\//.test(c.sourceUrl||c.officialUrl||"")&&/^\d{4}-\d{2}-\d{2}$/.test(c.reviewedOn||"")&&c.reviewedOn<=today&&c.expiresOn>=today;
+  }
+  function publicNumbers(value){
+    return [...new Set((String(value||"").match(/(?:\+?1[\s().-]*)?\(?\b(?:876|658|888|800)\)?[\s.-]*\d{3}[\s.-]*\d{4}/g)||[]).map(v=>v.replace(/\D/g,"")).filter(v=>v.length===10||v.length===11))];
+  }
+  function contactKey(value){return normal(value).replace(/\b(?:the|of|and|for|jamaica|jm|nhf|mlss|mohw|jcpd|nht|mlgcd|mlgrd|nira|ncda|wrha|srha|nerha|serha)\b/g,"").replace(/\s+/g," ").trim()}
+  function serviceContacts(data,p,meta,claims){
+    const targets=[...(meta.contactAgencies||[]),meta.agency,...claims.filter(c=>["agency","administrator","listedProvider"].includes(c.field)).map(c=>c.value)].filter(Boolean);
+    const alias=normal(p.name);
+    const extra=/^nhf\b|^jadep\b/.test(alias)?"National Health Fund":/poor relief|homeless|drop.in centre|drop.in services/.test(alias)?"Ministry of Local Government and Community Development":/^path\b|^nis\b|social pension|emergency assistance grant|rehabilitation assistance grant/.test(alias)?"Ministry of Labour and Social Security":/mental health clinic|primary health care/.test(alias)?"Ministry of Health and Wellness":"";
+    if(extra)targets.push(extra);
+    const matched=(data.contacts||[]).filter(c=>currentContact(c)&&targets.some(t=>{
+      const a=contactKey(t),b=contactKey(c.agency);return a&&b&&(a===b||(a.length>15&&b.startsWith(a+" ")));
+    }));
+    return [...claims.filter(c=>["phone","telephone","email","hotline"].includes(c.field)).map(c=>({agency:meta.agency||p.name,details:c.value,officialUrl:c.sourceUrl,reviewedOn:c.reviewedOn,expiresOn:c.expiresOn})),...matched];
+  }
   function buildCatalog(data){
     return (data.programmes||[]).map(p=>{
       const meta=data.serviceMetadata?.[p.name]||{};
@@ -117,7 +136,7 @@
       return {id:key(p.name),name:p.name,kind:"programme",agency:value("agency","administrator")||p.name,
         support:value("scope","support"),where:value("applicationLocation"),bring:value("documents"),
         process:value("application","procedure"),targets:[],categories:(data.categories||[])
-          .filter(c=>c.programme===p.name).map(c=>c.category),aliases:[],contacts:[],claims,meta};
+          .filter(c=>c.programme===p.name).map(c=>c.category),aliases:[],contacts:serviceContacts(data,p,meta,claims),claims,meta};
     });
   }
   // These phrases describe needs. Matching them selects directory records, never facts or eligibility.
@@ -471,26 +490,38 @@
       pill("focus:all","All needs",!state.focusTopic?"gia2-focus-active":"")+"</div><div class=\"gia2-plan-row\">"+pill("roadmap","Organise all needs into a plan","gia2-primary")+"</div></div>":"";
     return "<div class=\"gia2-user-bubble\">"+esc(state.originalQuestion||state.question)+"</div>"+
       say("<strong>"+narrative+"</strong><p>These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one.</p>")+
-      chips+
+      needContacts()+chips+
       "<div class=\"gia2-parish-results\">"+(parishChosen()?"📍 Showing guidance for "+esc(state.parish)+". Check each service for local offices and contacts.":"📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based.")+"</div>"+
       "<div class=\"gia2-service-list\">"+shown.map(({service:v})=>{
         const status=v.claims.find(c=>c.field==="status");
         const title=status?esc(status.value):v.meta?.verification?.status==="historical"?"Historical listing · confirm current service":v.claims.length?"Directory entry with published evidence":"Directory lead · confirm with provider";
-        return "<article class=\"gia2-service\"><div><span class=\"gia2-tag\">"+title+"</span><h4>"+esc(v.name)+"</h4><p>"+esc(short(v.support||"Ask the provider to confirm current intake and arrangements.",180))+"</p></div><button type=\"button\" class=\"gia2-choose\" data-service=\""+esc(v.id)+"\">"+(roleIsProvider()?"View referral route":"See how to get help")+" <span>→</span></button></article>";
+        return "<article class=\"gia2-service\"><div><span class=\"gia2-tag\">"+title+"</span><h4>"+esc(v.name)+"</h4><p>"+esc(short(v.support||"Ask the provider to confirm current intake and arrangements.",180))+"</p></div>"+contactActions(v,1)+"<button type=\"button\" class=\"gia2-choose\" data-service=\""+esc(v.id)+"\">"+(roleIsProvider()?"View referral route":"See how to get help")+" <span>→</span></button></article>";
       }).join("")+"</div>"+
       (state.results.length>3&&!state.page?pill("more","Show more options"):"")+
       "<div class=\"gia2-subtools\">"+pill("ask","Explain a different need")+pill("refer","Prepare a referral")+"</div>"+guidesource();
   }
-  function contactActions(s){
-    const c=s.contacts?.[0];
-    if(!c)return "";
-    const details=String(c.details||"");
-    const matches=details.match(/(?:\+?1[\s-]?)?\(?876\)?[\s-]?\d{3}[\s-]?\d{4}|(?:1[\s-]?)?888[\s-]?\d{3}[\s-]?\d{4}/);
-    const mail=details.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
-    const actions=[];
-    if(matches){const ph=matches[0].replace(/[^\d]/g,"");actions.push("<a class=\"gia2-small-link\" href=\"tel:"+esc(ph)+"\">Call number in guide ↗</a>");}
-    if(mail)actions.push("<a class=\"gia2-small-link\" href=\"mailto:"+esc(mail[0])+"\">Email agency ↗</a>");
-    return actions.length?"<div class=\"gia2-contact-actions\">"+actions.join("")+"</div>":"";
+  function callCard(label,number,source,detail=""){
+    const dial=String(number).replace(/\D/g,"");
+    if(!/^(?:110|119|211|(?:1)?(?:876|658|888|800)\d{7})$/.test(dial))return "";
+    const display=dial.length===10?dial.replace(/(\d{3})(\d{3})(\d{4})/,"$1-$2-$3"):dial.length===11?dial.replace(/(\d)(\d{3})(\d{3})(\d{4})/,"$1-$2-$3-$4"):dial;
+    return '<div class="gia2-call-card" style="display:grid;gap:5px;padding:10px;margin:8px 0;border:1px solid #acc3dc;border-radius:12px;background:#f1f6fc;color:#173657;min-width:0"><strong>'+esc(label)+'</strong><a href="tel:'+esc(dial)+'" style="display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 10px;background:#194e91;color:white;border-radius:9px;text-decoration:none;font-weight:750">Call '+esc(display)+'</a>'+(detail?'<small>'+esc(detail)+'</small>':"")+(source?linkTo(source,"Published contact source"):"")+'</div>';
+  }
+  function contactActions(s,limit=3){
+    if(!s)return "";
+    const seen=new Set(),cards=[];
+    for(const c of (s.contacts||[]).filter(currentContact)){
+      for(const number of publicNumbers(c.details)){
+        if(seen.has(number)||seen.has("1"+number)||seen.has(number.replace(/^1(?=\d{10}$)/,"")))continue;
+        seen.add(number);
+        cards.push(callCard(c.agency,number,c.officialUrl||c.sourceUrl,"Published agency enquiry number; confirm intake and availability."));
+      }
+    }
+    if(cards.length)return '<div class="gia2-contact-actions">'+cards.slice(0,limit).join("")+'</div>';
+    const email=(s.contacts||[]).filter(currentContact).map(c=>({c,mail:String(c.details).match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)})).find(v=>v.mail);
+    return email?'<p><a class="gia2-small-link" href="mailto:'+esc(email.mail[0])+'">Email '+esc(email.c.agency)+'</a> '+linkTo(email.c.officialUrl||email.c.sourceUrl,"Published source")+'</p>':"";
+  }
+  function contactFirst(s){
+    return contactActions(s,2)||caption("I do not have a current source-backed phone number for this service. Use the official link or ask a medical social worker for a confirmed contact.");
   }
   function viewService(){
     const s=state.selected;
@@ -502,10 +533,10 @@
     return say("<strong>"+esc(s.name)+"</strong><p>"+(isPathway?
       "The guide suggests these possible providers. We should confirm which agency or programme can meet the person's need.":
       (guidance||(roleIsProvider()?"Here is the relevant guide information and local referral route to verify.":"This may be a helpful place to start. Here is what the guide says and how to make enquiries locally.")))+"</p>")+
-      "<div class=\"gia2-detail\">"+
+      contactFirst(s)+"<div class=\"gia2-detail\">"+
       (facts.length?facts.map(c=>line(c.field.replace(/([A-Z])/g," $1"),c.value)+linkTo(c.sourceUrl,"Published source · checked "+c.reviewedOn)).join(""):
         caption("This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake."))+
-      (contact?"<details class=\"gia2-expand\"><summary>Contact details from the guide</summary><p>"+esc(contact.details)+"</p>"+contactActions(s)+"</details>":"")+
+      (contact?"<details class=\"gia2-expand\"><summary>Contact details from the guide</summary><p>"+esc(contact.details)+"</p></details>":"")+
       (s.meta.officialUrl&&/^https:\/\//.test(s.meta.officialUrl)?"<a class=\"gia2-link\" href=\""+esc(s.meta.officialUrl)+"\" target=\"_blank\" rel=\"noopener noreferrer\">Open directory source ↗</a>":"")+
       "</div>"+(protectedRoute(s)?contactRoutes(["crisis"]):"")+parishHelp(s)+"<div class=\"gia2-primary-actions\">"+
       pill("refer",roleIsProvider()?"Prepare referral":"Prepare visit details","gia2-primary")+pill("checklist",roleIsProvider()?"Check documents":"What to bring")+pill("plan",roleIsProvider()?"Copy action plan":"Copy next steps")+(protectedRoute(s)?"":pill("directions","Find location on Maps"))+"</div>"+
@@ -707,31 +738,47 @@
       "<p class=\"gia2-muted\">"+(roleIsProvider()?"GIA does not create a case record or reminder. Use your approved record and follow-up system.":"GIA does not save these notes or set a reminder. Keep a copy somewhere safe.")+"</p></div>"+
       "<div class=\"gia2-actions\">"+pill("service","Back to service")+pill("start","New request")+"</div>";
   }
+  const CRISIS_CONTACTS={
+    police:{label:"Police emergency",number:"119",source:"https://jcf.gov.jm/contact/"},
+    ambulance:{label:"Ambulance / fire emergency",number:"110",source:"https://www.jcf.gov.jm/"},
+    child:{label:"CPFSA · Child abuse reporting",number:"211",source:"https://jis.gov.jm/ministry-encourages-parents-and-guardians-to-ensure-the-safety-of-children/"},
+    mental:{label:"Mental Health and Suicide Prevention Helpline · 24 hours",number:"888-639-5433",source:"https://ncdip.moh.gov.jm/non-communicable-disease/depression/"},
+    abuse:{label:"National domestic violence helpline · 24 hours",number:"876-553-0372",source:"https://mcges.gov.jm/index.php/gender/item/1210-third-government-shelter-for-women-completed"}
+  };
+  function crisisCall(id,detail=""){const c=CRISIS_CONTACTS[id];return c?callCard(c.label,c.number,c.source,detail):""}
   function contactRoutes(kinds){
-    const today=new Date().toISOString().slice(0,10);
-    return (guide?.emergencyRoutes||[]).filter(r=>kinds.includes(r.kind) && /^[0-9 -]+$/.test(r.number) &&
-      /^https:\/\//.test(r.sourceUrl) && r.reviewedOn<=today && r.expiresOn>=today)
-      .map(r=>'<p><a href="tel:'+esc(r.number.replace(/[^0-9]/g,""))+'">'+esc(r.label)+' · '+esc(r.number)+'</a> '+linkTo(r.sourceUrl,"Published contact")+'</p>').join("");
+    return (guide?.emergencyRoutes||[]).filter(r=>kinds.includes(r.kind)&&currentContact(r)).map(r=>callCard(r.label,r.number,r.sourceUrl)).join("");
+  }
+  function needContacts(){
+    const ids=state.topicIds||[];
+    if(ids.includes("wellbeing")&&/\b(?:depress|hopeless|mental health|anxiet|counsel|panic|feel down|emotional support)\b/i.test(withPatwa(state.originalQuestion||state.question)))return crisisCall("mental","For confidential emotional support. If immediate danger, call 110 or go to an emergency department.");
+    return "";
   }
   function viewAbuse(){
-    const emergency='<p><a href="tel:119">Police emergency · 119</a> <a href="https://jcf.gov.jm/contact/" target="_blank" rel="noopener noreferrer">Official contact</a></p>';
-    const hotline='<p><a href="tel:8765530372">National domestic violence helpline · 876-553-0372</a> (24 hours) <a href="https://mcges.gov.jm/index.php/gender/item/1210-third-government-shelter-for-women-completed" target="_blank" rel="noopener noreferrer">Official contact</a></p>';
+    const emergency=crisisCall("police","Call if there is immediate danger and it is safe to do so.");
+    const hotline=crisisCall("abuse","Ask for confidential support, safety planning or shelter referral.");
     const support='<p><a href="https://jcf.gov.jm/domestic-violence-intervention-centers/" target="_blank" rel="noopener noreferrer">Domestic Violence Intervention Centres</a> · <a href="https://moj.gov.jm/victim-services-division" target="_blank" rel="noopener noreferrer">Victim Services</a></p>';
     const child=state.safetyChild?'<p>If a child may be at risk, contact the child protection authorities and follow safeguarding procedures.</p>'+contactRoutes(["child-report"]):"";
     const medical=state.safetyMedical?'<p><strong>Seek urgent medical care</strong>, even if there are no visible injuries. Strangulation, head injuries and sexual assault can need time-sensitive care.</p>':'<p>If you are injured, seek medical attention as soon as it is safe.</p>';
     const intro=roleIsProvider()?'<strong>This disclosure needs a safety-first response.</strong><p>Listen without judgement, assess immediate danger privately, follow your safeguarding procedures and offer confidential referral options. Do not confront the person causing harm.</p>':'<strong>I’m sorry this happened. You deserve to be safe.</strong><p>No one has the right to hurt you. Are you somewhere safe right now?</p>';
     const next=state.safetyStep==="unsafe"?'<p><strong>Your immediate safety comes first.</strong> If you can safely move away from the person hurting you, go to a safe place or trusted person. If you are in immediate danger, call 119 if it is safe to do so. Do not confront them.</p>':state.safetyStep==="safe"?'<p><strong>I’m glad you have some safety right now.</strong> You can speak privately with a domestic violence support service about safety planning, counselling and possible shelter referrals. You do not have to decide everything today.</p>':state.safetyStep==="unsure"?'<p>If you are unsure whether it is safe, avoid confronting the person hurting you. Use a trusted person’s device or seek help privately if you can.</p>':'<p>If you are in immediate danger, call 119 if it is safe to do so. If you can safely move away, seek help from someone you trust.</p>';
-    return say(intro+next+medical+child)+
-      '<div class="gia2-urgent">'+emergency+hotline+support+'</div>'+
+    return say(intro)+
+      '<div class="gia2-urgent">'+emergency+hotline+(state.safetyChild?crisisCall("child"):"")+(state.safetyMedical?crisisCall("ambulance"):"")+'</div>'+say(next+medical+child)+support+
       '<p class="gia2-muted">Use a safe device if someone may monitor your phone. Gia cannot call or notify anyone for you. Closing Gia clears this request from the chat, but does not erase device or browser activity.</p>'+
       '<div class="gia2-actions">'+pill("safety:unsafe","I am not safe")+pill("safety:safe","I am safe for now")+pill("safety:unsure","I am not sure")+pill("safety:exit","Close privately")+'</div>';
   }
   function viewUrgent(){
     if(state.safetyKind==="abuse")return viewAbuse();
-    return say("<strong>This may need urgent support.</strong><p>"+(roleIsProvider()?"Follow your facility’s emergency and safeguarding procedures before considering an ordinary referral.":"If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby.")+" Do not delay for a directory search.</p>")+
-      '<div class="gia2-urgent">'+contactRoutes(["emergency","child-report"])+'</div>'+
-      "<p class=\"gia2-muted\">Use a safe device and private communication method if violence or abuse is involved.</p>"+
-      "<div class=\"gia2-actions\">"+pill("start","Back to GIA")+pill("services","Find additional support")+"</div>";
+    const type=state.safetyKind;
+    const provider=roleIsProvider();
+    const intro=type==="mental"?"I’m glad you told me. You deserve support right now.":type==="medical"?"This may be a medical emergency.":type==="child"?"A child’s safety comes first.":"Your immediate safety comes first.";
+    const detail=type==="mental"?"If you may act on thoughts of suicide, have already hurt yourself or taken something dangerous, call 110 or go to the nearest emergency department now. If possible, stay with someone you trust.":type==="medical"?"Call an ambulance now if the person is seriously ill, injured or struggling to breathe.":type==="child"?"If the child is in immediate danger, call police. You can also report abuse or neglect to CPFSA.":"If you or someone else is in immediate danger, call police now if it is safe to do so.";
+    const calls=type==="mental"?crisisCall("ambulance","Immediate danger, injury or overdose")+crisisCall("mental","Speak with a trained support service"):type==="medical"?crisisCall("ambulance"):type==="child"?crisisCall("police","Immediate danger")+crisisCall("child"):crisisCall("police")+crisisCall("ambulance","If anyone is injured");
+    return say("<strong>"+intro+"</strong><p>"+(provider?"Follow your facility’s emergency and safeguarding procedures. ":"")+detail+" Do not delay for a directory search.</p>")+
+      '<div class="gia2-urgent">'+calls+'</div>'+
+      (type==="mental"?'<p>Are you safe right now? If you can, ask someone you trust to stay with you while you contact support.</p>':"")+
+      '<p class="gia2-muted">Gia cannot place calls or dispatch help. Use a safe device where appropriate.</p>'+
+      '<div class="gia2-actions">'+pill("start","Back to GIA")+pill("safety:exit","Close privately")+'</div>';
   }
   function render(){
     const content=$("#gia2Content");
@@ -819,7 +866,11 @@
     // Urgent-safety routing always takes priority over programme lookup.
     const safetyText=withPatwa(question);
     if(abuseDisclosure(safetyText)){safetyStart(safetyText);return;}
-    if(urgent(safetyText)){state.question="";state.originalQuestion="";state.safetyKind="";show("urgent");return;}
+    if(urgent(safetyText)||/\b(?:i want to end it all|i can.t go on|i wish i were dead|i wish i was dead|i want to disappear forever|no reason to live|better off dead|overdosed|took too many pills|severe chest pain|stroke symptoms|can.t move one side|child is being neglected)\b/i.test(safetyText)){
+      const q=normal(safetyText);
+      const type=/\b(?:child|pickney|pikni)\b.{0,40}\b(?:abuse|neglect|danger|harmed)\b/.test(q)?"child":/\b(?:suicid\w*|self harm|kill myself|hurt myself|want to die|want to end it all|wish i (?:were|was) dead|no reason to live|better off dead|can t go on|want to disappear forever|end (?:my|his|her) life|want to live|hurting myself)\b/.test(q)?"mental":/\b(?:breath\w*|unconscious|bleed\w*|chok\w*|overdos\w*|pills|tablets|collapsed|chest pain|stroke|wake up|medical emergency)\b/.test(q)?"medical":"danger";
+      cloudConsent=false;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:type,safetyChild:false,safetyMedical:false,safetyStep:"initial"});message("");show("urgent");return;
+    }
     if(/\b(?:medicaid|snap benefits|section 8|universal credit|food stamps|canada child benefit)\b/i.test(question)){
       state.selected=null;state.results=[];state.topicIds=[];state.question="";show("results");
       message("Gia covers Jamaica. Tell me the need and your Jamaican parish so I can look for a local starting point.");return;
@@ -834,6 +885,7 @@
     const numberInText=question.match(/(?:\+?1[\s().-]*)?(?:876|658)[\s().-]*\d{3}[\s().-]*\d{4}/);
     if(numberInText)state.phone=numberInText[0];
     const direct=explicitService(question);
+    const wantsContact=/\b(?:phone|telephone|number|contact|call|who can i call|who to call|who fi call|weh fi call|numba)\b/i.test(question);
     const wantsDocs=/\b(?:document|documents|paperwork|papers|bring|requirements|application form|birth certificate|trn|passport|national id|identification)\b/i.test(question);
     const obstacle=barrierFor(question);
     const wantsReferral=/\b(?:whats\s?app|send (?:this|that|it|information|referral)|message (?:her|him|them|the client)|share (?:this|it|that)|refer(?:ral)?)\b/i.test(question);
@@ -881,6 +933,7 @@
     if(wantsFollow && !/another service/.test(lower)){show("follow");return;}
     if(state.selected){
       state.question=question;
+      if(wantsContact){show("service");return;}
       if(wantsReferral){show("refer");return;}
       if(wantsDocs){show("documents");return;}
       if(wantsMaps||wantsCost||wantsApply||/^(tell me more|more details|how does it work|what about it)$/.test(lower)){
