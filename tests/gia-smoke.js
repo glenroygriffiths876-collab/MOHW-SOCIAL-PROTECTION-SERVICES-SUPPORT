@@ -76,6 +76,25 @@ gia.act("safety:safe");
 test("Safe response offers safety planning",()=>content.innerHTML.includes("safety planning"));
 gia.act("start");gia.handleAsk("I need help with my electricity bill");
 test("Ordinary request is not abuse",()=>gia.state.view!=="urgent"&&gia.state.safetyKind==="");
+for(const [statement,topic] of [
+ ["Mi nuh have nutten fi eat","food"],
+ ["Mi nuh have nowhere fi sleep","housing"],
+ ["Mi nuh have bus fare fi go a clinic","transport"],
+ ["Mi cyaa buy mi medicine","health"],
+ ["Mi nuh have no money","income"],
+ ["Mi nuh have no work","jobs"],
+ ["Mi pickney need uniform fi school","family"],
+ ["Mi granny cyaa walk","disability"],
+ ["Mi head nuh right","wellbeing"]
+]){
+ gia.act("start");gia.handleAsk(statement);
+ test("Patwa need: "+statement,()=>gia.state.view==="results"&&gia.state.topicIds.includes(topic)&&gia.state.results.length>0&&gia.state.originalQuestion===statement);
+}
+for(const statement of ["Mi man lik mi","Mi baby fada box mi","Mi pickney a get beat","Mi nuh waan live no more","Mi cyaa breathe","Him ago kill mi","Mi fraid fi guh home"]){
+ gia.act("start");gia.handleAsk(statement);
+ test("Patwa safety: "+statement,()=>gia.state.view==="urgent"&&gia.state.question==="");
+}
+gia.act("start");
 test("Google Maps URLs validated",()=>gia.validMapsLink("https://maps.app.goo.gl/abc")&&gia.validMapsLink("https://www.google.com/maps/place/Lucea"));
 test("Spoofed Maps URL rejected",()=>!gia.validMapsLink("https://google.evil/maps")&&!gia.validMapsLink("http://maps.app.goo.gl/abc"));
 gia.act("start");
