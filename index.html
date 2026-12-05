@@ -153,7 +153,7 @@ html.ad-preview.p2-contrast #p2-access-dialog .ax-size button[aria-pressed=true]
 <!-- This independent preview deliberately does not install the production service worker. -->
 <script src="assets/manual-reader.js?v=6-sound-default" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script><script src="assets/approved-design.js?v=inline-video-20261128-4" defer></script><script src="assets/clean-interiors.js?v=menu-flow-30" defer></script><script src="assets/referral-generator-preview.js?v=draft-form-5" defer></script><script src="assets/referral-documents-enhanced.js?v=audited-referral-9" defer></script><script src="assets/deaf-access-preview.js?v=compact-support-12" defer></script>
-<script src="assets/adaptive-experiences.js?v=20261205-hero3" defer></script><style>
+<script src="assets/adaptive-experiences.js?v=20261205-hero4" defer></script><style>
 #ad-action-dock .ad-gia-action,#gia2Launcher{display:none!important}
 #gia-floating-global{position:fixed!important;right:18px!important;bottom:calc(100px + env(safe-area-inset-bottom,0px))!important;z-index:2147483000!important;width:82px;height:82px;padding:5px;border:2px solid white;border-radius:50%;background:linear-gradient(145deg,#fff,#b7a8f3);box-shadow:0 8px 30px #17104c66;cursor:pointer;box-sizing:border-box}
 #gia-floating-global img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
@@ -169,16 +169,7 @@ html.ad-preview.p2-contrast #p2-access-dialog .ax-size button[aria-pressed=true]
 (function(){
 const b=document.getElementById('gia-floating-global');
 b.addEventListener('click',()=>{window.MOHWAudio?.stop();window.speechSynthesis?.cancel();document.querySelectorAll('video,audio').forEach(m=>m.pause());if(window.MOHWGIA?.open)window.MOHWGIA.open();else document.getElementById('gia2Launcher')?.click()});
-function mount(){
-const hero=document.querySelector('#ad-home .ad-hero');if(!hero)return false;
-hero.classList.add('gia-inline-hero');hero.replaceChildren();
-const v=document.createElement('video');v.id='gia-inline-video';v.src='assets/gia-introduction.mp4';v.controls=true;v.playsInline=true;v.preload='none';v.loop=false;v.setAttribute('aria-label','Gia welcome video');hero.append(v);const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');v.autoplay=false;v.muted=true;reducedMotion.addEventListener('change',e=>{if(e.matches){v.autoplay=false;v.pause()}});
-let seen=false;try{seen=localStorage.getItem('mohw-gia-intro-seen')==='1'}catch{}
-const listen=document.createElement('button');listen.id='gia-inline-sound';listen.type='button';listen.textContent='Listen to GIA';listen.onclick=()=>{window.MOHWAudio?.stop();window.speechSynthesis?.cancel();v.muted=false;if(v.ended)v.currentTime=0;v.play().catch(()=>{});listen.hidden=true};hero.append(listen);v.addEventListener('pause',()=>{listen.hidden=false;listen.textContent=v.ended?'Replay GIA':'Listen to GIA'});function playFirst(){v.pause();v.muted=true;}
-v.addEventListener('ended',()=>{v.muted=true;listen.hidden=false;listen.textContent='Replay GIA'});
-window.addEventListener('hashchange',()=>{v.pause();v.muted=true});playFirst();return true;
-}
-document.addEventListener('DOMContentLoaded',()=>{if(mount())return;const o=new MutationObserver(()=>{if(mount())o.disconnect()});o.observe(document.body,{childList:true,subtree:true})},{once:true});
+
 })();
 </script><style>html body #bc-site-credit{position:static!important;inset:auto!important;transform:none!important;display:flex!important;width:max-content!important;max-width:calc(100% - 32px)!important;margin:20px auto 24px!important;box-shadow:none!important;z-index:auto!important}#gia-floating-global{bottom:calc(24px + env(safe-area-inset-bottom,0px))!important}</style><div id="bc-final-footer" style="position:static;display:flex;justify-content:center;padding:20px 12px 100px"><a href="https://beginningconcepts.org/" style="display:flex;align-items:center;gap:7px;color:#3d536d;font:500 11px system-ui;text-decoration:none"><img src="https://beginningconcepts.org/assets/brand-logo.webp" width="22" height="22" alt="">Made by Beginning Concepts</a></div><style>html.ad-preview body>a#bc-site-credit,html body #bc-site-credit,#bc-home-credit,.bc-page-credit{display:none!important;visibility:hidden!important}</style><style>
 #view-referrals,#view-decision{--dash-ink:#111744;--dash-gold:#f6c746;--dash-violet:#5930a5}
