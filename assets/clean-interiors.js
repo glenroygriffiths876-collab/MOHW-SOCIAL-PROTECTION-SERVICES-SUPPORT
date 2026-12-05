@@ -5,7 +5,7 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const reduce=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const paths={referral:'<path d="M5 3h10l4 4v14H5zM15 3v5h4M8 12h8m-8 4h5"/><path d="m14 17 2 2 4-4"/>',branch:'<circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a6 6 0 0 0 6 6v1m6-10v3a6 6 0 0 1-6 6"/>',chevron:'<path d="m9 5 7 7-7 7"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',pin:'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',alert:'<path d="M12 3 2 21h20L12 3Zm0 6v5m0 3v.1"/>',ear:'<path d="M7 16a5 5 0 1 1 8-4.2c-.5 2.2-2.4 2.5-2.7 4.7-.2 2-1.5 3.3-3.4 3.3"/><path d="M3.8 5a9 9 0 0 0 0 12m16.4-12a9 9 0 0 1 0 12"/>',book:'<path d="M12 6C8 3 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-6-1-10 2Zm0 0v15"/>',arrow:'<path d="M4 12h16m-7-7 7 7-7 7"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15m6-12v15"/>'};
+const paths={phone:'<path d="M5 3h4l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v4c0 2-2 2-3 2C9 20 4 15 3 6c0-2 0-3 2-3Z"/>',referral:'<path d="M5 3h10l4 4v14H5zM15 3v5h4M8 12h8m-8 4h5"/><path d="m14 17 2 2 4-4"/>',branch:'<circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7v3a6 6 0 0 0 6 6v1m6-10v3a6 6 0 0 1-6 6"/>',chevron:'<path d="m9 5 7 7-7 7"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',pin:'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',alert:'<path d="M12 3 2 21h20L12 3Zm0 6v5m0 3v.1"/>',ear:'<path d="M7 16a5 5 0 1 1 8-4.2c-.5 2.2-2.4 2.5-2.7 4.7-.2 2-1.5 3.3-3.4 3.3"/><path d="M3.8 5a9 9 0 0 0 0 12m16.4-12a9 9 0 0 1 0 12"/>',book:'<path d="M12 6C8 3 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-6-1-10 2Zm0 0v15"/>',arrow:'<path d="M4 12h16m-7-7 7 7-7 7"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',map:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15m6-12v15"/>'};
 const icon=(id)=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(paths[id]||paths.arrow)+'</svg>';
 let guide=null,activeStep=0,activeDecision=null,serviceTab='locations',browseMode='programmes';
 const referralTips=[
@@ -68,7 +68,8 @@ function trimMenu(){
 }
 function hero(title,photo,alt,small){
  const symbol={'Make a referral':'referral','Help me choose':'branch','Find services':'pin','Digital manual':'book'}[title];
- return '<div class="cr-hero"><div class="cr-hero-copy">'+icon(symbol)+(small?'<span class="cr-eyebrow">'+E(small)+'</span>':'')+'<h1>'+E(title)+'</h1></div><img src="'+E(photo)+'" loading="lazy" decoding="async" alt="'+E(alt)+'"><div class="cr-hero-swoosh" aria-hidden="true"></div></div>';
+ const lead={'Make a referral':'A guided pathway from identifying a need to connecting someone with support.','Help me choose':'Explore support options at your own pace, without entering personal details.','Find services':'Discover programmes, local offices and contacts across Jamaica.','Digital manual':'Read, listen to or download the Social Protection Services Support Guide.'}[title]||'';
+ return '<div class="cr-hero"><div class="cr-hero-copy"><div class="cr-hero-kicker">'+icon(symbol)+'<span>'+E(small||'Social Protection Services')+'</span></div><h1>'+E(title)+'</h1><p class="cr-hero-lead">'+E(lead)+'</p></div><img src="'+E(photo)+'" loading="lazy" decoding="async" alt="'+E(alt)+'"><div class="cr-hero-swoosh" aria-hidden="true"></div></div>';
 }
 function buildReferral(){
  const v=$('#view-referrals');if(!v)return;
@@ -216,7 +217,7 @@ function buildServices(){
  '<nav id="cr-tabs" class="cr-tabs" aria-label="Ways to find support">'+
  '<button type="button" data-cr-tab="locations" class="selected" aria-pressed="true">'+icon('pin')+'Offices & map</button>'+
  '<button type="button" data-cr-tab="programmes" aria-pressed="false">'+icon('book')+'Programmes & needs</button>'+
- '<button type="button" data-cr-tab="contacts" aria-pressed="false">Agency contacts</button>'+
+ '<button type="button" data-cr-tab="contacts" aria-pressed="false">'+icon('phone')+'Agency contacts</button>'+
  '</nav>'+
  '<div class="cr-tabpanel" id="cr-panel-locations"></div>'+
  '<div class="cr-tabpanel" id="cr-panel-programmes" hidden><div class="cr-subtabs" id="cr-internal-tabs"><button type="button" class="selected" data-cr-browse="programmes">Programmes</button><button type="button" data-cr-browse="categories">By type of support</button></div>'+

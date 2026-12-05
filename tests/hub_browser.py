@@ -1,5 +1,6 @@
 """Exercise rendered Hub workflows; requires Playwright, Chromium and axe-core 4.10.3."""
 import argparse
+import base64
 import asyncio
 import hashlib
 import json
@@ -55,6 +56,11 @@ async def exercise(browser, base, size, axe):
                 overflow:Math.max(document.body.scrollWidth,document.documentElement.scrollWidth)-innerWidth};
             }""", TAGS)
         scans.append(dict(view=label, **result))
+        try:
+            result["screenshot_jpeg_base64"] = base64.b64encode(await page.screenshot(type="jpeg", quality=72, animations="disabled", timeout=8000)).decode("ascii")
+            scans[-1]["screenshot_jpeg_base64"] = result["screenshot_jpeg_base64"]
+        except Exception as e:
+            scans[-1]["screenshot_error"] = str(e)[:200]
     async def trial(name, fun):
         try:
             detail = await fun()
