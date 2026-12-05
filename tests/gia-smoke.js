@@ -29,7 +29,7 @@ assert(script.includes(marker),"GIA bootstrap marker must exist");
 const hook='  window.__GIA_TEST__={load:d=>{guide=d;catalog=buildCatalog(d)},state,handleAsk,act,validMapsLink,scoreServices,referralText,actionPlanText,barrierFor,barrierText,roadmapText,parishHelp,rankWithUniversalGia,setLocalOnly:v=>{localOnly=v;aiEpoch++}};\n';
 const source=script.replace(marker,hook+marker);
 const status={textContent:"",classList:{toggle(){}}};
-const content={classList:{toggle(){}},innerHTML:"",scrollTop:0,insertAdjacentHTML(_where,text){this.innerHTML+=text;}};
+const content={classList:{toggle(){}},innerHTML:"",scrollTop:0,contains(){return false;},insertAdjacentHTML(_where,text){this.innerHTML+=text;}};
 const step={textContent:""};
 const nodes={"#gia2Content":content,"#gia2Step":step,"#gia2Validation":status,"#gia2Status":status};
 const opened=[];
