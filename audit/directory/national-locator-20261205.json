@@ -1,0 +1,30 @@
+{
+  "reviewedOn": "2026-12-05",
+  "before": {
+    "hospital": 24,
+    "healthCentre": 233,
+    "court": 50,
+    "police": 11,
+    "fire": 12
+  },
+  "after": {
+    "hospital": 24,
+    "healthCentre": 233,
+    "court": 54,
+    "police": 176,
+    "fire": 33,
+    "municipal": 14,
+    "poorRelief": 1,
+    "homeless": 16
+  },
+  "policeSource": "https://www.pcoa.gov.jm/background/tops-area-competition/",
+  "municipalSource": "https://www.localgovjamaica.gov.jm/local-authority-locations/",
+  "shelterSource": "https://www.localgovjamaica.gov.jm/resources/homeless-shelter-drop-in-centers-and-transitional-facilities/",
+  "fireSources": [
+    "https://fliphtml5.com/lkizu/sboe/Jamaica-KNP-2022-Government/9/",
+    "https://fliphtml5.com/lkizu/sboe/Jamaica-KNP-2022-Government/10/"
+  ],
+  "courtSource": "https://cad.gov.jm/kingston-st-andrew-courts/",
+  "limitations": "PCOA list covers five geographic police area commands; additional sites and current status remain to be reconciled. Fire telephone directory is dated 2022; some stations affected by Hurricane Melissa. Municipal corporations cover all 14 civil parishes (including KSAMC and Portmore). Other categories remain partial.",
+  "coordinatePolicy": "Coordinates have not been independently verified. Map parish groups are not facility locations. Google Maps searches by name and parish. Public directory records are source-linked, not confirmations of current operation."
+}
