@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-contextual-2";
+const CACHE="mohw-social-support-legal-20261205";
 const shell=[
   "./",
   "index.html",
@@ -33,17 +33,17 @@ const shell=[
   "assets/approved-preview-config.js?v=1",
   "assets/phase2.js?v=hub-1",
   "assets/accessibility-premium.js?v=hub-1",
-  "assets/app.js?v=hub-1",
+  "assets/app.js?v=legal-20261205",
   "assets/guide-tools.js?v=business-feedback-credit-7",
-  "assets/gia-next.js?v=contextual-2",
+  "assets/gia-next.js?v=legal-20261205",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
-  "assets/approved-design.js?v=locator-national-3",
+  "assets/approved-design.js?v=legal-20261205",
   "assets/clean-interiors.js?v=hub-3",
   "assets/referral-generator-preview.js?v=draft-form-5",
   "assets/referral-documents-enhanced.js?v=audited-referral-9",
   "assets/deaf-access-preview.js?v=compact-support-12",
-  "assets/adaptive-experiences.js?v=welcome-hero-2",
+  "assets/adaptive-experiences.js?v=legal-20261205",
   "assets/hub.css?v=locator-blue-1",
   "assets/hub-shell.js?v=1"
 ];
