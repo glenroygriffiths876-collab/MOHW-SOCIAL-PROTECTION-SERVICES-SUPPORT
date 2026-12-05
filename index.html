@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <script>document.documentElement.classList.add("ad-preview")</script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.5">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c4b"><meta name="mohw-release" content="hub-2026-12-05.6">
 <title>Social Protection Services Support Hub | Jamaica</title>
 <meta name="description" content="Find social support services, parish offices, referral guidance and the digital manual for Jamaica.">
 <meta name="application-name" content="MOHW Social Support"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="MOHW Social Support"><meta property="og:type" content="website"><meta property="og:title" content="MOHW Social Support"><meta property="og:description" content="Find social protection services and referral information across Jamaica."><meta property="og:image" content="https://socialsupport.beginningconcepts.org/assets/mohw-official-logo.png"><meta property="og:url" content="https://socialsupport.beginningconcepts.org/">
@@ -292,4 +292,45 @@ html.ad-preview body:has(#p2-audio-bar:not([hidden])) #hub-quick-actions{bottom:
  window.addEventListener('hashchange',()=>setOpen(false,false));
 })();
 </script>
+<style id="accessibility-size-safe">
+/* Keep the preference controls operable while the selected reading size applies to the guide.
+   Use bounded, larger control text in large modes, not the global 200% root size. */
+html.ad-preview body #p2-access-dialog.p2-dialog{font-size:16px!important;line-height:1.4!important;width:min(560px,calc(100vw - 20px))!important;max-width:calc(100vw - 20px)!important;max-height:calc(100dvh - 20px)!important;overflow:hidden!important}
+html.ad-preview body #p2-access-dialog .ax-shell{--ax-control:15px;--ax-caption:12px;display:flex!important;flex-direction:column!important;width:100%!important;max-width:100%!important;max-height:calc(100dvh - 24px)!important;min-height:0!important;overflow:hidden!important}
+html.ad-preview.p2-large body #p2-access-dialog .ax-shell{--ax-control:17px;--ax-caption:13px}
+html.ad-preview.p2-xlarge body #p2-access-dialog .ax-shell{--ax-control:19px;--ax-caption:14px}
+html.ad-preview body #p2-access-dialog .ax-shell :is(p,li,select,input,button,summary,label,strong,small){font-size:var(--ax-control)!important;line-height:1.35!important;overflow-wrap:normal!important;word-break:normal!important;min-width:0}
+html.ad-preview body #p2-access-dialog .ax-head{flex:0 0 auto!important;min-height:0!important;padding:10px 12px!important;gap:9px!important}
+html.ad-preview body #p2-access-dialog .ax-head-copy>small{font-size:var(--ax-caption)!important;line-height:1.25!important;letter-spacing:.08em!important;white-space:normal!important}
+html.ad-preview body #p2-access-dialog #p2-access-title{font-size:clamp(17px,4.8vw,24px)!important;line-height:1.2!important;overflow-wrap:normal!important}
+html.ad-preview body #p2-access-dialog .ax-feature{width:38px!important;height:38px!important}
+html.ad-preview body #p2-access-dialog .ax-close{width:44px!important;height:44px!important;min-height:44px!important}
+html.ad-preview body #p2-access-dialog .ax-tabs{flex:0 0 auto!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;padding:8px!important}
+html.ad-preview body #p2-access-dialog .ax-tabs button{font-size:clamp(13px,4vw,17px)!important;line-height:1.2!important;min-height:52px!important;height:auto!important;flex-direction:column!important;gap:3px!important;padding:6px 2px!important;white-space:nowrap!important}
+html.ad-preview body #p2-access-dialog .ax-tabs button span{font-size:inherit!important;white-space:nowrap!important}
+html.ad-preview body #p2-access-dialog .ax-panels{display:block!important;flex:1 1 auto!important;min-height:0!important;max-width:100%!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain;padding:12px!important}
+html.ad-preview body #p2-access-dialog .ax-panel:not([hidden]){height:auto!important;min-height:0!important;overflow:visible!important;gap:10px!important}
+html.ad-preview body #p2-access-dialog .ax-panel[hidden]{display:none!important}
+html.ad-preview body #p2-access-dialog .ax-label strong{font-size:var(--ax-caption)!important;letter-spacing:.07em!important}
+html.ad-preview body #p2-access-dialog .ax-size button{height:auto!important;min-height:62px!important;padding:6px 2px!important}
+html.ad-preview body #p2-access-dialog .ax-size button span{font-size:24px!important;line-height:1.1!important}
+html.ad-preview body #p2-access-dialog .ax-size button b{font-size:var(--ax-caption)!important;line-height:1.25!important;white-space:normal!important}
+html.ad-preview body #p2-access-dialog .ax-switches{grid-template-rows:auto!important;flex:none!important}
+html.ad-preview body #p2-access-dialog .ax-toggle{min-height:54px!important;height:auto!important}
+html.ad-preview body #p2-access-dialog .ax-toggle-copy strong{font-size:var(--ax-control)!important;overflow-wrap:normal!important}
+html.ad-preview body #p2-access-dialog .ax-reading-actions button{height:auto!important;min-height:60px!important}
+html.ad-preview body #p2-access-dialog .ax-reading-actions small{font-size:var(--ax-caption)!important}
+html.ad-preview body #p2-access-dialog .ax-speed button{min-height:44px!important;height:auto!important;font-size:clamp(13px,4vw,17px)!important}
+html.ad-preview body #p2-access-dialog .hub-setting{padding:8px!important;gap:8px!important;flex-wrap:wrap!important}
+html.ad-preview body #p2-access-dialog .hub-setting select{width:100%!important;min-height:44px!important;max-width:100%!important}
+html.ad-preview body #p2-access-dialog .hub-setting input[type=checkbox]{width:24px!important;height:24px!important;flex:none}
+html.ad-preview body #p2-access-dialog .ax-voice-select{max-height:none!important;min-height:44px!important}
+html.ad-preview body #p2-access-dialog .ax-footer{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;flex:0 0 auto!important;gap:6px 10px!important;padding:8px 12px!important;min-height:0!important;width:100%!important}
+html.ad-preview body #p2-access-dialog .ax-footer button{width:100%!important;min-width:0!important;min-height:44px!important;padding:6px 10px!important;white-space:nowrap!important;font-size:var(--ax-control)!important;grid-row:1}
+html.ad-preview body #p2-access-dialog .ax-footer .ax-reset{grid-column:1}
+html.ad-preview body #p2-access-dialog .ax-footer .ax-done{grid-column:2}
+html.ad-preview body #p2-access-dialog .ax-footer>small{display:flex!important;grid-column:1/-1;grid-row:2;justify-content:center;white-space:normal!important;font-size:var(--ax-caption)!important;line-height:1.2!important;text-align:center}
+@media(max-width:480px){html.ad-preview body #p2-access-dialog :is(.ax-switches,.ax-reading-actions,.ax-support-cards){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important}}
+@media(max-height:480px){html.ad-preview body #p2-access-dialog .ax-footer>small{display:none!important}html.ad-preview body #p2-access-dialog .ax-head{padding:5px 10px!important}html.ad-preview body #p2-access-dialog .ax-tabs button{min-height:44px!important;flex-direction:row!important}html.ad-preview body #p2-access-dialog .ax-panels{padding:8px!important}}
+</style>
 </body></html>
