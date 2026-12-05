@@ -26,10 +26,11 @@ export default {async fetch(req,env){try{
  // Public discovery returns only the campaign flag; never reviewer information.
  if(path==='availability'&&method==='GET')return json({active:await active()});
  if(path==='login'&&method==='POST'){
-  const b=await body(req),code=str(b.code,64);if(!code||!(/^[a-f0-9]{64}$/).test(code))return bad('Invalid or expired invitation',401);
+  const b=await body(req),code=str(b.code,64);if(!code||!(/^[a-f0-9]{64}$/).test(code))return bad('Invalid or disabled access code',401);
   const h=await hash(code);
-  const invite=await db.prepare("UPDATE invitations SET used=CASE WHEN expires=253402300799 AND reviewer_id IN (SELECT id FROM reviewers WHERE role='admin' AND revoked=0) THEN 0 ELSE 1 END WHERE hash=? AND used=0 AND expires>? AND reviewer_id IN (SELECT id FROM reviewers WHERE revoked=0 AND (role='admin' OR (SELECT active FROM settings WHERE id=1)=1)) RETURNING reviewer_id").bind(h,now()).first();
-  if(!invite)return bad('Invalid or expired invitation',401);
+  // used=1 is a disabled code. Existing unconsumed codes remain valid regardless of their legacy expiry.
+  const invite=await db.prepare("SELECT reviewer_id FROM invitations WHERE hash=? AND used=0 AND reviewer_id IN (SELECT id FROM reviewers WHERE revoked=0 AND (role='admin' OR (SELECT active FROM settings WHERE id=1)=1))").bind(h).first();
+  if(!invite)return bad('Invalid or disabled access code',401);
   const t=token(),sh=await hash(t);
   await db.batch([db.prepare('INSERT INTO sessions(hash,reviewer_id,expires) VALUES(?,?,?)').bind(sh,invite.reviewer_id,now()+28800),audit(db,invite.reviewer_id,'login')]);
   return json({ok:true},200,{'Set-Cookie':setCookie(t)});
@@ -37,7 +38,7 @@ export default {async fetch(req,env){try{
  const s=await session(req,db);if(!s)return bad('Sign in required',401);
  const admin=s.role==='admin';
  if(path==='logout'&&method==='POST'){await db.prepare('DELETE FROM sessions WHERE hash=?').bind(s.session_hash).run();return json({ok:true},200,{'Set-Cookie':clearCookie})}
- if(path==='session'&&method==='GET')return json({name:s.name,role:s.role,active:await active()});
+ if(path==='session'&&method==='GET')return json({name:s.name,role:s.role,active:await active(),reusableCodes:true});
  if(!admin&&!await active())return bad('Review campaign is closed',403);
  if(path==='feedback'&&method==='GET'){
   const sql='SELECT f.*,r.name AS reviewer,r.organisation FROM feedback f JOIN reviewers r ON f.reviewer_id=r.id';
@@ -68,14 +69,14 @@ export default {async fetch(req,env){try{
   const b=await body(req),name=str(b.name,120),org=str(b.organisation,160);
   if(!name||!org||!['admin','reviewer'].includes(b.role))return bad('Check invitation details');
   const id=crypto.randomUUID(),code=token(),h=await hash(code);
-  await db.batch([db.prepare('INSERT INTO reviewers(id,name,organisation,role) VALUES(?,?,?,?)').bind(id,name,org,b.role),db.prepare('INSERT INTO invitations(hash,reviewer_id,expires) VALUES(?,?,?)').bind(h,id,now()+86400*7),audit(db,s.id,'invited',null,id)]);
-  return json({code,expiresInDays:7},201);
+  await db.batch([db.prepare('INSERT INTO reviewers(id,name,organisation,role) VALUES(?,?,?,?)').bind(id,name,org,b.role),db.prepare('INSERT INTO invitations(hash,reviewer_id,expires) VALUES(?,?,?)').bind(h,id,253402300799),audit(db,s.id,'invited',null,id)]);
+  return json({code,reusable:true},201);
  }
  if(path==='reviewers'&&method==='GET')return json({items:(await db.prepare('SELECT id,name,organisation,role,revoked FROM reviewers ORDER BY name').all()).results});
  if(path==='reissue'&&method==='POST'){
   const b=await body(req),id=str(b.id,100);if(!id)return bad('Invalid reviewer');
   const r=await db.prepare('SELECT id FROM reviewers WHERE id=? AND revoked=0').bind(id).first();if(!r)return bad('Reviewer unavailable',404);
-  const code=token();await db.batch([db.prepare('UPDATE invitations SET used=1 WHERE reviewer_id=?').bind(id),db.prepare('DELETE FROM sessions WHERE reviewer_id=?').bind(id),db.prepare('INSERT INTO invitations(hash,reviewer_id,expires) VALUES(?,?,?)').bind(await hash(code),id,now()+86400*7),audit(db,s.id,'reissued',null,id)]);return json({code});
+  const code=token();await db.batch([db.prepare('UPDATE invitations SET used=1 WHERE reviewer_id=?').bind(id),db.prepare('DELETE FROM sessions WHERE reviewer_id=?').bind(id),db.prepare('INSERT INTO invitations(hash,reviewer_id,expires) VALUES(?,?,?)').bind(await hash(code),id,253402300799),audit(db,s.id,'reissued',null,id)]);return json({code,reusable:true});
  }
  if(path==='revoke'&&method==='POST'){
   const b=await body(req),id=str(b.id,100);if(!id||id===s.id)return bad('Cannot revoke this account');
