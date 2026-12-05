@@ -117,6 +117,26 @@ test("Food assistance contact on first results",()=>content.innerHTML.includes('
 gia.handleAsk("Who can I call?");
 test("Short contact follow-up opens service",()=>gia.state.view==="service"&&content.innerHTML.includes('href="tel:'));
 gia.act("start");
+gia.act("start");gia.handleAsk("My cupboards are bare and I cannot get to my clinic");
+test("Indirect food and transport needs",()=>gia.state.view==="results"&&gia.state.topicIds.includes("food")&&gia.state.topicIds.includes("transport"));
+test("Contact-first combined needs",()=>content.innerHTML.includes("Who you can call now")&&content.innerHTML.includes('href="tel:8766187360"'));
+gia.handleAsk("I am in Hanover");
+test("Parish-only follow-up retains needs",()=>gia.state.parish==="Hanover"&&gia.state.topicIds.includes("food")&&gia.state.topicIds.includes("transport"));
+gia.handleAsk("Who can I call?");
+test("Contextual contact request",()=>gia.state.view==="service"&&content.innerHTML.includes('href="tel:'));
+gia.act("start");gia.handleAsk("I cannot make ends meet");
+test("Indirect financial hardship",()=>gia.state.view==="results"&&gia.state.topicIds.includes("income"));
+gia.act("start");gia.handleAsk("My landlord changed the locks");
+test("Indirect housing need",()=>gia.state.view==="results"&&gia.state.topicIds.includes("housing"));
+gia.handleAsk("What documents do I need?");
+test("Follow-up document request retains service",()=>gia.state.view==="documents"&&!!gia.state.selected);
+for(const phrase of ["I want to sleep and never wake up","Mi tired a life"]){
+ gia.act("start");gia.handleAsk(phrase);
+ test("Indirect crisis: "+phrase,()=>gia.state.view==="urgent"&&gia.state.safetyKind==="mental"&&content.innerHTML.includes('href="tel:8886395433"'));
+}
+gia.act("start");gia.act("urgent-menu");
+test("Urgent contacts accessible without a question",()=>gia.state.view==="urgent"&&["119","110","211","8886395433","8765530372"].every(n=>content.innerHTML.includes('href="tel:'+n+'"')));
+gia.act("start");
 test("Google Maps URLs validated",()=>gia.validMapsLink("https://maps.app.goo.gl/abc")&&gia.validMapsLink("https://www.google.com/maps/place/Lucea"));
 test("Spoofed Maps URL rejected",()=>!gia.validMapsLink("https://google.evil/maps")&&!gia.validMapsLink("http://maps.app.goo.gl/abc"));
 gia.act("start");
