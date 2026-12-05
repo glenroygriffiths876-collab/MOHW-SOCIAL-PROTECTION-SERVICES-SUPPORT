@@ -34,9 +34,15 @@ const portal=Boolean(el('sr-login'));
 if(!portal){
  // One shared hub link. Display the entry only after the server confirms development review is open.
  let strip=null,style=null,inFlight=false,poll=null;
- const clear=()=>{strip?.remove();strip=null;if(poll){clearInterval(poll);poll=null}};
+ const gate=el('sr-access-gate'),root=document.documentElement,held=new Set();
+ const canonical=location.origin==='https://socialsupport.beginningconcepts.org';
+ function setGate(on,message){if(!gate||!canonical)return;root.classList.toggle('sr-gated',on);gate.hidden=!on;if(on){if(message)el('sr-gate-status').textContent=message;for(const item of document.body.children){if(item!==gate&&!item.inert){item.inert=true;held.add(item)}}}else{for(const item of held)item.inert=false;held.clear()}}
+ if(gate&&canonical)setGate(true,'Checking development access…');
+ if(gate&&!canonical){root.classList.remove('sr-gated');gate.hidden=true}
+ if(gate&&canonical){el('sr-gate-retry').addEventListener('click',()=>refresh());}
+ const clear=()=>{strip?.remove();strip=null;};
  function reviewUrl(){
-  const active=document.querySelector('main .view.active');const key=active?.id?.replace('view-','')||'general';
+  const active=document.querySelector('main .view.active');const key=active?.id?.replace('view-','')||(location.pathname.endsWith('/support-plan.html')?'services':'general');
   const p=new URLSearchParams({section:sections[key]?key:'general',version:document.querySelector('meta[name="mohw-release"]')?.content||''});
   return 'review.html?'+p.toString();
  }
@@ -52,10 +58,14 @@ if(!portal){
  }
  async function refresh(){
   if(inFlight)return;inFlight=true;
-  try{const availability=await api('availability');if(availability.active!==true){clear();return}
+  try{
+   const availability=await api('availability');
+   if(typeof availability.active!=='boolean')throw Error('Invalid access state');
+   if(!availability.active){clear();setGate(false);return}
    let signedIn=false;try{const s=await api('session');signedIn=s.active===true&&['admin','reviewer'].includes(s.role)}catch{}
-   draw(signedIn);if(!poll)poll=setInterval(()=>{if(!document.hidden)refresh()},30000);
-  }catch{clear()}finally{inFlight=false}
+   if(canonical&&gate&&!signedIn){clear();setGate(true,'This hub is currently in development. Please sign in with your individual access code.');return}
+   setGate(false);draw(signedIn);
+  }catch{clear();if(canonical&&gate)setGate(true,'Access could not be checked. Please retry or sign in.');}finally{inFlight=false;if(!poll)poll=setInterval(()=>{if(!document.hidden)refresh()},30000)}
  }
  window.addEventListener('pageshow',refresh);window.addEventListener('focus',refresh);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
@@ -87,8 +97,8 @@ async function reviewers(){const list=(await api('reviewers')).items;const targe
 async function start(){
  try{user=await api('session')}catch(e){user=null;show('sr-workspace',false);show('sr-login',true);if(e.message!=='Sign in required')msg(e.message);return}
  show('sr-login',false);show('sr-workspace',true);el('sr-greeting').textContent='Welcome, '+user.name;el('sr-campaign').textContent=user.active?'Development review is open.':'Development review is closed.';
- const admin=user.role==='admin';el('sr-toggle').textContent=user.active?'End development review':'Open stakeholder review';show('sr-admin',admin);show('sr-submit-panel',user.active);show('sr-register',admin||user.active);show('sr-export',admin);
- el('sr-toggle').textContent=user.active?'End development review':'Open stakeholder review';
+ const admin=user.role==='admin';el('sr-toggle').textContent=user.active?'End development review & open public access':'Start restricted development review';show('sr-admin',admin);show('sr-submit-panel',user.active);show('sr-register',admin||user.active);show('sr-export',admin);
+ el('sr-toggle').textContent=user.active?'End development review & open public access':'Start restricted development review';
  el('sr-register-title').textContent=admin?'Consolidated feedback register':'My feedback';
  if(admin||user.active)await load();else{items=[];el('sr-items').replaceChildren()}
  if(admin){el('sr-invite-form').hidden=user.reusableCodes!==true;el('sr-code-policy').textContent=user.reusableCodes===true?'Access codes remain valid until you revoke them or end reviewer access.':'The Worker update is required before creating reusable access codes.';await reviewers();}
@@ -96,11 +106,11 @@ async function start(){
 for(const [k,v] of Object.entries(sections)){el('sr-section').append(option(k,v));el('sr-filter').append(option(k,v))}
 for(const t of types)el('sr-category').append(option(t));if(sections[params.get('section')])el('sr-section').value=params.get('section');
 el('sr-search').addEventListener('input',render);el('sr-filter').addEventListener('change',render);
-form('sr-login-form',async(b,f)=>{await api('login',b);f.reset();msg('Signed in.');await start()});
+form('sr-login-form',async(b,f)=>{await api('login',b);f.reset();msg('Signed in.');await start();if(params.get('access')==='1'&&user?.role==='reviewer'&&user.active)location.replace('./')});
 form('sr-feedback-form',async(b,f)=>{const r=await api('feedback',{...b,version:(params.get('version')||'').slice(0,100)});el('sr-comment').value='';el('sr-context').value='';await load();msg('Feedback received. Reference: '+r.reference)});
 form('sr-invite-form',async(b,f)=>{if(user?.reusableCodes!==true)throw Error('Update the Worker before issuing access codes.');const r=await api('invite',b);f.reset();invite(r.code);await reviewers();msg('Invitation generated. Share privately.')});
 bind('sr-copy',async()=>{await navigator.clipboard.writeText(el('sr-invite-code').value);msg('Invitation code copied.')});
-bind('sr-toggle',async()=>{if(user.active&&!confirm('End development review? The button will disappear from the hub, reviewer access will be revoked for this campaign, and historical feedback will remain private.'))return;await api('campaign',{active:!user.active});await start();msg(user.active?'Campaign opened. The Stakeholder Review button is available on the shared hub link.':'Development review ended. The shared hub will no longer show the review button. Historical records remain private.')});
+bind('sr-toggle',async()=>{if(user.active&&!confirm('End development review and open the hub to everyone? The review button will disappear, reviewer access will be revoked for this campaign, and feedback records will remain private.'))return;await api('campaign',{active:!user.active});await start();msg(user.active?'Restricted development review started. Visitors using the shared hub link must sign in.':'Development review ended. The shared hub is open to the public and feedback records remain private.')});
 bind('sr-logout',async()=>{await api('logout',{});items=[];el('sr-items').replaceChildren();el('sr-reviewers').replaceChildren();el('sr-invite-code').value='';show('sr-invitation',false);el('sr-feedback-form').reset();await start();msg('Signed out.')});
 bind('sr-export',async()=>{const keys=['id','created_at','reviewer','organisation','section','context','version','category','priority','comment','status','assignee','response','pr','updated_at'];const cell=x=>{let s=String(x??'');if(/^[\s\uFEFF]*[=+\-@]/.test(s)||/^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};const lines=[keys.join(','),...items.map(x=>keys.map(k=>cell(k==='id'?ref(x.id):x[k])).join(','))];const url=URL.createObjectURL(new Blob(['\uFEFF'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));const a=node('a');a.href=url;a.download='SPH-private-feedback-register.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);msg('Register exported. Keep the file private.')});
 start().catch(e=>msg(e.message));
