@@ -23,6 +23,8 @@ export default {async fetch(req,env){try{
  if(method==='POST'&&req.headers.get('origin')!==env.REVIEW_ORIGIN)return bad('Forbidden',403);
  if(!db)return bad('Review service unavailable',503);
  const active=async()=>Boolean((await db.prepare('SELECT active FROM settings WHERE id=1').first())?.active);
+ // Public discovery returns only the campaign flag; never reviewer information.
+ if(path==='availability'&&method==='GET')return json({active:await active()});
  if(path==='login'&&method==='POST'){
   const b=await body(req),code=str(b.code,64);if(!code||!(/^[a-f0-9]{64}$/).test(code))return bad('Invalid or expired invitation',401);
   const h=await hash(code);
@@ -58,7 +60,9 @@ export default {async fetch(req,env){try{
  if(!admin)return bad('Forbidden',403);
  if(path==='campaign'&&method==='POST'){
   const b=await body(req);if(typeof b.active!=='boolean')return bad('Invalid campaign setting');
-  await db.batch([db.prepare('UPDATE settings SET active=? WHERE id=1').bind(Number(b.active)),audit(db,s.id,'campaign',null,b.active?'opened':'closed')]);return json({active:b.active});
+  const changes=[db.prepare('UPDATE settings SET active=? WHERE id=1').bind(Number(b.active)),audit(db,s.id,'campaign',null,b.active?'opened':'closed')];
+  if(!b.active){changes.push(db.prepare("DELETE FROM sessions WHERE reviewer_id IN (SELECT id FROM reviewers WHERE role='reviewer')"),db.prepare("UPDATE invitations SET used=1 WHERE reviewer_id IN (SELECT id FROM reviewers WHERE role='reviewer')"));}
+  await db.batch(changes);return json({active:b.active});
  }
  if(path==='invite'&&method==='POST'){
   const b=await body(req),name=str(b.name,120),org=str(b.organisation,160);
