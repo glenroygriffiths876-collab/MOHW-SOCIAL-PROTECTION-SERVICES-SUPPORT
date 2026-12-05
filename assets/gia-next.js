@@ -6,7 +6,32 @@
   "use strict";
   const GUIDE_URL = "./data/guide-content.json";
   const PARISHES = ["Not selected","Hanover","St. James","Westmoreland","Trelawny","St. Elizabeth","Manchester","Clarendon","St. Ann","St. Mary","Portland","St. Thomas","St. Catherine","St. Andrew","Kingston"];
+  const LEGAL_ROUTES=[
+    [/\b(?:arrest(?:ed|ing)?|detain(?:ed|tion)?|police custody|police lock(?:ed)? up|police tek|police hold|lockup|lock up mi|charged with|duty counsel)\b/i,["Legal Aid Council – duty counsel for arrest and detention","Legal Aid Council"]],
+    [/\b(?:police misconduct|police brutality|police abuse|police mistreat|police beat|police box|police lick|police harassment|security force misconduct|indecom|unlawful detention)\b/i,["INDECOM – security force misconduct complaints","Jamaicans for Justice – human rights legal support"]],
+    [/\b(?:evict\w*|lock(?:ed)? (?:me|mi|us) out|chang(?:ed|ing) the locks|notice to quit|illegal rent increase|security deposit|tenant dispute|landlord.{0,35}(?:dash|throw|kick|put|lock|tek|threat|deposit|evict))\b/i,["Rent Services Unit / Rent Assessment Board","Legal Aid Council"]],
+    [/\b(?:unfair dismissal|wrongful dismissal|dismissed unfairly|unpaid wages|unpaid salary|unpaid overtime|employment dispute|(?:boss|employer|workplace).{0,45}(?:fire|fired|dismiss|refus|nuh pay|nah pay|not pay|won.t pay|owe|pay me|pay mi)|redundancy pay|salary withheld|wages withheld)\b/i,["Labour Relations services","Legal Aid Council"]],
+    [/\b(?:child maintenance|child support|maintenance order|child custody|custody of|family court|baby fada.{0,35}(?:mind|support|pay)|baby father.{0,35}(?:mind|support|pay)|(?:other parent|child.s father|child.s mother|children.s father).{0,40}(?:support|maintenance|provide|pay)|protection order|occupation order|restraining order)\b/i,["Family Court – maintenance, custody and protection orders","Legal Aid Council"]],
+    [/\b(?:hiv.{0,45}(?:discriminat|stigma|rights|denied)|discriminat.{0,40}hiv|discrimination|human rights|constitutional rights|unfair treatment by government|public defender|state abuse)\b/i,["Jamaicans for Justice – human rights legal support","Public Defender complaint","Legal Aid Council"]],
+    [/\b(?:disabilit\w*.{0,50}(?:discriminat|denied|refus|rights|access)|discriminat.{0,35}disabilit|denied.{0,40}disabilit|wheelchair.{0,35}(?:denied|refus)|disabilities rights tribunal)\b/i,["JCPD – disability discrimination complaints","Jamaicans for Justice – human rights legal support"]],
+    [/\b(?:inheritance|intestate|probate|estate administration|deceased relative.s estate|died without (?:a |leaving a )?will|dead lef|dead left|letters of administration)\b/i,["Administrator-General’s Department – intestate estate enquiries","Legal Aid Council","Norman Manley Law School Legal Aid Clinic"]],
+    [/\b(?:family land|land dispute|land ownership|land title|land boundary|tek weh mi land|take away my land|take my land|take our land)\b/i,["Legal Aid Council","Land tenure assistance pathway","Norman Manley Law School Legal Aid Clinic"]],
+    [/\b(?:criminal record|expung\w*|clear mi record|clear my record)\b/i,["Expungement services","Legal Aid Council"]],
+    [/\b(?:consumer dispute|consumer complaint|faulty product|shop refuse|refund dispute|business refuses.{0,30}complaint)\b/i,["Consumer Affairs Commission – consumer complaint resolution"]],
+    [/\b(?:restorative justice|community dispute|neighbour dispute|neighbor dispute)\b/i,["Restorative Justice","Justice centres – legal advice referral"]],
+    [/\b(?:mobile justice|mobile legal|community legal clinic|justice cent(?:re|er)|legal advice near me)\b/i,["Legal Aid Council – Mobile Justice Unit","Justice centres – legal advice referral"]],
+    [/\b(?:civil legal|civil case|affordable civil|civil lawyer)\b/i,["Legal Aid Council","Norman Manley Law School Legal Aid Clinic"]],
+    [/\b(?:lawyer|lawya|attorney|legal aid|legal advice|legal help|legal support|legal assistance|legal rights|know mi rights|know my rights|help mi wid court|help with court|court help)\b/i,["Legal Aid Council","Norman Manley Law School Legal Aid Clinic"]]
+  ];
+  function legalRouteNames(query){
+    const hits=LEGAL_ROUTES.filter(([pattern])=>pattern.test(query));
+    // Specific routes take precedence over generic advice; retain additional distinct needs.
+    const specific=hits.filter(x=>x!==LEGAL_ROUTES[LEGAL_ROUTES.length-1]);
+    const ordered=specific.sort((a,b)=>Number(b[1][0].startsWith("JCPD"))-Number(a[1][0].startsWith("JCPD")));
+    return [...new Set((ordered.length?ordered:hits).flatMap(([,names])=>names))];
+  }
   const TOPICS = [
+    {id:"legal",label:"Legal advice, rights & justice",pattern:{test:q=>legalRouteNames(q).length>0},terms:"legal advice rights justice lawyer"},
     {id:"food",label:"Food & essentials",pattern:/nothing to eat|empty cupboard|food|hungr|meal|grocer|basic need|school feed|clothing/i,terms:"food meal school feeding poor relief assistance"},
     {id:"health",label:"Medication & care",pattern:/medic(?:in|at)|\bmeds\b|pharmac|nhf|prescri|treatment|medical|medicine|insulin|sickle.cell|HIV|surg|scan|diagnos|dialysis|hospital|clinic|health/i,terms:"NHF compassionate treatment diagnostic medical health"},
     {id:"transport",label:"Getting to appointments",pattern:/transport|bus fare|taxi fare|travel to|getting to|can't get to|cannot get to|reach the clinic/i,terms:"poor relief emergency assistance transport appointment"},
@@ -293,12 +318,12 @@
       "Suggested approach: "+b.advice,"Questions:",...b.questions.map((q,i)=>(i+1)+". "+q),
       "Confirm any alternatives and arrangements directly with the receiving agency before making promises to a patient."].join("\n"):"No barrier chosen.";
   }
-  const NEED_ORDER=["safety","health","food","housing","transport","disability","family","income","wellbeing","jobs"];
+  const NEED_ORDER=["safety","health","legal","food","housing","transport","disability","family","income","wellbeing","jobs"];
   function roadmap(){
     const ids=[...new Set(state.topicIds)].sort((a,b)=>NEED_ORDER.indexOf(a)-NEED_ORDER.indexOf(b));
     return ids.map(id=>{
       const t=TOPICS.find(x=>x.id===id);
-      const results=scoreServices(t?.terms||"").filter(x=>x.service.kind!=="decision").slice(0,2);
+      const results=scoreServices(id==="legal"?(state.originalQuestion||state.question||t?.terms):t?.terms||"").filter(x=>x.service.kind!=="decision").slice(0,2);
       return {id,label:t?.label||id,results:results.map(x=>x.service)};
     });
   }
@@ -378,6 +403,7 @@
     const tokens=words(query);
     const q=normal(query);
     const topics=topicMatches(query);
+    const legalRoutes=legalRouteNames(query);
     const routes=NEED_ROUTES.filter(([pattern])=>pattern.test(query)).flatMap(([,names])=>names);
     const extra=topics.flatMap(id=>words(TOPICS.find(t=>t.id===id).terms));
     const scored=catalog.map(s=>{
@@ -415,6 +441,8 @@
       if(topics.includes("wellbeing") && /mental|psycholog|depress|anxiet/.test(q) && s.kind==="decision" && /mental health/.test(n))score+=55;
       const route=routes.indexOf(s.name);
       if(route>=0)score+=220-route;
+      const legalRank=legalRoutes.indexOf(s.name);
+      if(legalRank>=0)score+=650-legalRank*45;
       if(s.meta.parish && parishChosen() && !normal(s.meta.parish).includes(normal(state.parish)))score=0;
       if(s.meta.parish && parishChosen() && normal(s.meta.parish)===normal(state.parish) && topics.includes("housing") && /drop.in|shelter|homeless|care centre/i.test(s.name))score+=170;
       if(s.kind==="agency")score*=0.65;
@@ -525,6 +553,7 @@
     const topics=[...new Set(state.topicIds||[])].sort((a,b)=>NEED_ORDER.indexOf(a)-NEED_ORDER.indexOf(b));
     if(!topics.length)return "";
     const steps={
+      legal:"Contact the relevant service promptly, especially if detained or facing a court deadline. Gia provides navigation, not legal advice; confirm eligibility and costs with the provider.",
       food:"If food is needed today, ask Poor Relief or a medical social worker about emergency food support.",
       housing:"If you have nowhere safe to sleep, contact the responsible municipal office about shelter and intake before travelling.",
       health:"If treatment or medication is running out, contact your clinic or the relevant programme promptly.",
@@ -821,6 +850,7 @@
   }
   function needContacts(){
     const ids=state.topicIds||[];
+    if(ids.includes("legal")){const seen=new Set();const routes=legalRouteNames(contextualText(state.originalQuestion||state.question));const cards=[];for(const name of routes){const service=catalog.find(v=>v.name===name);if(!service)continue;const c=service.contacts.filter(currentContact).find(c=>publicNumbers(c.details).some(n=>!seen.has(n)));if(!c)continue;const n=publicNumbers(c.details).find(n=>!seen.has(n));seen.add(n);cards.push(callCard(c.agency,n,c.officialUrl||c.sourceUrl,"Published contact; confirm current intake, eligibility and fees."));if(cards.length>=3)break;}if(cards.length)return '<section class="gia2-local-panel"><h4>Legal help — who to call now</h4>'+cards.join("")+'<p>Gia is a service navigator, not an attorney. Free advice does not guarantee free representation.</p></section>';}
     if(ids.includes("wellbeing")&&/\b(?:depress|hopeless|mental health|anxiet|counsel|panic|feel down|emotional support)\b/i.test(withPatwa(state.originalQuestion||state.question)))return crisisCall("mental","For confidential emotional support. If immediate danger, call 110 or go to an emergency department.");
     return "";
   }
@@ -964,7 +994,7 @@
   }
   function routeSafety(question){
     const safetyText=contextualText(question);
-    if(abuseDisclosure(safetyText)||/\b(?:afraid to go back|scared of (?:him|her)|he won.t let me out|she won.t let me out|he takes all my money|she takes all my money|he put a knife to my|someone touched me without consent|he keeps hitting me|she keeps hitting me)\b/i.test(question)){safetyStart(safetyText);return true;}
+    if(/\b(?:mi man|mi husband|mi boyfriend|mi partner|my husband|my boyfriend|my partner|my wife|mi wife)\b.{0,35}\b(?:threaten\w*|a threaten|a go kill|a guh kill)\b/i.test(safetyText)||abuseDisclosure(safetyText)||/\b(?:afraid to go back|scared of (?:him|her)|he won.t let me out|she won.t let me out|he takes all my money|she takes all my money|he put a knife to my|someone touched me without consent|he keeps hitting me|she keeps hitting me)\b/i.test(question)){safetyStart(safetyText);return true;}
     if(urgent(safetyText)||/\b(?:i want to end it all|i can.t go on|everyone would be better without me|i don.t want to wake up|i want to sleep and never wake up|i can.t take life anymore|mi waan dead|mi tired a life|i wish i were dead|i wish i was dead|i want to disappear forever|no reason to live|better off dead|overdosed|took too many pills|severe chest pain|stroke symptoms|can.t move one side|child is being neglected)\b/i.test(safetyText)){
       const q=normal(safetyText);
       const type=/\b(?:child|pickney|pikni)\b.{0,40}\b(?:abuse|neglect|danger|harmed)\b/.test(q)?"child":/\b(?:suicid\w*|self harm|kill myself|hurt myself|want to die|want to end it all|everyone would be better without me|don t want to wake up|want to sleep and never wake up|can t take life anymore|mi waan dead|mi tired a life|wish i (?:were|was) dead|no reason to live|better off dead|can t go on|want to disappear forever|end (?:my|his|her) life|want to live|hurting myself)\b/.test(q)?"mental":/\b(?:breath\w*|unconscious|bleed\w*|chok\w*|overdos\w*|pills|tablets|collapsed|chest pain|stroke|wake up|medical emergency)\b/.test(q)?"medical":"danger";
@@ -997,7 +1027,7 @@
     if(numberInText)state.phone=numberInText[0];
     const direct=explicitService(question);
     const wantsContact=/\b(?:phone|telephone|number|contact|call|who can i call|who to call|who fi call|weh fi call|numba)\b/i.test(question);
-    if(wantsContact&&!direct&&/^(?:what(?: is| s)? (?:the|their|his|her) (?:phone )?number|(?:who|where) (?:can|should|do) i call|who (?:to|fi) call|weh fi call|(?:give|send|tell) me (?:the |a )?(?:phone )?number|(?:the |their )?(?:phone number|contact number|number|numba))$/.test(lower)){
+    if(wantsContact&&!direct&&/^(?:what(?: is| s)? (?:the|their|his|her) (?:phone )?number|(?:who|where) (?:can|should|do) i call|(?:a )?who (?:mi )?(?:to|fi) call|weh fi call|(?:give|send|tell) me (?:the |a )?(?:phone )?number|(?:the |their )?(?:phone number|contact number|number|numba))$/.test(lower)){
       const target=state.selected||state.results.find(x=>x.service.contacts?.some(c=>publicNumbers(c.details).length))?.service||state.results[0]?.service;
       if(target){chooseService(target.id);return;}
     }
@@ -1041,12 +1071,12 @@
       }
       state.question=question;show("refer");return;
     }
-    if(knownDocument && !state.selected && !NEED_ROUTES.some(([pattern])=>pattern.test(question))){
+    if(knownDocument && !state.selected && !legalRouteNames(contextualText(question)).length && !NEED_ROUTES.some(([pattern])=>pattern.test(question))){
       state.question=knownDocument.document;show("documents");return;
     }
-    if(obstacle && (state.selected || (!(obstacle.id==="cost" && topicMatches(question).includes("income") && !topicMatches(question).includes("transport")) && !NEED_ROUTES.some(([pattern])=>pattern.test(withPatwa(question)))))){state.question=question;state.barrier=obstacle.id;show("barrier");return;}
+    if(obstacle && !legalRouteNames(contextualText(question)).length && (state.selected || (!(obstacle.id==="cost" && topicMatches(question).includes("income") && !topicMatches(question).includes("transport")) && !NEED_ROUTES.some(([pattern])=>pattern.test(withPatwa(question)))))){state.question=question;state.barrier=obstacle.id;show("barrier");return;}
     if(wantsFollow && !/another service/.test(lower)){show("follow");return;}
-    if(state.selected){
+    if(state.selected && !legalRouteNames(contextualText(question)).length){
       state.question=question;
       if(wantsContact&&!topicMatches(question).length){show("service");return;}
       if(wantsReferral){show("refer");return;}
