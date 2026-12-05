@@ -2247,6 +2247,30 @@
       "process": "Obtain a Particulars form from the department in Kingston or Montego Bay and ask about your circumstances. Seek legal advice for contested inheritance.",
       "where": "Contact the provider for the appropriate office or remote access.",
       "bring": "Ask the provider what documents are needed; do not delay urgent assistance."
+    },
+    {
+      "id": "jm-sp-0277",
+      "name": "JASL – HIV-related discrimination and human rights",
+      "support": "HIV-related discrimination enquiry and rights support through JASL. Contact its human rights team; case acceptance and representation are not guaranteed.",
+      "where": "Contact the provider for the appropriate route.",
+      "bring": "Confirm required documents directly.",
+      "process": "Use the published human rights email or ask the treatment team for a confidential referral."
+    },
+    {
+      "id": "jm-sp-0278",
+      "name": "UNHCR – asylum information and referral in Jamaica",
+      "support": "Information about the Jamaican government asylum procedure and possible local referral organisations. UNHCR does not decide the claim.",
+      "where": "Contact the provider for the appropriate route.",
+      "bring": "Confirm required documents directly.",
+      "process": "Use the Jamaica instructions and official UNHCR contact link on the published page. Do not send sensitive identifying details through Gia."
+    },
+    {
+      "id": "jm-sp-0279",
+      "name": "JCF Domestic Violence Intervention Centres",
+      "support": "Police domestic violence intervention and referral; not legal representation. Call police 119 if there is immediate danger and it is safe to do so.",
+      "where": "Contact the provider for the appropriate route.",
+      "bring": "Confirm required documents directly.",
+      "process": "Use the published intervention centre directory or seek help from police. Ask the court office about protection orders when safe."
     }
   ],
   "categories": [
@@ -4321,6 +4345,27 @@
       "programmeId": "jm-sp-0176",
       "benefits": "JIS reported a Bureau of Gender Affairs helpline for gender-based violence.",
       "target": "Confirm with the provider."
+    },
+    {
+      "category": "Legal Advice, Rights & Justice",
+      "programme": "JASL – HIV-related discrimination and human rights",
+      "programmeId": "jm-sp-0277",
+      "benefits": "HIV-related discrimination enquiry and rights support through JASL. Contact its human rights team; case acceptance and representation are not guaranteed.",
+      "target": "Confirm with provider."
+    },
+    {
+      "category": "Legal Advice, Rights & Justice",
+      "programme": "UNHCR – asylum information and referral in Jamaica",
+      "programmeId": "jm-sp-0278",
+      "benefits": "Information about the Jamaican government asylum procedure and possible local referral organisations. UNHCR does not decide the claim.",
+      "target": "Confirm with provider."
+    },
+    {
+      "category": "Legal Advice, Rights & Justice",
+      "programme": "JCF Domestic Violence Intervention Centres",
+      "programmeId": "jm-sp-0279",
+      "benefits": "Police domestic violence intervention and referral; not legal representation. Call police 119 if there is immediate danger and it is safe to do so.",
+      "target": "Confirm with provider."
     }
   ],
   "documents": [
@@ -5214,6 +5259,30 @@
       "programmeId": "jm-sp-0071",
       "options": "Expungement services",
       "provider": "See published service profile"
+    },
+    {
+      "situation": "I am experiencing HIV-related stigma or discrimination",
+      "programmeId": "jm-sp-0277",
+      "options": "JASL – HIV-related discrimination and human rights",
+      "provider": "See published service profile"
+    },
+    {
+      "situation": "I need asylum or refugee protection in Jamaica",
+      "programmeId": "jm-sp-0278",
+      "options": "UNHCR – asylum information and referral in Jamaica",
+      "provider": "See published service profile"
+    },
+    {
+      "situation": "My partner is threatening me",
+      "programmeId": "jm-sp-0279",
+      "options": "JCF Domestic Violence Intervention Centres",
+      "provider": "See published service profile"
+    },
+    {
+      "situation": "I need domestic violence intervention",
+      "programmeId": "jm-sp-0279",
+      "options": "JCF Domestic Violence Intervention Centres",
+      "provider": "See published service profile"
     }
   ],
   "contacts": [
@@ -5422,22 +5491,6 @@
       "expiresOn": "2027-03-05"
     },
     {
-      "agency": "Kingston Legal Aid Clinic",
-      "details": "888-587-8423",
-      "operationallyConfirmed": false,
-      "officialUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
-      "reviewedOn": "2026-12-05",
-      "expiresOn": "2027-03-05"
-    },
-    {
-      "agency": "Montego Bay Legal Aid Clinic",
-      "details": "888-587-8423",
-      "operationallyConfirmed": false,
-      "officialUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
-      "reviewedOn": "2026-12-05",
-      "expiresOn": "2027-03-05"
-    },
-    {
       "agency": "Norman Manley Law School Legal Aid Clinic",
       "details": "876-648-9140 · 876-648-5835 · legalaidclinic@nmlscle.com",
       "operationallyConfirmed": false,
@@ -5450,14 +5503,6 @@
       "details": "888-587-8423",
       "operationallyConfirmed": false,
       "officialUrl": "https://moj.gov.jm/get-in-touch",
-      "reviewedOn": "2026-12-05",
-      "expiresOn": "2027-03-05"
-    },
-    {
-      "agency": "Court Administration Division",
-      "details": "876-922-0001 · 876-952-2062 · 876-956-2576 · 876-918-1934",
-      "operationallyConfirmed": false,
-      "officialUrl": "https://cad.gov.jm/family-courts/",
       "reviewedOn": "2026-12-05",
       "expiresOn": "2027-03-05"
     },
@@ -5486,14 +5531,6 @@
       "expiresOn": "2027-03-05"
     },
     {
-      "agency": "Jamaica Council for Persons with Disabilities",
-      "details": "876-515-9069 · 876-447-0444 · jcpd@jcpd.gov.jm",
-      "operationallyConfirmed": false,
-      "officialUrl": "https://jis.gov.jm/jcpd-head-office-relocation-under-way",
-      "reviewedOn": "2026-12-05",
-      "expiresOn": "2027-03-05"
-    },
-    {
       "agency": "Consumer Affairs Commission",
       "details": "876-906-5425",
       "operationallyConfirmed": false,
@@ -5506,6 +5543,54 @@
       "details": "876-750-5263 · asknla@nla.gov.jm",
       "operationallyConfirmed": false,
       "officialUrl": "https://nla.gov.jm/contact-us",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05"
+    },
+    {
+      "agency": "Jamaicans for Justice",
+      "details": "876-615-5023 · 876-755-4524",
+      "operationallyConfirmed": false,
+      "officialUrl": "https://jamaicansforjustice.org/contact-us/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05"
+    },
+    {
+      "agency": "Kingston and St Andrew Family Court",
+      "details": "876-922-0001",
+      "operationallyConfirmed": false,
+      "officialUrl": "https://cad.gov.jm/family-courts/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05"
+    },
+    {
+      "agency": "St. James Family Court",
+      "details": "876-952-2062",
+      "operationallyConfirmed": false,
+      "officialUrl": "https://cad.gov.jm/family-courts/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05"
+    },
+    {
+      "agency": "Hanover Family Court",
+      "details": "876-956-2576",
+      "operationallyConfirmed": false,
+      "officialUrl": "https://cad.gov.jm/family-courts/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05"
+    },
+    {
+      "agency": "Westmoreland Family Court",
+      "details": "876-918-1934",
+      "operationallyConfirmed": false,
+      "officialUrl": "https://cad.gov.jm/family-courts/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05"
+    },
+    {
+      "agency": "Jamaica Council for Persons with Disabilities",
+      "details": "876-515-9069 · jcpd@jcpd.gov.jm",
+      "operationallyConfirmed": false,
+      "officialUrl": "https://jcpd.gov.jm/contact/",
       "reviewedOn": "2026-12-05",
       "expiresOn": "2027-03-05"
     }
@@ -16988,7 +17073,7 @@
       "agency": "Kingston Legal Aid Clinic",
       "officialUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
       "contactAgencies": [
-        "Kingston Legal Aid Clinic"
+        "Legal Aid Council"
       ],
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved",
@@ -17043,8 +17128,8 @@
           "expiresOn": "2027-03-05"
         },
         {
-          "field": "phone",
-          "value": "888-587-8423",
+          "field": "referral",
+          "value": "For current clinic numbers and intake, call the Legal Aid Council at 888-587-8423.",
           "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
           "locator": "Provider or official government service information",
           "reviewedOn": "2026-12-05",
@@ -17057,7 +17142,7 @@
       "agency": "Montego Bay Legal Aid Clinic",
       "officialUrl": "https://courtofappeal.gov.jm/content/where-can-i-find-lawyer",
       "contactAgencies": [
-        "Montego Bay Legal Aid Clinic"
+        "Legal Aid Council"
       ],
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved",
@@ -17112,8 +17197,8 @@
           "expiresOn": "2027-03-05"
         },
         {
-          "field": "phone",
-          "value": "888-587-8423",
+          "field": "referral",
+          "value": "For current clinic numbers and intake, call the Legal Aid Council at 888-587-8423.",
           "sourceUrl": "https://jis.gov.jm/features/lac-provides-legal-representation-for-persons-of-low-or-moderate-means/",
           "locator": "Provider or official government service information",
           "reviewedOn": "2026-12-05",
@@ -17296,7 +17381,10 @@
       "agency": "Court Administration Division",
       "officialUrl": "https://www.supremecourt.gov.jm/content/frequently-asked-questions",
       "contactAgencies": [
-        "Court Administration Division"
+        "Kingston and St Andrew Family Court",
+        "St. James Family Court",
+        "Hanover Family Court",
+        "Westmoreland Family Court"
       ],
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved",
@@ -17351,32 +17439,8 @@
           "expiresOn": "2027-03-05"
         },
         {
-          "field": "phone",
-          "value": "876-922-0001",
-          "sourceUrl": "https://cad.gov.jm/family-courts/",
-          "locator": "Provider or official government service information",
-          "reviewedOn": "2026-12-05",
-          "expiresOn": "2027-03-05"
-        },
-        {
-          "field": "phone",
-          "value": "876-952-2062",
-          "sourceUrl": "https://cad.gov.jm/family-courts/",
-          "locator": "Provider or official government service information",
-          "reviewedOn": "2026-12-05",
-          "expiresOn": "2027-03-05"
-        },
-        {
-          "field": "phone",
-          "value": "876-956-2576",
-          "sourceUrl": "https://cad.gov.jm/family-courts/",
-          "locator": "Provider or official government service information",
-          "reviewedOn": "2026-12-05",
-          "expiresOn": "2027-03-05"
-        },
-        {
-          "field": "phone",
-          "value": "876-918-1934",
+          "field": "referral",
+          "value": "Use the Family Court directory to find the relevant parish office; Kingston/St Andrew, St James, Hanover and Westmoreland telephone listings are included.",
           "sourceUrl": "https://cad.gov.jm/family-courts/",
           "locator": "Provider or official government service information",
           "reviewedOn": "2026-12-05",
@@ -17586,7 +17650,7 @@
         "existence": "partially-verified",
         "eligibility": "unverified",
         "availability": "unverified",
-        "contacts": "unverified",
+        "contacts": "published only",
         "parishAccess": "unverified",
         "sourceUrl": "https://jamaicansforjustice.org/redress-and-legal-services/",
         "sourceType": "Supplementary research",
@@ -17625,6 +17689,30 @@
           "field": "cost",
           "value": "Pro bono advice; representation not guaranteed.",
           "sourceUrl": "https://jamaicansforjustice.org/redress-and-legal-services/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "phone",
+          "value": "876-615-5023",
+          "sourceUrl": "https://jamaicansforjustice.org/contact-us/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "phone",
+          "value": "876-755-4524",
+          "sourceUrl": "https://jamaicansforjustice.org/contact-us/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "whatsapp",
+          "value": "876-322-8205",
+          "sourceUrl": "https://jamaicansforjustice.org/contact-us/",
           "locator": "Provider or official government service information",
           "reviewedOn": "2026-12-05",
           "expiresOn": "2027-03-05"
@@ -17699,17 +17787,17 @@
           "expiresOn": "2027-03-05"
         },
         {
-          "field": "phone",
-          "value": "876-447-0444",
+          "field": "email",
+          "value": "jcpd@jcpd.gov.jm",
           "sourceUrl": "https://jis.gov.jm/jcpd-head-office-relocation-under-way",
           "locator": "Provider or official government service information",
           "reviewedOn": "2026-12-05",
           "expiresOn": "2027-03-05"
         },
         {
-          "field": "email",
-          "value": "jcpd@jcpd.gov.jm",
-          "sourceUrl": "https://jis.gov.jm/jcpd-head-office-relocation-under-way",
+          "field": "whatsapp",
+          "value": "876-447-0444",
+          "sourceUrl": "https://jcpd.gov.jm/contact/",
           "locator": "Provider or official government service information",
           "reviewedOn": "2026-12-05",
           "expiresOn": "2027-03-05"
@@ -17845,6 +17933,173 @@
           "expiresOn": "2027-03-05"
         }
       ]
+    },
+    "JASL – HIV-related discrimination and human rights": {
+      "id": "jm-sp-0277",
+      "agency": "Jamaica AIDS Support for Life",
+      "officialUrl": "https://jasforlife.org/contact-us/",
+      "contactAgencies": [
+        "Jamaica AIDS Support for Life"
+      ],
+      "recordType": "service-pathway",
+      "sourceType": "Supplementary research",
+      "approvalStatus": "Not Ministry-approved",
+      "lastReviewed": "2026-12-05",
+      "verificationStatus": "Published details only; current intake and fees require confirmation.",
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "HIV-related discrimination enquiry and rights support through JASL. Contact its human rights team; case acceptance and representation are not guaranteed.",
+          "sourceUrl": "https://jasforlife.org/contact-us/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "agency",
+          "value": "Jamaica AIDS Support for Life",
+          "sourceUrl": "https://jasforlife.org/contact-us/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "application",
+          "value": "Use the published human rights email or ask the treatment team for a confidential referral.",
+          "sourceUrl": "https://jasforlife.org/contact-us/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "email",
+          "value": "Humanrights@jasforlife.org",
+          "sourceUrl": "https://jasforlife.org/contact-us/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        }
+      ],
+      "verification": {
+        "existence": "partially-verified",
+        "eligibility": "unverified",
+        "availability": "unverified",
+        "contacts": "published only",
+        "parishAccess": "unverified",
+        "sourceUrl": "https://jasforlife.org/contact-us/",
+        "sourceType": "Supplementary research",
+        "auditDate": "2026-12-05",
+        "lastVerified": null,
+        "definitiveEligibilityAllowed": false,
+        "status": "partially-verified",
+        "reviewDueOn": "2027-03-05"
+      }
+    },
+    "UNHCR – asylum information and referral in Jamaica": {
+      "id": "jm-sp-0278",
+      "agency": "UNHCR",
+      "officialUrl": "https://help.unhcr.org/caribbean/asylum/local-government/",
+      "contactAgencies": [
+        "UNHCR"
+      ],
+      "recordType": "service-pathway",
+      "sourceType": "Supplementary research",
+      "approvalStatus": "Not Ministry-approved",
+      "lastReviewed": "2026-12-05",
+      "verificationStatus": "Published details only; current intake and fees require confirmation.",
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "Information about the Jamaican government asylum procedure and possible local referral organisations. UNHCR does not decide the claim.",
+          "sourceUrl": "https://help.unhcr.org/caribbean/asylum/local-government/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "agency",
+          "value": "UNHCR",
+          "sourceUrl": "https://help.unhcr.org/caribbean/asylum/local-government/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "application",
+          "value": "Use the Jamaica instructions and official UNHCR contact link on the published page. Do not send sensitive identifying details through Gia.",
+          "sourceUrl": "https://help.unhcr.org/caribbean/asylum/local-government/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        }
+      ],
+      "verification": {
+        "existence": "partially-verified",
+        "eligibility": "unverified",
+        "availability": "unverified",
+        "contacts": "unverified",
+        "parishAccess": "unverified",
+        "sourceUrl": "https://help.unhcr.org/caribbean/asylum/local-government/",
+        "sourceType": "Supplementary research",
+        "auditDate": "2026-12-05",
+        "lastVerified": null,
+        "definitiveEligibilityAllowed": false,
+        "status": "partially-verified",
+        "reviewDueOn": "2027-03-05"
+      }
+    },
+    "JCF Domestic Violence Intervention Centres": {
+      "id": "jm-sp-0279",
+      "agency": "Jamaica Constabulary Force",
+      "officialUrl": "https://jcf.gov.jm/domestic-violence-intervention-centers/",
+      "contactAgencies": [
+        "Jamaica Constabulary Force"
+      ],
+      "recordType": "service-pathway",
+      "sourceType": "Supplementary research",
+      "approvalStatus": "Not Ministry-approved",
+      "lastReviewed": "2026-12-05",
+      "verificationStatus": "Published details only; current intake and fees require confirmation.",
+      "publishedClaims": [
+        {
+          "field": "scope",
+          "value": "Police domestic violence intervention and referral; not legal representation. Call police 119 if there is immediate danger and it is safe to do so.",
+          "sourceUrl": "https://jcf.gov.jm/domestic-violence-intervention-centers/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "agency",
+          "value": "Jamaica Constabulary Force",
+          "sourceUrl": "https://jcf.gov.jm/domestic-violence-intervention-centers/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        },
+        {
+          "field": "application",
+          "value": "Use the published intervention centre directory or seek help from police. Ask the court office about protection orders when safe.",
+          "sourceUrl": "https://jcf.gov.jm/domestic-violence-intervention-centers/",
+          "locator": "Provider or official government service information",
+          "reviewedOn": "2026-12-05",
+          "expiresOn": "2027-03-05"
+        }
+      ],
+      "verification": {
+        "existence": "partially-verified",
+        "eligibility": "unverified",
+        "availability": "unverified",
+        "contacts": "unverified",
+        "parishAccess": "unverified",
+        "sourceUrl": "https://jcf.gov.jm/domestic-violence-intervention-centers/",
+        "sourceType": "Supplementary research",
+        "auditDate": "2026-12-05",
+        "lastVerified": null,
+        "definitiveEligibilityAllowed": false,
+        "status": "partially-verified",
+        "reviewDueOn": "2027-03-05"
+      }
     }
   },
   "quickContacts": [
@@ -18236,7 +18491,7 @@
   },
   "verificationPolicy": {
     "version": 1,
-    "auditDate": "2026-11-29",
+    "auditDate": "2026-12-05",
     "fullyVerifiedCount": 0,
     "reviewIntervalDays": 90,
     "requiredFields": [
@@ -18257,9 +18512,9 @@
       "Keep community-level interventions distinct from individual benefits."
     ],
     "coverage": {
-      "profiles": 276,
+      "profiles": 279,
       "manual": 17,
-      "supplementary": 259
+      "supplementary": 262
     },
     "auditLimitations": "Published field evidence and dated historical descriptions are recorded separately. No record has full operational confirmation. See audit/verification.json and audit/confirmation.json."
   },
@@ -18954,6 +19209,133 @@
       "sourceUrl": "https://www.nhf.org.jm/drug-serv/",
       "reviewedOn": "2026-11-28",
       "expiresOn": "2027-05-27",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-family-kingston",
+      "kind": "familyCourt",
+      "name": "Kingston and St Andrew Family Court",
+      "parishes": [
+        "Kingston",
+        "St. Andrew"
+      ],
+      "address": "55A Duke Street, Kingston",
+      "phone": "876-922-0001",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-family-stjames",
+      "kind": "familyCourt",
+      "name": "St. James Family Court",
+      "parishes": [
+        "St. James"
+      ],
+      "address": "4 Kerr Crescent, Montego Bay",
+      "phone": "876-952-2062",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-family-hanover",
+      "kind": "familyCourt",
+      "name": "Hanover Family Court",
+      "parishes": [
+        "Hanover"
+      ],
+      "address": "Watson Taylor Drive, Lucea",
+      "phone": "876-956-2576",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-family-westmoreland",
+      "kind": "familyCourt",
+      "name": "Westmoreland Family Court",
+      "parishes": [
+        "Westmoreland"
+      ],
+      "address": "26 Rose Street, Savanna-La-Mar",
+      "phone": "876-918-1934",
+      "sourceUrl": "https://cad.gov.jm/family-courts/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-nmls",
+      "kind": "legal",
+      "name": "Norman Manley Law School Legal Aid Clinic",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "address": "18 Gibraltar Hall Road, Mona, Kingston 7",
+      "phone": "876-648-9140",
+      "sourceUrl": "https://nmls.edu.jm/legal-aid-external-clients/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-rent",
+      "kind": "legal",
+      "name": "Rent Assessment Board",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "address": "25 Dominica Drive, Kingston",
+      "phone": "876-352-3514",
+      "sourceUrl": "https://rentassessmentboardjm.com/contact/",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-indecom-west",
+      "kind": "legal",
+      "name": "INDECOM Western Regional Office",
+      "parishes": [
+        "St. James"
+      ],
+      "address": "4th Floor, Anglin Global Affiliates Building, 30–34 Market Street, Montego Bay",
+      "phone": "876-968-1932",
+      "sourceUrl": "https://www.indecom.gov.jm/contact-us",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-indecom-central",
+      "kind": "legal",
+      "name": "INDECOM Central Regional Office",
+      "parishes": [
+        "Manchester"
+      ],
+      "address": "Unit 10, Cobblestone Professional Centre, 1 Brumalia Road, Mandeville",
+      "phone": "876-968-1932",
+      "sourceUrl": "https://www.indecom.gov.jm/contact-us",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false
+    },
+    {
+      "id": "legal-indecom-head",
+      "kind": "legal",
+      "name": "INDECOM Head Office",
+      "parishes": [
+        "St. Andrew"
+      ],
+      "address": "1 Dumfries Road, Kingston 10",
+      "phone": "876-968-1932",
+      "sourceUrl": "https://www.indecom.gov.jm/contact-us",
+      "reviewedOn": "2026-12-05",
+      "expiresOn": "2027-03-05",
       "operationallyConfirmed": false
     }
   ],
