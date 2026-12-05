@@ -934,7 +934,7 @@
     if(knownDocument && !state.selected && !NEED_ROUTES.some(([pattern])=>pattern.test(question))){
       state.question=knownDocument.document;show("documents");return;
     }
-    if(obstacle && (state.selected || (!topicMatches(question).length && !NEED_ROUTES.some(([pattern])=>pattern.test(withPatwa(question)))))){state.question=question;state.barrier=obstacle.id;show("barrier");return;}
+    if(obstacle && (state.selected || (!(obstacle.id==="cost" && topicMatches(question).includes("income") && !topicMatches(question).includes("transport")) && !NEED_ROUTES.some(([pattern])=>pattern.test(withPatwa(question)))))){state.question=question;state.barrier=obstacle.id;show("barrier");return;}
     if(wantsFollow && !/another service/.test(lower)){show("follow");return;}
     if(state.selected){
       state.question=question;
