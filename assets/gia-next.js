@@ -7,6 +7,8 @@
   const GUIDE_URL = "./data/guide-content.json";
   const PARISHES = ["Not selected","Hanover","St. James","Westmoreland","Trelawny","St. Elizabeth","Manchester","Clarendon","St. Ann","St. Mary","Portland","St. Thomas","St. Catherine","St. Andrew","Kingston"];
   const LEGAL_ROUTES=[
+    [/\b(?:hiv.{0,45}(?:discriminat|stigma|rights|denied)|discriminat.{0,40}hiv)\b/i,["JASL – HIV-related discrimination and human rights","Jamaicans for Justice – human rights legal support"]],
+    [/\b(?:asylum|refugee|international protection)\b/i,["UNHCR – asylum information and referral in Jamaica"]],
     [/\b(?:arrest(?:ed|ing)?|detain(?:ed|tion)?|police custody|police lock(?:ed)? up|police tek|police hold|lockup|lock up mi|charged with|duty counsel)\b/i,["Legal Aid Council – duty counsel for arrest and detention","Legal Aid Council"]],
     [/\b(?:police misconduct|police brutality|police abuse|police mistreat|police beat|police box|police lick|police harassment|security force misconduct|indecom|unlawful detention)\b/i,["INDECOM – security force misconduct complaints","Jamaicans for Justice – human rights legal support"]],
     [/\b(?:evict\w*|lock(?:ed)? (?:me|mi|us) out|chang(?:ed|ing) the locks|notice to quit|illegal rent increase|security deposit|tenant dispute|landlord.{0,35}(?:dash|throw|kick|put|lock|tek|threat|deposit|evict))\b/i,["Rent Services Unit / Rent Assessment Board","Legal Aid Council"]],
@@ -273,7 +275,7 @@
     state.focusTopic=id;
     const selected=TOPICS.find(t=>t.id===id);
     const context=(state.originalQuestion||state.question).match(/\b(?:elderly|senior|older person|child|children|student|pregnant|wheelchair|autism|disabled)\b/ig)?.join(" ")||"";
-    state.results=scoreServices((selected?.terms||"")+" "+context);
+    state.results=scoreServices(id==="legal"?(state.originalQuestion||state.question||selected?.terms):((selected?.terms||"")+" "+context));
     state.page=0;
     show("results");
   }
@@ -359,7 +361,7 @@
   function publishedOffice(s){
     if(!s || protectedRoute(s))return null;
     const name=normal(s.name), today=new Date().toISOString().slice(0,10);
-    const kind=/national housing trust|^nht /.test(name)?"nht":/^path\b|^nis\b|^social pension/.test(name)?"mlss":
+    const kind=/^family court/.test(name)?"familyCourt":/national housing trust|^nht /.test(name)?"nht":/^path\b|^nis\b|^social pension/.test(name)?"mlss":
       /^(?:nhf|jadep)\b/.test(name)?"drugServ":/^(?:rha diagnostic support|primary health care services)$/.test(name)?"healthDept":"";
     return (guide?.parishOffices||[]).find(o=>o.kind===kind && o.parishes.includes(state.parish) &&
       /^https:\/\//.test(o.sourceUrl) && o.reviewedOn<=today && o.expiresOn>=today);
@@ -608,6 +610,8 @@
   function contactActions(s,limit=3){
     if(!s)return "";
     const seen=new Set(),cards=[];
+    const local=publishedOffice(s);
+    if(local?.phone){const number=publicNumbers(local.phone)[0];if(number){seen.add(number);cards.push(callCard(local.name,number,local.sourceUrl,"Published parish office; confirm before visiting."));}}
     for(const c of (s.contacts||[]).filter(currentContact)){
       for(const number of publicNumbers(c.details)){
         if(seen.has(number)||seen.has("1"+number)||seen.has(number.replace(/^1(?=\d{10}$)/,"")))continue;
@@ -850,7 +854,7 @@
   }
   function needContacts(){
     const ids=state.topicIds||[];
-    if(ids.includes("legal")){const seen=new Set();const routes=legalRouteNames(contextualText(state.originalQuestion||state.question));const cards=[];for(const name of routes){const service=catalog.find(v=>v.name===name);if(!service)continue;const c=service.contacts.filter(currentContact).find(c=>publicNumbers(c.details).some(n=>!seen.has(n)));if(!c)continue;const n=publicNumbers(c.details).find(n=>!seen.has(n));seen.add(n);cards.push(callCard(c.agency,n,c.officialUrl||c.sourceUrl,"Published contact; confirm current intake, eligibility and fees."));if(cards.length>=3)break;}if(cards.length)return '<section class="gia2-local-panel"><h4>Legal help — who to call now</h4>'+cards.join("")+'<p>Gia is a service navigator, not an attorney. Free advice does not guarantee free representation.</p></section>';}
+    if(ids.includes("legal")){const seen=new Set();const routes=legalRouteNames(contextualText(state.originalQuestion||state.question));const cards=[];for(const name of routes){const service=catalog.find(v=>v.name===name);if(!service)continue;const office=publishedOffice(service);if(office?.phone){const n=publicNumbers(office.phone)[0];if(n&&!seen.has(n)){seen.add(n);cards.push(callCard(office.name,n,office.sourceUrl,"Published parish office; confirm current arrangements."));if(cards.length>=3)break;continue;}}const c=service.contacts.filter(currentContact).find(c=>publicNumbers(c.details).some(n=>!seen.has(n)));if(!c)continue;const n=publicNumbers(c.details).find(n=>!seen.has(n));seen.add(n);cards.push(callCard(c.agency,n,c.officialUrl||c.sourceUrl,"Published contact; confirm current intake, eligibility and fees."));if(cards.length>=3)break;}if(cards.length)return '<section class="gia2-local-panel"><h4>Legal help — who to call now</h4>'+cards.join("")+'<p>Gia is a service navigator, not an attorney. Free advice does not guarantee free representation.</p></section>';}
     if(ids.includes("wellbeing")&&/\b(?:depress|hopeless|mental health|anxiet|counsel|panic|feel down|emotional support)\b/i.test(withPatwa(state.originalQuestion||state.question)))return crisisCall("mental","For confidential emotional support. If immediate danger, call 110 or go to an emergency department.");
     return "";
   }
