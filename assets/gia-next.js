@@ -487,8 +487,30 @@
 
     return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (prompt || (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?"))+'</p></div>'+searchForm()+
       '<p class="gia2-simple-privacy">Ask in Jamaican Patwa or English, by typing or speaking. Avoid names or identifying details. Typed questions stay in this tab.</p>'+
-      aiInterpretPanel()+'<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
+      pill("urgent-menu","Urgent help and crisis numbers","gia2-primary")+aiInterpretPanel()+'<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
       '<label><input type="checkbox" id="giaCloudConsent" '+(cloudConsent?"checked":"")+'> Use Universal Gia to sort possible services</label><small>Only broad need categories and public service names are shared.</small></details>';
+  }
+  function quickConnections(){
+    const topics=[...new Set(state.topicIds||[])].sort((a,b)=>NEED_ORDER.indexOf(a)-NEED_ORDER.indexOf(b));
+    const seen=new Set(),links=[];
+    const candidates=topics.length>1?topics.map(id=>{
+      const t=TOPICS.find(x=>x.id===id);
+      return {label:t?.label,results:scoreServices(t?.terms||"")};
+    }):[{label:"Start here",results:state.results}];
+    for(const group of candidates){
+      for(const entry of group.results.slice(0,4)){
+        const v=entry.service;
+        const c=(v.contacts||[]).filter(currentContact).find(c=>publicNumbers(c.details).length);
+        if(!c)continue;
+        const n=publicNumbers(c.details)[0],dedup=n.replace(/^1(?=\d{10}$)/,"");
+        if(seen.has(dedup))break;
+        seen.add(dedup);
+        links.push(callCard(c.agency,n,c.officialUrl||c.sourceUrl,group.label+" · published agency enquiry; ask about the appropriate local service."));
+        break;
+      }
+      if(links.length>=3)break;
+    }
+    return links.length?'<section class="gia2-local-panel"><h4>Who you can call now</h4>'+links.join("")+'</section>':"";
   }
   function firstSteps(){
     const topics=[...new Set(state.topicIds||[])].sort((a,b)=>NEED_ORDER.indexOf(a)-NEED_ORDER.indexOf(b));
@@ -529,7 +551,7 @@
       pill("focus:all","All needs",!state.focusTopic?"gia2-focus-active":"")+"</div><div class=\"gia2-plan-row\">"+pill("roadmap","Organise all needs into a plan","gia2-primary")+"</div></div>":"";
     return "<div class=\"gia2-user-bubble\">"+esc(state.originalQuestion||state.question)+"</div>"+
       say("<strong>"+narrative+"</strong><p>These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one.</p>")+
-      needContacts()+firstSteps()+chips+
+      needContacts()+quickConnections()+firstSteps()+chips+
       "<div class=\"gia2-parish-results\">"+(parishChosen()?"📍 Showing guidance for "+esc(state.parish)+". Check each service for local offices and contacts.":"📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based.")+"</div>"+
       "<div class=\"gia2-service-list\">"+shown.map(({service:v})=>{
         const status=v.claims.find(c=>c.field==="status");
@@ -809,6 +831,7 @@
   function viewUrgent(){
     if(state.safetyKind==="abuse")return viewAbuse();
     const type=state.safetyKind;
+    if(type==="directory")return say("<strong>Who to call in Jamaica</strong><p>If there is immediate danger, do not wait for a directory search.</p>")+crisisCall("police")+crisisCall("ambulance")+crisisCall("mental")+crisisCall("abuse")+crisisCall("child")+pill("start","Back to Gia")+pill("safety:exit","Close privately");
     const provider=roleIsProvider();
     const intro=type==="mental"?"I’m glad you told me. You deserve support right now.":type==="medical"?"This may be a medical emergency.":type==="child"?"A child’s safety comes first.":"Your immediate safety comes first.";
     const detail=type==="mental"?"If you may act on thoughts of suicide, have already hurt yourself or taken something dangerous, call 110 or go to the nearest emergency department now. If possible, stay with someone you trust.":type==="medical"?"Call an ambulance now if the person is seriously ill, injured or struggling to breathe.":type==="child"?"If the child is in immediate danger, call police. You can also report abuse or neglect to CPFSA.":"If you or someone else is in immediate danger, call police now if it is safe to do so.";
@@ -849,7 +872,7 @@
     state.selected=s;state.ready=new Set();state.destination=s.kind==="decision"?"":(s.agency||s.name);state.mapsProvided="";state.consent=false;state.tone="";state.localOfficeUsed="";
     show("service");
   }
-  // The worker may suggest an order for local candidates. Never render generated prose or submit free text.
+  // Optional ranking shares only public service names and broad categories; never render generated prose.
   async function rankWithUniversalGia(){
     if(!cloudConsent || state.view!=="results" || !state.topicIds.length || state.results.length<2)return;
     const epoch=aiEpoch, candidates=state.results.slice(0,6), topics=state.topicIds.slice();
@@ -878,9 +901,8 @@
     const question=String(raw||"").trim();
     const status=$("#gia2InterpretStatus");
     if(!question||question.length>240)return;
-    if(abuseDisclosure(contextualText(question))||urgent(contextualText(question))||/\b(?:suicid\w*|kill|rape|abuse|violence|assault|overdose|unsafe|chest pain|end it all|better without me|want to die|want to disappear)\b/i.test(question)){
-      handleAsk(question);return;
-    }
+    if(routeSafety(question)){aiEpoch++;return;}
+    if(/\b(?:suicid\w*|kill|rape|abuse|violence|assault|overdose|unsafe|chest pain|end it all|better without me|want to die|want to disappear)\b/i.test(question)){handleAsk(question);return;}
     // Reject obvious personal identifiers; this is not a guarantee of anonymisation.
     if(/\d{3,}|@|https?:|(?:my name is|i am called|address is|date of birth|trn is|phone is|diagnosed with)/i.test(question)){
       if(status)status.textContent="Please remove identifying details and ask in general terms.";return;
@@ -931,19 +953,22 @@
     const text=question.replace(/(?:not|no longer) (?:suicidal|in immediate danger|being attacked)\b/ig,"");
     return DANGER.test(text)||/can(?:not|'t) breathe|choking|bleeding (?:badly|heavily)|won.t wake up|collapsed and|house is on fire|threaten(?:s|ing|ed) to (?:kill|shoot|stab)|(?:hitting|beating|attacking) (?:me|her|him|us|a child) (?:now|right now)|holding (?:a |me at )?(?:knife|gun)(?:point)?|locked (?:me|her|us) (?:in|inside)|trying to kill|took (?:all|a bottle of) (?:my |the )?(?:pills|tablets)/i.test(text);
   }
+  function routeSafety(question){
+    const safetyText=contextualText(question);
+    if(abuseDisclosure(safetyText)||/\b(?:afraid to go back|scared of (?:him|her)|he won.t let me out|she won.t let me out|he takes all my money|she takes all my money|he put a knife to my|someone touched me without consent|he keeps hitting me|she keeps hitting me)\b/i.test(question)){safetyStart(safetyText);return true;}
+    if(urgent(safetyText)||/\b(?:i want to end it all|i can.t go on|everyone would be better without me|i don.t want to wake up|i want to sleep and never wake up|i can.t take life anymore|mi waan dead|mi tired a life|i wish i were dead|i wish i was dead|i want to disappear forever|no reason to live|better off dead|overdosed|took too many pills|severe chest pain|stroke symptoms|can.t move one side|child is being neglected)\b/i.test(safetyText)){
+      const q=normal(safetyText);
+      const type=/\b(?:child|pickney|pikni)\b.{0,40}\b(?:abuse|neglect|danger|harmed)\b/.test(q)?"child":/\b(?:suicid\w*|self harm|kill myself|hurt myself|want to die|want to end it all|everyone would be better without me|don t want to wake up|want to sleep and never wake up|can t take life anymore|mi waan dead|mi tired a life|wish i (?:were|was) dead|no reason to live|better off dead|can t go on|want to disappear forever|end (?:my|his|her) life|want to live|hurting myself)\b/.test(q)?"mental":/\b(?:breath\w*|unconscious|bleed\w*|chok\w*|overdos\w*|pills|tablets|collapsed|chest pain|stroke|wake up|medical emergency)\b/.test(q)?"medical":"danger";
+      cloudConsent=false;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:type,safetyChild:false,safetyMedical:false,safetyStep:"initial"});message("");show("urgent");return true;
+    }
+    return false;
+  }
   function handleAsk(raw){
     const question=String(raw||"").trim();
     if(!question)return;
     aiEpoch++;
     const lower=normal(question);
-    // Urgent-safety routing always takes priority over programme lookup.
-    const safetyText=contextualText(question);
-    if(abuseDisclosure(safetyText)||/\b(?:afraid to go back|scared of (?:him|her)|he won.t let me out|she won.t let me out|he takes all my money|she takes all my money|he put a knife to my|someone touched me without consent|he keeps hitting me|she keeps hitting me)\b/i.test(question)){safetyStart(safetyText);return;}
-    if(urgent(safetyText)||/\b(?:i want to end it all|i can.t go on|everyone would be better without me|i don.t want to wake up|i want to sleep and never wake up|i can.t take life anymore|mi waan dead|mi tired a life|i wish i were dead|i wish i was dead|i want to disappear forever|no reason to live|better off dead|overdosed|took too many pills|severe chest pain|stroke symptoms|can.t move one side|child is being neglected)\b/i.test(safetyText)){
-      const q=normal(safetyText);
-      const type=/\b(?:child|pickney|pikni)\b.{0,40}\b(?:abuse|neglect|danger|harmed)\b/.test(q)?"child":/\b(?:suicid\w*|self harm|kill myself|hurt myself|want to die|want to end it all|everyone would be better without me|don t want to wake up|want to sleep and never wake up|can t take life anymore|mi waan dead|mi tired a life|wish i (?:were|was) dead|no reason to live|better off dead|can t go on|want to disappear forever|end (?:my|his|her) life|want to live|hurting myself)\b/.test(q)?"mental":/\b(?:breath\w*|unconscious|bleed\w*|chok\w*|overdos\w*|pills|tablets|collapsed|chest pain|stroke|wake up|medical emergency)\b/.test(q)?"medical":"danger";
-      cloudConsent=false;Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:type,safetyChild:false,safetyMedical:false,safetyStep:"initial"});message("");show("urgent");return;
-    }
+    if(routeSafety(question))return;
     if(/\b(?:medicaid|snap benefits|section 8|universal credit|food stamps|canada child benefit)\b/i.test(question)){
       state.selected=null;state.results=[];state.topicIds=[];state.question="";show("results");
       message("Gia covers Jamaica. Tell me the need and your Jamaican parish so I can look for a local starting point.");return;
@@ -1114,6 +1139,7 @@
       Object.assign(state,{safetyKind:"",safetyStep:"",safetyChild:false,safetyMedical:false,view:"home",question:"",tone:"",topicIds:[],results:[],page:0,selected:null,parish:state.parish,destination:"",mapsProvided:"",phone:"",ready:new Set(),consent:false,outcome:"",next:"",followDate:"",sessionRef:"",customDocs:"",focusTopic:"",originalQuestion:"",barrier:"",recipientMode:"client",localOfficeUsed:""});
       show("home");return;
     }
+    if(action==="urgent-menu"){cloudConsent=false;state.safetyKind="directory";state.question="";state.originalQuestion="";show("urgent");return;}
     if(action==="ask"){state.question="";show("home");$("#gia2Question")?.focus();return;}
     if(action.startsWith("role:")){
       state.role=action.slice(5)==="provider"?"provider":"client";storeContext();render();return;
