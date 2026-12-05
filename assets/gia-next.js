@@ -759,7 +759,7 @@
     const emergency=crisisCall("police","Call if there is immediate danger and it is safe to do so.");
     const hotline=crisisCall("abuse","Ask for confidential support, safety planning or shelter referral.");
     const support='<p><a href="https://jcf.gov.jm/domestic-violence-intervention-centers/" target="_blank" rel="noopener noreferrer">Domestic Violence Intervention Centres</a> · <a href="https://moj.gov.jm/victim-services-division" target="_blank" rel="noopener noreferrer">Victim Services</a></p>';
-    const child=state.safetyChild?'<p>If a child may be at risk, contact the child protection authorities and follow safeguarding procedures.</p>'+contactRoutes(["child-report"]):"";
+    const child=state.safetyChild?'<p>If a child may be at risk, contact the child protection authorities and follow safeguarding procedures.</p>':"";
     const medical=state.safetyMedical?'<p><strong>Seek urgent medical care</strong>, even if there are no visible injuries. Strangulation, head injuries and sexual assault can need time-sensitive care.</p>':'<p>If you are injured, seek medical attention as soon as it is safe.</p>';
     const intro=roleIsProvider()?'<strong>This disclosure needs a safety-first response.</strong><p>Listen without judgement, assess immediate danger privately, follow your safeguarding procedures and offer confidential referral options. Do not confront the person causing harm.</p>':'<strong>I’m sorry this happened. You deserve to be safe.</strong><p>No one has the right to hurt you. Are you somewhere safe right now?</p>';
     const next=state.safetyStep==="unsafe"?'<p><strong>Your immediate safety comes first.</strong> If you can safely move away from the person hurting you, go to a safe place or trusted person. If you are in immediate danger, call 119 if it is safe to do so. Do not confront them.</p>':state.safetyStep==="safe"?'<p><strong>I’m glad you have some safety right now.</strong> You can speak privately with a domestic violence support service about safety planning, counselling and possible shelter referrals. You do not have to decide everything today.</p>':state.safetyStep==="unsure"?'<p>If you are unsure whether it is safe, avoid confronting the person hurting you. Use a trusted person’s device or seek help privately if you can.</p>':'<p>If you are in immediate danger, call 119 if it is safe to do so. If you can safely move away, seek help from someone you trust.</p>';
@@ -934,7 +934,7 @@
     if(knownDocument && !state.selected && !NEED_ROUTES.some(([pattern])=>pattern.test(question))){
       state.question=knownDocument.document;show("documents");return;
     }
-    if(obstacle && (state.selected || !NEED_ROUTES.some(([pattern])=>pattern.test(question)))){state.question=question;state.barrier=obstacle.id;show("barrier");return;}
+    if(obstacle && (state.selected || (!topicMatches(question).length && !NEED_ROUTES.some(([pattern])=>pattern.test(withPatwa(question)))))){state.question=question;state.barrier=obstacle.id;show("barrier");return;}
     if(wantsFollow && !/another service/.test(lower)){show("follow");return;}
     if(state.selected){
       state.question=question;
