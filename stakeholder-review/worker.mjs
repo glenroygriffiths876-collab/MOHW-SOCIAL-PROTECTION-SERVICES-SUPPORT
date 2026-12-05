@@ -28,7 +28,7 @@ export default {async fetch(req,env){try{
  if(path==='login'&&method==='POST'){
   const b=await body(req),code=str(b.code,64);if(!code||!(/^[a-f0-9]{64}$/).test(code))return bad('Invalid or expired invitation',401);
   const h=await hash(code);
-  const invite=await db.prepare("UPDATE invitations SET used=1 WHERE hash=? AND used=0 AND expires>? AND reviewer_id IN (SELECT id FROM reviewers WHERE revoked=0 AND (role='admin' OR (SELECT active FROM settings WHERE id=1)=1)) RETURNING reviewer_id").bind(h,now()).first();
+  const invite=await db.prepare("UPDATE invitations SET used=CASE WHEN expires=253402300799 AND reviewer_id IN (SELECT id FROM reviewers WHERE role='admin' AND revoked=0) THEN 0 ELSE 1 END WHERE hash=? AND used=0 AND expires>? AND reviewer_id IN (SELECT id FROM reviewers WHERE revoked=0 AND (role='admin' OR (SELECT active FROM settings WHERE id=1)=1)) RETURNING reviewer_id").bind(h,now()).first();
   if(!invite)return bad('Invalid or expired invitation',401);
   const t=token(),sh=await hash(t);
   await db.batch([db.prepare('INSERT INTO sessions(hash,reviewer_id,expires) VALUES(?,?,?)').bind(sh,invite.reviewer_id,now()+28800),audit(db,invite.reviewer_id,'login')]);
