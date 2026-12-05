@@ -43,10 +43,17 @@ function goServices(tab,mode){
  openNative('services');switchService(tab||'locations');
  if(mode)switchBrowse(mode);
 }
+const pageIcons={about:'home',decision:'branch',services:'pin',referrals:'referral',manual:'book'};
+Object.assign(paths,{
+ home:'<path d="m3 10 9-7 9 7v10H3zM9 20v-7h6v7"/>',
+ branch:'<path d="M7 20V5m0 10c0-5 10-3 10-9m-3 2 3-3 3 3"/>',
+ referral:'<path d="M13 4H5v16h14v-7M12 11l8-8m-6 0h6v6"/>'
+});
+const navButton=([id,label])=>'<button type="button" data-ad-nav="'+id+'">'+icon(pageIcons[id])+'<span class="nav-label">'+label+'</span></button>';
 function trimMenu(){
  const menu=$('#ad-menu');
- if(menu){menu.innerHTML=[['about','Home'],['decision','Help me choose'],['services','Find services'],['referrals','Make a referral'],['manual','Read the manual']].map(([id,label])=>'<button type="button" data-ad-nav="'+id+'">'+label+icon('chevron')+'</button>').join('');}
- const hd=$('#ad-header .ad-desktop-nav');if(hd){hd.innerHTML=[['about','Home'],['services','Find services'],['referrals','Referrals'],['decision','Decision guide'],['manual','Manual']].map(([id,label])=>'<button type="button" data-ad-nav="'+id+'">'+label+'</button>').join('');}
+ if(menu){menu.innerHTML=[['about','Home'],['decision','Help me choose'],['services','Find services'],['referrals','Make a referral'],['manual','Read the manual']].map(navButton).join('');}
+ const hd=$('#ad-header .ad-desktop-nav');if(hd){hd.innerHTML=[['about','Home'],['services','Find services'],['referrals','Referrals'],['decision','Decision guide'],['manual','Manual']].map(navButton).join('');}
  // Keep other source views accessible through Find Services but not as competing pages.
  const map={programmes:['programmes','programmes'],categories:['programmes','categories'],contacts:['contacts',null]};
  document.addEventListener('click',e=>{
@@ -60,7 +67,8 @@ function trimMenu(){
  window.addEventListener('hashchange',()=>{if(['programmes','categories','contacts'].includes(location.hash.slice(1)))checkHash();});
 }
 function hero(title,photo,alt,small){
- return '<div class="cr-hero"><div class="cr-hero-copy">'+(small?'<span class="cr-eyebrow">'+E(small)+'</span>':'')+'<h1>'+E(title)+'</h1></div><img src="'+E(photo)+'" loading="eager" decoding="async" alt="'+E(alt)+'"><div class="cr-hero-swoosh" aria-hidden="true"></div></div>';
+ const symbol={'Make a referral':'referral','Help me choose':'branch','Find services':'pin','Digital manual':'book'}[title];
+ return '<div class="cr-hero"><div class="cr-hero-copy">'+icon(symbol)+(small?'<span class="cr-eyebrow">'+E(small)+'</span>':'')+'<h1>'+E(title)+'</h1></div><img src="'+E(photo)+'" loading="lazy" decoding="async" alt="'+E(alt)+'"><div class="cr-hero-swoosh" aria-hidden="true"></div></div>';
 }
 function buildReferral(){
  const v=$('#view-referrals');if(!v)return;

@@ -1,1 +1,73 @@
-const CACHE='mohw-social-support-flagship-v28-adaptive';const SHELL=["./assets/styles.css?v=vibrant-map-responsive-1","./assets/guide-tools.css?gia-guided-5&v=gia-guided-5","./assets/identity.css?v=official-mohw-3","./assets/gia-next.css?v=gia-v5-geometric-2","./assets/referrals-premium-v2.css?v=1","./assets/accessibility-premium.css?v=2-landscape-fit","./assets/approved-design.css?v=visible-bc-13","./assets/clean-interiors.css?v=compact-mobile-menu-3","./assets/referral-generator-preview.css?v=1","./assets/accessibility-clean-preview.css?v=1","./assets/gia-clean-preview.css?v=1","./assets/referral-documents-enhanced.css?v=service-picker-2","./assets/deaf-access-preview.css?v=isolated-modal-11","./assets/phase2-config.js?v=2-custom-domain","./assets/approved-preview-config.js?v=1","./assets/accessibility-premium.js?v=2-footer-visible","./assets/app.js?v=referrals-decision-premium-3","./assets/guide-tools.js?v=business-feedback-credit-7","./assets/approved-design.js?v=inline-video-20261128-4","./assets/clean-interiors.js?v=menu-flow-30","./assets/referral-generator-preview.js?v=draft-form-5","./assets/referral-documents-enhanced.js?v=audited-referral-9","./assets/deaf-access-preview.js?v=compact-support-12",'./support-plan.html','./assets/adaptive-experiences.js?v=2','./assets/adaptive-experiences.css?v=2','./assets/gia-next.js?v=adaptive-role-1','./','./index.html','./manifest.webmanifest','./assets/styles.css','./assets/phase2.css?v=5-responsive','./assets/phase2.js?v=1','./assets/phase2-config.js?v=1','./assets/guide-tools.css','./assets/identity.css','./assets/readability-nav.css','./assets/floating-bubbles.css','./assets/app.js','./assets/premium-2026.css','./assets/premium-experience.js','./assets/exact-home.css','./assets/premium-ui-fix.css','./assets/exact-home.js','./assets/mobile-image-v3.js','./assets/mobile-image-v3.css','./assets/home-dock-rebalance.css','./assets/referrals-premium-v2.css','./assets/referrals-overlay.css','./assets/referrals-overlay.js','./assets/decision-image-overlay.js','./assets/decision-image-overlay.css','./assets/decision-premium-compact.css','./assets/accessibility-premium.css','./assets/accessibility-premium.js','./assets/decision-overlay-desktop.webp','./assets/decision-overlay-mobile.webp','./assets/referrals-overlay-desktop.webp','./assets/referrals-overlay-mobile.webp','./assets/app.js?v=compact-23','./assets/manual-reader.css','./assets/manual-reader.css?v=3-responsive','./assets/manual-reader.js','./assets/manual-reader.js?v=6-sound-default','./assets/guide-tools.js','./assets/gia-next.js','./assets/gia-next.css','./assets/gia-avatar.jpg','./assets/mobile-v3/header.webp','./assets/mobile-v3/nav.webp','./assets/mobile-v3/video.webp','./assets/mobile-v3/hero.webp','./assets/mobile-v3/green.webp','./assets/mobile-v3/gold.webp','./assets/mobile-v3/cyan.webp','./assets/mobile-v3/pink.webp','./assets/mobile-v3/ribbon.webp','./assets/mobile-v3/gia.png','./assets/geometry-bg.svg','./assets/mohw-official-logo.png','./assets/mohw-official-icon-192.png','./assets/mohw-official-icon-512.png','./assets/app-icon.svg','./assets/app-icon-192.png','./assets/app-icon-512.png','./data/guide-content.json','./assets/vendor/referrals/docx-9.16.1.js','./assets/vendor/referrals/jspdf-4.2.1.js','./assets/vendor/referrals/qrcodejs-1.0.0.js'];self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await Promise.allSettled(SHELL.map(async p=>{const r=await fetch(p,{cache:'reload'});if(r.ok)await c.put(p,r)}));await self.skipWaiting()})()));self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('mohw-social-support-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin)return;e.respondWith((async()=>{const c=await caches.open(CACHE);try{const live=await fetch(r,{cache:'reload'});if(live.ok)await c.put(r,live.clone());return live}catch{return await c.match(r)||(r.mode==='navigate'?c.match('./index.html'):Response.error())}})())});
+const CACHE='mohw-social-support-hub-1';
+const shell=[
+  "./",
+  "index.html",
+  "support-plan.html",
+  "manifest.webmanifest",
+  "data/guide-content.json",
+  "assets/app-icon.svg",
+  "assets/mohw-official-logo.png",
+  "assets/gia-avatar.jpg",
+  "assets/about-community.webp",
+  "assets/referral-support-journey.webp",
+  "assets/styles.css?v=vibrant-map-responsive-1",
+  "assets/guide-tools.css?gia-guided-5&v=gia-guided-5",
+  "assets/identity.css?v=official-mohw-3",
+  "assets/gia-next.css?v=gia-v5-geometric-2",
+  "assets/manual-reader.css?v=3-responsive",
+  "assets/phase2.css?v=5-responsive",
+  "assets/referrals-premium-v2.css?v=1",
+  "assets/accessibility-premium.css?v=2-landscape-fit",
+  "assets/vendor/leaflet/leaflet.css",
+  "assets/approved-design.css?v=visible-bc-13",
+  "assets/clean-interiors.css?v=compact-mobile-menu-3",
+  "assets/referral-generator-preview.css?v=1",
+  "assets/accessibility-clean-preview.css?v=1",
+  "assets/gia-clean-preview.css?v=1",
+  "assets/referral-documents-enhanced.css?v=service-picker-2",
+  "assets/deaf-access-preview.css?v=isolated-modal-11",
+  "assets/adaptive-experiences.css?v=20261205-flagship2",
+  "assets/phase2-config.js?v=2-custom-domain",
+  "assets/approved-preview-config.js?v=1",
+  "assets/phase2.js?v=hub-1",
+  "assets/accessibility-premium.js?v=hub-1",
+  "assets/app.js?v=hub-1",
+  "assets/guide-tools.js?v=business-feedback-credit-7",
+  "assets/gia-next.js?v=adaptive-role-1",
+  "assets/manual-reader.js?v=hub-1",
+  "assets/vendor/leaflet/leaflet.js",
+  "assets/approved-design.js?v=hub-1",
+  "assets/clean-interiors.js?v=hub-1",
+  "assets/referral-generator-preview.js?v=draft-form-5",
+  "assets/referral-documents-enhanced.js?v=audited-referral-9",
+  "assets/deaf-access-preview.js?v=compact-support-12",
+  "assets/adaptive-experiences.js?v=hub-1",
+  "assets/hub.css?v=1",
+  "assets/hub-shell.js?v=1"
+];
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+ const cache=await caches.open(CACHE);
+ await cache.addAll(shell);
+ await self.skipWaiting();
+})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ for(const key of await caches.keys())if(key.startsWith('mohw-social-support-')&&key!==CACHE)await caches.delete(key);
+ await self.clients.claim();
+})()));
+self.addEventListener('fetch',event=>{
+ const request=event.request,url=new URL(request.url);
+ if(request.method!=='GET'||url.origin!==self.location.origin||request.headers.has('range')||url.pathname.endsWith('.mp4'))return;
+ event.respondWith((async()=>{
+  const cache=await caches.open(CACHE);
+  try{
+   const live=await fetch(request);
+   if(live.ok)await cache.put(request,live.clone());
+   return live;
+  }catch{
+   const saved=await cache.match(request)||await cache.match(request,{ignoreSearch:true});
+   if(saved)return saved;
+   if(request.mode==='navigate')return (await cache.match(url.pathname.endsWith('/support-plan.html')?'support-plan.html':'index.html'))||Response.error();
+   return Response.error();
+  }
+ })());
+});

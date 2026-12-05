@@ -48,9 +48,7 @@ function mountHeader(){
 }
 function mountHome(){
  const v=$('#view-about');const el=document.createElement('section');el.id='ad-home';el.className='ad-home';
- el.innerHTML='<div class="ad-home-wrap"><section class="ad-hero" aria-label="Meet GIA">'+
- '<video id="gia-inline-video" src="assets/gia-introduction.mp4" playsinline controls preload="auto" aria-label="Gia welcome video" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain"></video></section>'+ 
- '<figure class="ad-home-community"><img src="assets/about-community.webp" alt="Community members connecting with social support in Jamaica" loading="lazy"></figure>'+ 
+ el.innerHTML='<div class="ad-home-wrap"><figure class="ad-home-community"><img src="assets/about-community.webp" alt="Community members connecting with social support in Jamaica" loading="lazy"></figure>'+ 
  '<div class="ad-home-intro"><h1>Find the support you need.</h1><span class="ad-underline" aria-hidden="true"></span></div>'+
  '<div class="ad-home-tiles" role="navigation" aria-label="Choose what to do">'+
  '<button type="button" class="ad-home-tile ad-lavender" data-ad-nav="services">'+threeD.pin+'<strong>Find a service</strong></button>'+
@@ -59,7 +57,7 @@ function mountHome(){
  '<button type="button" class="ad-home-tile ad-rose" data-ad-nav="manual">'+threeD.manual+'<strong>Read the manual</strong></button>'+
  '</div><div class="ad-more"><button type="button" data-ad-nav="programmes">Programme directory ↗</button><button type="button" data-ad-nav="categories">Categories ↗</button><button type="button" data-ad-nav="contacts">Agency contacts ↗</button></div>'+
  '<p class="ad-home-note">Stakeholder design preview. Agency information and eligibility requirements must be confirmed before use.</p></div>';
- v.prepend(el);const hero=el.querySelector(".ad-hero");hero.style.cssText="display:block!important;height:auto!important;min-height:0!important;aspect-ratio:auto!important;padding:0!important";
+ v.prepend(el);
 }
 function mountDock(){
  const d=document.createElement('nav');d.id='ad-action-dock';d.className='ad-action-dock';d.setAttribute('aria-label','Guide quick actions');
@@ -68,9 +66,7 @@ function mountDock(){
  '<button type="button" data-ad-action="share">'+svg('share')+'<span>Share</span></button>'+
  '<button type="button" data-ad-action="gia" class="ad-gia-action"><img src="assets/gia-avatar.jpg" alt=""><span>Ask GIA</span></button>';
  document.body.append(d);
- const modal=document.createElement('dialog');modal.id='ad-video-dialog';modal.className='ad-video-dialog';modal.setAttribute('aria-label','GIA welcome video');
- modal.innerHTML='<div class="ad-video-top"><strong>Meet GIA</strong><button type="button" data-ad-video-close aria-label="Close video">'+svg('close')+'</button></div><video id="ad-video" playsinline controls preload="metadata" poster="assets/mobile-v3/video.webp"><source src="assets/gia-introduction.mp4" type="video/mp4">Video is unavailable in this browser.</video><p>GIA welcomes you to the Social Protection Services Support Guide for Jamaica.</p>';
- document.body.append(modal);modal.addEventListener('close',()=>$('#ad-video')?.pause());
+
 }
 function state(){
  const id=location.hash.slice(1)||'about';const active=views.includes(id)?id:'about';
@@ -79,7 +75,7 @@ function state(){
  const dockParent=active==='about'?$('#ad-home .ad-home-wrap'):$('#view-'+active);
  if(dock&&dockParent&&dock.parentNode!==dockParent)dockParent.append(dock);
  if($('#ad-backbar')){$('#ad-backbar').hidden=active==='about';$('#ad-page-name').textContent=names[active];}
- $$('[data-ad-nav]').forEach(b=>b.classList.toggle('active',b.dataset.adNav===active));
+ $$('[data-ad-nav]').forEach(b=>{b.classList.toggle('active',b.dataset.adNav===active);if(b.dataset.adNav===active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
  if(active==='services')setTimeout(loadMap,150);
  if(active==='decision')setTimeout(decisionSelect,80);
 }
@@ -124,12 +120,12 @@ function loadMap(){
  if(!$('#view-services')?.classList.contains('active')||$('#ad-map-panel')?.hidden)return;
  if(map){setTimeout(()=>map.invalidateSize(),140);return;}
  if(typeof L==='undefined'){$('#ad-map').hidden=true;$('#ad-map-fallback').hidden=false;return;}
- try{map=L.map('ad-map',{scrollWheelZoom:false,minZoom:7,maxZoom:18}).setView([18.12,-77.30],8);
+ try{map=L.map('ad-map',{zoomAnimation:false,fadeAnimation:false,markerZoomAnimation:false,scrollWheelZoom:false,minZoom:7,maxZoom:18}).setView([18.12,-77.30],8);
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
  markers=L.layerGroup().addTo(map);refreshPins(filtered());setTimeout(()=>map.invalidateSize(),250);}
  catch(e){console.warn(e);$('#ad-map').hidden=true;$('#ad-map-fallback').hidden=false;}
 }
-function focusParish(p){if(p!=='all'&&!coords[p])return;parish=p;$('#ad-parish').value=p;expanded=false;renderOffices();if(map){if(p==='all')map.setView([18.12,-77.30],8);else map.flyTo(coords[p],10,{duration:.6});}if(p!=='all')window.MOHWGIA?.setParish?.(p);}
+function focusParish(p){if(p!=='all'&&!coords[p])return;parish=p;$('#ad-parish').value=p;expanded=false;renderOffices();if(map){if(p==='all')map.setView([18.12,-77.30],8);else if(document.documentElement.dataset.motion==='full')map.flyTo(coords[p],10,{duration:.6});else map.setView(coords[p],10,{animate:false});}if(p!=='all')window.MOHWGIA?.setParish?.(p);}
 function decisionSelect(){
  const native=$('#decisionSituations');if(!native||$('#ad-decision-select'))return;const b=$$('button',native);if(!b.length)return;
  const wrap=document.createElement('label');wrap.className='ad-decision-chooser';wrap.innerHTML='<span>Select a situation</span><select id="ad-decision-select" aria-label="Select a situation"><option value="">Choose a situation</option>'+b.map((v,i)=>'<option value="'+i+'">'+esc(v.textContent.trim().replace(/\s+/g,' '))+'</option>').join('')+'</select>';native.before(wrap);native.classList.add('ad-hide-decision');
@@ -159,7 +155,7 @@ function listen(){
   const m=e.target.closest('[data-ad-menu]');if(m){setMenuOpen($('#ad-menu').hidden,m);return;}
   const mode=e.target.closest('[data-ad-map-mode]');if(mode){let show=mode.dataset.adMapMode==='map';$('#ad-map-panel').hidden=!show;$$('[data-ad-map-mode]').forEach(b=>{b.classList.toggle('selected',b===mode);b.setAttribute('aria-pressed',String(b===mode));});if(show)loadMap();return;}
   const pin=e.target.closest('[data-ad-pop-parish]');if(pin){focusParish(pin.dataset.adPopParish);$('#ad-offices-title')?.scrollIntoView({block:'nearest'});return;}
-  const zoom=e.target.closest('[data-ad-zoom]');if(zoom){$('#ad-map-panel').hidden=false;$$('[data-ad-map-mode]').forEach(b=>b.classList.toggle('selected',b.dataset.adMapMode==='map'));loadMap();focusParish(zoom.dataset.adZoom);$('#ad-map-panel').scrollIntoView({block:'start',behavior:'smooth'});return;}
+  const zoom=e.target.closest('[data-ad-zoom]');if(zoom){$('#ad-map-panel').hidden=false;$$('[data-ad-map-mode]').forEach(b=>b.classList.toggle('selected',b.dataset.adMapMode==='map'));loadMap();focusParish(zoom.dataset.adZoom);$('#ad-map-panel').scrollIntoView({block:'start',behavior:document.documentElement.dataset.motion==='full'?'smooth':'instant'});return;}
   if(e.target.closest('#ad-more-offices')){expanded=true;renderOffices();return;}
   if(e.target.closest('[data-ad-video-close]')){$('#ad-video-dialog')?.close();}
  });

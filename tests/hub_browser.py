@@ -66,8 +66,8 @@ async def exercise(browser, base, size, axe):
         assert resp.status == 200, resp.status
         await loc("#ad-home").wait_for(timeout=100000)
         return dict(http=resp.status, version=browser.version,
-                    video_paused=await loc("#gia-inline-video").evaluate("v=>v.paused"),
-                    video_autoplay=await loc("#gia-inline-video").evaluate("v=>v.autoplay"))
+                    video_paused=await loc("#ae-home video").evaluate("v=>v.paused"),
+                    video_autoplay=await loc("#ae-home video").evaluate("v=>v.autoplay"))
     async def adaptive():
         await visible("#ae-home .ae-role-card")
         assert await page.locator("#ae-home .ae-role-card").count() == 2

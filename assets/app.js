@@ -6,7 +6,7 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
 let data=null, selectedParish='ALL', programFilter='all', categoryFilter='all', mapFilter='all', serviceCatalog=[];
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=x=>String(x??'').toLowerCase();
-function showView(id){if(!NAV.includes(id))return;$$('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${id}`));$$('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id));history.replaceState(null,'',`#${id}`);window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});$('#mainNav').classList.remove('open');$('#menuToggle').setAttribute('aria-expanded','false')}
+function showView(id){if(!NAV.includes(id))return;$$('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${id}`));$$('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id));history.replaceState(null,'',`#${id}`);window.scrollTo({top:0,behavior:document.documentElement.dataset.motion!=='full'?'instant':'smooth'});$('#mainNav').classList.remove('open');$('#menuToggle').setAttribute('aria-expanded','false')}
 $$('[data-nav]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.nav)));
 $$('[data-card-nav]').forEach(c=>{const go=()=>showView(c.dataset.cardNav);c.addEventListener('click',go);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 $('#menuToggle').addEventListener('click',()=>{const n=$('#mainNav'),open=!n.classList.contains('open');n.classList.toggle('open',open);$('#menuToggle').setAttribute('aria-expanded',String(open))});
@@ -65,8 +65,8 @@ function drawReferrals(){
  }
  if(previous)previous.addEventListener('click',()=>showStep(active-1));
  if(next)next.addEventListener('click',()=>showStep(active===steps.length-1?0:active+1));
- $$('[data-ref-scroll]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.refScroll)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})));
- $$('[data-ref-step-jump]').forEach(button=>button.addEventListener('click',()=>{showStep(Number(button.dataset.refStepJump));document.getElementById('referralJourney')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}));
+ $$('[data-ref-scroll]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.refScroll)?.scrollIntoView({behavior:document.documentElement.dataset.motion!=='full'?'auto':'smooth',block:'start'})));
+ $$('[data-ref-step-jump]').forEach(button=>button.addEventListener('click',()=>{showStep(Number(button.dataset.refStepJump));document.getElementById('referralJourney')?.scrollIntoView({behavior:document.documentElement.dataset.motion!=='full'?'auto':'smooth',block:'start'})}));
  showStep(0);
 }
 
@@ -186,7 +186,7 @@ function renderDecision(){
  }).join('');
 }
 $('#decisionSearch').addEventListener('input',renderDecision);
-$('#decisionSituations').addEventListener('click',e=>{const b=e.target.closest('[data-decision-situation]');if(!b)return;selectedDecisionSituation=b.dataset.decisionSituation;renderDecision();(!document.documentElement.classList.contains('dgo-active')&&$('#decisionResultsHeading').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}))});
+$('#decisionSituations').addEventListener('click',e=>{const b=e.target.closest('[data-decision-situation]');if(!b)return;selectedDecisionSituation=b.dataset.decisionSituation;renderDecision();(!document.documentElement.classList.contains('dgo-active')&&$('#decisionResultsHeading').scrollIntoView({behavior:document.documentElement.dataset.motion!=='full'?'instant':'smooth',block:'start'}))});
 $('#decisionReset').addEventListener('click',()=>{selectedDecisionSituation='';$('#decisionSearch').value='';renderDecision()});
 $('#decisionResultsHeading').addEventListener('click',e=>{if(e.target.closest('[data-decision-clear-selection]')){selectedDecisionSituation='';renderDecision()}else if(e.target.closest('[data-decision-clear-search]')){$('#decisionSearch').value='';renderDecision()}});
 $('#decisionCards').addEventListener('click',e=>{
@@ -311,7 +311,7 @@ function renderMap(){
   $('#serviceModalBody').addEventListener('click',e=>{const button=e.target.closest('[data-gia-referral]');if(!button)return;$('#serviceModal').close();if(window.MOHWGIA?.openReferral)window.MOHWGIA.openReferral(button.dataset.giaReferral);else alert('GIA is unavailable. Please reload this page.');});
   $('#serviceModalClose').addEventListener('click',()=>$('#serviceModal').close());
   $('#serviceModal').addEventListener('click',e=>{if(e.target===$('#serviceModal'))$('#serviceModal').close()});
-  $('#showAgencyContacts').addEventListener('click',()=>{mapFilter='Agency contacts';$$('[data-map-filter]').forEach(x=>x.classList.toggle('active',x.dataset.mapFilter==='Agency contacts'));renderMapResults();$('#serviceResults').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})});
+  $('#showAgencyContacts').addEventListener('click',()=>{mapFilter='Agency contacts';$$('[data-map-filter]').forEach(x=>x.classList.toggle('active',x.dataset.mapFilter==='Agency contacts'));renderMapResults();$('#serviceResults').scrollIntoView({behavior:document.documentElement.dataset.motion!=='full'?'instant':'smooth',block:'start'})});
   renderMapResults();
 }
 function selectParish(parish){
