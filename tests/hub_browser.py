@@ -116,7 +116,8 @@ async def exercise(browser, base, size, axe):
         await click(".ax-done")
         await click("#ae-home .ae-role-card:first-child")
         assert await loc("#ae-home h1").inner_text() == "What do you need help with?"
-        assert await page.locator("#ae-home .ae-need:visible").count() == 6
+        assert await page.locator("#ae-home .ae-need:visible").count() == 7
+        assert await page.get_by_role("button",name="I need legal help",exact=False).is_visible()
         assert await page.evaluate("sessionStorage.getItem('mohw-interface-role')") == "client"
         await scan("adaptive-citizen")
         await click(".ae-top .ae-urgent")
