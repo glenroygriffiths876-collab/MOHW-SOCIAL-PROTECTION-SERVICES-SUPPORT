@@ -671,7 +671,21 @@
       /^https:\/\//.test(r.sourceUrl) && r.reviewedOn<=today && r.expiresOn>=today)
       .map(r=>'<p><a href="tel:'+esc(r.number.replace(/[^0-9]/g,""))+'">'+esc(r.label)+' · '+esc(r.number)+'</a> '+linkTo(r.sourceUrl,"Published contact")+'</p>').join("");
   }
+  function viewAbuse(){
+    const emergency='<p><a href="tel:119">Police emergency · 119</a> <a href="https://jcf.gov.jm/contact/" target="_blank" rel="noopener noreferrer">Official contact</a></p>';
+    const hotline='<p><a href="tel:8765530372">National domestic violence helpline · 876-553-0372</a> (24 hours) <a href="https://mcges.gov.jm/index.php/gender/item/1210-third-government-shelter-for-women-completed" target="_blank" rel="noopener noreferrer">Official contact</a></p>';
+    const support='<p><a href="https://jcf.gov.jm/domestic-violence-intervention-centers/" target="_blank" rel="noopener noreferrer">Domestic Violence Intervention Centres</a> · <a href="https://moj.gov.jm/victim-services-division" target="_blank" rel="noopener noreferrer">Victim Services</a></p>';
+    const child=state.safetyChild?'<p>If a child may be at risk, contact the child protection authorities and follow safeguarding procedures.</p>'+contactRoutes(["child-report"]):"";
+    const medical=state.safetyMedical?'<p><strong>Seek urgent medical care</strong>, even if there are no visible injuries. Strangulation, head injuries and sexual assault can need time-sensitive care.</p>':'<p>If you are injured, seek medical attention as soon as it is safe.</p>';
+    const intro=roleIsProvider()?'<strong>This disclosure needs a safety-first response.</strong><p>Listen without judgement, assess immediate danger privately, follow your safeguarding procedures and offer confidential referral options. Do not confront the person causing harm.</p>':'<strong>I’m sorry this happened. You deserve to be safe.</strong><p>No one has the right to hurt you. Are you somewhere safe right now?</p>';
+    const next=state.safetyStep==="unsafe"?'<p><strong>Your immediate safety comes first.</strong> If you can safely move away from the person hurting you, go to a safe place or trusted person. If you are in immediate danger, call 119 if it is safe to do so. Do not confront them.</p>':state.safetyStep==="safe"?'<p><strong>I’m glad you have some safety right now.</strong> You can speak privately with a domestic violence support service about safety planning, counselling and possible shelter referrals. You do not have to decide everything today.</p>':state.safetyStep==="unsure"?'<p>If you are unsure whether it is safe, avoid confronting the person hurting you. Use a trusted person’s device or seek help privately if you can.</p>':'<p>If you are in immediate danger, call 119 if it is safe to do so. If you can safely move away, seek help from someone you trust.</p>';
+    return say(intro+next+medical+child)+
+      '<div class="gia2-urgent">'+emergency+hotline+support+'</div>'+
+      '<p class="gia2-muted">Use a safe device if someone may monitor your phone. Gia cannot call or notify anyone for you. Closing Gia clears this request from the chat, but does not erase device or browser activity.</p>'+
+      '<div class="gia2-actions">'+pill("safety:unsafe","I am not safe")+pill("safety:safe","I am safe for now")+pill("safety:unsure","I am not sure")+pill("safety:exit","Close privately")+'</div>';
+  }
   function viewUrgent(){
+    if(state.safetyKind==="abuse")return viewAbuse();
     return say("<strong>This may need urgent support.</strong><p>"+(roleIsProvider()?"Follow your facility’s emergency and safeguarding procedures before considering an ordinary referral.":"If someone is in immediate danger, seriously ill, being harmed or at risk of harm, contact emergency services and seek help from a trusted person nearby.")+" Do not delay for a directory search.</p>")+
       '<div class="gia2-urgent">'+contactRoutes(["emergency","child-report"])+'</div>'+
       "<p class=\"gia2-muted\">Use a safe device and private communication method if violence or abuse is involved.</p>"+
@@ -680,7 +694,7 @@
   function render(){
     const content=$("#gia2Content");
     if(!content)return;
-    const context=$("#gia2ContextMount");if(context)context.innerHTML=state.view==="home"?"":contextBar();
+    const context=$("#gia2ContextMount");if(context)context.innerHTML=["home","urgent"].includes(state.view)?"":contextBar();
     const names={home:"Here to help",results:"Suggested support",service:"Service details",documents:"Document guidance",refer:"Prepare a referral",follow:"Follow-up",urgent:"Urgent support",barrier:"Solve a referral problem",roadmap:"Plan next steps"};
     $("#gia2Step").textContent=names[state.view]||"Here to help";
     content.innerHTML=state.view==="home"?viewHome():state.view==="results"?viewResults():state.view==="service"?viewService():
@@ -731,6 +745,26 @@
       render();
     }catch{/* Local results remain available if the worker is offline or returns prose. */}
   }
+  // Safety disclosures are recognised locally before directory matching or cloud ranking.
+  function abuseDisclosure(question){
+    const q=normal(question);
+    const person="(?:my |her |his |their |mi )?(?:husband|wife|partner|boyfriend|girlfriend|ex(?: partner| husband| wife)?|spouse|man|woman|father|mother|stepfather|stepmother|dad|mum|mom|parent|uncle|aunt|brother|sister|caregiver|relative|baby father|baby mother|babydaddy|babymama|bwoyfriend|boy fren|gyal fren|man friend)";
+    const harm="(?:hit|hits|hitting|beat|beats|beating|beaten|slap|slaps|slapped|slapping|punch|punches|punched|punching|kick|kicks|kicked|kicking|choke|chokes|choked|choking|strangle|strangles|strangled|strangling|attack|attacks|attacked|attacking|hurt|hurts|hurting|abus(?:e|es|ed|ing)|assault(?:s|ed|ing)?|box|box(?:es|ed|ing)|lick|licks|licked|licking|threaten(?:s|ed|ing)?|rape(?:s|d)?|raping|force(?:s|d)?|forcing)";
+    const target="(?:me|mi|her|him|us|them|the child|my child|my children|our children)";
+    return new RegExp("\\b"+person+"\\b.{0,65}\\b"+harm+"\\b.{0,35}\\b"+target+"\\b","i").test(q)
+      || /\b(?:he|she|dem|him|har|im)\b.{0,35}\b(?:hit|hits|hitting|beat|beats|beating|slap|slapped|punch|punched|kick|kicked|choke|choked|strangle|strangled|attack|attacked|hurt|hurts|abuse|abused|rape|raped|box|boxed|lick|licked)\b.{0,25}\b(?:me|mi|her|him|us|them)\b/i.test(q)
+      || /\b(?:domestic violence|intimate partner violence|gender based violence|sexual assault|sexual abuse|child abuse|elder abuse|abusive relationship|abusive partner|being abused|being beaten|being hit|was assaulted|was raped|got raped|forced me to have sex|forced to have sex|forced me into sex|sex without my consent|touch(?:ed|es|ing) me inappropriately|afraid of my partner|scared of my husband|scared to go home|not safe at home|unsafe at home|controls all my money|won t let me leave|won t let me go out|threatened to hurt me|threatens to hurt me|put his hands on me|put her hands on me|laid hands on me|lick mi|box mi|beat mi)\b/i.test(q)
+      || /\b(?:my child|my daughter|my son|the child|my mother|my father|my sister|my brother|my friend)\b.{0,50}\b(?:was|is being|has been|gets|got)\b.{0,25}\b(?:hit|beaten|slapped|punched|kicked|abused|assaulted|raped|molested|threatened)\b/i.test(q);
+  }
+  function safetyStart(question){
+    const q=normal(question);
+    const child=/\b(?:child abuse|my child|my children|my daughter|my son|the child|a child)\b/.test(q);
+    const medical=/\b(?:chok(?:e|ed|ing)|strangl(?:e|ed|ing)|head injury|hit my head|hit me in the head|rape|raped|sexual assault|forced me to have sex|forced to have sex)\b/.test(q);
+    cloudConsent=false;
+    Object.assign(state,{question:"",originalQuestion:"",selected:null,results:[],topicIds:[],destination:"",phone:"",customDocs:"",documentNotes:"",mapsProvided:"",localOfficeUsed:"",ready:new Set(),consent:false,safetyKind:"abuse",safetyChild:child,safetyMedical:medical,safetyStep:"initial"});
+    message("");
+    show("urgent");
+  }
   function urgent(question){
     const text=question.replace(/(?:not|no longer) (?:suicidal|in immediate danger|being attacked)\b/ig,"");
     return DANGER.test(text)||/can(?:not|'t) breathe|choking|bleeding (?:badly|heavily)|won.t wake up|collapsed and|house is on fire|threaten(?:s|ing|ed) to (?:kill|shoot|stab)|(?:hitting|beating|attacking) (?:me|her|him|us|a child) (?:now|right now)|holding (?:a |me at )?(?:knife|gun)(?:point)?|locked (?:me|her|us) (?:in|inside)|trying to kill|took (?:all|a bottle of) (?:my |the )?(?:pills|tablets)/i.test(text);
@@ -741,7 +775,8 @@
     aiEpoch++;
     const lower=normal(question);
     // Urgent-safety routing always takes priority over programme lookup.
-    if(urgent(question)){state.question="";show("urgent");return;}
+    if(abuseDisclosure(question)){safetyStart(question);return;}
+    if(urgent(question)){state.question="";state.originalQuestion="";state.safetyKind="";show("urgent");return;}
     if(/\b(?:medicaid|snap benefits|section 8|universal credit|food stamps|canada child benefit)\b/i.test(question)){
       state.selected=null;state.results=[];state.topicIds=[];state.question="";show("results");
       message("Gia covers Jamaica. Tell me the need and your Jamaican parish so I can look for a local starting point.");return;
@@ -890,9 +925,10 @@
   }
   function act(action){
     preserveInputs();
+    if(action.startsWith("safety:")){const step=action.slice(7);if(step==="exit"){ $("#gia2Dialog").close();return;}if(["safe","unsafe","unsure"].includes(step)){state.safetyStep=step;show("urgent");}return;}
     if(action==="start"){
       aiEpoch++;
-      Object.assign(state,{view:"home",question:"",tone:"",topicIds:[],results:[],page:0,selected:null,parish:state.parish,destination:"",mapsProvided:"",phone:"",ready:new Set(),consent:false,outcome:"",next:"",followDate:"",sessionRef:"",customDocs:"",focusTopic:"",originalQuestion:"",barrier:"",recipientMode:"client",localOfficeUsed:""});
+      Object.assign(state,{safetyKind:"",safetyStep:"",safetyChild:false,safetyMedical:false,view:"home",question:"",tone:"",topicIds:[],results:[],page:0,selected:null,parish:state.parish,destination:"",mapsProvided:"",phone:"",ready:new Set(),consent:false,outcome:"",next:"",followDate:"",sessionRef:"",customDocs:"",focusTopic:"",originalQuestion:"",barrier:"",recipientMode:"client",localOfficeUsed:""});
       show("home");return;
     }
     if(action==="ask"){state.question="";show("home");$("#gia2Question")?.focus();return;}
