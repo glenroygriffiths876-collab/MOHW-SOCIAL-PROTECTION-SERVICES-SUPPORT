@@ -66,6 +66,16 @@ for(const statement of ["I feel like hurting myself","I am going to hurt myself"
  gia.act("start");gia.handleAsk(statement);
  test("Urgent safety: "+statement,()=>gia.state.view==="urgent"&&content.innerHTML.includes("Do not delay"));
 }
+for(const statement of ["my husband hit me","my wife slapped me","my boyfriend punched me last night","mi man lick mi","he choked me","my daughter was sexually abused","I was raped","my partner controls all my money","my husband won't let me leave"]){
+ gia.act("start");gia.handleAsk(statement);
+ test("Abuse safety routing: "+statement,()=>gia.state.view==="urgent"&&gia.state.safetyKind==="abuse"&&content.innerHTML.includes("119")&&content.innerHTML.includes("876-553-0372")&&gia.state.question===""&&gia.state.originalQuestion==="");
+}
+gia.act("safety:unsafe");
+test("Unsafe response prioritises emergency action",()=>content.innerHTML.includes("Your immediate safety comes first"));
+gia.act("safety:safe");
+test("Safe response offers safety planning",()=>content.innerHTML.includes("safety planning"));
+gia.act("start");gia.handleAsk("I need help with my electricity bill");
+test("Ordinary request is not abuse",()=>gia.state.view!=="urgent"&&gia.state.safetyKind==="");
 test("Google Maps URLs validated",()=>gia.validMapsLink("https://maps.app.goo.gl/abc")&&gia.validMapsLink("https://www.google.com/maps/place/Lucea"));
 test("Spoofed Maps URL rejected",()=>!gia.validMapsLink("https://google.evil/maps")&&!gia.validMapsLink("http://maps.app.goo.gl/abc"));
 gia.act("start");
