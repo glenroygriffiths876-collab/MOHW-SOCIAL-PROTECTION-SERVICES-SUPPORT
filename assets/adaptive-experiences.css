@@ -44,3 +44,31 @@ html body :is(#ae-home,.ae-top,#ae-emergency) :is(.ae-button,.ae-small,.ae-secon
 html.p2-contrast body :is(#ae-home,.ae-top,#ae-emergency) button,html.p2-contrast body #ae-home .ae-card-arrow{background:#fff!important;color:#000!important;border:2px solid #000!important}
 @media(prefers-reduced-motion:reduce){html body :is(#ae-home,.ae-top,#ae-emergency) button{transition:none!important;transform:none!important}}
 html.p2-motion body :is(#ae-home,.ae-top,#ae-emergency) button{transition:none!important;transform:none!important}
+
+/* Editorial flagship experience */
+html body #ae-home{background:#fff;border:0;border-radius:28px;padding:clamp(16px,4vw,48px);box-shadow:0 18px 60px #14234b12}
+#ae-home .ae-intro{background:linear-gradient(145deg,#111d3c,#173c51)!important;color:#fff;border:0!important;border-radius:24px!important;padding:clamp(16px,3vw,28px)!important;box-shadow:0 14px 36px #14234b26;overflow:hidden}
+#ae-home .ae-intro h2{color:#fff;font-size:clamp(1.4rem,4vw,2.4rem);letter-spacing:-.035em;margin:0 0 16px;line-height:1.15}
+#ae-home .ae-intro video{border-radius:16px!important}
+#ae-home .ae-intro .ae-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#ae-home .ae-intro .ae-button{background:#f4cf72;color:#172745;border:0}
+#ae-home .ae-intro .ae-secondary{background:transparent;color:#fff;border:1px solid #ffffff70}
+#ae-home .ae-eyebrow{letter-spacing:.14em;font-size:.7rem;margin:28px 0 12px}
+#ae-home h1{font-size:clamp(2rem,5.5vw,3.7rem);letter-spacing:-.045em;max-width:20ch;line-height:1.06}
+#ae-home .ae-lead{max-width:48ch;line-height:1.55}
+#ae-home .ae-grid:has(.ae-role-card){gap:14px;margin:24px 0}
+#ae-home .ae-grid .ae-role-card{position:relative;isolation:isolate;overflow:hidden;min-height:300px;padding:0!important;border:0;border-radius:24px;background:#103e49;color:white;box-shadow:0 12px 28px #14234b20;gap:0}
+#ae-home .ae-grid .ae-role-card:nth-child(2){background:#172b53}
+#ae-home .ae-role-card img{aspect-ratio:4/3;width:100%;border-radius:0;object-fit:cover}
+#ae-home .ae-grid .ae-role-card strong{font-size:clamp(1.25rem,3.5vw,2rem);line-height:1.12;padding:18px 16px 8px;color:#fff}
+#ae-home .ae-grid .ae-role-card span:not(.ae-card-arrow){padding:0 16px 18px;color:#e5edf4;font-size:1rem;line-height:1.4}
+#ae-home .ae-grid .ae-role-card .ae-card-arrow{width:auto;margin:auto 14px 14px;padding:12px;background:#ffffff16;border:1px solid #ffffff50;border-radius:14px;color:#fff!important}
+#ae-home .ae-grid .ae-role-card:nth-child(2) .ae-card-arrow{background:#ffffff16}
+#ae-home>.ae-secondary{background:#f4f6f9;border:0;box-shadow:none}
+#ae-home .ae-foot{border-top:1px solid #e0e7ef;padding-top:16px;color:#53627b}
+#ae-home .ae-grid .ae-need,#ae-home .ae-grid .ae-task{border:1px solid #dbe4ee;border-radius:20px;box-shadow:0 6px 18px #14234b0c;padding:20px;min-height:150px}
+@media(max-width:520px){html body #ae-home{padding:16px;border-radius:22px}#ae-home .ae-grid:has(.ae-role-card){grid-template-columns:1fr;gap:14px}#ae-home .ae-grid .ae-role-card{display:grid;grid-template-columns:38% 1fr;grid-template-rows:auto 1fr auto;min-height:168px;align-items:start}#ae-home .ae-role-card img{grid-row:1/4;height:100%;aspect-ratio:auto}#ae-home .ae-grid .ae-role-card strong{padding:16px 14px 5px}#ae-home .ae-grid .ae-role-card span:not(.ae-card-arrow){padding:0 14px 8px}#ae-home .ae-grid .ae-role-card .ae-card-arrow{margin:0 12px 12px;padding:9px}#ae-home .ae-intro .ae-actions{grid-template-columns:1fr}}
+html.p2-contrast body #ae-home :is(.ae-intro,.ae-role-card,.ae-card-arrow){background:#fff!important;color:#000!important;border:2px solid #000!important}
+html.p2-contrast body #ae-home :is(.ae-intro,.ae-role-card) :is(h2,strong,span,button){color:#000!important;background:#fff!important}
+html.p2-xlarge body #ae-home .ae-grid .ae-role-card{display:flex}
+html.p2-xlarge body #ae-home .ae-role-card img{height:auto;aspect-ratio:16/9}
