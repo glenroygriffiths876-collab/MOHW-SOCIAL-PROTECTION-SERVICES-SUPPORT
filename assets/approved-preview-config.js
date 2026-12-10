@@ -1,2 +1,2 @@
-/* Preview routes and QR/share never direct users to production. */
-window.MOHW_CONFIG={...(window.MOHW_CONFIG||{}),canonicalUrl:new URL('./',location.href).href};
+/* All share and QR actions use the approved public hub address, even in previews. */
+window.MOHW_CONFIG={...(window.MOHW_CONFIG||{}),canonicalUrl:"https://socialsupport.beginningconcepts.org/"};
