@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-referrals-20261210b";
+const CACHE="mohw-social-support-review-20261210";
 const shell=[
   "./",
   "index.html",
@@ -9,6 +9,7 @@ const shell=[
   "data/service-locations.json",
   "data/referral-offices.json",
   "assets/app-icon.svg",
+  "assets/social-support-qr.svg",
   "assets/mohw-official-logo.png",
   "assets/gia-avatar.jpg",
   "assets/about-community.webp",
@@ -31,11 +32,11 @@ const shell=[
   "assets/deaf-access-preview.css?v=isolated-modal-11",
   "assets/adaptive-experiences.css?v=20261205-flagship2",
   "assets/phase2-config.js?v=2-custom-domain",
-  "assets/approved-preview-config.js?v=1",
-  "assets/phase2.js?v=hub-1",
+  "assets/approved-preview-config.js?v=canonical-20261210",
+  "assets/phase2.js?v=review-20261210",
   "assets/accessibility-premium.js?v=hub-1",
   "assets/app.js?v=legal-20261205",
-  "assets/guide-tools.js?v=business-feedback-credit-7",
+  "assets/guide-tools.js?v=canonical-qr-20261210",
   "assets/gia-next.js?v=unified-20261205",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
@@ -44,9 +45,9 @@ const shell=[
   "assets/referral-generator-preview.js?v=parish-referrals-20261210b",
   "assets/referral-documents-enhanced.js?v=parish-referrals-20261210b",
   "assets/deaf-access-preview.js?v=compact-support-12",
-  "assets/adaptive-experiences.js?v=legal-20261205",
+  "assets/adaptive-experiences.js?v=worker-journey-20261210c",
   "assets/hub.css?v=locator-blue-1",
-  "assets/hub-shell.js?v=1"
+  "assets/hub-shell.js?v=access-20261210"
 ];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
