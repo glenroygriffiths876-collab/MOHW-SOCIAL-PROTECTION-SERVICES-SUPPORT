@@ -172,8 +172,16 @@
     form.prepend(controls);
     const parish=el('parish');
     controls.firstElementChild.prepend(parish.closest('label'));
-    const location=el('location');
-    controls.querySelector('#refgen-directory-note').after(el('agency').closest('label'),location.closest('label'));
+    const oldLocation=el('location');
+    const location=document.createElement('textarea');
+    location.name=oldLocation.name;location.required=oldLocation.required;location.maxLength=650;location.rows=3;
+    location.placeholder='Receiving office and public intake telephone';oldLocation.replaceWith(location);
+    const contactActions=document.createElement('div');contactActions.className='refgen-contact-actions full';contactActions.setAttribute('aria-label','Public intake contact actions');
+    const contactStyle=document.createElement('style');contactStyle.textContent='.refgen-contact-actions{display:flex;flex-wrap:wrap;gap:8px;min-width:0}.refgen-contact-actions:empty{display:none}.refgen-contact-actions a{display:inline-flex;align-items:center;min-height:44px;border:1px solid #abc4df;border-radius:10px;padding:9px 12px;background:white;color:#164e82;text-decoration:underline;font-weight:700;overflow-wrap:anywhere}.refgen #refgen-form textarea[name=location]{min-height:96px;height:auto;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}.refgen #refgen-form textarea[name=bring],.refgen #refgen-form textarea[name=instructions]{line-height:1.5;min-height:108px}.refgen #refgen-form .refgen-contact-actions a:focus-visible{outline:3px solid #a66b00;outline-offset:3px}';
+    document.head.append(contactStyle);
+    const contactLink=(label,url)=>{const a=document.createElement('a');a.textContent=label;a.href=url;if(url.startsWith('https:')){a.target='_blank';a.rel='noopener noreferrer'}contactActions.append(a)};
+    
+    controls.querySelector('#refgen-directory-note').after(el('agency').closest('label'),location.closest('label'),contactActions);
     const extra=document.createElement('div');extra.className='refgen-grid refgen-extra';
     extra.innerHTML=`<label class="full">Client summary / what was discussed<textarea name="discussed" maxlength="800"></textarea></label>
       <label class="full">Next step<textarea name="nextstep" maxlength="600"></textarea></label>
@@ -195,6 +203,7 @@
         if(o)return {...o,name:'MLSS '+parish.value+' Parish Office',phone:parish.value==='St. James'?'876-971-4193':o.phone};
       }
       if(/\bCPFSA\b/.test(meta.agency))return local.find(o=>o.kind==='CPFSA');
+      if(name==='NCDA Drug Counselling')return local.find(o=>o.kind==='ncdaClinic');
       if(/^Victim Services (Branch|Unit)/.test(name))return local.find(o=>o.kind==='Victim Services');
       if(/^(?:NHF(?: |$)|JADEP$)/.test(name))return local.find(o=>o.kind==='nhfCard');
       if(/\bRADA\b/.test(meta.agency))return local.find(o=>o.kind==='RADA');
@@ -220,22 +229,26 @@
       const contact=[claim('phone'),claim('email')].filter(Boolean).join(' · ');
       const agencyNames=[record?.agency,...(record?.contactAgencies||[])].filter(Boolean);
       const directoryContact=contacts.find(c=>agencyNames.some(n=>c.agency===n || c.agency.endsWith('('+n+')')));
-      const remote=contact || claim('forms') || directoryContact?.details;
+      const remote=contact || directoryContact?.details || claim('forms');
       const enquiry=record && !office && remote;
       const followup=record && !office && !remote;
       el('officerPhone').required=Boolean(followup);
       el('officerPhone').placeholder=followup?'Callback number for the client':'Optional';
       el('agency').value=record?(claim('agency')||record.agency||name):'';
-      location.value=office?[office.name,office.address,office.phone].filter(Boolean).join(' · '):enquiry?'Provider contact for a '+parish.value+' enquiry: '+remote:followup?'Receiving office for '+parish.value+' awaits confirmation.':'';
-      el('instructions').value=claim('referral')||claim('application');
-      el('bring').value=claim('documents');
+      location.value=office?[office.name,office.address,office.phone].filter(Boolean).join('\n'):enquiry?'Central intake — '+parish.value+' enquiry\n'+remote:followup?'Receiving office for '+parish.value+' awaits confirmation.':'';
+      el('instructions').value=claim('referral')||claim('application')||(record?(office?'Call the published local contact to confirm that '+name+' is currently offered, how to arrange intake and whether a referral or appointment is needed.':enquiry?'Contact the provider to identify the receiving service for '+parish.value+'. Confirm intake, documents and appointment before travelling.':'Referring officer: confirm the receiving service and intake arrangements for '+parish.value+' before travel.'):'');
+      el('bring').value=claim('documents')||(record?'No document list is verified for this service. Ask the receiving provider what, if anything, is required before attending.':'');
       el('nextstep').value=office?'Contact '+office.name+' about '+name+' before travelling. Confirm intake, documents and appointment arrangements.':enquiry?'Ask '+el('agency').value+' how to access '+name+' from '+parish.value+'. Confirm local intake before travelling.':followup?'Call your referring officer at the number below. Ask which office handles '+name+' for '+parish.value+' and what you need before travelling.':'';
-      const query=office && [office.name,office.address,parish.value,'Jamaica'].filter(Boolean).join(', ');
+      const query=office && office.address && [office.name,office.address,parish.value,'Jamaica'].filter(Boolean).join(', ');
       el('maplink').value=query?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query):'';
       el('maplink').setCustomValidity('');
       officeSource=office?.sourceUrl || (enquiry && !contact && !claim('forms') && directoryContact?.officialUrl) || '';
       source=(claims.find(c=>['existence','scope'].includes(c.field))||claims[0])?.sourceUrl||'';
-      note.textContent=!parish.value?'Select the client’s parish first.':office?'Published office for '+parish.value+'. Confirm intake before travel.':enquiry?'The provider publishes a central contact. Use it to confirm the receiving service for '+parish.value+'.':record?'Local intake for '+parish.value+' needs confirmation. Add a confirmed contact here, or share the follow-up instructions with the client.':'Choose a programme or enter a confirmed receiving organisation for '+parish.value+'.';
+      contactActions.replaceChildren();
+      if(office?.phone||remote){const numbers=(office?.phone||remote).match(/(?:\+?1[- ]?)?876[- .]\d{3}[- .]\d{4}/g)||[];for(const number of [...new Set(numbers)])contactLink('Call '+number,'tel:'+number.replace(/[^0-9+]/g,''));}
+      if(query)contactLink('Find location on Google Maps',el('maplink').value);
+      if(safeUrl(officeSource||source))contactLink('Official source',officeSource||source);
+      note.textContent=!parish.value?'Select the client’s parish first.':office?(office.kind==='ncdaClinic'?'NCDA publishes this community clinic in '+parish.value+'. Call to confirm current drug counselling intake before travel.':'Published office for '+parish.value+'. Confirm intake before travel.'):enquiry?'The provider publishes a central contact. Use it to confirm the receiving service for '+parish.value+'.':record?'Local intake for '+parish.value+' needs confirmation. Add a confirmed contact here, or share the follow-up instructions with the client.':'Choose a programme or enter a confirmed receiving organisation for '+parish.value+'.';
       if(record && !office && source){const a=document.createElement('a');a.href=source;a.target='_blank';a.rel='noopener noreferrer';a.textContent=' Open provider listing';note.append(a);}
     }
     function refreshProgrammes(){
@@ -258,7 +271,7 @@
       refreshProgrammes();parish.focus();
     });
     location.addEventListener('input',()=>{
-      el('maplink').value='';el('maplink').setCustomValidity('');officeSource='';el('officerPhone').required=false;
+      el('maplink').value='';el('maplink').setCustomValidity('');officeSource='';el('officerPhone').required=false;contactActions.replaceChildren();
       el('nextstep').value='Confirm the receiving contact, documents and any appointment before travelling.';
     });
     el('maplink').addEventListener('input',()=>{
