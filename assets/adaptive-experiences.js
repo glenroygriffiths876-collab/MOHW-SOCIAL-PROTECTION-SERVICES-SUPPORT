@@ -96,8 +96,9 @@ function workerStyle(){
  .wj-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;padding:0;margin:14px 0;gap:12px}.wj-steps li{position:relative;min-width:0}.wj-steps li:not(:last-child):after{content:'';position:absolute;top:50%;right:-10px;width:6px;height:6px;border-right:2px solid #54799e;border-top:2px solid #54799e;transform:rotate(45deg)}
  .wj-steps button{width:100%;height:100%;min-height:64px;padding:8px 5px;border:1px solid #a7bfd7;border-radius:11px;background:white;color:#1a4269;font:700 .78rem/1.25 system-ui;overflow-wrap:anywhere;text-align:center}.wj-steps button strong{display:block;font-size:1rem;margin-bottom:4px}.wj-steps button[aria-current=step]{background:#174e82;color:white;border-color:#174e82}.wj-steps button[data-done=true]:not([aria-current=step]){background:#e2edf8}.wj-steps button:disabled{opacity:1;cursor:default}
  .wj-context{font-weight:700;overflow-wrap:anywhere}.wj-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}.wj-controls button,.wj-panel select{font:650 1rem/1.35 system-ui;min-height:46px;border:1px solid #2c5d91;border-radius:10px;padding:10px 15px}.wj-controls button{background:#174e82;color:white;cursor:pointer}.wj-controls button.wj-secondary{background:#fff;color:#174e82}.wj-controls button:disabled{opacity:.6;cursor:not-allowed}.wj-panel label{display:block;font-weight:700;margin:10px 0}.wj-panel select{display:block;width:100%;max-width:360px;background:white;color:#173657;margin-top:5px}.wj-panel button:focus-visible,.wj-panel select:focus-visible{outline:3px solid #925900;outline-offset:3px}
- .wj-shortcuts{margin:18px 0}.wj-shortcuts summary{cursor:pointer;font-weight:700;padding:12px 0}.wj-shortcuts .ae-grid{margin-top:10px}
+ .wj-panel[hidden]{display:none!important}.wj-shortcuts{margin:18px 0}.wj-shortcuts summary{cursor:pointer;font-weight:700;padding:12px 0}.wj-shortcuts .ae-grid{margin-top:10px}
  @media(max-width:600px){.wj-steps{grid-template-columns:1fr;gap:13px}.wj-steps button{text-align:left;min-height:44px;padding:10px 12px}.wj-steps button strong{display:inline;margin-right:8px}.wj-steps li:not(:last-child):after{top:auto;bottom:-10px;left:24px;right:auto;transform:rotate(135deg)}.wj-controls button{flex:1 1 100%}}
+ @media(max-width:600px){.wj-panel:not(#wj-home) .wj-steps{display:flex;overflow-x:auto;gap:9px;padding-bottom:6px;scrollbar-width:thin}.wj-panel:not(#wj-home) .wj-steps li{flex:0 0 104px}.wj-panel:not(#wj-home) .wj-steps button{min-height:64px;text-align:center;padding:6px;font-size:.72rem}.wj-panel:not(#wj-home) .wj-steps button strong{display:block;margin:0 0 3px}.wj-panel:not(#wj-home) .wj-steps li:after{display:none}}
  @media(forced-colors:active){.wj-panel,.wj-steps button{border:2px solid CanvasText}}
  @media print{.wj-panel,.wj-shortcuts{display:none!important}}
  `;
@@ -168,6 +169,7 @@ function workerPaintInner(panel,id){
   row.append(wjButton('Back: support pathway',()=>workerGo(1),true));
   const next=wjButton('Next: prepare referral',()=>{workerSetStep(3);workerGo(3)});next.disabled=!journey.service;row.append(next);
  }else if(id==='referrals'){
+  if(journey.highest<3||!journey.service){append('p','Continue the guided journey before preparing this referral, or use the form below independently.',panel);row.append(wjButton('Resume guided journey',()=>workerGo(Math.min(journey.highest,2))),wjButton('Worker home',()=>nav('about'),true));return}
   const shown=$('#refgen-preview')&&!$('#refgen-preview').hidden;
   append('p',shown?'Review the referral and client summary. Use the existing download or WhatsApp controls. Sharing does not confirm receipt or acceptance. Agree a follow-up date with the client.':'The selected parish and programme are carried into the form. Confirm the receiving office, documents and instructions; then preview the referral.',panel);
   row.append(wjButton('Back: parish offices',()=>workerGo(2),true));
@@ -179,7 +181,7 @@ function workerPaintInner(panel,id){
 function workerRefresh(){
  const homePanel=$('#wj-home');if(homePanel&&role==='provider')paintWorkerHome(homePanel);
  for(const id of ['decision','services','referrals']){
-  const view=$('#view-'+id);if(!view)continue;
+  const view=$(id==='decision'?'#cr-decision':id==='services'?'#cr-services':'#refgen');if(!view)continue;
   let panel=workerPanels.get(id);if(!panel||!panel.isConnected){panel=document.createElement('section');panel.className='wj-panel';panel.id='wj-'+id;panel.hidden=true;view.prepend(panel);workerPanels.set(id,panel)}
   workerPaintInner(panel,id);
  }
@@ -188,7 +190,9 @@ let workerQueued=false;
 function workerQueue(){if(workerQueued)return;workerQueued=true;queueMicrotask(()=>{workerQueued=false;if(role!=='provider'||!journey.active)return;workerApplyParish();const active=$('.view.active')?.id;const stage=Number($('#cr-decision [aria-current=step][data-dc-stage]')?.dataset.dcStage||1);
  if(active==='view-decision'){journey.step=stage===1?0:1;journey.highest=Math.max(journey.highest,journey.step)}
  if(active==='view-services'&&journey.service){journey.step=2;journey.highest=Math.max(journey.highest,2)}
- if(active==='view-referrals'&&journey.highest>=3){journey.step=$('#refgen-preview')&&!$('#refgen-preview').hidden?4:3;journey.highest=Math.max(journey.highest,journey.step)}
+ if(active==='view-referrals'&&journey.highest>=3&&journey.service){
+ const form=$('#refgen-form');const key=journey.parish+'|'+journey.service;if(form&&journey.applied!==key){form.dispatchEvent(new CustomEvent('referral-service',{detail:{name:journey.service,parish:journey.parish}}));journey.applied=key}
+ journey.step=$('#refgen-preview')&&!$('#refgen-preview').hidden?4:3;journey.highest=Math.max(journey.highest,journey.step)}
  workerRefresh();})}
 function workerWire(){
  workerStyle();
