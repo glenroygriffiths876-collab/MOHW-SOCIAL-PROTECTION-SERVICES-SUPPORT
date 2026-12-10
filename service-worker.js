@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-unified-20261205";
+const CACHE="mohw-social-support-referrals-20261210";
 const shell=[
   "./",
   "index.html",
@@ -7,6 +7,7 @@ const shell=[
   "manifest.webmanifest",
   "data/guide-content.json",
   "data/service-locations.json",
+  "data/referral-offices.json",
   "assets/app-icon.svg",
   "assets/mohw-official-logo.png",
   "assets/gia-avatar.jpg",
@@ -39,9 +40,9 @@ const shell=[
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
   "assets/approved-design.js?v=legal-20261205",
-  "assets/clean-interiors.js?v=hub-3",
-  "assets/referral-generator-preview.js?v=draft-form-5",
-  "assets/referral-documents-enhanced.js?v=audited-referral-9",
+  "assets/clean-interiors.js?v=parish-referrals-20261210",
+  "assets/referral-generator-preview.js?v=parish-referrals-20261210",
+  "assets/referral-documents-enhanced.js?v=parish-referrals-20261210",
   "assets/deaf-access-preview.js?v=compact-support-12",
   "assets/adaptive-experiences.js?v=legal-20261205",
   "assets/hub.css?v=locator-blue-1",

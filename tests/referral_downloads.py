@@ -30,6 +30,8 @@ def exercise(page, base, width, folder):
     form = page.locator("#refgen-form")
     form.wait_for(state="visible",timeout=8000)
     # Exercise the same directory lookup and client-side form used on the live Hub.
+    assert page.locator('#refgen-programme').is_disabled()
+    form.locator('[name=parish]').select_option('St. James')
     page.locator('#refgen-programme option[value="PATH"]').wait_for(state='attached')
     options = page.locator('#refgen-programme option').all_text_contents()
     assert 'JCPD Economic Empowerment Grant' not in options
@@ -38,17 +40,24 @@ def exercise(page, base, width, folder):
     assert 'family head' in form.locator('[name=bring]').input_value().lower()
     assert 'mlss' in form.locator('[name=agency]').input_value().lower()
     for kind in ["referral","summary"]:
-        page.locator(f'[data-refgen-mode="{kind}"]').click()
+        form.locator('[name=parish]').select_option('St. James')
+        page.locator('#refgen-programme').select_option('PATH')
+        assert '4 Sam Sharpe Square' in form.locator('[name=location]').input_value()
         for name,value in {"client":"FictionalQAmarker","agency":"Example Intake",
                            "officer":"Example Worker","organisation":"Training Unit",
                            "officerPhone":"000-000-0000","discussed":"Practice discussion",
                            "nextstep":"Practice follow-up","bring":"Example checklist"}.items():
             form.locator(f'[name="{name}"]').fill(value)
-        if kind == "referral":
-            form.locator('[name=reason]').fill("Practice request")
-        form.locator('[name=parish]').select_option("Hanover")
+        form.locator('[name=reason]').fill("Practice request")
+
         form.locator('[name=fiction]').check()
         form.locator('button[type=submit]').click()
+        if kind=='summary':
+            page.locator('#refgen-summary').click()
+        page.evaluate("window.open = url => {window.testShare = url}")
+        page.locator('#refgen-share').click()
+        assert page.evaluate("new URL(window.testShare).searchParams.get('text')") == page.locator('#refgen-text').inner_text()
+        assert '876-971-4193' in page.locator('#refgen-text').inner_text()
         for fmt,button in [('pdf','pdf'),('docx','word')]:
             with page.expect_download(timeout=15000) as event:
                 page.locator('#refgen-'+button).click()

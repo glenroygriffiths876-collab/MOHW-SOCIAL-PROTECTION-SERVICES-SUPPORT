@@ -43,18 +43,24 @@
     );
   }
   function fields(d) {
-    return [
+    const rows=[
       ['Client', d.client], ['Parish', d.parish], ['Date of referral', d.referralDate],
       ['Programme or service', d.programme], ['Support area', d.category],
       ['Receiving organisation', d.agency], ['Public intake contact or office', d.location],
-      ['Official source', d.source], ['Referral instructions', d.instructions],
+      ['Office listing', d.officeSource], ['Official source', d.source], ['Referral instructions', d.instructions],
       ['Documents to bring', d.bring], ['Public office directions', d.maplink],
-      ['Reason for referral', d.kind === 'referral' && d.reason],
+      ['Reason for referral', d.reason],
       ['What we discussed', d.discussed], ['Next step', d.nextstep], ['Appointment', d.appointment],
       ['Communication preference', d.communicationPreference], ['Accessibility arrangements', d.communicationSupport],
       ['Assistance requested', d.support], ['Referring officer', d.officer],
       ['Referring organisation', d.organisation], ['Officer telephone', d.officerPhone]
     ].filter(([,v]) => typeof v === 'string' && v.trim());
+    if(d.kind==='summary'){
+      const first=['Client','Programme or service','Parish','Next step','Public intake contact or office','Public office directions','Documents to bring','Appointment','What we discussed'];
+      const rank=label=>first.includes(label)?first.indexOf(label):first.length;
+      rows.sort(([a],[b])=>rank(a)-rank(b));
+    }
+    return rows;
   }
   function save(blob, d, extension) {
     const a = document.createElement('a');
@@ -91,7 +97,7 @@
       room(17); pdf.setFont('helvetica','bold');pdf.setFontSize(9);pdf.setTextColor(27,73,122);
       pdf.text(label.toUpperCase(),left,y);y+=6;
       pdf.setFont('helvetica','normal');pdf.setFontSize(10);pdf.setTextColor(24,42,66);
-      const url=['Official source','Public office directions'].includes(label) && safeUrl(value);
+      const url=['Official source','Office listing','Public office directions'].includes(label) && safeUrl(value);
       for (const line of pdf.splitTextToSize(value,width)) {
         room(5);pdf.text(line,left,y);if(url)pdf.link(left,y-4,Math.min(width,pdf.getTextWidth(line)),5,{url});y+=5;
       }
@@ -120,7 +126,7 @@
     ];
     for(const [label,value] of fields(d)){
       children.push(para([run(label,{bold:true,color:'1B497A'})],{keepNext:true}));
-      if(['Official source','Public office directions'].includes(label) && safeUrl(value))
+      if(['Official source','Office listing','Public office directions'].includes(label) && safeUrl(value))
         children.push(para([link(value,value)]));
       else for(const line of value.split(/\r?\n/))children.push(para([run(line)]));
     }
@@ -145,9 +151,10 @@
       <label class="full">Referral instructions<textarea name="instructions" maxlength="850" placeholder="Include confirmed intake steps"></textarea></label>
     </div>`;
     form.prepend(controls);
-    const mode=document.createElement('div');mode.className='refgen-modes';
-    mode.innerHTML='<button type="button" data-refgen-mode="referral">Referral document</button><button type="button" data-refgen-mode="summary">Client visit summary</button>';
-    form.before(mode);
+    const parish=el('parish');
+    controls.firstElementChild.prepend(parish.closest('label'));
+    const location=el('location');
+    controls.querySelector('#refgen-directory-note').after(el('agency').closest('label'),location.closest('label'));
     const extra=document.createElement('div');extra.className='refgen-grid refgen-extra';
     extra.innerHTML=`<label class="full">Client summary / what was discussed<textarea name="discussed" maxlength="800"></textarea></label>
       <label class="full">Next step<textarea name="nextstep" maxlength="600"></textarea></label>
@@ -155,67 +162,135 @@
     form.querySelector('.refgen-consent').before(extra);
     const program=el('programme'), note=document.querySelector('#refgen-directory-note');
     const byName=new Map();
-    let kind='referral', draft=null, source='', pending=null;
+    let draft=null, source='', officeSource='', pending=null, offices=[], locations=[], contacts=[], incoming='';
     const invalidate=()=>{draft=null;panel.hidden=true;preview.textContent='';status.textContent='';};
-    const setMode=value=>{
-      invalidate();kind=value;
-      for(const b of mode.querySelectorAll('button')){
-        const selected=b.dataset.refgenMode===kind;
-        b.setAttribute('aria-pressed',String(selected));b.classList.toggle('selected',selected);
+    const restrictions = {
+      'Senior Citizen Services / Meals on Wheels':['Kingston','St. Andrew'],
+      'Kingston Legal Aid Clinic':['Kingston'],
+      'Montego Bay Legal Aid Clinic':['St. James'],
+      'Norman Manley Law School Legal Aid Clinic':['St. Andrew'],
+      'AHF Jamaica HIV and STI services':['Kingston','St. Ann'],
+      'Parish Poor Relief Department – Optical and dental assistance':['St. James'],
+      'St. Elizabeth minor water supply':['St. Elizabeth']
+    };
+    function serves(name,meta){
+      const scope=restrictions[name] || meta.parish?.split(/\s*(?:,|&|\band\b|;)\s*/i);
+      return !scope || scope.includes(parish.value);
+    }
+    function findOffice(name,meta){
+      const local=offices.filter(o=>o.parishes.includes(parish.value));
+      const places=locations.filter(o=>o.parishes.includes(parish.value));
+      const aliases={'St. James Care Centre':'St. James Care Centre / Open Heart','Refuge of Hope':'Refuge of Hope Transitional Facility','Desmond McKenzie Transitional Centre':'Desmond McKenzie Transitional Facility','Candle in the Dark':'Candle in the Dark Drop-in Centre'};
+      const exact=[...local,...places].find(o=>o.name===name || o.name===aliases[name]);
+      if(exact)return exact;
+      if(/^PATH(?:$| )|^(?:Rehabilitation|Compassionate|Emergency) Assistance Grant$|^Social Pension Programme$|^Steps to Work$/.test(name) || meta.agency==='National Council for Senior Citizens'){
+        if(['Kingston','St. Andrew'].includes(parish.value))return {name:'MLSS Public Assistance Division',address:'108 Harbour Street, Kingston',phone:'876-967-0889',sourceUrl:'https://www.mlss.gov.jm/contact-us-3/'};
+        const o=local.find(o=>o.kind==='mlss');
+        if(o)return {...o,name:'MLSS '+parish.value+' Parish Office',phone:parish.value==='St. James'?'876-971-4193':o.phone};
       }
-      const summary=kind==='summary';
-      el('discussed').required=summary;el('nextstep').required=summary;
-      el('reason').required=!summary;el('reason').closest('label').hidden=summary;
-      document.querySelector('#refgen-title').textContent=summary?'Client Visit Summary':'Smart Referral Generator';
-      form.querySelector('button[type=submit]').textContent=summary?'Preview visit summary':'Preview referral';
-    };
-    const selectProgramme=()=>{
-      invalidate();source='';
-      const record=byName.get(program.value), claims=liveClaims(record);
-      const claim=field=>claims.find(c=>c.field===field);
-      // This selector offers only current evidence-backed names. The public source
-      // can establish a listing without confirming intake for a particular person.
-      el('agency').value=claim('agency')?.value||'';
-      el('location').value=[claim('phone')?.value,claim('email')?.value].filter(Boolean).join(' · ');
-      el('instructions').value=claim('referral')?.value||claim('application')?.value||'';
-      el('bring').value=claim('documents')?.value||'';
-      el('maplink').value='';el('maplink').setCustomValidity('');
-      if(record) source=(claim('existence')||claim('scope')||claims[0]).sourceUrl;
-      note.textContent=record?'Published listing. Confirm the receiving office and current intake. Only source-supported details have been filled in.':'Enter a receiving organisation you have confirmed. Use public intake contacts only.';
-    };
-    program.addEventListener('change',selectProgramme);
-    el('parish').addEventListener('change',()=>{
-      el('location').value='';el('maplink').value='';el('maplink').setCustomValidity('');invalidate();
+      if(/\bCPFSA\b/.test(meta.agency))return local.find(o=>o.kind==='CPFSA');
+      if(/^Victim Services (Branch|Unit)/.test(name))return local.find(o=>o.kind==='Victim Services');
+      if(/^(?:NHF(?: |$)|JADEP$)/.test(name))return local.find(o=>o.kind==='nhfCard');
+      if(/^NIS(?: |$)/.test(name))return local.find(o=>o.kind==='mlss');
+      if(/\bNHT\b/.test(name))return local.find(o=>o.kind==='nht');
+      if(/Poor Relief|^Local Government Assistance$/.test(name))return places.find(o=>o.kind==='poorRelief');
+      if(name==='Tuberculosis exposure assessment referral')return local.find(o=>o.kind==='healthDept');
+      if(name==='Rent Services Unit / Rent Assessment Board')return local.find(o=>o.name==='Rent Assessment Board');
+      if(name==='Homeless drop-in services'){
+        return places.find(o=>o.kind==='homeless' && /drop.in/i.test(o.name)) || places.find(o=>o.kind==='poorRelief');
+      }
+      if(name.startsWith('Family Court –'))return local.find(o=>o.kind==='familyCourt');
+      if(name.startsWith('INDECOM –'))return local.find(o=>o.name.startsWith('INDECOM '));
+      if(meta.parish && meta.recordType==='facility')return {name,sourceUrl:meta.officialUrl};
+    }
+    function selectProgramme(){
+      invalidate();source='';officeSource='';
+      const name=program.value,record=byName.get(name),claims=liveClaims(record);
+      const claim=field=>claims.find(c=>c.field===field)?.value||'';
+      const office=record && findOffice(name,record);
+      const contact=[claim('phone'),claim('email')].filter(Boolean).join(' · ');
+      const agencyNames=[record?.agency,...(record?.contactAgencies||[])].filter(Boolean);
+      const directoryContact=contacts.find(c=>agencyNames.some(n=>c.agency===n || c.agency.endsWith('('+n+')')));
+      const remote=contact || claim('forms') || directoryContact?.details;
+      const enquiry=record && !office && remote;
+      const followup=record && !office && !remote;
+      el('officerPhone').required=Boolean(followup);
+      el('officerPhone').placeholder=followup?'Callback number for the client':'Optional';
+      el('agency').value=record?(claim('agency')||record.agency||name):'';
+      location.value=office?[office.name,office.address,office.phone].filter(Boolean).join(' · '):enquiry?'Provider contact for a '+parish.value+' enquiry: '+remote:followup?'Receiving office for '+parish.value+' awaits confirmation.':'';
+      el('instructions').value=claim('referral')||claim('application');
+      el('bring').value=claim('documents');
+      el('nextstep').value=office?'Contact '+office.name+' about '+name+' before travelling. Confirm intake, documents and appointment arrangements.':enquiry?'Ask '+el('agency').value+' how to access '+name+' from '+parish.value+'. Confirm local intake before travelling.':followup?'Call your referring officer at the number below. Ask which office handles '+name+' for '+parish.value+' and what you need before travelling.':'';
+      const query=office && [office.name,office.address,parish.value,'Jamaica'].filter(Boolean).join(', ');
+      el('maplink').value=query?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query):'';
+      el('maplink').setCustomValidity('');
+      officeSource=office?.sourceUrl || (enquiry && !contact && !claim('forms') && directoryContact?.officialUrl) || '';
+      source=(claims.find(c=>['existence','scope'].includes(c.field))||claims[0])?.sourceUrl||'';
+      note.textContent=!parish.value?'Select the client’s parish first.':office?'Published office for '+parish.value+'. Confirm intake before travel.':enquiry?'The provider publishes a central contact. Use it to confirm the receiving service for '+parish.value+'.':record?'Local intake for '+parish.value+' needs confirmation. Add a confirmed contact here, or share the follow-up instructions with the client.':'Choose a programme or enter a confirmed receiving organisation for '+parish.value+'.';
+      if(record && !office && source){const a=document.createElement('a');a.href=source;a.target='_blank';a.rel='noopener noreferrer';a.textContent=' Open provider listing';note.append(a);}
+    }
+    function refreshProgrammes(){
+      const preferred=incoming||program.value;
+      program.replaceChildren(new Option('Enter a confirmed receiving organisation',''));
+      program.disabled=!parish.value;
+      if(parish.value)for(const [name,meta] of byName)if(serves(name,meta))program.add(new Option(name,name));
+      if([...program.options].some(o=>o.value===preferred)){program.value=preferred;incoming='';}
+      selectProgramme();
+    }
+    program.addEventListener('change',()=>{incoming='';el('appointment').value='';selectProgramme();});
+    parish.addEventListener('change',()=>{
+      el('appointment').value='';
+      refreshProgrammes();
+    });
+    form.addEventListener('referral-service',event=>{
+      el('appointment').value='';
+      incoming=event.detail.name;
+      parish.value=event.detail.parish||'';
+      refreshProgrammes();parish.focus();
+    });
+    location.addEventListener('input',()=>{
+      el('maplink').value='';el('maplink').setCustomValidity('');officeSource='';el('officerPhone').required=false;
+      el('nextstep').value='Confirm the receiving contact, documents and any appointment before travelling.';
     });
     el('maplink').addEventListener('input',()=>{
       el('maplink').setCustomValidity(el('maplink').value && !safeUrl(el('maplink').value,true) ? 'Enter an HTTPS Google Maps link to a public intake office.' : '');
     });
-    fetch('data/guide-content.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(g=>{
+    const getData=file=>fetch('data/'+file+'.json').then(r=>{if(!r.ok)throw Error();return r.json();});
+    Promise.all([getData('guide-content'),getData('service-locations').catch(()=>({records:[]})),getData('referral-offices').catch(()=>[])]).then(([g,places,additional])=>{
+      offices=g.parishOffices.concat(additional).filter(o=>o.reviewedOn<=today() && o.expiresOn>=today() && safeUrl(o.sourceUrl));
+      locations=places.records;
+      contacts=(g.contacts||[]).filter(c=>c.reviewedOn<=today() && c.expiresOn>=today() && safeUrl(c.officialUrl) && /@|\d{3}[- ]\d{4}/.test(c.details));
+
       for(const p of g.programmes){
         const meta=g.serviceMetadata?.[p.name];
         const claims=liveClaims(meta);
         if (meta?.verification?.status==='historical' || meta?.publicationStatus==='quarantined' ||
-            claims.some(c=>c.field==='status' && /closed|suspended|discontinued/i.test(c.value)) ||
+            /closed|suspended|discontinued/i.test((meta?.publishedClaims||[]).filter(c=>c.field==='status' && c.reviewedOn<=today()).sort((a,b)=>b.reviewedOn.localeCompare(a.reviewedOn))[0]?.value||'') ||
             !claims.some(c=>['existence','scope'].includes(c.field))) continue;
-        byName.set(p.name,meta);program.add(new Option(p.name,p.name));
+        byName.set(p.name,meta);
       }
+      refreshProgrammes();
       if(!byName.size)note.textContent='No current evidence-backed service listings are available here. Enter an independently confirmed receiving organisation.';
     }).catch(()=>{note.textContent='The directory could not load. Enter an independently confirmed receiving organisation.';});
-    mode.addEventListener('click',event=>{const b=event.target.closest('[data-refgen-mode]');if(b)setMode(b.dataset.refgenMode);});
-    el('referralDate').defaultValue=today();setMode('referral');selectProgramme();
+    el('referralDate').defaultValue=today();refreshProgrammes();
     form.addEventListener('input',invalidate);form.addEventListener('change',invalidate);
-    document.querySelector('#refgen-clear').addEventListener('click',()=>{
-      form.reset();setMode('referral');selectProgramme();el('client').focus();
-    });
-    form.addEventListener('submit',event=>{
-      event.preventDefault();if(!form.reportValidity())return;
-      draft={...Object.fromEntries(new FormData(form)),kind,source};
+    function reset(){
+      incoming='';form.reset();refreshProgrammes();
+    }
+    document.querySelector('#refgen-clear').addEventListener('click',()=>{reset();parish.focus();});
+    function render(kind){
+      draft={...Object.fromEntries(new FormData(form)),kind,source,officeSource};
       draft.maplink=safeUrl(draft.maplink,true);
-      preview.textContent=[TITLES[kind],NOTICE,...fields(draft).map(([key,val])=>key+'\n'+val)].join('\n\n');
-      panel.querySelector('h3').textContent=kind==='referral'?'Referral preview':'Visit summary preview';
+      preview.textContent=[TITLES[kind],...fields(draft).map(([key,val])=>key+'\n'+val),NOTICE].join('\n\n');
+      panel.querySelector('h3').textContent=TITLES[kind];
+      document.querySelector('#refgen-summary').textContent=kind==='referral'?'Client summary':'View referral';
       panel.hidden=false;panel.tabIndex=-1;panel.focus();
-      status.textContent='Review this local preview before downloading.';
+      status.textContent='Review before downloading or sharing.';
+    }
+    form.addEventListener('submit',event=>{
+      event.preventDefault();if(form.reportValidity())render('referral');
     });
+    document.querySelector('#refgen-summary').addEventListener('click',()=>{if(draft)render(draft.kind==='referral'?'summary':'referral');});
     const exportDocument=async extension=>{
       if(!draft||pending)return;
       const selected=draft;pending=selected;
@@ -229,19 +304,15 @@
     };
     document.querySelector('#refgen-word').addEventListener('click',()=>exportDocument('docx'));
     document.querySelector('#refgen-pdf').addEventListener('click',()=>exportDocument('pdf'));
-    document.querySelector('#refgen-share').addEventListener('click',async()=>{
-      if(!draft)return;
-      // Share public service information only. Free-text fields may contain case information.
-      const message=[draft.programme,draft.source,SITE].filter(Boolean).join('\n');
-      try {
-        if(navigator.share)await navigator.share({title:'Public social support service',text:message});
-        else if(navigator.clipboard)await navigator.clipboard.writeText(message);
-        else {status.textContent='Device sharing unavailable. The public guide is at '+SITE;return;}
-        status.textContent='The reminder contains public guide information only.';
-      } catch(e){if(e.name!=='AbortError')status.textContent='Device sharing unavailable.';}
+    document.querySelector('#refgen-share').addEventListener('click',()=>{
+      if(draft)window.open('https://wa.me/?text='+encodeURIComponent(preview.textContent),'_blank','noopener,noreferrer');
     });
-    // Daemon-free session: clear even when navigation stores this page in the back/forward cache.
-    window.addEventListener('pagehide',()=>{form.reset();selectProgramme();setMode('referral');});
+    document.querySelector('#refgen-copy').addEventListener('click',async()=>{
+      if(!draft)return;
+      try{await navigator.clipboard.writeText(preview.textContent);status.textContent='Referral text copied.';}
+      catch{const range=document.createRange();range.selectNodeContents(preview);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent='Text selected. Use Copy on your device.';}
+    });
+    window.addEventListener('pagehide',reset);
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);
   else init();

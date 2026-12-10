@@ -1,0 +1,484 @@
+[
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "name": "Victim Services – Kingston & St. Andrew",
+    "address": "47E Old Hope Road, Kingston 5",
+    "phone": "876-946-0663",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "name": "Victim Services – St. Catherine",
+    "address": "Shop 12, Oasis Plaza, Spanish Town",
+    "phone": "876-618-2915",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "Clarendon"
+    ],
+    "name": "Victim Services – Clarendon",
+    "address": "Clarendon Parish Court Building, May Pen",
+    "phone": "876-902-1613",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "Manchester"
+    ],
+    "name": "Victim Services – Manchester",
+    "address": "RADA Building, Caledonia Road, Mandeville",
+    "phone": "876-625-4112",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "name": "Victim Services – St. Elizabeth",
+    "address": "80 Main Street, Santa Cruz",
+    "phone": "876-966-3481",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "name": "Victim Services – Westmoreland",
+    "address": "Shop 21, Dunbar Mall, Savanna-la-Mar",
+    "phone": "876-918-1741",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "Hanover"
+    ],
+    "name": "Victim Services – Hanover",
+    "address": "Shops 9 and 12, Tags Plaza, Haughton Court Main Road, Lucea",
+    "phone": "876-956-3143",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "St. James"
+    ],
+    "name": "Victim Services – St. James",
+    "address": "Shops 37–38, Overton Plaza, Montego Bay",
+    "phone": "876-940-4967",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "Trelawny"
+    ],
+    "name": "Victim Services – Trelawny",
+    "address": "Rock District, Falmouth",
+    "phone": "876-996-4790",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "St. Ann"
+    ],
+    "name": "Victim Services – St. Ann",
+    "address": "61 Main Street, St. Ann’s Bay",
+    "phone": "876-972-9489",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "St. Mary"
+    ],
+    "name": "Victim Services – St. Mary",
+    "address": "33 Main Street, Port Maria",
+    "phone": "876-994-9125",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "Portland"
+    ],
+    "name": "Victim Services – Portland",
+    "address": "Shops 8 and 9, Bryan’s Bay Plaza, Bryan’s Bay",
+    "phone": "876-993-4542",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "Victim Services",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "name": "Victim Services – St. Thomas",
+    "address": "15 Church Street, Morant Bay",
+    "phone": "876-734-5638",
+    "sourceUrl": "https://moj.gov.jm/sites/default/files/2022-07/vsdlocations.pdf",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "name": "CPFSA – Kingston & St. Andrew",
+    "address": "40 Duke Street, Kingston",
+    "phone": "876-948-1145",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "name": "CPFSA – St. Thomas",
+    "address": "Shops 6 and 7, 52 Queen Street, Morant Bay",
+    "phone": "876-734-0373",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "name": "CPFSA – St. Catherine",
+    "address": "10 Hanover Street, Spanish Town",
+    "phone": "876-301-4983",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "Manchester"
+    ],
+    "name": "CPFSA – Manchester",
+    "address": "Lot 19, Caledonia Mall, Mandeville",
+    "phone": "876-962-2558",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "Clarendon"
+    ],
+    "name": "CPFSA – Clarendon",
+    "address": "Shop 7, 16A Manchester Avenue, May Pen",
+    "phone": "876-986-6943",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "name": "CPFSA – St. Elizabeth",
+    "address": "Skyview Mall, 80 Main Street, Santa Cruz",
+    "phone": "876-966-3246",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "St. Ann"
+    ],
+    "name": "CPFSA – St. Ann",
+    "address": "8 Park Avenue, St. Ann’s Bay",
+    "phone": "876-972-2686",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "St. Mary"
+    ],
+    "name": "CPFSA – St. Mary",
+    "address": "Credit Union Building, Main Street, Highgate",
+    "phone": "876-992-2212",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "Portland"
+    ],
+    "name": "CPFSA – Portland",
+    "address": "Shops 1–2, West Palm Court Plaza, 17 West Palm Avenue, Port Antonio",
+    "phone": "876-993-9289",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "St. James"
+    ],
+    "name": "CPFSA – St. James",
+    "address": "4 Kerr Crescent, Montego Bay",
+    "phone": "876-979-3446",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "Hanover"
+    ],
+    "name": "CPFSA – Hanover",
+    "address": "Shops 5 and 6, C.A.P.S Complex, 2 Millers Drive, Lucea",
+    "phone": "876-956-2047",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "Trelawny"
+    ],
+    "name": "CPFSA – Trelawny",
+    "address": "5 Upper Harbour Street, Falmouth",
+    "phone": "876-954-4344",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "CPFSA",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "name": "CPFSA – Westmoreland",
+    "address": "Shop 10, Hendon Mall, Beckford Street, Savanna-la-Mar",
+    "phone": "876-918-1642",
+    "sourceUrl": "https://childprotection.gov.jm/holiday-placement/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "St. Mary"
+    ],
+    "name": "NHFCard Centre – Port Maria Hospital",
+    "address": "Trinity, Port Maria",
+    "phone": "",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "Trelawny"
+    ],
+    "name": "NHFCard Centre – Falmouth Hospital",
+    "address": "Rodney Street, Falmouth",
+    "phone": "876-954-3250",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "name": "NHFCard Centre – Savanna-La-Mar Public General Hospital",
+    "address": "Barracks Road, Savanna-la-Mar",
+    "phone": "876-955-9946",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "name": "NHFCard Centre – Princess Margaret Hospital",
+    "address": "54 Lyssons Road, Morant Bay",
+    "phone": "876-908-5468",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "St. James"
+    ],
+    "name": "NHFCard Centre – Mount Salem Health Centre",
+    "address": "Mount Salem, Montego Bay",
+    "phone": "",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "name": "NHFCard Centre – Santa Cruz Health Centre",
+    "address": "47 Coke Drive, Santa Cruz",
+    "phone": "876-908-5467",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "name": "NHFCard Centre – Spanish Town Hospital",
+    "address": "Burke Road, Spanish Town",
+    "phone": "",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "St. Ann"
+    ],
+    "name": "NHFCard Centre – St. Ann’s Bay Hospital",
+    "address": "Seville, St. Ann’s Bay",
+    "phone": "876-972-2272",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "Portland"
+    ],
+    "name": "NHFCard Centre – Port Antonio Hospital",
+    "address": "Naylors Hill, Port Antonio",
+    "phone": "876-613-8400",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "Manchester"
+    ],
+    "name": "NHFCard Centre – Mandeville Regional Hospital",
+    "address": "32 Hargreaves Avenue, Mandeville",
+    "phone": "876-962-6479",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "St. Andrew"
+    ],
+    "name": "NHFCard Centre – Union Square",
+    "address": "2 Union Square, Cross Roads",
+    "phone": "876-908-5479",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "Kingston"
+    ],
+    "name": "NHFCard Centre – Kingston Public Hospital",
+    "address": "North Street, Kingston",
+    "phone": "876-908-5473",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "Hanover"
+    ],
+    "name": "NHFCard Centre – Noel Holmes Hospital",
+    "address": "Lucea",
+    "phone": "876-956-2733",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "nhfCard",
+    "parishes": [
+      "Clarendon"
+    ],
+    "name": "NHFCard Centre – May Pen Hospital",
+    "address": "Manchester Avenue, May Pen",
+    "phone": "876-908-5471",
+    "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  }
+]
