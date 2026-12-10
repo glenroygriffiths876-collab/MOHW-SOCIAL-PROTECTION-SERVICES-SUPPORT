@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-parish-intake-20261210";
+const CACHE="mohw-social-support-parish-map-20261210";
 const shell=[
   "./",
   "index.html",
@@ -43,7 +43,7 @@ const shell=[
   "assets/approved-design.js?v=legal-20261205",
   "assets/clean-interiors.js?v=parish-referrals-20261210b",
   "assets/referral-generator-preview.js?v=parish-referrals-20261210b",
-  "assets/referral-documents-enhanced.js?v=parish-intake-20261210",
+  "assets/referral-documents-enhanced.js?v=parish-map-20261210",
   "assets/deaf-access-preview.js?v=compact-support-12",
   "assets/adaptive-experiences.js?v=worker-journey-20261210c",
   "assets/hub.css?v=locator-blue-1",
