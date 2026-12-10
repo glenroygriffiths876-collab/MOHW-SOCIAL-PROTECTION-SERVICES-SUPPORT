@@ -889,5 +889,83 @@
     "officialUrl": "https://sdc.gov.jm/contact-us/",
     "reviewedOn": "2026-12-10",
     "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "ncdaClinic",
+    "parishes": [
+      "Clarendon"
+    ],
+    "name": "Midland Bible Institute",
+    "address": "Curatoe Hill, Clarendon",
+    "phone": "876-902-3105",
+    "sourceUrl": "https://ncda.org.jm/treatment/community-clinics/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published community clinic listing; confirm current drug counselling intake, location and appointments before travel."
+  },
+  {
+    "kind": "ncdaClinic",
+    "parishes": [
+      "Hanover"
+    ],
+    "name": "Hopewell Missionary Centre",
+    "address": "Hopewell, Hanover",
+    "phone": "876-470-1461",
+    "sourceUrl": "https://ncda.org.jm/treatment/community-clinics/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published community clinic listing; confirm current drug counselling intake, location and appointments before travel."
+  },
+  {
+    "kind": "ncdaClinic",
+    "parishes": [
+      "Portland"
+    ],
+    "name": "Folly Educational Centre",
+    "address": "Portland",
+    "phone": "876-993-3867 / 876-396-2336",
+    "sourceUrl": "https://ncda.org.jm/treatment/community-clinics/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published community clinic listing; confirm current drug counselling intake, location and appointments before travel."
+  },
+  {
+    "kind": "ncdaClinic",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "name": "Power of Faith Ministries",
+    "address": "Bayside, Portmore",
+    "phone": "876-540-0933 / 876-839-0540",
+    "sourceUrl": "https://ncda.org.jm/treatment/community-clinics/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published community clinic listing; confirm current drug counselling intake, location and appointments before travel."
+  },
+  {
+    "kind": "ncdaClinic",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "name": "Ebenezer Fellowship",
+    "address": "Spanish Town By-Pass",
+    "phone": "876-984-9503",
+    "sourceUrl": "https://ncda.org.jm/treatment/community-clinics/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published community clinic listing; confirm current drug counselling intake, location and appointments before travel."
+  },
+  {
+    "kind": "ncdaClinic",
+    "parishes": [
+      "St. Ann"
+    ],
+    "name": "Sigma College of Nursing & Applied Science",
+    "address": "Brown’s Town",
+    "phone": "876-917-7027",
+    "sourceUrl": "https://ncda.org.jm/treatment/community-clinics/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published community clinic listing; confirm current drug counselling intake, location and appointments before travel."
   }
 ]
