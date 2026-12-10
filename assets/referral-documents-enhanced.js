@@ -75,7 +75,7 @@
       ['Referring organisation', d.organisation], ['Officer telephone', d.officerPhone]
     ].filter(([,v]) => typeof v === 'string' && v.trim());
     if(d.kind==='summary'){
-      const first=['Client','Programme or service','Parish','Next step','Public intake contact or office','Public office directions','Documents to bring','Appointment','What we discussed'];
+      const first=['Client','Programme or service','Parish','Next step','Public intake contact or office','Public office directions','Office search (confirm before travelling)','Documents to bring','Appointment','What we discussed'];
       const rank=label=>first.includes(label)?first.indexOf(label):first.length;
       rows.sort(([a],[b])=>rank(a)-rank(b));
     }
@@ -116,7 +116,7 @@
       room(17); pdf.setFont('helvetica','bold');pdf.setFontSize(9);pdf.setTextColor(27,73,122);
       pdf.text(label.toUpperCase(),left,y);y+=6;
       pdf.setFont('helvetica','normal');pdf.setFontSize(10);pdf.setTextColor(24,42,66);
-      const url=['Official source','Office listing','Public office directions'].includes(label) && safeUrl(value);
+      const url=['Official source','Office listing','Public office directions','Office search (confirm before travelling)'].includes(label) && safeUrl(value);
       for (const line of pdf.splitTextToSize(value,width)) {
         room(5);pdf.text(line,left,y);if(url)pdf.link(left,y-4,Math.min(width,pdf.getTextWidth(line)),5,{url});y+=5;
       }
@@ -145,7 +145,7 @@
     ];
     for(const [label,value] of fields(d)){
       children.push(para([run(label,{bold:true,color:'1B497A'})],{keepNext:true}));
-      if(['Official source','Office listing','Public office directions'].includes(label) && safeUrl(value))
+      if(['Official source','Office listing','Public office directions','Office search (confirm before travelling)'].includes(label) && safeUrl(value))
         children.push(para([link(value,value)]));
       else for(const line of value.split(/\r?\n/))children.push(para([run(line)]));
     }
@@ -191,7 +191,7 @@
     const byName=new Map();
     let draft=null, source='', officeSource='', pending=null, offices=[], locations=[], contacts=[], incoming='';
     const invalidate=()=>{draft=null;panel.hidden=true;preview.textContent='';status.textContent='';};
-    let fallbackSearch='',autoMapNeedsCheck=false;
+    let fallbackSearch='',autoMapNeedsCheck=false,generatedMap='';
     const mapNote=document.querySelector('#refgen-map-note');
     const normalize=s=>String(s||'').toLowerCase().replace(/\([^)]*\)/g,'').replace(/[^a-z0-9]+/g,' ').trim();
     const mapsQuery=(...parts)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([...new Set(parts.filter(Boolean))].join(', '));
@@ -234,7 +234,7 @@
       if(meta.parish && meta.recordType==='facility')return {name,sourceUrl:meta.officialUrl};
     }
     function selectProgramme(){
-      invalidate();source='';officeSource='';fallbackSearch='';autoMapNeedsCheck=false;
+      invalidate();source='';officeSource='';fallbackSearch='';autoMapNeedsCheck=false;generatedMap='';
       const name=program.value,record=byName.get(name),claims=liveClaims(record);
       const claim=field=>claims.find(c=>c.field===field)?.value||'';
       const office=record && findOffice(name,record);
@@ -254,7 +254,7 @@
       const query=office?.name?mapsQuery(office.name,office.address,parish.value,'Jamaica'):'';
       fallbackSearch=!query&&record&&parish.value?mapsQuery(el('agency').value,parish.value,'Jamaica'):'';
       autoMapNeedsCheck=!!(query&&(!office.address||office.locationVerified===false||['Montego Bay','Spanish Town','Mandeville','Drax Hall, St. Ann','Portland'].includes(office.address)));
-      el('maplink').value=query||fallbackSearch;
+      el('maplink').value=query||fallbackSearch;generatedMap=el('maplink').value;
       mapNote.textContent=query?(autoMapNeedsCheck?'Published office location search; confirm its exact address and intake before travelling.':'Map link generated from the published receiving office. Confirm the result before travelling.'):fallbackSearch?'Agency search only: a local intake office is not confirmed. Verify the search result with the provider before travel.':'Select a parish and programme, or enter a confirmed public office map link.';
       el('maplink').setCustomValidity('');
       officeSource=office?.sourceUrl || (enquiry && !contact && directoryContact?.officialUrl) || '';
@@ -316,7 +316,7 @@
     function render(kind){
       draft={...Object.fromEntries(new FormData(form)),kind,source,officeSource};
       draft.maplink=safeUrl(draft.maplink,true);
-      if(draft.maplink&&(draft.maplink===fallbackSearch||autoMapNeedsCheck)){draft.mapSearch=draft.maplink;draft.maplink='';}
+      if(draft.maplink&&(draft.maplink===fallbackSearch||(autoMapNeedsCheck&&draft.maplink===generatedMap))){draft.mapSearch=draft.maplink;draft.maplink='';}
       preview.textContent=[TITLES[kind],...fields(draft).map(([key,val])=>key+'\n'+val),NOTICE].join('\n\n');
       panel.querySelector('h3').textContent=TITLES[kind];
       document.querySelector('#refgen-summary').textContent=kind==='referral'?'Client summary':'View referral';
