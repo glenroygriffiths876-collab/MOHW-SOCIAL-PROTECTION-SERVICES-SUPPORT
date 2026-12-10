@@ -185,6 +185,19 @@ function workerRefresh(){
   let panel=workerPanels.get(id);if(!panel||!panel.isConnected){panel=document.createElement('section');panel.className='wj-panel';panel.id='wj-'+id;panel.hidden=true;view.prepend(panel);workerPanels.set(id,panel)}
   workerPaintInner(panel,id);
  }
+ const serviceHost=$('#cr-services .cr-service-body');
+ if(serviceHost){
+  let footer=$('#wj-service-next');
+  if(!footer){footer=append('div','',serviceHost,'wj-panel');footer.id='wj-service-next'}
+  footer.hidden=!journey.active||role!=='provider'||!journey.service;
+  if(!footer.hidden&&!footer.hasChildNodes()){append('h2','Ready to prepare the referral?',footer);append('p','Confirm the parish intake contact before continuing. The selected service and parish will carry forward.',footer);const row=append('div','',footer,'wj-controls');row.append(wjButton('Next: prepare referral',()=>{workerSetStep(3);workerGo(3)}))}
+ }
+ if(journey.active&&role==='provider'){
+  const stage=Number($('#cr-decision [aria-current=step][data-dc-stage]')?.dataset.dcStage||1), next=$('#dc-services'), direct=$('#dc-referral');
+  if(next&&stage===3&&next.textContent!=='Next: check parish offices')next.textContent='Next: check parish offices';
+  if(next&&stage===2)next.hidden=true;
+  if(direct)direct.hidden=true;
+ }
 }
 let workerQueued=false;
 function workerQueue(){if(workerQueued)return;workerQueued=true;queueMicrotask(()=>{workerQueued=false;if(role!=='provider'||!journey.active)return;workerApplyParish();const active=$('.view.active')?.id;const stage=Number($('#cr-decision [aria-current=step][data-dc-stage]')?.dataset.dcStage||1);
