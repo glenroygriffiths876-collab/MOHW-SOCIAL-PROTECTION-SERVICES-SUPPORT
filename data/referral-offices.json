@@ -480,5 +480,414 @@
     "sourceUrl": "https://www.nhf.org.jm/nhf-card/",
     "reviewedOn": "2026-12-10",
     "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – St. Mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "address": "Frontier, Port Maria",
+    "phone": "876-994-2436",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – Portland",
+    "parishes": [
+      "Portland"
+    ],
+    "address": "Folly, Port Antonio",
+    "phone": "876-993-3731",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – St. Thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "address": "Belfast, Morant Bay",
+    "phone": "876-982-2234",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – St. Ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "address": "Claremont",
+    "phone": "876-972-3258",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – St. Andrew",
+    "parishes": [
+      "St. Andrew"
+    ],
+    "address": "197 Old Hope Road",
+    "phone": "876-927-1570",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – Clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "address": "Denbigh Show Grounds, May Pen",
+    "phone": "876-986-2222",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – St. Catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "address": "Vanity Fair, Linstead",
+    "phone": "876-985-9194",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – Trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "address": "Hague Showgrounds, Falmouth",
+    "phone": "876-612-6166",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – St. James",
+    "parishes": [
+      "St. James"
+    ],
+    "address": "Catherine Hall, Montego Bay",
+    "phone": "876-952-1876",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – Hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "address": "Haughton Court, Lucea",
+    "phone": "876-956-2252",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – Westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "address": "Llandilo, Savanna-la-Mar",
+    "phone": "876-955-2767",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – Manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "address": "23 Caledonia Road, Mandeville",
+    "phone": "876-962-2307",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "RADA",
+    "name": "RADA Parish Office – St. Elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "address": "63 Coke Drive, Santa Cruz",
+    "phone": "876-966-2285",
+    "sourceUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – Kingston & St. Andrew",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "address": "74½ Hanover Street, Kingston",
+    "phone": "876-948-1194",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – Hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "address": "Watson Taylor Park, Lucea",
+    "phone": "876-956-2548",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – St. Thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "address": "1 Springfield Road, Morant Bay",
+    "phone": "876-982-0232",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – Westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "address": "Shop 24, Dunbar Mall, Savanna-la-Mar",
+    "phone": "876-918-0996",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – Portland",
+    "parishes": [
+      "Portland"
+    ],
+    "address": "Oliver Park Community Centre, 5 Smatt Road, Port Antonio",
+    "phone": "876-715-2189",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – St. Elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "address": "Santa Cruz Community Centre, Centre Road, Santa Cruz",
+    "phone": "876-577-2283",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – St. Mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "address": "Shops 1 and 4, Civic Centre Building, Port Maria",
+    "phone": "876-992-4088",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – St. Ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "address": "Addison Park Centre, Brown’s Town",
+    "phone": "876-770-8255",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – Clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "address": "8B Manchester Avenue, May Pen",
+    "phone": "876-902-8484",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – Trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "address": "16 Market Street, Falmouth",
+    "phone": "876-580-0841",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – St. Catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "address": "1 Port Henderson Road, Spanish Town",
+    "phone": "876-578-9248",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "SDC",
+    "name": "SDC Parish Office – St. James",
+    "parishes": [
+      "St. James"
+    ],
+    "address": "Albion Centre, 1 Albion Road, Montego Bay",
+    "phone": "876-952-9211",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "National Identification and Registration Authority",
+    "details": "876-749-0550 · info@nira.gov.jm",
+    "officialUrl": "https://nira.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "Food For The Poor",
+    "details": "876-984-5005 · customerservice@foodforthepoorja.org",
+    "officialUrl": "https://www.foodforthepoorja.org/contact.php",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "Food For The Poor Jamaica",
+    "details": "876-984-5005 · customerservice@foodforthepoorja.org",
+    "officialUrl": "https://www.foodforthepoorja.org/contact.php",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "Mustard Seed Communities",
+    "details": "876-923-6488 · info-jamaica@mustardseed.com",
+    "officialUrl": "https://www.mustardseed.com/where-we-serve/jamaica/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "Jamaica Association for the Deaf",
+    "details": "876-970-1778 · admin@jamdeaf.org.jm",
+    "officialUrl": "https://jamdeaf.org.jm/about-us/contact-data",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "National Council on Drug Abuse",
+    "details": "876-564-4357 · info@ncda.org.jm",
+    "officialUrl": "https://ncda.org.jm/contact/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "Jamaica Society for the Blind",
+    "details": "876-927-6757",
+    "officialUrl": "https://cvssja.org/about-us/member-agencies/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "Jamaica AIDS Support for Life",
+    "details": "876-925-0021 · info@jasforlife.org",
+    "officialUrl": "https://jasforlife.org/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "RADA and JBDC enquiries",
+    "details": "customer.service@rada.gov.jm",
+    "officialUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "RADA",
+    "details": "customer.service@rada.gov.jm",
+    "officialUrl": "https://rada.gov.jm/rada-parish-offices",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "SDC",
+    "details": "876-938-2013",
+    "officialUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
+  },
+  {
+    "kind": "providerContact",
+    "parishes": [],
+    "agency": "Social Development Commission",
+    "details": "876-938-2013",
+    "officialUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-05-27"
   }
 ]

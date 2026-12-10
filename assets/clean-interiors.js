@@ -132,6 +132,7 @@ function currentClaims(name){
 function routesFor(index){
  if(!topics[index][1])return [];
  return guide.programmes.filter(p=>{
+  if(window.MOHWReferralDirectory && !window.MOHWReferralDirectory.acceptsReferral(p.name,guide.serviceMetadata?.[p.name],dcParish))return false;
   if(index===4 && p.name==='Rehabilitation Assistance Grant')return false;
   const claims=currentClaims(p.name).filter(c=>['scope','existence'].includes(c.field));
   return claims.length && topics[index][1].test([p.name,...claims.map(c=>c.value)].join(' '));
@@ -175,7 +176,7 @@ function buildDecision(){
  });
  host.addEventListener('input',e=>{if(e.target.id==='dc-query'){dcQuery=e.target.value;paintDecisionList();}});
  host.addEventListener('change',e=>{
-  if(e.target.id==='dc-parish')dcParish=e.target.value;
+  if(e.target.id==='dc-parish'){dcParish=e.target.value;dcRoute=null;updateStages();}
   if(e.target.name==='dc-barrier'){if(e.target.checked)barriers.add(e.target.value);else barriers.delete(e.target.value);}
  });
 }

@@ -258,6 +258,7 @@ async def exercise(browser, base, size, axe):
     async def referral():
         await goto("referrals")
         await scan("referrals")
+        await click("#cr-referral > details > summary")
         for step in range(6):
             await click('.flagship-stage-map [data-cr-step="'+str(step)+'"]')
             assert str(step+1) in await loc('#cr-ref-counter').inner_text()
@@ -265,6 +266,7 @@ async def exercise(browser, base, size, axe):
         await goto("decision")
         await scan("decision")
         await visible("#dc-query")
+        await loc("#dc-parish").select_option("St. James")
         await loc("#dc-query").fill("disability")
         await click("#dc-list button")
         await click('#dc-content [data-dc-stage="2"]')
@@ -273,6 +275,7 @@ async def exercise(browser, base, size, axe):
         await visible("#dc-referral")
         await click("#dc-referral")
         await visible("#view-referrals.active")
+        assert await loc("#refgen-form [name=parish]").input_value() == "St. James"
         assert await loc("#refgen-programme").input_value() == route
     async def manual():
         await goto("manual")

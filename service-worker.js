@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-referrals-20261210";
+const CACHE="mohw-social-support-referrals-20261210b";
 const shell=[
   "./",
   "index.html",
@@ -40,9 +40,9 @@ const shell=[
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
   "assets/approved-design.js?v=legal-20261205",
-  "assets/clean-interiors.js?v=parish-referrals-20261210",
-  "assets/referral-generator-preview.js?v=parish-referrals-20261210",
-  "assets/referral-documents-enhanced.js?v=parish-referrals-20261210",
+  "assets/clean-interiors.js?v=parish-referrals-20261210b",
+  "assets/referral-generator-preview.js?v=parish-referrals-20261210b",
+  "assets/referral-documents-enhanced.js?v=parish-referrals-20261210b",
   "assets/deaf-access-preview.js?v=compact-support-12",
   "assets/adaptive-experiences.js?v=legal-20261205",
   "assets/hub.css?v=locator-blue-1",

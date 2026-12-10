@@ -42,6 +42,25 @@
       /^\d{4}-\d{2}-\d{2}$/.test(c.expiresOn) && c.expiresOn >= now
     );
   }
+    const restrictions = {
+      'Senior Citizen Services / Meals on Wheels':['Kingston','St. Andrew'],
+      'Kingston Legal Aid Clinic':['Kingston'],
+      'Montego Bay Legal Aid Clinic':['St. James'],
+      'Norman Manley Law School Legal Aid Clinic':['St. Andrew'],
+      'AHF Jamaica HIV and STI services':['Kingston','St. Ann'],
+      'Parish Poor Relief Department – Optical and dental assistance':['St. James'],
+      'St. Elizabeth minor water supply':['St. Elizabeth']
+    };
+    function serves(name,meta,parish){
+      const scope=restrictions[name] || meta.parish?.split(/\s*(?:,|&|\band\b|;)\s*/i);
+      return !parish || !scope || scope.includes(parish);
+    }
+    function acceptsReferral(name,meta,parish){
+      if(!meta || ['historical','conflicting','unverified','discontinued','suspended'].includes(meta.verification?.status) || meta.publicationStatus==='quarantined')return false;
+      const lastStatus=(meta.publishedClaims||[]).filter(c=>c.field==='status' && c.reviewedOn<=today()).sort((a,b)=>b.reviewedOn.localeCompare(a.reviewedOn))[0];
+      return !/closed|suspended|discontinued/i.test(lastStatus?.value||'') && serves(name,meta,parish) && liveClaims(meta).some(c=>['existence','scope'].includes(c.field));
+    }
+    window.MOHWReferralDirectory={acceptsReferral};
   function fields(d) {
     const rows=[
       ['Client', d.client], ['Parish', d.parish], ['Date of referral', d.referralDate],
@@ -164,19 +183,6 @@
     const byName=new Map();
     let draft=null, source='', officeSource='', pending=null, offices=[], locations=[], contacts=[], incoming='';
     const invalidate=()=>{draft=null;panel.hidden=true;preview.textContent='';status.textContent='';};
-    const restrictions = {
-      'Senior Citizen Services / Meals on Wheels':['Kingston','St. Andrew'],
-      'Kingston Legal Aid Clinic':['Kingston'],
-      'Montego Bay Legal Aid Clinic':['St. James'],
-      'Norman Manley Law School Legal Aid Clinic':['St. Andrew'],
-      'AHF Jamaica HIV and STI services':['Kingston','St. Ann'],
-      'Parish Poor Relief Department – Optical and dental assistance':['St. James'],
-      'St. Elizabeth minor water supply':['St. Elizabeth']
-    };
-    function serves(name,meta){
-      const scope=restrictions[name] || meta.parish?.split(/\s*(?:,|&|\band\b|;)\s*/i);
-      return !scope || scope.includes(parish.value);
-    }
     function findOffice(name,meta){
       const local=offices.filter(o=>o.parishes.includes(parish.value));
       const places=locations.filter(o=>o.parishes.includes(parish.value));
@@ -191,6 +197,9 @@
       if(/\bCPFSA\b/.test(meta.agency))return local.find(o=>o.kind==='CPFSA');
       if(/^Victim Services (Branch|Unit)/.test(name))return local.find(o=>o.kind==='Victim Services');
       if(/^(?:NHF(?: |$)|JADEP$)/.test(name))return local.find(o=>o.kind==='nhfCard');
+      if(/\bRADA\b/.test(meta.agency))return local.find(o=>o.kind==='RADA');
+      if(['SDC','Social Development Commission'].includes(meta.agency))return local.find(o=>o.kind==='SDC');
+      if(meta.agency==='Municipal corporations' || meta.agency===parish.value+' Municipal Corporation')return places.find(o=>o.kind==='municipal');
       if(/^NIS(?: |$)/.test(name))return local.find(o=>o.kind==='mlss');
       if(/\bNHT\b/.test(name))return local.find(o=>o.kind==='nht');
       if(/Poor Relief|^Local Government Assistance$/.test(name))return places.find(o=>o.kind==='poorRelief');
@@ -233,7 +242,7 @@
       const preferred=incoming||program.value;
       program.replaceChildren(new Option('Enter a confirmed receiving organisation',''));
       program.disabled=!parish.value;
-      if(parish.value)for(const [name,meta] of byName)if(serves(name,meta))program.add(new Option(name,name));
+      if(parish.value)for(const [name,meta] of byName)if(serves(name,meta,parish.value))program.add(new Option(name,name));
       if([...program.options].some(o=>o.value===preferred)){program.value=preferred;incoming='';}
       selectProgramme();
     }
@@ -259,14 +268,11 @@
     Promise.all([getData('guide-content'),getData('service-locations').catch(()=>({records:[]})),getData('referral-offices').catch(()=>[])]).then(([g,places,additional])=>{
       offices=g.parishOffices.concat(additional).filter(o=>o.reviewedOn<=today() && o.expiresOn>=today() && safeUrl(o.sourceUrl));
       locations=places.records;
-      contacts=(g.contacts||[]).filter(c=>c.reviewedOn<=today() && c.expiresOn>=today() && safeUrl(c.officialUrl) && /@|\d{3}[- ]\d{4}/.test(c.details));
+      contacts=(g.contacts||[]).concat(additional.filter(o=>o.kind==='providerContact')).filter(c=>c.reviewedOn<=today() && c.expiresOn>=today() && safeUrl(c.officialUrl) && /@|\d{3}[- ]\d{4}/.test(c.details));
 
       for(const p of g.programmes){
         const meta=g.serviceMetadata?.[p.name];
-        const claims=liveClaims(meta);
-        if (meta?.verification?.status==='historical' || meta?.publicationStatus==='quarantined' ||
-            /closed|suspended|discontinued/i.test((meta?.publishedClaims||[]).filter(c=>c.field==='status' && c.reviewedOn<=today()).sort((a,b)=>b.reviewedOn.localeCompare(a.reviewedOn))[0]?.value||'') ||
-            !claims.some(c=>['existence','scope'].includes(c.field))) continue;
+        if(!acceptsReferral(p.name,meta,''))continue;
         byName.set(p.name,meta);
       }
       refreshProgrammes();
