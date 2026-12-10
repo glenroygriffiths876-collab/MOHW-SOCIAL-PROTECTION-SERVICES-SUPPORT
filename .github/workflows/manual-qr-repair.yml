@@ -1,0 +1,36 @@
+name: Verify and correct manual QR
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/manual-qr-repair.yml'
+      - 'tools/correct-manual-qr.py'
+permissions:
+  contents: write
+concurrency:
+  group: manual-qr-repair
+  cancel-in-progress: false
+jobs:
+  verify-and-repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'PyMuPDF==1.26.5' 'numpy==2.2.6' 'qrcode[pil]==8.2' 'zxing-cpp==2.3.0'
+      - run: python tools/correct-manual-qr.py
+      - name: Commit only verified manual changes
+        run: |
+          if git diff --quiet -- assets/manual; then
+            echo 'No PDF changes needed.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/manual/manifest.json assets/manual/part-21.bin
+          git diff --cached --stat
+          git commit -m 'Correct and verify embedded Social Support manual QR code'
+          git push origin HEAD:main
