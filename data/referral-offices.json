@@ -967,5 +967,76 @@
     "reviewedOn": "2026-12-10",
     "expiresOn": "2027-03-10",
     "note": "Published community clinic listing; confirm current drug counselling intake, location and appointments before travel."
+  },
+  {
+    "kind": "ncdaOffice",
+    "agency": "National Council on Drug Abuse",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published office; confirm exact location and current programme intake before travel.",
+    "name": "NCDA Head Office",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "address": "13 Molyness Road, Kingston 10",
+    "phone": "876-926-9002",
+    "sourceUrl": "https://ncda.org.jm/contact/"
+  },
+  {
+    "kind": "ncdaOffice",
+    "agency": "National Council on Drug Abuse",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published office; confirm exact location and current programme intake before travel.",
+    "name": "NCDA Western Regional Office",
+    "parishes": [
+      "St. James"
+    ],
+    "address": "Montego Bay",
+    "phone": "",
+    "sourceUrl": "https://past.jamaica-gleaner.com/article/news/20260120/national-council-drug-abuse-opens-regional-office-drax-hall"
+  },
+  {
+    "kind": "ncdaOffice",
+    "agency": "National Council on Drug Abuse",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published office; confirm exact location and current programme intake before travel.",
+    "name": "NCDA Northeast Regional Office",
+    "parishes": [
+      "St. Ann"
+    ],
+    "address": "Drax Hall, St. Ann",
+    "phone": "",
+    "sourceUrl": "https://past.jamaica-gleaner.com/article/news/20260120/national-council-drug-abuse-opens-regional-office-drax-hall"
+  },
+  {
+    "kind": "ncdaOffice",
+    "agency": "National Council on Drug Abuse",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published office; confirm exact location and current programme intake before travel.",
+    "name": "National Council on Drug Abuse – Spanish Town Office",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "address": "Spanish Town",
+    "phone": "",
+    "sourceUrl": "https://past.jamaica-gleaner.com/article/news/20260120/national-council-drug-abuse-opens-regional-office-drax-hall"
+  },
+  {
+    "kind": "ncdaOffice",
+    "agency": "National Council on Drug Abuse",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "note": "Published office; confirm exact location and current programme intake before travel.",
+    "name": "National Council on Drug Abuse – Mandeville Office",
+    "parishes": [
+      "Manchester"
+    ],
+    "address": "Mandeville",
+    "phone": "",
+    "sourceUrl": "https://past.jamaica-gleaner.com/article/news/20260120/national-council-drug-abuse-opens-regional-office-drax-hall"
   }
 ]
