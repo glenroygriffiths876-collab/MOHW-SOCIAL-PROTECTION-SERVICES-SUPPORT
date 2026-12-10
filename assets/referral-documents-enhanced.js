@@ -242,7 +242,7 @@
       const query=office && office.address && [office.name,office.address,parish.value,'Jamaica'].filter(Boolean).join(', ');
       el('maplink').value=query?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query):'';
       el('maplink').setCustomValidity('');
-      officeSource=office?.sourceUrl || (enquiry && !contact && !claim('forms') && directoryContact?.officialUrl) || '';
+      officeSource=office?.sourceUrl || (enquiry && !contact && directoryContact?.officialUrl) || '';
       source=(claims.find(c=>['existence','scope'].includes(c.field))||claims[0])?.sourceUrl||'';
       contactActions.replaceChildren();
       if(office?.phone||remote){const numbers=(office?.phone||remote).match(/(?:\+?1[- ]?)?876[- .]\d{3}[- .]\d{4}/g)||[];for(const number of [...new Set(numbers)])contactLink('Call '+number,'tel:'+number.replace(/[^0-9+]/g,''));}
@@ -279,7 +279,7 @@
     });
     const getData=file=>fetch('data/'+file+'.json').then(r=>{if(!r.ok)throw Error();return r.json();});
     Promise.all([getData('guide-content'),getData('service-locations').catch(()=>({records:[]})),getData('referral-offices').catch(()=>[])]).then(([g,places,additional])=>{
-      offices=g.parishOffices.concat(additional).filter(o=>o.reviewedOn<=today() && o.expiresOn>=today() && safeUrl(o.sourceUrl));
+      offices=g.parishOffices.concat(additional).filter(o=>o.kind!=='providerContact' && Array.isArray(o.parishes) && o.reviewedOn<=today() && o.expiresOn>=today() && safeUrl(o.sourceUrl));
       locations=places.records;
       contacts=(g.contacts||[]).concat(additional.filter(o=>o.kind==='providerContact')).filter(c=>c.reviewedOn<=today() && c.expiresOn>=today() && safeUrl(c.officialUrl) && /@|\d{3}[- ]\d{4}/.test(c.details));
 
