@@ -390,7 +390,8 @@
       "<div class=\"gia2-context-field\"><label for=\"gia2ContextParish\">Parish</label><select id=\"gia2ContextParish\">"+options+"</select></div></div>";
   }
   function publishedOffice(s){
-    if(!s || protectedRoute(s))return null;
+    if(!s || protectedRoute(s)||!parishChosen()||!serviceInParish(s))return null;
+    const shared=window.MOHWReferralDirectory?.findOffice?.(s.name,s.meta,state.parish);if(shared)return shared;
     const name=normal(s.name), today=new Date().toISOString().slice(0,10);
     const kind=/^family court/.test(name)?"familyCourt":/national housing trust|^nht /.test(name)?"nht":/^path\b|^nis\b|^social pension/.test(name)?"mlss":
       /^(?:nhf|jadep)\b/.test(name)?"drugServ":/^(?:rha diagnostic support|primary health care services)$/.test(name)?"healthDept":"";
@@ -572,7 +573,7 @@
   }
 
   function searchForm(){
-    return "<form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><label class=\"gia2-visually-hidden\" for=\"gia2Question\">Ask GIA</label><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\"e.g. Help with transport to clinic\" value=\""+esc(state.question)+"\" required>"+voiceButton()+"<button class=\"gia2-send\" type=\"submit\" aria-label=\"Find support\">➜</button></form>";
+    return "<form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><label class=\"gia2-visually-hidden\" for=\"gia2Question\">Ask GIA</label><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\""+esc(parishChosen()?"e.g. Help with transport to clinic":"Say or type your parish")+"\" value=\""+esc(state.question)+"\" required>"+voiceButton()+"<button class=\"gia2-send\" type=\"submit\" aria-label=\"Find support\">➜</button></form>";
   }
   let localOnly=false;
   let aiEpoch=0;
@@ -605,7 +606,8 @@
     const candidates=topics.map(id=>({label:TOPICS.find(x=>x.id===id)?.label,results:(routes[id]||[]).map(name=>catalog.find(v=>v.name===name)).filter(Boolean).map(service=>({service}))}));
     for(const group of candidates){
       for(const entry of group.results.slice(0,4)){
-        const v=entry.service;
+        const v=entry.service;if(!serviceInParish(v))continue;
+        const local=publishedOffice(v);if(local?.phone){const n=publicNumbers(local.phone)[0];if(n&&!seen.has(n)){seen.add(n);links.push(callCard(local.name,n,local.sourceUrl,group.label+" · Confirm local intake."));continue;}}
         const c=(v.contacts||[]).filter(currentContact).find(c=>publicNumbers(c.details).length);
         if(!c)continue;
         const n=publicNumbers(c.details)[0],dedup=n.replace(/^1(?=\d{10}$)/,"");
@@ -983,7 +985,7 @@
   function chooseService(id){
     aiEpoch++;
     const s=catalog.find(c=>c.id===id);
-    if(!s)return;
+    if(!s||!serviceInParish(s))return;
     state.selected=s;state.ready=new Set();state.destination=s.kind==="decision"?"":(s.agency||s.name);state.mapsProvided="";state.consent=false;state.tone="";state.localOfficeUsed="";
     show("service");
   }
@@ -1080,6 +1082,8 @@
     if(parish&&parish!==state.parish){
       state.parish=parish;storeContext();
       if(state.localOfficeUsed){state.localOfficeUsed="";state.destination=state.selected?.agency||"";state.mapsProvided="";state.consent=false;}
+      if(state.selected&&!serviceInParish(state.selected)){state.selected=null;state.destination="";state.mapsProvided="";state.consent=false;}
+      if(state.results.length)state.results=scoreServices(state.originalQuestion||state.question);
     }
     const parishOnly=parish&&normal(question).replace(/^(?:(?:i am|i m|mi deh|mi live|i live|i reside|i am from|i m from|in|from|a|inna) )?/,"").replace(/^(?:in|a|inna) /,"")===normal(parish);
     if(parishOnly&&pendingParishQuestion){const pending=pendingParishQuestion;pendingParishQuestion="";handleAsk(pending);return;}
@@ -1352,7 +1356,9 @@
           state.destination=state.selected?.agency||"";
           state.mapsProvided="";state.localOfficeUsed="";state.consent=false;
         }
-        storeContext();render();return;
+        if(state.selected&&!serviceInParish(state.selected)){state.selected=null;state.destination="";state.mapsProvided="";state.view="home";}
+        if(state.results.length)state.results=scoreServices(state.originalQuestion||state.question);
+        storeContext();stopSpoken();render();return;
       }
       if(e.target.matches("[data-doc]")){
         const i=Number(e.target.dataset.doc);
@@ -1382,13 +1388,16 @@
           state.localOfficeUsed="";state.destination=state.selected?.agency||"";
           state.mapsProvided="";state.consent=false;
         }
+        if(state.parish===parish)return;
         state.parish=parish;storeContext();
-        if($("#gia2Dialog")?.open)render();
+        if(state.selected&&!serviceInParish(state.selected)){state.selected=null;state.destination="";state.mapsProvided="";state.consent=false;state.view="home";}
+        if(state.results.length)state.results=scoreServices(state.originalQuestion||state.question);
+        if($("#gia2Dialog")?.open){stopSpoken();render();}
       },
       getParish:()=>state.parish,
       open:()=>open("home"),
       openReferral:(name)=>{
-        const wanted=catalog.find(s=>key(s.name)===key(name)||s.aliases?.some(a=>key(a)===key(name)));
+        const wanted=catalog.find(s=>serviceInParish(s)&&(key(s.name)===key(name)||s.aliases?.some(a=>key(a)===key(name))));
         if(wanted){
           state.selected=wanted;state.destination=wanted.kind==="decision"?"":(wanted.agency||wanted.name);
           state.ready=new Set();state.customDocs="";state.mapsProvided="";state.consent=false;
