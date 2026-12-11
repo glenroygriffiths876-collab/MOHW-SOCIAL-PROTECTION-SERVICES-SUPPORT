@@ -23,6 +23,7 @@ def exercise(page, base, width, folder):
     page.route(base+"referral-test", lambda route: route.fulfill(content_type="text/html",
         body='<meta charset="utf-8"><section id="view-referrals"><div class="referral-journey"></div></section>'
              '<link rel="stylesheet" href="assets/referral-generator-preview.css">'
+             '<script defer src="assets/source-disclosures.js"></script>'
              '<script defer src="assets/referral-generator-preview.js"></script>'
              '<script defer src="assets/referral-documents-enhanced.js"></script>'))
     page.goto(base+"referral-test", wait_until="domcontentloaded")
@@ -39,6 +40,14 @@ def exercise(page, base, width, folder):
     page.locator('#refgen-programme').select_option('PATH')
     assert 'family head' in form.locator('[name=bring]').input_value().lower()
     assert 'mlss' in form.locator('[name=agency]').input_value().lower()
+    refs=page.locator('#refgen-sources details.hub-sources')
+    assert refs.count()==1 and refs.is_visible()
+    assert not refs.get_attribute('open')
+    assert refs.locator('a').count()>0
+    assert form.locator('.refgen-contact-actions').get_by_text('Official source',exact=True).count()==0
+    refs.locator('summary').click()
+    assert refs.locator('a').first.is_visible()
+    refs.locator('summary').click()
     for kind in ["referral","summary"]:
         form.locator('[name=parish]').select_option('St. James')
         page.locator('#refgen-programme').select_option('PATH')
@@ -58,6 +67,7 @@ def exercise(page, base, width, folder):
         page.locator('#refgen-share').click()
         assert page.evaluate("new URL(window.testShare).searchParams.get('text')") == page.locator('#refgen-text').inner_text()
         assert '876-971-4193' in page.locator('#refgen-text').inner_text()
+        assert all(label not in page.locator('#refgen-text').inner_text() for label in ['Official source','Office listing','Sources & references'])
         for fmt,button in [('pdf','pdf'),('docx','word')]:
             with page.expect_download(timeout=15000) as event:
                 page.locator('#refgen-'+button).click()
@@ -70,6 +80,7 @@ def exercise(page, base, width, folder):
             else:
                 content=subprocess.check_output(['pdftotext',str(file),'-'],text=True)
             assert all(t in content for t in ['FictionalQAmarker','Example Intake','Example checklist','Practice discussion','Example Worker'])
+            assert 'OFFICIAL SOURCE' not in content.upper() and 'OFFICE LISTING' not in content.upper()
         form.locator('[name=client]').fill('Changed')
         assert page.locator('#refgen-preview').is_hidden()
         page.locator('#refgen-clear').click()
