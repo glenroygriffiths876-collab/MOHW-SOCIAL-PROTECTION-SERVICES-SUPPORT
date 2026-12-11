@@ -252,17 +252,18 @@
     ["NCDA Support",["ncda","national council on drug abuse"]],
     ["New Social Housing Programme (NSHP)",["nshp","new social housing"]]
   ];
+  function serviceInParish(s){if(!parishChosen())return true;const scope=s.meta?.parish;if(scope&&!String(scope).split(/\s*(?:,|&|\band\b|;|\|)\s*/i).some(p=>normal(p)===normal(state.parish)))return false;return window.MOHWReferralDirectory?.serves?.(s.name,s.meta,state.parish)!==false;}
   function explicitService(query){
     const q=" "+normal(query)+" ";
-    const matches=catalog.filter(s=>q.includes(" "+normal(s.name)+" ")).sort((a,b)=>b.name.length-a.name.length);
+    const matches=catalog.filter(s=>serviceInParish(s)&&q.includes(" "+normal(s.name)+" ")).sort((a,b)=>b.name.length-a.name.length);
     if(matches.length && (matches.length===1 || matches.slice(1).every(s=>normal(matches[0].name).includes(normal(s.name)))))return matches[0];
     for(const [name,aliases] of namedServiceAliases){
       if(aliases.some(a=>q.includes(" "+normal(a)+" "))){
-        const match=catalog.find(s=>key(s.name)===key(name));
+        const match=catalog.find(s=>serviceInParish(s)&&key(s.name)===key(name));
         if(match)return match;
       }
     }
-    const named=catalog.filter(s=>s.kind!=="decision" && s.name.length>6 &&
+    const named=catalog.filter(s=>serviceInParish(s)&&s.kind!=="decision" && s.name.length>6 &&
       q.includes(" "+normal(s.name)+" "));
     return named.length===1?named[0]:null;
   }
@@ -475,7 +476,8 @@
       if(route>=0)score+=220-route;
       const legalRank=legalRoutes.indexOf(s.name);
       if(legalRank>=0)score+=650-legalRank*45;
-      if(s.meta.parish && parishChosen() && !normal(s.meta.parish).includes(normal(state.parish)))score=0;
+      if(!serviceInParish(s))return {service:s,score:0,why:[]};
+      if(parishChosen()&&publishedOffice(s))score+=score>1.5?12:0;
       if(s.meta.parish && parishChosen() && normal(s.meta.parish)===normal(state.parish) && topics.includes("housing") && /drop.in|shelter|homeless|care centre/i.test(s.name))score+=170;
       if(s.kind==="agency")score*=0.65;
       if(s.kind==="decision")score*=0.90;
@@ -512,23 +514,19 @@
   const spokenAvailable=()=>!!(window.speechSynthesis&&window.SpeechSynthesisUtterance&&window.MOHWAudio?.read);
   function stopSpoken(){speechRun++;window.MOHWAudio?.stop("gia");}
   function stopDictation(){const r=activeRecorder;activeRecorder=null;$(".gia2-voice")?.removeAttribute?.("aria-busy");if(r){r.onresult=null;r.onerror=null;r.onend=null;try{r.abort()}catch{}}}
-  function replyText(){
-    const content=$("#gia2Content");
-    if(!content?.querySelector)return "";
-    // Only the assistant's conversation bubble is spoken; no directory cards or interface labels.
+  function replyBlocks(){
+    const content=$("#gia2Content");if(!content?.querySelectorAll)return [];
     const bubbles=content.querySelectorAll(".gia2-assistant .gia2-bubble");
     const bubble=state.view==="urgent"&&state.safetyKind==="abuse"&&state.safetyStep!=="initial"?bubbles[bubbles.length-1]:bubbles[0];
-    if(!bubble)return "";
-    const copy=bubble.cloneNode(true);
-    copy.querySelectorAll("button,a,details,svg,input,select,textarea,[aria-hidden=true],[hidden]").forEach(e=>e.remove());
-    return [...copy.children].map(e=>e.textContent.trim()).filter(Boolean).join(" ").replace(/https?:\/\/\S+/g,"").replace(/\s+/g," ").trim()||copy.textContent.trim();
+    const elements=bubble?[...bubble.children]:state.view==="home"?[...content.querySelectorAll(".gia2-simple-welcome p")]:[];
+    return elements.filter(e=>e.matches("strong,p,div")&&!e.querySelector("button,a,details,input,select,textarea,svg")).map(element=>({element,text:element.textContent.replace(/\s+/g," ").trim()})).filter(b=>b.text);
   }
   function speakReply(force=false){
-    if(!spokenAvailable()||!$("#gia2Dialog")?.open||document.hidden||activeRecorder||state.view==="home")return;
+    if(!spokenAvailable()||!$("#gia2Dialog")?.open||document.hidden||activeRecorder)return;
     if(!force&&spokenMode!==true)return;
-    const text=replyText();if(!text||(!force&&text===lastSpoken))return;
+    const blocks=replyBlocks(),text=blocks.map(b=>b.text).join(" ");if(!text||(!force&&text===lastSpoken))return;
     lastSpoken=text;const run=++speechRun;
-    window.MOHWAudio.read(text,"gia").then(ok=>{if(run===speechRun&&!ok&&$("#gia2Dialog")?.open)message("Audio stopped or unavailable. You can use the written response or replay it.");}).catch(()=>{if(run===speechRun)message("Audio unavailable. Please use the written response.");});
+    window.MOHWAudio.read(blocks,"gia").then(ok=>{if(run===speechRun&&!ok&&$("#gia2Dialog")?.open)message("Audio stopped or unavailable. You can use the written response or replay it.");}).catch(()=>{if(run===speechRun)message("Audio unavailable. Please use the written response.");});
   }
   function voiceControls(){
     if(!spokenAvailable())return "";
@@ -578,10 +576,13 @@
   }
   let localOnly=false;
   let aiEpoch=0;
+  let pendingParishQuestion="", pendingParishView="";
   function viewHome(){
     const prompt={services:"Which service or parish would you like help with?",referrals:"What kind of support are you preparing a referral for?",decision:"What would you like help choosing?",manual:"What support would you like to look up in the directory?"}[document.documentElement?.dataset?.adPage];
 
-    return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (prompt || (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?"))+'</p></div>'+searchForm()+
+    const parishPrompt=roleIsProvider()?"Which parish is the person you’re helping in?":"Which parish are you in?";
+    const parishPicker='<div class="gia2-parish-first"><label for="gia2HomeParish">Parish</label><select id="gia2HomeParish"><option value="">Choose a parish</option>'+PARISHES.slice(1).map(p=>'<option value="'+esc(p)+'" '+(state.parish===p?'selected':'')+'>'+esc(p)+'</option>').join("")+'</select></div>';
+    return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (!parishChosen()?parishPrompt:("You’re looking for support in "+esc(state.parish)+". "+(prompt || (roleIsProvider()?"What does the person need help with?":"How can I help you today?"))))+'</p></div>'+parishPicker+searchForm()+
       '<p class="gia2-simple-privacy">English or Jamaican Patwa · Please leave out identifying details.</p>'+
       pill("urgent-menu","Urgent help and crisis numbers","gia2-primary gia2-urgent-home")+'<details class="gia2-simple-more"><summary>Directory and referral tools</summary><div class="gia2-simple-tools">'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
       '</div></details>'+privacyPanel();
@@ -960,7 +961,7 @@
     $("#gia2Step").textContent=names[state.view]||"Here to help";
     content.innerHTML=state.view==="home"?viewHome():state.view==="results"?viewResults():state.view==="service"?viewService():
       state.view==="documents"?viewDocs():state.view==="refer"?viewRefer():state.view==="follow"?viewFollow():state.view==="urgent"?viewUrgent():state.view==="barrier"?viewBarrier():state.view==="roadmap"?viewRoadmap():viewHome();
-    if(["results","service","barrier","roadmap"].includes(state.view)||(state.view==="documents"&&state.selected)){
+    if(["results","service","barrier","roadmap","urgent"].includes(state.view)||(state.view==="documents"&&state.selected)){
       if(!content.querySelector?.("#gia2SearchForm"))content.insertAdjacentHTML("beforeend","<div class=\"gia2-chat-follow\"><label for=\"gia2Question\">Another question? Just ask.</label><form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\"e.g. What documents do I bring?\" value=\"\">"+voiceButton()+"<button type=\"submit\" class=\"gia2-send\" aria-label=\"Ask GIA\">➜</button></form></div>");
     }
     window.MOHWSources?.consolidate(content);
@@ -969,6 +970,7 @@
   }
   function open(view="home"){
     if(!guide){alert("The service directory is unavailable. For immediate danger call police 119; for ambulance call 110; mental health support 888-639-5433; domestic violence support 876-553-0372; child abuse reporting 211. Please refresh the page for other services.");return;}
+    if(view!=="home"&&view!=="urgent"&&!parishChosen()){pendingParishView=view;view="home";}
     state.view=view;
     const dialog=$("#gia2Dialog");
     if(!dialog.open){window.MOHWAudio?.stop();document.querySelectorAll("video,audio").forEach(media=>media.pause());dialog.showModal();}
@@ -977,7 +979,7 @@
     render();
     $("#gia2Close")?.focus();
   }
-  function show(view){stopDictation();stopSpoken();state.view=view;render();if(spokenMode===true){lastSpoken="";speakReply();}}
+  function show(view){stopDictation();stopSpoken();if(view!=="home"&&view!=="urgent"&&!parishChosen()&&$("#gia2Dialog")?.open){pendingParishView=view;view="home";}state.view=view;render();if(spokenMode===true){lastSpoken="";speakReply();}}
   function chooseService(id){
     aiEpoch++;
     const s=catalog.find(c=>c.id===id);
@@ -1060,6 +1062,11 @@
     aiEpoch++;
     const lower=normal(question);
     if(routeSafety(question))return;
+    if(state.view==="urgent"&&state.safetyKind==="abuse"){
+      if(/^(?:yes|yes i am|i am safe|i m safe|safe|safe for now|mi safe|mi alright|i am safe for now)$/.test(lower)){state.safetyStep="safe";show("urgent");return;}
+      if(/^(?:no|not safe|i am not safe|i m not safe|mi nuh safe|mi not safe|no i am not)$/.test(lower)){state.safetyStep="unsafe";show("urgent");return;}
+      if(/^(?:unsure|not sure|i am not sure|mi nuh know|i don t know)$/.test(lower)){state.safetyStep="unsure";show("urgent");return;}
+    }
     if(/\b(?:medicaid|snap benefits|section 8|universal credit|food stamps|canada child benefit)\b/i.test(question)){
       state.selected=null;state.results=[];state.topicIds=[];state.question="";show("results");
       message("Gia covers Jamaica. Tell me the need and your Jamaican parish so I can look for a local starting point.");return;
@@ -1067,10 +1074,17 @@
     if(/^(?:(?:hi|hello|hey)(?: gia)?|good morning(?: gia)?|good afternoon(?: gia)?|good evening(?: gia)?|what can you do)[!. ]*$/.test(lower)){show("home");return;}
     if(/^(?:start again|reset|new request)$/.test(lower)){act("start");return;}
     const parish=extractParish(question);
+    if(!parishChosen()&&!parish&&$("#gia2Dialog")?.open){
+      pendingParishQuestion=question;state.question="";show("home");message("Choose or say your parish first so I can find local support.");return;
+    }
     if(parish&&parish!==state.parish){
       state.parish=parish;storeContext();
       if(state.localOfficeUsed){state.localOfficeUsed="";state.destination=state.selected?.agency||"";state.mapsProvided="";state.consent=false;}
     }
+    const parishOnly=parish&&normal(question).replace(/^(?:(?:i am|i m|mi deh|mi live|i live|i reside|i am from|i m from|in|from|a|inna) )?/,"").replace(/^(?:in|a|inna) /,"")===normal(parish);
+    if(parishOnly&&pendingParishQuestion){const pending=pendingParishQuestion;pendingParishQuestion="";handleAsk(pending);return;}
+    if(parishOnly&&pendingParishView){const pending=pendingParishView;pendingParishView="";show(pending);return;}
+    if(parishOnly&&state.view==="home"){state.question="";show("home");return;}
     if(parish&&(state.results.length||state.selected)&&normal(question).replace(/^(?:(?:i am|i m|mi deh|mi live|i live|i reside|i am from|i m from|in|from|a|inna) )?/,"").replace(/^(?:in|a|inna) /,"")===normal(parish)){
       if(state.selected){show("service");return;}
       state.results=scoreServices(state.originalQuestion||state.question);state.page=0;show("results");return;
@@ -1230,7 +1244,7 @@
     try{window.print();}finally{document.body.classList.remove("gia2-print");pre.remove();}
   }
   function act(action){
-    if(action.startsWith("spoken:")){const mode=action.slice(7);if(mode==="stop"){stopSpoken();return;}if(mode==="replay"){speakReply(true);return;}spokenMode=mode==="yes"||(mode==="toggle"&&spokenMode!==true);voicePrompt=false;if(!spokenMode)stopSpoken();updateVoiceControls();if(spokenMode&&state.view!=="home"&&!$("#gia2Question")?.value.trim())speakReply(true);return;}
+    if(action.startsWith("spoken:")){const mode=action.slice(7);if(mode==="stop"){stopSpoken();return;}if(mode==="replay"){speakReply(true);return;}spokenMode=mode==="yes"||(mode==="toggle"&&spokenMode!==true);voicePrompt=false;if(!spokenMode)stopSpoken();updateVoiceControls();if(spokenMode&&!$("#gia2Question")?.value.trim())speakReply(true);return;}
     aiEpoch++;
     preserveInputs();
     if(action.startsWith("safety:")){const step=action.slice(7);if(step==="exit"){ $("#gia2Dialog").close();return;}if(["safe","unsafe","unsure"].includes(step)){state.safetyStep=step;show("urgent");}return;}
@@ -1304,7 +1318,7 @@
     document.body.append(button,dialog);
     button.addEventListener("click",()=>open());
     $("#gia2Close").addEventListener("click",()=>dialog.close());
-    dialog.addEventListener("close",()=>{stopDictation();stopSpoken();spokenMode=null;voicePrompt=false;lastSpoken="";aiEpoch++;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");(document.getElementById("gia-floating-global")||button).focus();});
+    dialog.addEventListener("close",()=>{stopDictation();stopSpoken();spokenMode=null;voicePrompt=false;lastSpoken="";pendingParishQuestion="";pendingParishView="";aiEpoch++;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");(document.getElementById("gia-floating-global")||button).focus();});
     document.addEventListener("visibilitychange",()=>{if(document.hidden){stopDictation();stopSpoken();}});
     window.addEventListener("pagehide",()=>{stopDictation();stopSpoken();});
     dialog.addEventListener("submit",e=>{
@@ -1322,6 +1336,7 @@
       const action=e.target.closest("[data-action]");if(action)act(action.dataset.action);
     });
     dialog.addEventListener("change",e=>{
+      if(e.target.id==="gia2HomeParish"){const p=e.target.value;if(!PARISHES.slice(1).includes(p))return;stopSpoken();state.parish=p;storeContext();state.question="";const q=pendingParishQuestion,v=pendingParishView;pendingParishQuestion="";pendingParishView="";if(q)handleAsk(q);else show(v||"home");return;}
       if(e.target.id==="gia2LocalOnly"){localOnly=e.target.checked;aiEpoch++;return;}
       if(e.target.id==="gia2Role"){
         preserveInputs();state.role=e.target.value;storeContext();render();return;
