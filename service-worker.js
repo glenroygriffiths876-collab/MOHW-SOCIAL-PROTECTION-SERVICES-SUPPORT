@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-national-directory-v6";
+const CACHE="mohw-social-support-national-coverage-v7";
 const shell=[
   "./",
   "index.html",
@@ -49,15 +49,15 @@ const shell=[
   "assets/approved-preview-config.js?v=canonical-20261210",
   "assets/phase2.js?v=parish-voice-20261210",
   "assets/accessibility-premium.js?v=hub-1",
-  "assets/app.js?v=public-language-20261210",
+  "assets/app.js?v=national-coverage-20261210b",
   "assets/guide-tools.js?v=install-20261210",
-  "assets/gia-next.js?v=national-directory-20261210",
+  "assets/gia-next.js?v=national-coverage-20261210b",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
-  "assets/approved-design.js?v=national-directory-20261210&palette=3",
-  "assets/clean-interiors.js?v=source-layout-20261210",
+  "assets/approved-design.js?v=national-coverage-20261210b&palette=3",
+  "assets/clean-interiors.js?v=national-coverage-20261210b",
   "assets/referral-generator-preview.js?v=parish-referrals-20261210b",
-  "assets/referral-documents-enhanced.js?v=national-directory-20261210",
+  "assets/referral-documents-enhanced.js?v=national-coverage-20261210b",
   "assets/deaf-access-preview.js?v=compact-support-12",
   "assets/adaptive-experiences.js?v=worker-journey-20261210c",
   "assets/hub.css?v=locator-blue-1&blue=20261210&palette=3",
