@@ -6665,7 +6665,7 @@
         "Jamaica Council for Persons with Disabilities"
       ],
       "sourceType": "Supplementary research",
-      "lastReviewed": "2026-11-28",
+      "lastReviewed": "2026-12-10",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "partially-verified · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
@@ -6676,11 +6676,11 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://my.jcpd.gov.jm/grants",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-29",
+        "auditDate": "2026-12-10",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "reviewDueOn": "2026-12-05"
+        "reviewDueOn": "2026-12-17"
       },
       "id": "jm-sp-0022",
       "publishedClaims": [
@@ -6694,35 +6694,35 @@
         },
         {
           "field": "status",
-          "value": "JCPD’s portal displayed applications closed on 28 November 2026. Confirm reopening with JCPD.",
+          "value": "JCPD’s portal displayed applications closed on 10 December 2026. Confirm reopening with JCPD.",
           "sourceUrl": "https://my.jcpd.gov.jm/grants",
           "locator": "Assistive Aid Grant",
-          "reviewedOn": "2026-11-28",
-          "expiresOn": "2026-12-05"
+          "reviewedOn": "2026-12-10",
+          "expiresOn": "2026-12-17"
         },
         {
           "field": "eligibility",
           "value": "JCPD registration is required.",
           "sourceUrl": "https://my.jcpd.gov.jm/grants",
           "locator": "Assistive Aid Grant",
-          "reviewedOn": "2026-11-28",
-          "expiresOn": "2026-12-05"
+          "reviewedOn": "2026-12-10",
+          "expiresOn": "2027-01-10"
         },
         {
           "field": "documents",
           "value": "JCPD requests a recent invoice and a supporting professional report.",
           "sourceUrl": "https://my.jcpd.gov.jm/grants",
           "locator": "Assistive Aid Grant",
-          "reviewedOn": "2026-11-28",
-          "expiresOn": "2026-12-05"
+          "reviewedOn": "2026-12-10",
+          "expiresOn": "2027-01-10"
         },
         {
           "field": "amount",
-          "value": "JCPD lists a grant ceiling of J$300,000. The portal showed intake closed on the review date.",
+          "value": "JCPD lists funding up to J$300,000. The portal showed intake closed on the review date.",
           "sourceUrl": "https://my.jcpd.gov.jm/grants",
           "locator": "Assistive Aid Grant",
-          "reviewedOn": "2026-11-28",
-          "expiresOn": "2026-12-28"
+          "reviewedOn": "2026-12-10",
+          "expiresOn": "2027-01-10"
         },
         {
           "field": "agency",
@@ -6750,7 +6750,7 @@
         "Jamaica Council for Persons with Disabilities"
       ],
       "sourceType": "Supplementary research",
-      "lastReviewed": "2026-11-28",
+      "lastReviewed": "2026-12-10",
       "approvalStatus": "Not Ministry-approved manual content",
       "verificationStatus": "partially-verified · The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
       "verification": {
@@ -6761,11 +6761,11 @@
         "parishAccess": "unverified",
         "sourceUrl": "https://my.jcpd.gov.jm/grants",
         "sourceType": "Supplementary research",
-        "auditDate": "2026-11-29",
+        "auditDate": "2026-12-10",
         "lastVerified": null,
         "definitiveEligibilityAllowed": false,
         "status": "partially-verified",
-        "reviewDueOn": "2026-12-05"
+        "reviewDueOn": "2026-12-17"
       },
       "id": "jm-sp-0023",
       "publishedClaims": [
@@ -6779,35 +6779,35 @@
         },
         {
           "field": "status",
-          "value": "JCPD’s portal displayed applications closed on 28 November 2026. Confirm reopening with JCPD.",
+          "value": "JCPD’s portal displayed applications closed on 10 December 2026. Confirm reopening with JCPD.",
           "sourceUrl": "https://my.jcpd.gov.jm/grants",
           "locator": "Economic Empowerment Grant",
-          "reviewedOn": "2026-11-28",
-          "expiresOn": "2026-12-05"
+          "reviewedOn": "2026-12-10",
+          "expiresOn": "2026-12-17"
         },
         {
           "field": "eligibility",
           "value": "JCPD registration is required.",
           "sourceUrl": "https://my.jcpd.gov.jm/grants",
           "locator": "Economic Empowerment Grant",
-          "reviewedOn": "2026-11-28",
-          "expiresOn": "2026-12-05"
+          "reviewedOn": "2026-12-10",
+          "expiresOn": "2027-01-10"
         },
         {
           "field": "documents",
           "value": "JCPD lists a completed application, business profile and recent invoice among the required documents.",
           "sourceUrl": "https://my.jcpd.gov.jm/grants",
           "locator": "Economic Empowerment Grant",
-          "reviewedOn": "2026-11-28",
-          "expiresOn": "2026-12-05"
+          "reviewedOn": "2026-12-10",
+          "expiresOn": "2027-01-10"
         },
         {
           "field": "amount",
-          "value": "JCPD lists J$200,000 to J$400,000. The portal showed intake closed on the review date.",
+          "value": "JCPD lists maximum funding of J$200,000 for an individual and J$400,000 for a group. The portal showed intake closed on the review date.",
           "sourceUrl": "https://my.jcpd.gov.jm/grants",
           "locator": "Economic Empowerment Grant",
-          "reviewedOn": "2026-11-28",
-          "expiresOn": "2026-12-28"
+          "reviewedOn": "2026-12-10",
+          "expiresOn": "2027-01-10"
         },
         {
           "field": "agency",
