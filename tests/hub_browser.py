@@ -214,10 +214,13 @@ async def exercise(browser, base, size, axe):
         assert await loc(".gia2-privacy-disclosure").get_attribute("open") is None
         assert not await loc(".gia2-privacy-disclosure p").is_visible()
         assert not await loc(".gia2-voice-choice").count()
+        assert await loc("#gia2HomeParish option").count() == 15
+        await loc("#gia2HomeParish").select_option("Hanover")
+        assert "Hanover" in await loc(".gia2-simple-welcome").inner_text()
         await page.evaluate("""() => {
             window.__giaSpeech = {reads:[],stops:0};
             window.__giaOriginalAudio = window.MOHWAudio;
-            window.MOHWAudio = {...window.MOHWAudio,read:(text,owner)=>{window.__giaSpeech.reads.push({text,owner});return Promise.resolve(true)},stop:()=>{window.__giaSpeech.stops++}};
+            window.MOHWAudio = {...window.MOHWAudio,read:(blocks,owner)=>{window.__giaSpeech.reads.push({text:Array.isArray(blocks)?blocks.map(b=>b.text).join(" "):blocks,owner,elements:Array.isArray(blocks)&&blocks.every(b=>b.element?.isConnected)});return Promise.resolve(true)},stop:()=>{window.__giaSpeech.stops++}};
             window.SpeechRecognition = class {
                 start(){setTimeout(()=>{this.onresult?.({results:[[{transcript:'What documents do I need for PATH?'}]]});this.onend?.()},10)}
                 abort(){}
@@ -236,6 +239,8 @@ async def exercise(browser, base, size, axe):
         await visible(".gia2-spoken-controls")
         await page.wait_for_function("window.__giaSpeech.reads.length > 0")
         assert await page.evaluate("window.__giaSpeech.reads[0].owner") == "gia"
+        assert await page.evaluate("window.__giaSpeech.reads[0].elements")
+        assert await loc("#gia2ContextParish").input_value() == "Hanover"
         assert "What documents do I need for PATH?" not in await page.evaluate("window.__giaSpeech.reads[0].text")
         before = await page.evaluate("window.__giaSpeech.reads.length")
         await click('[data-action="spoken:replay"]')
@@ -253,7 +258,8 @@ async def exercise(browser, base, size, axe):
         assert "119" not in spoken and "876-553-0372" not in spoken
         assert "Police emergency" not in spoken and "Mute GIA" not in spoken
         assert await loc(".gia2-call-card a[href='tel:119']").is_visible()
-        await click('[data-action="safety:safe"]')
+        await loc("#gia2Question").fill("I am safe for now")
+        await loc("#gia2Question").press("Enter")
         followup = await page.evaluate("window.__giaSpeech.reads.at(-1).text")
         assert followup != spoken and "safety" in followup.lower()
         await page.keyboard.press("Escape")
