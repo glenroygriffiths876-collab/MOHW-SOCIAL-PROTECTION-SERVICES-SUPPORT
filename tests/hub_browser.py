@@ -146,12 +146,32 @@ async def exercise(browser, base, size, axe):
         await click("#ae-switch")
         await visible("#ae-home .ae-role-card")
         await click("#ae-home .ae-role-card:nth-child(2)")
-        assert await page.locator("#ae-home .ae-task:visible").count() == 6
+        await visible("#wj-home")
+        assert await loc("#wj-home .wj-steps").locator("li").count() == 5
+        assert await page.get_by_role("button",name="Start assessment",exact=True).is_disabled()
         await scan("adaptive-professional")
-        await page.get_by_role("button",name="Assess support needs",exact=False).click()
-        await visible("#choices")
-        assert await loc("h1").inner_text() == "Assess support needs"
-        assert await loc("#parish").is_visible()
+        await loc("#wj-home select").select_option("Hanover")
+        await page.get_by_role("button",name="Start assessment",exact=True).click()
+        await visible("#dc-parish")
+        assert await loc("#dc-parish").input_value() == "Hanover"
+        await click("#dc-list button")
+        await click("#dc-content [data-dc-stage='2']")
+        await visible("#dc-content [data-dc-route]")
+        await click("#dc-content [data-dc-route]")
+        selected = await loc("#wj-decision .wj-context").inner_text()
+        assert "Hanover" in selected and "Selected service:" in selected, selected
+        await click("#wj-decision button:has-text('Next: check parish offices')")
+        await visible("#view-services.active")
+        await page.wait_for_function("document.querySelector('#ad-parish')?.value === 'Hanover'")
+        await click("#wj-services button:has-text('Next: prepare referral')")
+        await visible("#view-referrals.active")
+        await page.wait_for_function("document.querySelector('#refgen-programme')?.value.length > 0")
+        assert await loc("#refgen-form [name=parish]").input_value() == "Hanover"
+        assert (await loc("#refgen-programme").input_value()) in selected
+        assert "google.com/maps/" in await loc("#refgen-form [name=maplink]").input_value()
+        await click("#ad-header .ad-access")
+        await visible("#p2-access-dialog[open]")
+        await click(".ax-done")
         await page.goto(base,wait_until="domcontentloaded")
         await visible("#ae-switch")
         page.once("dialog",lambda dialog: dialog.accept())
@@ -159,7 +179,7 @@ async def exercise(browser, base, size, axe):
         await visible("#ae-home .ae-role-card")
         await page.get_by_role("button",name="Browse all sections instead").click()
         await visible("#ad-home .ad-home-tiles")
-        return "Citizen plan, urgent help, role switching, professional screening, legacy navigation"
+        return "Citizen plan, urgent help, role switching, parish-guided professional workflow, automatic map link, legacy navigation"
     async def goto(name):
         # Use the real visible home link, then the selected homepage tile.
         if not await loc("#ad-home").is_visible():
