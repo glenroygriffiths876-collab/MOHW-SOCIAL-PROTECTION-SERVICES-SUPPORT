@@ -42,8 +42,8 @@
  const current=()=>media[Number(scene.value)];const url=path=>'https://upload.wikimedia.org/wikipedia/commons/'+path;const source=path=>'https://commons.wikimedia.org/wiki/File:'+path.split('/').pop();
  function segmentEnd(){const m=current();return m[6]||Math.max(m[5]+1,v.duration-60);}
  function inSegment(){return loaded===Number(scene.value)&&Number.isFinite(v.duration)&&v.currentTime>=current()[5]-0.05&&v.currentTime<segmentEnd()&&!v.seeking;}
- function syncSound(){const separate=!!current()[4],ready=inSegment()&&!v.paused&&v.readyState>=3;v.muted=separate||!soundEnabled||!ready;ambience.muted=!soundEnabled;ambience.volume=ready?0.35:0;sound.textContent=soundEnabled?'Sound on':'Sound off';sound.setAttribute('aria-pressed',String(soundEnabled));}
- function conceal(){v.hidden=true;placeholder.hidden=false;v.muted=true;ambience.volume=0;}
+ function syncSound(){const separate=!!current()[4],ready=inSegment()&&!v.paused&&v.readyState>=3;v.defaultMuted=separate||!soundEnabled;v.muted=separate||!soundEnabled;ambience.muted=!soundEnabled;ambience.volume=ready?0.35:0;sound.textContent=soundEnabled?'Sound on':'Sound off';sound.setAttribute('aria-pressed',String(soundEnabled));}
+ function conceal(){v.hidden=true;placeholder.hidden=false;ambience.volume=0;}
  function reveal(){if(!d.open||!inSegment()||v.readyState<2)return;v.hidden=false;placeholder.hidden=true;syncSound();}
  function enforceSegment(){if(loaded!==Number(scene.value)||!Number.isFinite(v.duration))return;if(v.currentTime<current()[5]-0.05||v.currentTime>=segmentEnd()-0.2){conceal();v.currentTime=current()[5];}else reveal();}
  function playAmbience(){if(current()[4]&&d.open&&!v.paused){syncSound();ambience.play().catch(()=>{if(d.open&&!v.paused&&soundEnabled)status.textContent='Sound could not start. Tap Sound to retry.';});}}
@@ -55,7 +55,7 @@
  function release(){requestId++;stopTimer();loaded=-1;v.pause();ambience.pause();ambience.removeAttribute('src');ambience.load();v.removeAttribute('src');v.load();loaded=-1;v.hidden=true;placeholder.hidden=false;showPlay();}
  function tick(){const now=performance.now();if(!v.paused&&v.readyState>=3&&inSegment()&&Number(duration.value)){remaining-=Math.min((now-last)/1000,1);display();if(remaining<=0){completed=true;v.pause();stopTimer();status.textContent='Your break is complete. Take your time.';}}last=now;}
  function loadScene(){const i=Number(scene.value);if(loaded===i)return;const m=current();loaded=i;v.controls=false;v.loop=false;conceal();v.src=url(m[0])+'#t='+m[5]+(m[6]?','+m[6]:'');if(m[4]){ambience.src=url(m[4][0]);ambience.volume=0;}syncSound();credit();}
- function begin(){if(!d.open)return;if(completed)resetClock();const id=++requestId;loadScene();document.querySelectorAll('audio,video').forEach(x=>{if(x!==v&&!x.paused)x.pause()});if(window.speechSynthesis)window.speechSynthesis.cancel();status.textContent='Loading your scene…';if(current()[4]){ambience.volume=0;ambience.play().catch(()=>{});}v.play().catch(()=>{if(d.open&&id===requestId){ambience.pause();status.textContent='Unable to play. Try another scene or open the source link below.';showPlay();}});}
+ function begin(){if(!d.open)return;if(completed)resetClock();const id=++requestId;loadScene();document.querySelectorAll('audio,video').forEach(x=>{if(x!==v&&!x.paused)x.pause()});if(window.speechSynthesis)window.speechSynthesis.cancel();status.textContent='Loading your scene…';syncSound();if(current()[4]){ambience.volume=0;ambience.play().catch(()=>{});}v.play().catch(()=>{if(d.open&&id===requestId){ambience.pause();status.textContent='Unable to play. Try another scene or open the source link below.';showPlay();}});}
  function selectScene(i){const wasPlaying=!v.paused;release();scene.value=String((i+media.length)%media.length);credit();resetClock();status.textContent='Ready when you are.';if(wasPlaying)begin();}
  $('sphChooseNature').onclick=()=>{menu.close();release();resetClock();credit();v.volume=0.35;v.defaultMuted=false;soundEnabled=true;syncSound();status.textContent='Ready when you are.';d.showModal();$('sphNaturePlay').focus();};
  $('sphNatureClose').onclick=()=>d.close();
@@ -66,7 +66,7 @@
  $('sphNatureNext').onclick=()=>selectScene(Number(scene.value)+1);
  duration.onchange=()=>{resetClock();if(!v.paused){last=performance.now();if(!timer)timer=setInterval(tick,250)}};
  sound.onclick=()=>{soundEnabled=!soundEnabled;syncSound();if(soundEnabled)playAmbience();};
- // The explicit sound toggle owns sound preference; temporary muting during seeks must not change it.
+ // Apply the user's sound preference before play(), including on mobile.
  $('sphNatureFullscreen').onclick=()=>{if(v.hidden)return;if(v.requestFullscreen)v.requestFullscreen().catch(()=>{});else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();};
  v.addEventListener('loadedmetadata',enforceSegment);
  v.addEventListener('loadeddata',enforceSegment);
@@ -76,7 +76,7 @@
  v.addEventListener('ended',()=>{if(d.open&&!completed&&loaded!==-1){conceal();v.currentTime=current()[5];begin();}});
  v.addEventListener('playing',()=>{if(!d.open){v.pause();return;}if(completed)resetClock();last=performance.now();if(!timer)timer=setInterval(tick,250);enforceSegment();status.textContent='Enjoy your moment of calm.';playAmbience();showPlay();});
  v.addEventListener('pause',()=>{if(d.open&&!completed&&loaded===Number(scene.value)&&Number.isFinite(v.duration)&&v.currentTime>=segmentEnd()-0.3){conceal();v.currentTime=current()[5];begin();return;}ambience.pause();stopTimer();showPlay();if(d.open&&!completed)status.textContent='Paused. Continue when you are ready.';});
- v.addEventListener('waiting',()=>{v.muted=true;ambience.volume=0;if(d.open&&!v.paused)status.textContent='Buffering your scene…';});
+ v.addEventListener('waiting',()=>{ambience.volume=0;if(d.open&&!v.paused)status.textContent='Buffering your scene…';});
  v.addEventListener('error',()=>{if(d.open&&loaded!==-1){ambience.pause();stopTimer();status.textContent='This scene could not load. Try another scene or open the source below.';showPlay();}});
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&d.open){v.pause();stopTimer();status.textContent='Paused while you were away.';}});
  window.addEventListener('pagehide',()=>{if(d.open)release();});
