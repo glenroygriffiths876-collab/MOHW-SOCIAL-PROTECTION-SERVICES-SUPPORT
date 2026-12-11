@@ -4719,5 +4719,82 @@
     "accessOnly": true,
     "sourceUrl": "https://www.moh.gov.jm/contact-us/",
     "sourceNote": "National mental health and suicide prevention helpline. For immediate danger use emergency services."
+  },
+  {
+    "accessOnly": true,
+    "address": "",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false,
+    "kind": "legal",
+    "agency": "Legal Aid Council",
+    "name": "Legal Aid Council national enquiry and Mobile Justice Unit",
+    "phone": "876-948-6999",
+    "sourceUrl": "https://legalaidcouncil.moj.gov.jm/contact-us",
+    "sourceNote": "Ask about eligibility, criminal legal aid, mobile outreach, or referral for civil legal advice. This is not a local legal aid clinic."
+  },
+  {
+    "accessOnly": true,
+    "address": "",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false,
+    "kind": "RADA",
+    "agency": "RADA",
+    "name": "RADA agricultural extension national enquiries",
+    "phone": "888-275-7232",
+    "sourceUrl": "https://rada.gov.jm/frequently-asked-questions",
+    "sourceNote": "Ask for the agricultural extension officer or office serving your parish."
+  },
+  {
+    "accessOnly": false,
+    "address": "131 Tower Street",
+    "parishes": [
+      "Kingston"
+    ],
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false,
+    "kind": "legal",
+    "agency": "Kingston Legal Aid Clinic",
+    "name": "Kingston Legal Aid Clinic",
+    "phone": "876-922-3792",
+    "sourceUrl": "https://legalaidcouncil.moj.gov.jm/contact-us",
+    "sourceNote": "Published clinic contact; confirm civil matter intake, fees and appointment."
   }
 ]
