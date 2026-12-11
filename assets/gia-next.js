@@ -253,17 +253,17 @@
     ["New Social Housing Programme (NSHP)",["nshp","new social housing"]]
   ];
   function serviceInParish(s){if(!parishChosen())return true;const scope=s.meta?.parish;if(scope&&!String(scope).split(/\s*(?:,|&|\band\b|;|\|)\s*/i).some(p=>normal(p)===normal(state.parish)))return false;return window.MOHWReferralDirectory?.serves?.(s.name,s.meta,state.parish)!==false;}
-  function explicitService(query){
+  function explicitService(query,anyParish=false){
     const q=" "+normal(query)+" ";
-    const matches=catalog.filter(s=>serviceInParish(s)&&q.includes(" "+normal(s.name)+" ")).sort((a,b)=>b.name.length-a.name.length);
+    const matches=catalog.filter(s=>(anyParish||serviceInParish(s))&&q.includes(" "+normal(s.name)+" ")).sort((a,b)=>b.name.length-a.name.length);
     if(matches.length && (matches.length===1 || matches.slice(1).every(s=>normal(matches[0].name).includes(normal(s.name)))))return matches[0];
     for(const [name,aliases] of namedServiceAliases){
       if(aliases.some(a=>q.includes(" "+normal(a)+" "))){
-        const match=catalog.find(s=>serviceInParish(s)&&key(s.name)===key(name));
+        const match=catalog.find(s=>(anyParish||serviceInParish(s))&&key(s.name)===key(name));
         if(match)return match;
       }
     }
-    const named=catalog.filter(s=>serviceInParish(s)&&s.kind!=="decision" && s.name.length>6 &&
+    const named=catalog.filter(s=>(anyParish||serviceInParish(s))&&s.kind!=="decision" && s.name.length>6 &&
       q.includes(" "+normal(s.name)+" "));
     return named.length===1?named[0]:null;
   }
@@ -407,7 +407,7 @@
     return '<section class="gia2-local-panel"><h4>'+esc(parish)+' service guidance</h4>'+
       (local.length?local.map(c=>line("Published parish information",c.value)+linkTo(c.sourceUrl,s.name+" — parish information")).join(""):
         '<p>Current intake and an office serving '+esc(parish)+' need agency confirmation. Ask which office serves your community before travelling.</p>')+
-      (office?line("Published agency location for enquiries",office.name+" · "+office.address)+linkTo(office.sourceUrl,office.name+" — office listing")+
+      (office?line("Published agency location for enquiries",[office.name,office.address].filter(Boolean).join(" · "))+linkTo(office.sourceUrl,office.name+" — office listing")+
         caption("Confirm that this location handles the specific service before visiting."):"")+'</section>';
   }
   // Only generic (non-case) context is retained on the device, for this tab.
@@ -577,7 +577,7 @@
   }
   let localOnly=false;
   let aiEpoch=0;
-  let pendingParishQuestion="", pendingParishView="";
+  let pendingParishQuestion="", pendingParishView="", parishMismatch=null;
   function viewHome(){
     const prompt={services:"Which service or parish would you like help with?",referrals:"What kind of support are you preparing a referral for?",decision:"What would you like help choosing?",manual:"What support would you like to look up in the directory?"}[document.documentElement?.dataset?.adPage];
 
@@ -642,6 +642,7 @@
     return '<details class="gia2-expand gia2-privacy-disclosure"><summary>Privacy &amp; preferences</summary><p>For general requests, only broad categories and public service names may be sent for matching. Your words, parish, phone number, role and chat history are not sent by Gia. Private and urgent requests stay on your device. Voice transcription may use your browser’s speech provider.</p><label><input type="checkbox" id="gia2LocalOnly" '+(localOnly?"checked":"")+'> Keep service matching on this device only for this session</label></details>';
   }
   function viewResults(){
+    if(parishMismatch){const s=parishMismatch;return say("<strong>"+esc(s.name)+" is not listed as a local facility for "+esc(state.parish)+".</strong><p>"+(s.meta.parish?"Its listed location is "+esc(s.meta.parish)+". ":"")+"It may still accept enquiries or referrals from other parishes. Let’s confirm the appropriate route rather than assume a local office. Tell me what kind of support you need.</p>")+searchForm()+pill("start","Start a new request");}
     if(state.results.length===0){
       return say("<strong>I need a little more information to find the right help.</strong><p>Is this about safety, health, food, housing, money, or another need? You can explain in Patwa or English. If you are in immediate danger, use the emergency options below.</p>")+
       '<details class="gia2-expand"><summary>Urgent help and crisis numbers</summary>'+crisisCall("police")+crisisCall("ambulance")+crisisCall("mental")+crisisCall("abuse")+crisisCall("child")+'</details>'+
@@ -1061,6 +1062,7 @@
   function handleAsk(raw){
     const question=String(raw||"").trim();
     if(!question)return;
+    parishMismatch=null;
     aiEpoch++;
     const lower=normal(question);
     if(routeSafety(question))return;
@@ -1095,6 +1097,8 @@
     }
     const numberInText=question.match(/(?:\+?1[\s().-]*)?(?:876|658)[\s().-]*\d{3}[\s().-]*\d{4}/);
     if(numberInText)state.phone=numberInText[0];
+    const named=explicitService(question,true);
+    if(named&&!serviceInParish(named)){parishMismatch=named;state.selected=null;state.results=[];state.destination="";state.mapsProvided="";state.question="";state.consent=false;show("results");return;}
     const direct=explicitService(question);
     const wantsContact=/\b(?:phone|telephone|number|contact|call|who can i call|who to call|who fi call|weh fi call|numba)\b/i.test(question);
     if(wantsContact&&!direct&&/^(?:what(?: is| s)? (?:the|their|his|her) (?:phone )?number|(?:who|where) (?:can|should|do) i call|(?:a )?who (?:mi )?(?:to|fi) call|weh fi call|(?:give|send|tell) me (?:the |a )?(?:phone )?number|(?:the |their )?(?:phone number|contact number|number|numba))$/.test(lower)){
@@ -1253,7 +1257,7 @@
     preserveInputs();
     if(action.startsWith("safety:")){const step=action.slice(7);if(step==="exit"){ $("#gia2Dialog").close();return;}if(["safe","unsafe","unsure"].includes(step)){state.safetyStep=step;show("urgent");}return;}
     if(action==="start"){
-      aiEpoch++;
+      parishMismatch=null;pendingParishQuestion="";pendingParishView="";aiEpoch++;
       Object.assign(state,{safetyKind:"",safetyStep:"",safetyChild:false,safetyMedical:false,view:"home",question:"",tone:"",topicIds:[],results:[],page:0,selected:null,parish:state.parish,destination:"",mapsProvided:"",phone:"",ready:new Set(),consent:false,outcome:"",next:"",followDate:"",sessionRef:"",customDocs:"",focusTopic:"",originalQuestion:"",barrier:"",recipientMode:"client",localOfficeUsed:""});
       show("home");return;
     }
