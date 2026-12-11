@@ -207,7 +207,7 @@ test("Directory-to-GIA deep link present",()=>app.includes("data-gia-referral")&
 test("New GIA included in site",()=>index.includes("assets/gia-next.js")&&index.includes("assets/gia-next.css"));
 test("New GIA included in offline cache",()=>worker.includes("gia-next.js")&&worker.includes("gia-next.css"));
 gia.act("start");
-test("One normal input, no separate AI upgrade",()=>content.innerHTML.includes("gia2SearchForm")&&!content.innerHTML.includes("Need a smarter interpretation")&&!content.innerHTML.includes("giaCloudConsent")&&content.innerHTML.includes("Privacy settings"));
+test("One normal input, no separate AI upgrade",()=>content.innerHTML.includes("gia2SearchForm")&&!content.innerHTML.includes("Need a smarter interpretation")&&!content.innerHTML.includes("giaCloudConsent")&&content.innerHTML.includes("Privacy &amp; preferences")&&!content.innerHTML.includes("gia2-voice-choice"));
 gia.handleAsk("Pot dry and mi bruk");
 test("Indirect Patwa hardship identifies food and income",()=>gia.state.topicIds.includes("food")&&gia.state.topicIds.includes("income"));
 gia.act("start");gia.handleAsk("I need food");gia.handleAsk("Also I have no money");
