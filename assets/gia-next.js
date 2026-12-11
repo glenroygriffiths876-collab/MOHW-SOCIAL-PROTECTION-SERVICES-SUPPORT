@@ -381,7 +381,7 @@
   const parishChosen = ()=>state.parish!=="Not selected";
   function linkTo(url,title){
     if(!/^https:\/\//.test(url||""))return "";
-    return "<a class=\"gia2-local-link\" href=\""+esc(url)+"\" target=\"_blank\" rel=\"noopener noreferrer\">"+esc(title)+" ↗</a>";
+    return "<a class=\"gia2-local-link\" data-hub-source=\""+esc(title)+"\" href=\""+esc(url)+"\" target=\"_blank\" rel=\"noopener noreferrer\">"+esc(title)+" ↗</a>";
   }
   function contextBar(){
     const options=PARISHES.map(p=>"<option value=\""+esc(p)+"\" "+(p===state.parish?"selected":"")+">"+esc(p==="Not selected"?"Select parish":p)+"</option>").join("");
@@ -403,9 +403,9 @@
     const office=publishedOffice(s);
     const local=s?.claims?.filter(c=>c.field==="parishAccess" && c.value.toLowerCase().includes(parish.toLowerCase()))||[];
     return '<section class="gia2-local-panel"><h4>'+esc(parish)+' service guidance</h4>'+
-      (local.length?local.map(c=>line("Published parish information",c.value)+linkTo(c.sourceUrl,"Read source")).join(""):
+      (local.length?local.map(c=>line("Published parish information",c.value)+linkTo(c.sourceUrl,s.name+" — parish information")).join(""):
         '<p>Current intake and an office serving '+esc(parish)+' need agency confirmation. Ask which office serves your community before travelling.</p>')+
-      (office?line("Published agency location for enquiries",office.name+" · "+office.address)+linkTo(office.sourceUrl,"Official listing")+
+      (office?line("Published agency location for enquiries",office.name+" · "+office.address)+linkTo(office.sourceUrl,office.name+" — office listing")+
         caption("Confirm that this location handles the specific service before visiting."):"")+'</section>';
   }
   // Only generic (non-case) context is retained on the device, for this tab.
@@ -635,7 +635,7 @@
     const dial=String(number).replace(/\D/g,"");
     if(!/^(?:110|119|211|(?:1)?(?:876|658|888|800)\d{7})$/.test(dial))return "";
     const display=dial.length===10?dial.replace(/(\d{3})(\d{3})(\d{4})/,"$1-$2-$3"):dial.length===11?dial.replace(/(\d)(\d{3})(\d{3})(\d{4})/,"$1-$2-$3-$4"):dial;
-    return '<div class="gia2-call-card" style="display:grid;gap:5px;padding:10px;margin:8px 0;border:1px solid #acc3dc;border-radius:12px;background:#f1f6fc;color:#173657;min-width:0"><strong>'+esc(label)+'</strong><a href="tel:'+esc(dial)+'" style="display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 10px;background:#194e91;color:white;border-radius:9px;text-decoration:none;font-weight:750">Call '+esc(display)+'</a>'+(detail?'<small>'+esc(detail)+'</small>':"")+(source?linkTo(source,"Published contact source"):"")+'</div>';
+    return '<div class="gia2-call-card" style="display:grid;gap:5px;padding:10px;margin:8px 0;border:1px solid #acc3dc;border-radius:12px;background:#f1f6fc;color:#173657;min-width:0"><strong>'+esc(label)+'</strong><a href="tel:'+esc(dial)+'" style="display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 10px;background:#194e91;color:white;border-radius:9px;text-decoration:none;font-weight:750">Call '+esc(display)+'</a>'+(detail?'<small>'+esc(detail)+'</small>':"")+(source?linkTo(source,label+" — contact details"):"")+'</div>';
   }
   function contactActions(s,limit=3){
     if(!s)return "";
@@ -651,7 +651,7 @@
     }
     if(cards.length)return '<div class="gia2-contact-actions">'+cards.slice(0,limit).join("")+'</div>';
     const email=(s.contacts||[]).filter(currentContact).map(c=>({c,mail:String(c.details).match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)})).find(v=>v.mail);
-    return email?'<p><a class="gia2-small-link" href="mailto:'+esc(email.mail[0])+'">Email '+esc(email.c.agency)+'</a> '+linkTo(email.c.officialUrl||email.c.sourceUrl,"Published source")+'</p>':"";
+    return email?'<p><a class="gia2-small-link" href="mailto:'+esc(email.mail[0])+'">Email '+esc(email.c.agency)+'</a> '+linkTo(email.c.officialUrl||email.c.sourceUrl,email.c.agency+" — contact details")+'</p>':"";
   }
   function contactFirst(s){
     return contactActions(s,2)||caption("I do not have a current source-backed phone number for this service. Use the official link or ask a medical social worker for a confirmed contact.");
@@ -667,10 +667,10 @@
       "The guide suggests these possible providers. We should confirm which agency or programme can meet the person's need.":
       (guidance||(roleIsProvider()?"Here is the relevant guide information and local referral route to verify.":"This may be a helpful place to start. Here is what the guide says and how to make enquiries locally.")))+"</p>")+
       contactFirst(s)+"<div class=\"gia2-detail\">"+
-      (facts.length?facts.map(c=>line(c.field.replace(/([A-Z])/g," $1"),c.value)+linkTo(c.sourceUrl,"Published source · checked "+c.reviewedOn)).join(""):
+      (facts.length?facts.map(c=>line(c.field.replace(/([A-Z])/g," $1"),c.value)+linkTo(c.sourceUrl,s.name+" — "+c.field+" · checked "+c.reviewedOn)).join(""):
         caption("This directory lead needs independent confirmation. Ask the agency about its services, eligibility, documents, fees and current intake."))+
       (contact?"<details class=\"gia2-expand\"><summary>Contact details from the guide</summary><p>"+esc(contact.details)+"</p></details>":"")+
-      (s.meta.officialUrl&&/^https:\/\//.test(s.meta.officialUrl)?"<a class=\"gia2-link\" href=\""+esc(s.meta.officialUrl)+"\" target=\"_blank\" rel=\"noopener noreferrer\">Open directory source ↗</a>":"")+
+      (s.meta.officialUrl&&/^https:\/\//.test(s.meta.officialUrl)?"<a class=\"gia2-link\" href=\""+esc(s.meta.officialUrl)+"\" target=\"_blank\" rel=\"noopener noreferrer\">Agency website ↗</a>":"")+
       "</div>"+(protectedRoute(s)?contactRoutes(["crisis"]):"")+parishHelp(s)+"<div class=\"gia2-primary-actions\">"+
       pill("refer",roleIsProvider()?"Prepare referral":"Prepare visit details","gia2-primary")+pill("checklist",roleIsProvider()?"Check documents":"What to bring")+pill("plan",roleIsProvider()?"Copy action plan":"Copy next steps")+(protectedRoute(s)?"":pill("directions","Find location on Maps"))+"</div>"+
       "<details class=\"gia2-barriers\"><summary>Having trouble completing the referral?</summary><div class=\"gia2-actions\">"+BARRIERS.map(b=>pill("barrier:"+b.id,b.label)).join("")+"</div></details>"+
@@ -720,7 +720,7 @@
         "Parish: "+(state.parish==="Not selected"?"To be confirmed":state.parish),
         locationLine,
         officialOffice,
-        officialLink?"Office listing source: "+officialLink:"",
+
         "",
         "Could you please confirm:",
         "• Whether this is the appropriate service and office",
@@ -741,7 +741,7 @@
       "Parish: "+(state.parish==="Not selected"?"Please confirm":state.parish),
       locationLine,
       officialOffice,
-      officialLink?"Office listing source: "+officialLink:"",
+
       "",
       "DOCUMENT CHECKLIST",
       ...(base.length?["Listed in the support guide (confirm current requirements):",...list(base,0)]:[]),
@@ -924,6 +924,7 @@
     $("#gia2Step").textContent=names[state.view]||"Here to help";
     content.innerHTML=state.view==="home"?viewHome():state.view==="results"?viewResults():state.view==="service"?viewService():
       state.view==="documents"?viewDocs():state.view==="refer"?viewRefer():state.view==="follow"?viewFollow():state.view==="urgent"?viewUrgent():state.view==="barrier"?viewBarrier():state.view==="roadmap"?viewRoadmap():viewHome();
+    window.MOHWSources?.consolidate(content);
     if(["results","service","barrier","roadmap"].includes(state.view)||(state.view==="documents"&&state.selected)){
       if(!content.querySelector?.("#gia2SearchForm"))content.insertAdjacentHTML("beforeend","<div class=\"gia2-chat-follow\"><label for=\"gia2Question\">Another question? Just ask.</label><form id=\"gia2SearchForm\" class=\"gia2-inputbar\"><input id=\"gia2Question\" name=\"question\" autocomplete=\"off\" maxlength=\"320\" placeholder=\"e.g. What documents do I bring?\" value=\"\">"+voiceButton()+"<button type=\"submit\" class=\"gia2-send\" aria-label=\"Ask GIA\">➜</button></form></div>");
     }
