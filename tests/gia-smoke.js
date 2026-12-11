@@ -178,13 +178,14 @@ gia.act("custom");gia.state.destination="Noel Holmes Hospital";gia.state.parish=
 test("Agency WhatsApp enquiry is a separate template",()=>gia.referralText().includes("SOCIAL SUPPORT SERVICE ENQUIRY")&&gia.referralText().includes("No client-identifying"));
 gia.state.recipientMode="client";
 test("Client visit template is retained",()=>gia.referralText().includes("YOUR SOCIAL SUPPORT VISIT INFORMATION"));
+test("GIA source links are marked for consolidation",()=>script.includes("data-hub-source=")&&script.includes("MOHWSources?.consolidate(content)"));
 test("Browser-only voice affordance exists",()=>script.includes("window.SpeechRecognition")&&script.includes("recorder.onresult")&&script.includes("Review it"));
 
 
 test("Geometric navy styling matches site's assets",()=>giaCss.includes("geometry-bg.svg")&&giaCss.includes("#070735")&&giaCss.includes("#08d9eb")&&giaCss.includes("#e20c79")&&giaCss.includes("#ffc928"));
 gia.act("start");gia.handleAsk("NHT in Hanover");
 test("Parish guidance asks for current intake confirmation",()=>content.innerHTML.includes("Hanover service guidance")&&content.innerHTML.includes("before travelling"));
-test("Superseded NHT address is not silently reused",()=>!content.innerHTML.includes("Uptown Shopping Centre")||content.innerHTML.includes("Official listing"));
+test("Superseded NHT address is not silently reused",()=>!content.innerHTML.includes("Uptown Shopping Centre")||(content.innerHTML.includes("data-hub-source=")&&content.innerHTML.includes("— office listing")&&content.innerHTML.includes("before travelling")));
 test("Only non-case role and parish are allowed in session preferences",()=>script.includes('JSON.stringify({role:state.role,parish:state.parish})')&&!script.includes('JSON.stringify({role:state.role,parish:state.parish,phone'));
 gia.act("start");gia.act("role:client");gia.handleAsk("NHT in Hanover");
 gia.state.phone="8765551234";gia.state.consent=true;
