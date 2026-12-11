@@ -1,0 +1,41 @@
+name: Verify deployed Social Support assets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-production.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare actual production bytes with repository
+        shell: bash
+        run: |
+          python - <<'PY'
+          import urllib.request, hashlib, pathlib, time
+          base = "https://socialsupport.beginningconcepts.org/"
+          paths = ["index.html","assets/adaptive-experiences.js","assets/referral-documents-enhanced.js","assets/phase2.js","assets/guide-tools.js","assets/hub-shell.js","assets/social-support-qr.svg","assets/manual/manifest.json","assets/manual/part-21.bin","data/referral-offices.json","service-worker.js","support-plan.html","review.html"]
+          failures = []
+          for path in paths:
+              try:
+                  url=base+path+"?audit="+str(time.time_ns())
+                  req=urllib.request.Request(url,headers={"User-Agent":"SocialSupportReleaseVerification/1.0","Cache-Control":"no-cache"})
+                  with urllib.request.urlopen(req,timeout=15) as r:
+                      live=r.read()
+                      actual=r.geturl()
+                      status=r.status
+                  expected=pathlib.Path(path).read_bytes()
+                  match=hashlib.sha256(live).digest()==hashlib.sha256(expected).digest()
+                  print(f"{path}: HTTP {status}, {'MATCH' if match else 'MISMATCH'}, {actual}",flush=True)
+                  if not match: failures.append(path)
+              except Exception as e:
+                  print(f"{path}: {e}",flush=True)
+                  failures.append(path)
+          if failures: raise SystemExit("Production verification failed for: "+", ".join(failures))
+          print("All production assets exactly match the checked-out release.")
+          PY
