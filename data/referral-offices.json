@@ -3514,5 +3514,992 @@
     "expiresOn": "2027-03-10",
     "locationVerified": false,
     "operationallyConfirmed": false
+  },
+  {
+    "id": "healthDept-kingston-st-andrew",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "kind": "mentalHealth",
+    "name": "Kingston and St. Andrew Health Department",
+    "address": "1A Caledonia Crescent, Cross Roads, Kingston 5",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-kingston-st-andrew",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "kind": "childMentalHealth",
+    "name": "Kingston and St. Andrew Health Department",
+    "address": "1A Caledonia Crescent, Cross Roads, Kingston 5",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "kind": "mentalHealth",
+    "name": "St. Catherine Health Department",
+    "address": "Burke Road, Spanish Town",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "kind": "childMentalHealth",
+    "name": "St. Catherine Health Department",
+    "address": "Burke Road, Spanish Town",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "kind": "mentalHealth",
+    "name": "St. Thomas Health Department",
+    "address": "54 Lyssons Road, Morant Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "kind": "childMentalHealth",
+    "name": "St. Thomas Health Department",
+    "address": "54 Lyssons Road, Morant Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "kind": "mentalHealth",
+    "name": "St. Ann Health Department",
+    "address": "2 Owen Sound Drive, St. Ann’s Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "kind": "childMentalHealth",
+    "name": "St. Ann Health Department",
+    "address": "2 Owen Sound Drive, St. Ann’s Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "kind": "mentalHealth",
+    "name": "St. Mary Health Department",
+    "address": "Llanrumney Buccaneers, Port Maria",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "kind": "childMentalHealth",
+    "name": "St. Mary Health Department",
+    "address": "Llanrumney Buccaneers, Port Maria",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-portland",
+    "parishes": [
+      "Portland"
+    ],
+    "kind": "mentalHealth",
+    "name": "Portland Health Department",
+    "address": "Smatt Road, Port Antonio",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-portland",
+    "parishes": [
+      "Portland"
+    ],
+    "kind": "childMentalHealth",
+    "name": "Portland Health Department",
+    "address": "Smatt Road, Port Antonio",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "kind": "mentalHealth",
+    "name": "Clarendon Health Department",
+    "address": "1–3 Jackson Street, Denbigh",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "kind": "childMentalHealth",
+    "name": "Clarendon Health Department",
+    "address": "1–3 Jackson Street, Denbigh",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "kind": "mentalHealth",
+    "name": "Manchester Health Department",
+    "address": "Ward Avenue, Mandeville",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "kind": "childMentalHealth",
+    "name": "Manchester Health Department",
+    "address": "Ward Avenue, Mandeville",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "kind": "mentalHealth",
+    "name": "St. Elizabeth Health Department",
+    "address": "High Street, Black River",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "kind": "childMentalHealth",
+    "name": "St. Elizabeth Health Department",
+    "address": "High Street, Black River",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-james",
+    "parishes": [
+      "St. James"
+    ],
+    "kind": "mentalHealth",
+    "name": "St. James Health Department",
+    "address": "Creek Street, Montego Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-st-james",
+    "parishes": [
+      "St. James"
+    ],
+    "kind": "childMentalHealth",
+    "name": "St. James Health Department",
+    "address": "Creek Street, Montego Bay",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "kind": "mentalHealth",
+    "name": "Hanover Health Department",
+    "address": "Fort Charlotte Drive, Lucea",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "kind": "childMentalHealth",
+    "name": "Hanover Health Department",
+    "address": "Fort Charlotte Drive, Lucea",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "kind": "mentalHealth",
+    "name": "Westmoreland Health Department",
+    "address": "Barracks Road, Savanna-la-Mar",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "kind": "childMentalHealth",
+    "name": "Westmoreland Health Department",
+    "address": "Barracks Road, Savanna-la-Mar",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "kind": "mentalHealth",
+    "name": "Trelawny Health Department",
+    "address": "Rodney Street, Falmouth",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated adult mental health clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "healthDept-trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "kind": "childMentalHealth",
+    "name": "Trelawny Health Department",
+    "address": "Rodney Street, Falmouth",
+    "sourceUrl": "https://www.moh.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "Parish health department enquiry point, not a dedicated child guidance clinic. Ask for the current clinic, intake and appointment schedule; the Ministry’s older clinic schedule is not treated as current.",
+    "accessSourceUrl": "https://www.moh.gov.jm/mental-health-wellness/"
+  },
+  {
+    "id": "mlss-kingston-st-andrew",
+    "parishes": [
+      "Kingston",
+      "St. Andrew"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS Kingston and St. Andrew Office",
+    "address": "18 Ripon Road, Kingston 5",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-st-catherine",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS St. Catherine Office",
+    "address": "10 Hanover Street, Spanish Town",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-clarendon",
+    "parishes": [
+      "Clarendon"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS Clarendon Office",
+    "address": "6B Manchester Avenue, May Pen",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-st-elizabeth",
+    "parishes": [
+      "St. Elizabeth"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS St. Elizabeth Office",
+    "address": "43 Main Street, Santa Cruz",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-hanover",
+    "parishes": [
+      "Hanover"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS Hanover Office",
+    "address": "Shop 4, Uptown Shopping Centre, Mosely Drive, Lucea",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-westmoreland",
+    "parishes": [
+      "Westmoreland"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS Westmoreland Office",
+    "address": "17¼ Lewis Street, Savanna-la-Mar",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-trelawny",
+    "parishes": [
+      "Trelawny"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS Trelawny Office",
+    "address": "4 King Street, Falmouth",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-st-mary",
+    "parishes": [
+      "St. Mary"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS St. Mary Office",
+    "address": "51 Stennett Street, Port Maria",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-st-thomas",
+    "parishes": [
+      "St. Thomas"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS St. Thomas Office",
+    "address": "Shops 4–6, Morant Bay Plaza, Wharf Road",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-portland",
+    "parishes": [
+      "Portland"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS Portland Office",
+    "address": "28 Harbour Street, Port Antonio",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-st-james",
+    "parishes": [
+      "St. James"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS St. James Office",
+    "address": "4 Sam Sharpe Square, Montego Bay",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-st-ann",
+    "parishes": [
+      "St. Ann"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS St. Ann Office",
+    "address": "4 Windsor Road, St. Ann’s Bay",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "id": "mlss-manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "kind": "publicAssistance",
+    "name": "NIS Manchester Office",
+    "address": "Shop 24, Mandeville Plaza, Mandeville",
+    "sourceUrl": "https://www.mlss.gov.jm/parish-offices/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "operationallyConfirmed": false,
+    "locationVerified": false,
+    "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+  },
+  {
+    "kind": "disability",
+    "agency": "Jamaica Council for Persons with Disabilities",
+    "name": "JCPD national enquiries / parish disability officer",
+    "phone": "876-515-9069",
+    "sourceUrl": "https://jcpd.gov.jm/contact/",
+    "sourceNote": "Call to request the officer serving your parish; this is not a local office.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "deaf",
+    "agency": "Jamaica Association for the Deaf",
+    "name": "JAD Social Services – national enquiries",
+    "phone": "876-891-1311",
+    "sourceUrl": "https://jamdeaf.org.jm/about-us/contact-data",
+    "sourceNote": "Ask for local hearing, educational or communication support; not a local clinic.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "womensCentre",
+    "agency": "Women's Centre of Jamaica Foundation",
+    "name": "Women’s Centre national enquiries",
+    "phone": "876-929-7608",
+    "sourceUrl": "https://womenscentreja.com/",
+    "sourceNote": "Ask for the currently operating centre or outreach station serving the parish.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "nira",
+    "agency": "National Identification and Registration Authority",
+    "name": "Registrar-General / NIRA customer service",
+    "phone": "876-749-0550",
+    "sourceUrl": "https://apps2.rgd.gov.jm/contact_us.html",
+    "sourceNote": "Ask about remote civil registration and the appropriate service centre.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "jbdc",
+    "agency": "Jamaica Business Development Corporation",
+    "name": "JBDC central business advice",
+    "phone": "876-928-5161",
+    "sourceUrl": "https://www.jbdc.net/contact-us/",
+    "sourceNote": "Ask which business centre or remote advisory service serves the parish.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "justice",
+    "agency": "Ministry of Justice and Constitutional Affairs",
+    "name": "Ministry of Justice national enquiries",
+    "phone": "888-587-8423",
+    "sourceUrl": "https://moj.gov.jm/get-in-touch",
+    "sourceNote": "888-JUSTICE. Ask for the appropriate restorative justice or child diversion intake; not a local office.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "hivTreatment",
+    "agency": "Ministry of Health & Wellness National HIV/STI/TB Programme",
+    "name": "National HIV/STI/TB programme counselling service",
+    "phone": "876-536-9141",
+    "sourceUrl": "https://hstu.moh.gov.jm/treatment-sites-and-locations/",
+    "sourceNote": "Ask privately for the current treatment location and appointment procedure.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "homeless",
+    "agency": "Ministry of Local Government and Community Development",
+    "name": "Board of Supervision / Poor Relief enquiries",
+    "phone": "876-618-7360",
+    "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+    "sourceNote": "Ask for the local Poor Relief Department and available public homeless services. No bed or placement is guaranteed.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "charity",
+    "agency": "Food For The Poor Jamaica",
+    "name": "Food For The Poor Jamaica national enquiries",
+    "phone": "876-984-8005",
+    "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+    "sourceNote": "Ask about current food, shelter, mobility or other assistance and local partners.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "senior",
+    "agency": "National Council for Senior Citizens",
+    "name": "National Council for Senior Citizens enquiries",
+    "phone": "876-922-8000",
+    "sourceUrl": "https://nprp.pioj.gov.jm/poverty-programmes/",
+    "sourceNote": "Ask for the parish coordinator and current senior services. This is a published MLSS switchboard number.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "earlyStimulation",
+    "agency": "MLSS Early Stimulation Programme",
+    "name": "MLSS Early Stimulation Programme enquiries",
+    "phone": "876-922-8000",
+    "sourceUrl": "https://www.mlss.gov.jm/departments/early-stimulation-programme/",
+    "sourceNote": "MLSS switchboard; ask for the Early Stimulation Programme and the centre serving your parish.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
+  },
+  {
+    "kind": "heart",
+    "agency": "HEART/NSTA Trust",
+    "name": "HEART national enquiries",
+    "phone": "876-994-3278",
+    "sourceUrl": "https://www.heart-nsta.org/locations/",
+    "sourceNote": "Ask for the appropriate local training, application or career advisory service.",
+    "parishes": [
+      "Kingston",
+      "St. Andrew",
+      "St. Catherine",
+      "St. Thomas",
+      "St. Ann",
+      "St. Mary",
+      "Portland",
+      "Clarendon",
+      "Manchester",
+      "St. Elizabeth",
+      "St. James",
+      "Hanover",
+      "Westmoreland",
+      "Trelawny"
+    ],
+    "accessOnly": true,
+    "address": "",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-10",
+    "locationVerified": false,
+    "operationallyConfirmed": false
   }
 ]
