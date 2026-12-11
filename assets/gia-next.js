@@ -507,7 +507,7 @@
   }
 
   const voiceAvailable=()=>!!(window.SpeechRecognition||window.webkitSpeechRecognition);
-  const voiceButton=()=>voiceAvailable()?'<button type="button" class="gia2-voice" data-action="voice" aria-label="Dictate a question using your microphone" title="Speak your request">🎙</button>':"";
+  const voiceButton=()=>voiceAvailable()?'<button type="button" class="gia2-voice" data-action="voice" aria-label="Dictate a question using your microphone" title="Speak your request"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg></button>':"";
   function dictate(){
     window.MOHWAudio?.stop();
     const Engine=window.SpeechRecognition||window.webkitSpeechRecognition;
@@ -546,9 +546,9 @@
     const prompt={services:"Which service or parish would you like help with?",referrals:"What kind of support are you preparing a referral for?",decision:"What would you like help choosing?",manual:"What support would you like to look up in the directory?"}[document.documentElement?.dataset?.adPage];
 
     return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (prompt || (roleIsProvider()?"Which needs are you helping someone with?":"What do you need help with today?"))+'</p></div>'+searchForm()+
-      '<p class="gia2-simple-privacy">Ask in Jamaican Patwa or English, by typing or speaking. Avoid names or identifying details. Typed questions stay in this tab. For general needs, Gia may automatically compare public service options using broad categories; private and urgent requests stay local.</p>'+
-      pill("urgent-menu","Urgent help and crisis numbers","gia2-primary")+'<details><summary>Directory and referral tools</summary>'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
-      '</details>'+privacyPanel();
+      '<p class="gia2-simple-privacy">Type or speak in English or Jamaican Patwa. Please leave out names and private details.</p>'+
+      pill("urgent-menu","Urgent help and crisis numbers","gia2-primary gia2-urgent-home")+'<details class="gia2-simple-more"><summary>Directory and referral tools</summary><div class="gia2-simple-tools">'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
+      '</div></details>'+privacyPanel();
   }
   function quickConnections(){
     const topics=[...new Set(state.topicIds||[])].sort((a,b)=>NEED_ORDER.indexOf(a)-NEED_ORDER.indexOf(b));
@@ -600,7 +600,7 @@
     return '<section class="gia2-local-panel"><h4>What to do next</h4><ol>'+topics.slice(0,3).map(id=>'<li>'+esc(steps[id])+'</li>').join("")+'</ol>'+(topics.length>1?pill("roadmap","See a plan for all needs"):"")+'</section>';
   }
   function privacyPanel(){
-    return '<details class="gia2-expand"><summary>Privacy settings</summary><p>Gia uses one assistant. General, non-sensitive requests may be compared automatically using only broad need labels and public service names. Your words, parish, phone number, role and conversation history are not sent by Gia. Voice transcription may use your browser’s speech provider.</p><label><input type="checkbox" id="gia2LocalOnly" '+(localOnly?"checked":"")+'> Keep all service matching on this device for this session</label></details>';
+    return '<details class="gia2-expand gia2-privacy-disclosure"><summary>Privacy &amp; preferences</summary><p>For general requests, only broad categories and public service names may be sent for matching. Your words, parish, phone number, role and chat history are not sent by Gia. Private and urgent requests stay on your device. Voice transcription may use your browser’s speech provider.</p><label><input type="checkbox" id="gia2LocalOnly" '+(localOnly?"checked":"")+'> Keep service matching on this device only for this session</label></details>';
   }
   function viewResults(){
     if(state.results.length===0){
