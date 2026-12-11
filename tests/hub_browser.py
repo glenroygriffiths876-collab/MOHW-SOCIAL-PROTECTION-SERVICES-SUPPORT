@@ -5,6 +5,7 @@ import asyncio
 import hashlib
 import json
 import os
+import traceback
 from datetime import datetime, timezone
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -66,7 +67,7 @@ async def exercise(browser, base, size, axe):
             detail = await fun()
             checks.append(dict(check=name, passed=True, detail=detail))
         except Exception as e:
-            checks.append(dict(check=name, passed=False, error=str(e)[:1200]))
+            checks.append(dict(check=name, passed=False, error=traceback.format_exc()[-2400:]))
     async def home():
         resp = await page.goto(base, wait_until="commit", timeout=100000)
         assert resp.status == 200, resp.status
