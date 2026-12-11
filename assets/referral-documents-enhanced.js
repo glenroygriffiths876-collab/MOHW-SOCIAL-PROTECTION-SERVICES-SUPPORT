@@ -210,13 +210,14 @@
       if(/HEART\/NSTA|HEART \/ NSTA/i.test(agency+' '+name)||/^(?:Career Advancement Programme|High School Diploma Equivalency|NVQJ Certification)$/i.test(name))return route('heart');
       if(/National Identification and Registration Authority/i.test(agency+' '+name))return route('nira');
       if(/JBDC|Jamaica Business Development Corporation/i.test(agency)&&!/RADA/.test(agency))return route('jbdc');
-      if(/^JCPD\b|Jamaica Council for Persons with Disabilities/i.test(agency+' '+name))return route('disability');
+      if(/^JCPD\b|Jamaica Council for Persons with Disabilities/i.test(agency+' '+name))return local.find(o=>o.kind==='disability'&&/JCPD|Jamaica Council for Persons with Disabilities/i.test(o.name+' '+o.agency))||central('disability');
       if(/^JAD\b|Jamaica Association for the Deaf/i.test(agency+' '+name)){const match=/hearing/i.test(name)?/Hearing Services/:/sign language/i.test(name)?/JSL Training/:/Social Services/;return local.find(o=>o.kind==='deaf'&&match.test(o.name))||central('deaf');}
       if(/Women.s Centre of Jamaica Foundation/i.test(agency))return local.find(o=>o.kind==='womensCentre'&&o.phone)||central('womensCentre')||route('womensCentre');
       if(/^Community Mental Health Clinics$/i.test(name))return route('mentalHealth');
       if(/^Child and Adolescent Mental Health Services$/i.test(name))return route('childMentalHealth');
       if(/^HIV treatment site directory$/i.test(name))return central('hivTreatment')||route('hivTreatment');
-      if(/^Restorative Justice$|^National Child Diversion Programme$|^Justice centres – legal advice referral$/i.test(name))return route('justice');
+      if(/^Restorative Justice$/i.test(name))return route('justice');
+      if(/^National Child Diversion Programme$|^Justice centres – legal advice referral$/i.test(name))return central('justice');
       if(/^Legal Aid Council(?:$| –)/i.test(name))return central('legal');
       if(/Food For The Poor/i.test(agency+' '+name))return route('charity');
       if(/^PATH(?:$| )|^(?:Rehabilitation|Compassionate|Emergency) Assistance Grant$|^Social Pension Programme$|^Steps to Work$/.test(name) || meta.agency==='National Council for Senior Citizens'){
