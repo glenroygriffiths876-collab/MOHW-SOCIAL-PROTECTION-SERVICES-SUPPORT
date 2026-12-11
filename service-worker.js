@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-cobrand-20261210";
+const CACHE="mohw-social-support-download-20261210";
 const shell=[
   "./",
   "index.html",
@@ -12,6 +12,8 @@ const shell=[
   "assets/mohw-eehcsd-icon-192.png",
   "assets/mohw-eehcsd-icon-512.png",
   "assets/co-branding.css?v=20261210",
+  "assets/download-centre.css?v=1",
+  "assets/download-centre.js?v=1",
   "assets/source-disclosures.js?v=1",
   "assets/parish-context.js?v=1",
   "assets/social-support-qr.svg",
@@ -42,11 +44,11 @@ const shell=[
   "assets/phase2.js?v=parish-voice-20261210",
   "assets/accessibility-premium.js?v=hub-1",
   "assets/app.js?v=source-layout-20261210",
-  "assets/guide-tools.js?v=cobrand-20261210",
+  "assets/guide-tools.js?v=download-20261210",
   "assets/gia-next.js?v=parish-voice-20261210b",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
-  "assets/approved-design.js?v=source-layout-20261210",
+  "assets/approved-design.js?v=download-20261210",
   "assets/clean-interiors.js?v=source-layout-20261210",
   "assets/referral-generator-preview.js?v=parish-referrals-20261210b",
   "assets/referral-documents-enhanced.js?v=cobrand-20261210",

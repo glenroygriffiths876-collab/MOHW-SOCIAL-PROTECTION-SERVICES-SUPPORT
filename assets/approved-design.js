@@ -36,7 +36,7 @@ function nav(view){if(!views.includes(view))return;const b=$('#mainNav button[da
 function action(type){if(type==='gia'){if(window.MOHWGIA?.open)window.MOHWGIA.open();else $('#gia2Launcher')?.click();return;}
  if(type==='access'){$('[data-p2="access"]')?.click();return;}
  if(type==='video'){const v=$('#gia-inline-video');v?.scrollIntoView({block:'center'});v?.play()?.catch(()=>{});return;}
- if(type==='download'){nav('manual');return;}
+ if(type==='download'){if(window.MOHWDownloads?.open)window.MOHWDownloads.open();else nav('manual');return;}
  const native=$('#guideActionDock [data-action="'+(type==='report'?'issue':type)+'"]');native?.click();
 }
 function mountHeader(){
