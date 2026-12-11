@@ -2197,7 +2197,7 @@
       "name": "Family Court – maintenance, custody and protection orders",
       "support": "Court application guidance for family matters, including maintenance, custody and domestic violence protection or occupation order enquiries. Court staff cannot act as your lawyer.",
       "process": "Contact the appropriate Family Court or Parish Court office for application procedures. If threatened or unsafe, seek emergency protection first.",
-      "where": "Contact the provider for the appropriate office or remote access.",
+      "where": "Choose your parish to find the dedicated Family Court or Parish Court family-matters enquiry route. Confirm the hearing venue before travel.",
       "bring": "Ask the provider what documents are needed; do not delay urgent assistance."
     },
     {
@@ -17384,7 +17384,16 @@
         "Kingston and St Andrew Family Court",
         "St. James Family Court",
         "Hanover Family Court",
-        "Westmoreland Family Court"
+        "Westmoreland Family Court",
+        "Clarendon Family Court",
+        "Trelawny Family Court",
+        "Manchester Family Court",
+        "St. Ann Family Court",
+        "St. Thomas Parish Court",
+        "Portland Parish Court",
+        "St. Mary Parish Court",
+        "St. Elizabeth Parish Court",
+        "St. Catherine Parish Court"
       ],
       "sourceType": "Supplementary research",
       "approvalStatus": "Not Ministry-approved",
@@ -17440,10 +17449,10 @@
         },
         {
           "field": "referral",
-          "value": "Use the Family Court directory to find the relevant parish office; Kingston/St Andrew, St James, Hanover and Westmoreland telephone listings are included.",
-          "sourceUrl": "https://cad.gov.jm/family-courts/",
+          "value": "All 14 parishes have a published court enquiry route. Contact the designated Family Court where listed; otherwise ask the Parish Court registry about family matters and the appropriate hearing venue. St. Ann Family Court direct contact needs confirmation.",
+          "sourceUrl": "https://supremecourt.gov.jm/sites/default/files/2023_2024%20Fiscal%20Year%20The%20Chief%20Justice%27s%20Specialised%20Family%20Courts%20Statistics%20Report.pdf",
           "locator": "Provider or official government service information",
-          "reviewedOn": "2026-12-05",
+          "reviewedOn": "2026-12-10",
           "expiresOn": "2027-03-05"
         }
       ]
@@ -19337,6 +19346,157 @@
       "reviewedOn": "2026-12-05",
       "expiresOn": "2027-03-05",
       "operationallyConfirmed": false
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-clarendon",
+      "parishes": [
+        "Clarendon"
+      ],
+      "name": "Clarendon Family Court",
+      "address": "Chapleton District, Chapleton P.O.",
+      "phone": "876-298-9313",
+      "sourceUrl": "https://www.parishcourt.gov.jm/content/family-courts",
+      "sourceNote": "Published judiciary listing; confirm current intake and hearing venue before travel."
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-trelawny",
+      "parishes": [
+        "Trelawny"
+      ],
+      "name": "Trelawny Family Court",
+      "address": "Rock, Falmouth",
+      "phone": "876-553-5474",
+      "sourceUrl": "https://www.parishcourt.gov.jm/content/family-courts",
+      "sourceNote": "Published judiciary listing; confirm current intake and hearing venue before travel."
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-manchester",
+      "parishes": [
+        "Manchester"
+      ],
+      "name": "Manchester Family Court",
+      "address": "2 Park Crescent, Mandeville",
+      "phone": "876-625-0366",
+      "sourceUrl": "https://www.parishcourt.gov.jm/content/family-courts",
+      "sourceNote": "Published judiciary listing; confirm current intake and hearing venue before travel."
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-stann",
+      "parishes": [
+        "St. Ann"
+      ],
+      "name": "St. Ann Family Court",
+      "address": "St. Ann’s Bay",
+      "phone": "",
+      "sourceUrl": "https://jis.gov.jm/justice-ministry-hands-over-family-court-in-st-anns-bay/",
+      "sourceNote": "Dedicated court opened in 2024; direct telephone and exact street address not verified. Ask the St. Ann Parish Court registry (876-972-2303) to confirm the current family court contact and venue.",
+      "enquiryPhone": "876-972-2303",
+      "enquirySourceUrl": "https://cad.gov.jm/parish-courts/"
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-access-court-257",
+      "name": "St. Thomas Parish Court",
+      "parishes": [
+        "St. Thomas"
+      ],
+      "address": "Church Street, Morant Bay",
+      "phone": "876-982-1711",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "accessSourceUrl": "https://supremecourt.gov.jm/sites/default/files/2023_2024%20Fiscal%20Year%20The%20Chief%20Justice%27s%20Specialised%20Family%20Courts%20Statistics%20Report.pdf",
+      "sourceNote": "Family matters enquiry via the Parish Court registry; this is not a listing for a dedicated Family Court. Confirm the appropriate hearing location and procedure."
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-access-court-258",
+      "name": "Portland Parish Court",
+      "parishes": [
+        "Portland"
+      ],
+      "address": "Bryan’s Bay, Port Antonio",
+      "phone": "876-993-2549",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "accessSourceUrl": "https://supremecourt.gov.jm/sites/default/files/2023_2024%20Fiscal%20Year%20The%20Chief%20Justice%27s%20Specialised%20Family%20Courts%20Statistics%20Report.pdf",
+      "sourceNote": "Family matters enquiry via the Parish Court registry; this is not a listing for a dedicated Family Court. Confirm the appropriate hearing location and procedure."
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-access-court-259",
+      "name": "St. Mary Parish Court",
+      "parishes": [
+        "St. Mary"
+      ],
+      "address": "Main Street, Port Maria",
+      "phone": "876-994-2238",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "accessSourceUrl": "https://supremecourt.gov.jm/sites/default/files/2023_2024%20Fiscal%20Year%20The%20Chief%20Justice%27s%20Specialised%20Family%20Courts%20Statistics%20Report.pdf",
+      "sourceNote": "Family matters enquiry via the Parish Court registry; this is not a listing for a dedicated Family Court. Confirm the appropriate hearing location and procedure."
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-access-court-265",
+      "name": "St. Elizabeth Parish Court",
+      "parishes": [
+        "St. Elizabeth"
+      ],
+      "address": "58 High Street, Black River",
+      "phone": "876-965-2259",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "accessSourceUrl": "https://supremecourt.gov.jm/sites/default/files/2023_2024%20Fiscal%20Year%20The%20Chief%20Justice%27s%20Specialised%20Family%20Courts%20Statistics%20Report.pdf",
+      "sourceNote": "Family matters enquiry via the Parish Court registry; this is not a listing for a dedicated Family Court. Confirm the appropriate hearing location and procedure."
+    },
+    {
+      "kind": "familyCourt",
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-05",
+      "operationallyConfirmed": false,
+      "locationVerified": false,
+      "id": "legal-family-access-court-268",
+      "name": "St. Catherine Parish Court",
+      "parishes": [
+        "St. Catherine"
+      ],
+      "address": "15½ White Church Street, Spanish Town",
+      "phone": "876-984-3037",
+      "sourceUrl": "https://cad.gov.jm/parish-courts/",
+      "accessSourceUrl": "https://supremecourt.gov.jm/sites/default/files/2023_2024%20Fiscal%20Year%20The%20Chief%20Justice%27s%20Specialised%20Family%20Courts%20Statistics%20Report.pdf",
+      "sourceNote": "Family matters enquiry via the Parish Court registry; this is not a listing for a dedicated Family Court. Confirm the appropriate hearing location and procedure."
     }
   ],
   "emergencyRoutes": [
