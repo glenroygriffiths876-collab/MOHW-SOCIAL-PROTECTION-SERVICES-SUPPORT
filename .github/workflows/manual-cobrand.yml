@@ -1,0 +1,35 @@
+name: Apply and verify manual institutional title sheet
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/cobrand-manual.py'
+      - '.github/workflows/manual-cobrand.yml'
+permissions:
+  contents: write
+concurrency:
+  group: manual-qr-repair
+  cancel-in-progress: false
+jobs:
+  brand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'PyMuPDF==1.26.5'
+      - run: python tools/cobrand-manual.py
+      - name: Commit verified title sheet
+        run: |
+          if git diff --quiet -- assets/manual; then
+            echo 'No PDF changes needed.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/manual/manifest.json assets/manual/part-21.bin
+          git commit -m 'Add verified MOHW and EEHCSD manual title sheet'
+          git push origin HEAD:main
