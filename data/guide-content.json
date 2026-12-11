@@ -18538,9 +18538,11 @@
       "name": "Kingston and St. Andrew Health Department",
       "address": "1A Caledonia Crescent, Cross Roads, Kingston 5",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-926-1550",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-st-catherine",
@@ -18551,9 +18553,11 @@
       "name": "St. Catherine Health Department",
       "address": "Burke Road, Spanish Town",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-749-0925",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-st-thomas",
@@ -18564,9 +18568,11 @@
       "name": "St. Thomas Health Department",
       "address": "54 Lyssons Road, Morant Bay",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-317-9547",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-st-ann",
@@ -18577,9 +18583,11 @@
       "name": "St. Ann Health Department",
       "address": "2 Owen Sound Drive, St. Ann’s Bay",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-972-2215",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-st-mary",
@@ -18590,9 +18598,11 @@
       "name": "St. Mary Health Department",
       "address": "Llanrumney Buccaneers, Port Maria",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-613-8500",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-portland",
@@ -18603,9 +18613,11 @@
       "name": "Portland Health Department",
       "address": "Smatt Road, Port Antonio",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-676-7858",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-clarendon",
@@ -18616,9 +18628,11 @@
       "name": "Clarendon Health Department",
       "address": "1–3 Jackson Street, Denbigh",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-986-4548",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-manchester",
@@ -18629,9 +18643,11 @@
       "name": "Manchester Health Department",
       "address": "Ward Avenue, Mandeville",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-613-1543",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-st-elizabeth",
@@ -18642,9 +18658,11 @@
       "name": "St. Elizabeth Health Department",
       "address": "High Street, Black River",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-965-9174",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-st-james",
@@ -18655,9 +18673,11 @@
       "name": "St. James Health Department",
       "address": "Creek Street, Montego Bay",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-979-7820",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-hanover",
@@ -18668,9 +18688,11 @@
       "name": "Hanover Health Department",
       "address": "Fort Charlotte Drive, Lucea",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-956-2733",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-westmoreland",
@@ -18681,9 +18703,11 @@
       "name": "Westmoreland Health Department",
       "address": "Barracks Road, Savanna-la-Mar",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-955-2533",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "healthDept-trelawny",
@@ -18694,9 +18718,11 @@
       "name": "Trelawny Health Department",
       "address": "Rodney Street, Falmouth",
       "sourceUrl": "https://www.moh.gov.jm/contact-us/",
-      "reviewedOn": "2026-11-28",
-      "expiresOn": "2027-05-27",
-      "operationallyConfirmed": false
+      "reviewedOn": "2026-12-10",
+      "expiresOn": "2027-03-10",
+      "operationallyConfirmed": false,
+      "phone": "876-954-3255",
+      "sourceNote": "MOHW published parish health department contact; confirm current clinic and intake before travelling."
     },
     {
       "id": "nht-kingston-st-andrew",
