@@ -36,7 +36,7 @@ function nav(view){if(!views.includes(view))return;const b=$('#mainNav button[da
 function action(type){if(type==='gia'){if(window.MOHWGIA?.open)window.MOHWGIA.open();else $('#gia2Launcher')?.click();return;}
  if(type==='access'){$('[data-p2="access"]')?.click();return;}
  if(type==='video'){const v=$('#gia-inline-video');v?.scrollIntoView({block:'center'});v?.play()?.catch(()=>{});return;}
- if(type==='download'){if(window.MOHWDownloads?.open)window.MOHWDownloads.open();else nav('manual');return;}
+ if(type==='download'){window.MOHWInstall?.open();return;}
  const native=$('#guideActionDock [data-action="'+(type==='report'?'issue':type)+'"]');native?.click();
 }
 function mountHeader(){
@@ -58,7 +58,7 @@ function mountHome(){
 }
 function mountDock(){
  const d=document.createElement('nav');d.id='ad-action-dock';d.className='ad-action-dock';d.setAttribute('aria-label','Guide quick actions');
- d.innerHTML='<button type="button" data-ad-action="download">'+svg('download')+'<span>Download</span></button>'+
+ d.innerHTML='<button type="button" data-ad-action="download">'+svg('download')+'<span>Install app</span></button>'+
  '<button type="button" data-ad-action="feedback">'+svg('feedback')+'<span>Give feedback</span></button>'+
  '<button type="button" data-ad-action="share">'+svg('share')+'<span>Share</span></button>'+
  '<button type="button" data-ad-action="gia" class="ad-gia-action"><img src="assets/gia-avatar.jpg" alt=""><span>Ask GIA</span></button>';
