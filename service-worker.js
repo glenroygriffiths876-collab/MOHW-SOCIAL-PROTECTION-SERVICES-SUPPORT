@@ -1,10 +1,13 @@
-const CACHE="mohw-social-support-public-language-20261210";
+const CACHE="mohw-social-support-install-icon-20261210";
 const shell=[
   "./",
   "index.html",
   "assets/hub-icons.svg",
   "support-plan.html",
   "manifest.webmanifest",
+  "manifest.webmanifest?v=install-icon-20261210",
+  "assets/social-support-install-192.png",
+  "assets/social-support-install-512.png",
   "data/guide-content.json",
   "data/service-locations.json",
   "data/referral-offices.json",
