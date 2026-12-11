@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-source-layout-20261210";
+const CACHE="mohw-social-support-voice-conversation-20261210";
 const shell=[
   "./",
   "index.html",
@@ -28,7 +28,7 @@ const shell=[
   "assets/clean-interiors.css?v=compact-mobile-menu-3",
   "assets/referral-generator-preview.css?v=1",
   "assets/accessibility-clean-preview.css?v=1",
-  "assets/gia-clean-preview.css?v=1",
+  "assets/gia-clean-preview.css?v=voice-conversation-20261210",
   "assets/referral-documents-enhanced.css?v=service-picker-2",
   "assets/deaf-access-preview.css?v=isolated-modal-11",
   "assets/adaptive-experiences.css?v=20261205-flagship2",
@@ -38,7 +38,7 @@ const shell=[
   "assets/accessibility-premium.js?v=hub-1",
   "assets/app.js?v=source-layout-20261210",
   "assets/guide-tools.js?v=canonical-qr-20261210",
-  "assets/gia-next.js?v=source-layout-20261210",
+  "assets/gia-next.js?v=voice-conversation-20261210",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
   "assets/approved-design.js?v=source-layout-20261210",
