@@ -45,3 +45,8 @@ html.ad-preview #gia2Dialog .gia2-privacy-disclosure p,html.ad-preview #gia2Dial
 #gia2Dialog .gia2-voice-choice button[data-action="spoken:yes"]{background:#174e82!important;color:#fff!important}
 #gia2Dialog .gia2-spoken-controls{margin:8px 0 12px}
 #gia2Dialog .gia2-voice svg{display:block;flex-shrink:0}
+
+#gia2Dialog .gia2-parish-first{display:grid;gap:6px;margin:0 0 14px;color:#193c62;font-weight:650}
+#gia2Dialog .gia2-parish-first select{width:100%;min-height:48px;border:1px solid #bccfe3;border-radius:12px;background:#f7faff;color:#193c62;padding:9px 12px;font:inherit}
+#gia2Dialog .gia2-spoken-controls button{min-height:44px}
+#gia2Dialog .gia2-parish-first select:focus-visible{outline:3px solid #9a6500;outline-offset:2px}
