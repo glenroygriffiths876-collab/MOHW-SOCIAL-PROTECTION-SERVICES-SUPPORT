@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-neutral-blue-v4";
+const CACHE="mohw-social-support-neutral-blue-v5";
 const shell=[
   "./",
   "index.html",
@@ -54,13 +54,13 @@ const shell=[
   "assets/gia-next.js?v=public-language-20261210",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
-  "assets/approved-design.js?v=public-language-20261210",
+  "assets/approved-design.js?v=public-language-20261210&palette=3",
   "assets/clean-interiors.js?v=source-layout-20261210",
   "assets/referral-generator-preview.js?v=parish-referrals-20261210b",
   "assets/referral-documents-enhanced.js?v=public-language-20261210",
   "assets/deaf-access-preview.js?v=compact-support-12",
   "assets/adaptive-experiences.js?v=worker-journey-20261210c",
-  "assets/hub.css?v=locator-blue-1&blue=20261210",
+  "assets/hub.css?v=locator-blue-1&blue=20261210&palette=3",
   "assets/hub-shell.js?v=access-20261210"
 ];
 self.addEventListener('install',event=>event.waitUntil((async()=>{

@@ -301,3 +301,7 @@ html.ad-preview #cr-services .ad-selected-marker span{background:#174782!importa
 html.ad-preview #cr-services .ad-approx-marker span{border-style:dashed!important;background:#31577c!important}
 html.ad-preview #cr-services #ad-map-panel{scroll-margin-top:1rem}
 html.ad-preview #cr-services .leaflet-tooltip{max-width:220px;white-space:normal;font-size:.82rem;font-weight:650;color:#142a47}
+
+/* Final entry-card palette, applied after the earlier card layout. */
+html.ad-preview:not(.p2-contrast) body #ae-home .ae-role-card .ae-card-arrow{background:linear-gradient(135deg,#185da8,#153a70)!important;color:#fff!important;border-color:#184b85!important}
+html.ad-preview:not(.p2-contrast) #ae-home .ae-role-card .ae-role-mark{background:#e4eefb!important;color:#173f78!important}
