@@ -1381,11 +1381,10 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-29",
+    "reviewedOn": "2026-12-10",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-17",
-    "recordType": "benefit",
-    "auditDate": "2026-12-10"
+    "recordType": "benefit"
   },
   {
     "id": "jm-sp-0023",
@@ -1476,11 +1475,10 @@
       "alternatives",
       "publicationDate"
     ],
-    "reviewedOn": "2026-11-29",
+    "reviewedOn": "2026-12-10",
     "reason": "The inspected evidence supports the published fields only. Current intake and working contacts need provider confirmation.",
     "reviewDueOn": "2026-12-17",
-    "recordType": "benefit",
-    "auditDate": "2026-12-10"
+    "recordType": "benefit"
   },
   {
     "id": "jm-sp-0024",
