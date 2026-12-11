@@ -511,10 +511,10 @@
   let spokenMode=null, voicePrompt=false, activeRecorder=null, lastSpoken="", speechRun=0;
   const spokenAvailable=()=>!!(window.speechSynthesis&&window.SpeechSynthesisUtterance&&window.MOHWAudio?.read);
   function stopSpoken(){speechRun++;window.MOHWAudio?.stop("gia");}
-  function stopDictation(){const r=activeRecorder;activeRecorder=null;if(r){r.onresult=null;r.onerror=null;r.onend=null;try{r.abort()}catch{}}}
+  function stopDictation(){const r=activeRecorder;activeRecorder=null;$(".gia2-voice")?.removeAttribute?.("aria-busy");if(r){r.onresult=null;r.onerror=null;r.onend=null;try{r.abort()}catch{}}}
   function replyText(){
     const content=$("#gia2Content");
-    if(!content)return "";
+    if(!content||!content.querySelectorAll)return "";
     const exclude='.gia2-user-bubble,.gia2-inputbar,.gia2-form,.gia2-context,.gia2-chat-follow,.hub-sources,.gia2-expand,.gia2-privacy-disclosure,.gia2-voice-choice,.gia2-spoken-controls,.gia2-actions,.gia2-primary-actions,.gia2-subtools,details,pre,textarea,input,select,[hidden],[aria-hidden=true]';
     const parts=[];
     for(const e of content.querySelectorAll('.gia2-bubble>strong,.gia2-bubble>p,.gia2-bubble>div,h3,h4,p,li,dt,dd,.gia2-call-card>strong,.gia2-call-card>a[href^="tel:"],.gia2-checklist .gia2-check-head,.gia2-checklist label span')){
@@ -525,7 +525,7 @@
       text=text.replace(/https?:\/\/\S+/g,"").replace(/[\u2190-\u21ff\u25a0-\u27bf]/g," ").replace(/\s+/g," ").trim();
       if(text&&!parts.includes(text))parts.push(text);
     }
-    return parts.join(". ").slice(0,9000);
+    return parts.join(". ").slice(0,12000);
   }
   function speakReply(force=false){
     if(!spokenAvailable()||!$("#gia2Dialog")?.open||document.hidden||activeRecorder||state.view==="home")return;
@@ -541,7 +541,7 @@
     return '<div class="gia2-spoken-controls" role="group" aria-label="GIA audio controls">'+pill("spoken:toggle",spokenMode?"Voice replies on · Mute":"Voice replies off · Enable")+(state.view!=="home"?pill("spoken:replay","Listen to reply")+pill("spoken:stop","Stop audio"):"")+'</div>';
   }
   function updateVoiceControls(){
-    const content=$("#gia2Content");if(!content)return;
+    const content=$("#gia2Content");if(!content?.querySelector)return;
     content.querySelector(".gia2-voice-choice")?.remove();content.querySelector(".gia2-spoken-controls")?.remove();
     const html=voiceControls();if(!html)return;
     const form=content.querySelector("#gia2SearchForm");if(form)form.insertAdjacentHTML("afterend",html);else content.insertAdjacentHTML("afterbegin",html);
@@ -981,7 +981,7 @@
     render();
     $("#gia2Close")?.focus();
   }
-  function show(view){stopSpoken();state.view=view;render();if(spokenMode===true)speakReply();}
+  function show(view){stopDictation();stopSpoken();state.view=view;render();if(spokenMode===true)speakReply();}
   function chooseService(id){
     aiEpoch++;
     const s=catalog.find(c=>c.id===id);
@@ -1015,7 +1015,7 @@
       if(epoch!==aiEpoch || localOnly || parish!==state.parish || state.view!=="results" || !$("#gia2Dialog")?.open || candidates.some((v,i)=>state.results[i]!==v))return;
       // Keep the highest-confidence local route first and allow sorting only among close alternatives.
       const sorted=order.map(i=>candidates[i]).filter(v=>eligible.includes(v));
-      if(sorted.length<2 || sorted.every((v,i)=>v===eligible[i]))return;
+      if(sorted.length<2 || sorted.every((v,i)=>v===eligible[i]) || spokenMode===true)return;
       if($("#gia2Question")?.value || $("#gia2Content")?.scrollTop>20 || $("#gia2Content")?.contains(document.activeElement))return;
       state.results=state.results.map(v=>eligible.includes(v)?sorted.shift():v);
       render();
