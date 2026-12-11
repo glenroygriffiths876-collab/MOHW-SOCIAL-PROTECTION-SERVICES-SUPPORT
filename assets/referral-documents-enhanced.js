@@ -217,6 +217,7 @@
       if(/^Child and Adolescent Mental Health Services$/i.test(name))return route('childMentalHealth');
       if(/^HIV treatment site directory$/i.test(name))return central('hivTreatment')||route('hivTreatment');
       if(/^Restorative Justice$|^National Child Diversion Programme$|^Justice centres – legal advice referral$/i.test(name))return route('justice');
+      if(/^Legal Aid Council(?:$| –)/i.test(name))return central('legal');
       if(/Food For The Poor/i.test(agency+' '+name))return route('charity');
       if(/^PATH(?:$| )|^(?:Rehabilitation|Compassionate|Emergency) Assistance Grant$|^Social Pension Programme$|^Steps to Work$/.test(name) || meta.agency==='National Council for Senior Citizens'){
         if(['Kingston','St. Andrew'].includes(selectedParish))return {name:'MLSS Public Assistance Division',address:'108 Harbour Street, Kingston',phone:'876-967-0889',sourceUrl:'https://www.mlss.gov.jm/contact-us-3/'};
@@ -230,7 +231,7 @@
       }
       if(/^Victim Services (Branch|Unit)/.test(name))return local.find(o=>o.kind==='Victim Services');
       if(/^(?:NHF(?: |$)|JADEP$)/.test(name))return local.find(o=>o.kind==='nhfCard');
-      if(/\bRADA\b/.test(meta.agency))return local.find(o=>o.kind==='RADA');
+      if(/\bRADA\b/.test(meta.agency))return route('RADA');
       if(['SDC','Social Development Commission'].includes(meta.agency))return local.find(o=>o.kind==='SDC');
       if(meta.agency==='Municipal corporations' || meta.agency===selectedParish+' Municipal Corporation')return places.find(o=>o.kind==='municipal');
       if(/^NIS(?: |$)/.test(name))return local.find(o=>o.kind==='mlss');
