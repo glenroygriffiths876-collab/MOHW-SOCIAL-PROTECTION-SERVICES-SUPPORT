@@ -9,6 +9,8 @@ on:
       - 'assets/referral-documents-enhanced.js'
       - 'assets/source-disclosures.js'
       - 'assets/gia-next.js'
+      - 'assets/parish-context.js'
+      - 'assets/phase2.js'
       - 'assets/gia-clean-preview.css'
       - 'assets/clean-interiors.js'
       - 'assets/approved-design.js'
@@ -34,7 +36,7 @@ jobs:
           import urllib.request, hashlib, pathlib, time, re
           from html.parser import HTMLParser
           base = "https://socialsupport.beginningconcepts.org/"
-          paths = ["index.html","assets/source-disclosures.js","assets/app.js","assets/gia-next.js","assets/gia-clean-preview.css","assets/clean-interiors.js","assets/approved-design.js","assets/adaptive-experiences.js","assets/referral-documents-enhanced.js","assets/phase2.js","assets/guide-tools.js","assets/hub-shell.js","assets/social-support-qr.svg","assets/manual/manifest.json","assets/manual/part-21.bin","data/referral-offices.json","data/guide-content.json","service-worker.js","support-plan.html","review.html"]
+          paths = ["index.html","assets/source-disclosures.js","assets/parish-context.js","assets/app.js","assets/gia-next.js","assets/gia-clean-preview.css","assets/clean-interiors.js","assets/approved-design.js","assets/adaptive-experiences.js","assets/referral-documents-enhanced.js","assets/phase2.js","assets/guide-tools.js","assets/hub-shell.js","assets/social-support-qr.svg","assets/manual/manifest.json","assets/manual/part-21.bin","data/referral-offices.json","data/guide-content.json","service-worker.js","support-plan.html","review.html"]
           failures = []
           for path in paths:
               try:
@@ -52,7 +54,7 @@ jobs:
                       original=expected.decode("utf-8")
                       delivered=live.decode("utf-8",errors="replace")
                       refs=re.findall(r'(?:src|href)="(assets/[^"]+)"',original)
-                      markers={"index.html":["review-corrections-20261210","manual-official-qr","worker-journey-20261210c","source-layout-20261210","source-disclosures.js","voice-conversation-20261210"],"support-plan.html":["access-20261210","source-disclosures.js"],"review.html":["access-20261210"]}[path]
+                      markers={"index.html":["review-corrections-20261210","manual-official-qr","worker-journey-20261210c","source-layout-20261210","source-disclosures.js","parish-voice-20261210","parish-context.js"],"support-plan.html":["access-20261210","source-disclosures.js"],"review.html":["access-20261210"]}[path]
                       missing=[v for v in refs+markers if v not in delivered]
                       match=not missing
                       print(f"{path}: HTML differs at byte level; release references and markers {'present' if match else 'MISSING '+str(missing[:12])}",flush=True)
