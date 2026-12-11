@@ -52,8 +52,8 @@ view.classList.add('referral-overlay-enabled');
 const alertText='For immediate danger, serious medical distress, suspected abuse, suicidal thoughts, severe neglect or child-protection concerns, follow emergency and safeguarding procedures first.';
 function logo(place,x,y,w,h,baseW,baseH){
  const im=document.createElement('img');im.className='rlo-official-logo';
- im.src='assets/mohw-official-logo.png';
- im.alt='Ministry of Health & Wellness official logo';
+ im.src='assets/mohw-eehcsd-lockup.png';
+ im.alt='Ministry of Health & Wellness and EEHCSD';
  Object.assign(im.style,{left:pct(x,baseW),top:pct(y,baseH),width:pct(w,baseW),height:pct(h,baseH)});
  place.append(im);return im;
 }

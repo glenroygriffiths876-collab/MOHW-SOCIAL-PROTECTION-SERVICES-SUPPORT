@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const SITE = 'https://socialsupport.beginningconcepts.org/';
-  const LOGO = 'assets/mohw-official-logo.png';
+  const LOGO = 'assets/mohw-eehcsd-lockup.png';
   const NOTICE = 'Demonstration draft. Confirm the receiving agency, documents and appointment before use.';
   const TITLES = { referral: 'Client Support Referral', summary: 'Your Visit Summary & Next Steps' };
   const libraries = new Map();
@@ -104,12 +104,12 @@
     const pdf = new window.jspdf.jsPDF({unit:'mm',format:'a4',compress:true});
     pdf.setProperties({title:TITLES[d.kind]+' (draft)'});
     const left=17, width=176;
-    pdf.setFillColor(23,48,88); pdf.rect(0,0,210,37,'F');
-    const props=pdf.getImageProperties(mark), logoWidth=Math.min(41,24*props.width/props.height);
-    pdf.addImage(mark,'PNG',left,6,logoWidth,logoWidth*props.height/props.width);
-    pdf.setTextColor(255); pdf.setFont('helvetica','bold'); pdf.setFontSize(16);
-    pdf.text(TITLES[d.kind],65,18); pdf.setFontSize(9); pdf.text('SOCIAL PROTECTION SERVICES SUPPORT  |  JAMAICA',65,25);
-    let y=48;
+    const props=pdf.getImageProperties(mark), logoWidth=106;
+    pdf.addImage(mark,'PNG',left,4,logoWidth,logoWidth*props.height/props.width);
+    pdf.setFillColor(23,48,88); pdf.rect(0,27,210,16,'F');
+    pdf.setTextColor(255); pdf.setFont('helvetica','bold'); pdf.setFontSize(15);
+    pdf.text(TITLES[d.kind],left,34); pdf.setFontSize(8); pdf.text('SOCIAL PROTECTION SERVICES SUPPORT  |  JAMAICA',left,40);
+    let y=52;
     const room = height => { if(y+height>272){pdf.addPage(); y=21;} };
     pdf.setTextColor(125,65,24);pdf.setFontSize(9);pdf.text('DEMONSTRATION DRAFT',left,y);y+=10;
     for (const [label,value] of fields(d)) {
@@ -126,7 +126,7 @@
     pdf.setFontSize(10);pdf.textWithLink('Open the public Social Support Hub',left+28,y+9,{url:SITE});
     pdf.setFontSize(8);pdf.text(pdf.splitTextToSize(NOTICE,width-28),left+28,y+16);
     const pages=pdf.getNumberOfPages();
-    for(let i=1;i<=pages;i++){pdf.setPage(i);pdf.setFontSize(8);pdf.setTextColor(70);pdf.text('Draft  |  '+i+' / '+pages,193,286,{align:'right'});}
+    for(let i=1;i<=pages;i++){pdf.setPage(i);pdf.addImage(mark,'PNG',left,276,57,57*props.height/props.width);pdf.setFontSize(8);pdf.setTextColor(70);pdf.text('Draft  |  '+i+' / '+pages,193,286,{align:'right'});}
     return pdf.output('blob');
   }
   async function exportWord(d) {
@@ -136,10 +136,9 @@
     const run=(text,opts={})=>new X.TextRun({text,...opts});
     const link=(text,url)=>new X.ExternalHyperlink({link:url,children:[run(text,{style:'Hyperlink'})]});
     const bitmap=await createImageBitmap(new Blob([mark],{type:'image/png'}));
-    const width=Math.min(180,68*bitmap.width/bitmap.height), height=width*bitmap.height/bitmap.width;
+    const width=340, height=width*bitmap.height/bitmap.width;
     bitmap.close();
     const children=[
-      para([new X.ImageRun({type:'png',data:mark,transformation:{width,height}})]),
       para([run(TITLES[d.kind])],{heading:X.HeadingLevel.HEADING_1}),
       para([run('DEMONSTRATION DRAFT',{bold:true,color:'87451B'})])
     ];
@@ -151,7 +150,7 @@
     }
     children.push(para([new X.ImageRun({type:'png',data:qr,transformation:{width:82,height:82}})]),
       para([link('Open the public Social Support Hub',SITE)]),para([run(NOTICE,{italics:true})]));
-    return X.Packer.toBlob(new X.Document({title:TITLES[d.kind],sections:[{children}]}));
+    return X.Packer.toBlob(new X.Document({title:TITLES[d.kind],sections:[{headers:{default:new X.Header({children:[para([new X.ImageRun({type:'png',data:mark,transformation:{width,height}})])]})},children}]}));
   }
 
   function init() {
@@ -159,6 +158,7 @@
     if(!form) return;
     const el=name=>form.elements.namedItem(name);
     const panel=document.querySelector('#refgen-preview'), preview=document.querySelector('#refgen-text');
+    if(panel&&!panel.querySelector('.hub-referral-preview-brand')){const mark=document.createElement('img');mark.src=LOGO;mark.alt='Ministry of Health & Wellness and Enabling Environment in Health and Client Services Division (EEHCSD)';mark.className='hub-referral-preview-brand';panel.prepend(mark);}
     const status=document.querySelector('#refgen-status');
     const controls=document.createElement('div');
     controls.className='refgen-directory';

@@ -1,0 +1,24 @@
+/* MOHW + EEHCSD are one institutional identity. Preserve artwork, proportion and legibility. */
+.hub-cobrand,.hub-plan-brand,.hub-plan-result-brand,.hub-referral-preview-brand,.hub-manual-welcome-brand,.hub-qr-brand{display:block;width:min(100%,320px);height:auto;object-fit:contain;background:#fff;border-radius:6px;padding:4px;box-sizing:border-box}
+html.ad-preview #ad-header .ad-logo{width:clamp(190px,25vw,310px)!important;max-width:100%!important;max-height:none!important;height:auto!important;aspect-ratio:840/165!important;object-fit:contain!important;background:#fff}
+html.ad-preview #ad-header .ad-brand{min-width:0}
+html.ad-preview #ad-header .ad-brand>i{height:2.2rem}
+html.p2-xlarge #ad-header .ad-logo{max-width:60vw!important}
+.site-header .brand-mark{width:clamp(130px,24vw,240px)!important;flex-basis:clamp(130px,24vw,240px)!important;height:auto!important;aspect-ratio:840/165;background:#fff!important}
+.site-header .brand-mark img{position:static!important;width:100%!important;height:auto!important;object-fit:contain}
+#sr-access-gate .sr-gate-card>img{width:min(100%,320px)!important;max-height:none!important;height:auto!important}
+#view-referrals .rpx-ministry-identity img{width:clamp(220px,30vw,360px)!important;max-height:none!important;height:auto!important}
+.guide-share-brand>img{width:clamp(100px,32vw,170px)!important;height:auto!important;flex:none;background:white}
+.guide-share-qr .hub-qr-brand{width:min(100%,250px)!important;height:auto!important;margin:.5rem auto!important}
+.hub-review-brand,.sr-brand>img.hub-review-brand{width:clamp(110px,25vw,210px)!important;height:auto!important;background:white;object-fit:contain;padding:4px;border-radius:5px}
+.hub-footer-brand{display:flex;align-items:center;min-width:0}
+.hub-footer-brand .hub-cobrand{width:min(100%,260px)}
+.hub-manual-brand{display:flex;justify-content:center;padding:8px}
+.hub-manual-brand .hub-cobrand{width:min(100%,250px)}
+.hub-manual-welcome-brand{margin:0 0 12px}
+.hub-plan-brand{width:min(100%,260px)}
+.hub-plan-result-brand,.hub-referral-preview-brand{margin:0 0 12px}
+@media(max-width:1100px){html.ad-preview #ad-header .ad-logo{width:clamp(180px,42vw,280px)!important}}
+@media(max-width:700px){html.ad-preview #ad-header .ad-logo{width:clamp(155px,57vw,245px)!important;max-width:60vw!important}html.ad-preview #ad-header .ad-brand>i,html.ad-preview #ad-header .ad-wordmark{display:none!important}.hub-footer-brand{grid-column:1/-1}.sr-brand{flex-wrap:wrap}.hub-plan-brand{width:min(100%,230px)}}
+@media(max-width:340px){html.ad-preview #ad-header .ad-logo{width:48vw!important;max-width:48vw!important}}
+@media print{.hub-plan-result-brand,.hub-referral-preview-brand{display:block!important;width:80mm;max-width:100%;height:auto;break-after:avoid}.hub-cobrand{height:auto;max-width:90mm}}
