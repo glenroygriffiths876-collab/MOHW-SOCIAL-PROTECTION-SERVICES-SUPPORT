@@ -1,13 +1,13 @@
-const CACHE="mohw-social-support-install-icon-20261210";
+const CACHE="mohw-social-support-install-icon-v2";
 const shell=[
   "./",
   "index.html",
   "assets/hub-icons.svg",
   "support-plan.html",
   "manifest.webmanifest",
-  "manifest.webmanifest?v=install-icon-20261210",
-  "assets/social-support-install-192.png",
-  "assets/social-support-install-512.png",
+  "manifest.webmanifest?v=install-icon-v2",
+  "assets/social-support-install-192-v2.png",
+  "assets/social-support-install-512-v2.png",
   "data/guide-content.json",
   "data/service-locations.json",
   "data/referral-offices.json",
@@ -81,7 +81,8 @@ self.addEventListener('fetch',event=>{
  event.respondWith((async()=>{
   const cache=await caches.open(CACHE);
   try{
-   const live=await fetch(request);
+   const freshInstallAsset=/\/manifest\.webmanifest$|\/social-support-install-\d+-v2\.png$/.test(url.pathname);
+   const live=await fetch(request,freshInstallAsset?{cache:'reload'}:undefined);
    if(live.ok)await cache.put(request,live.clone());
    return live;
   }catch{

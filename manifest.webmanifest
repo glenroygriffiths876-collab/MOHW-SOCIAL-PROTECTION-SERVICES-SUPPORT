@@ -11,13 +11,13 @@
   "theme_color": "#123c4b",
   "icons": [
     {
-      "src": "assets/social-support-install-192.png",
+      "src": "assets/social-support-install-192-v2.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/social-support-install-512.png",
+      "src": "assets/social-support-install-512-v2.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
