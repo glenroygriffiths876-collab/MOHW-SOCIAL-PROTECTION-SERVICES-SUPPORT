@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-neutral-blue-v3";
+const CACHE="mohw-social-support-neutral-blue-v4";
 const shell=[
   "./",
   "index.html",
@@ -29,13 +29,13 @@ const shell=[
   "assets/about-community.webp",
   "assets/referral-support-journey.webp",
   "assets/styles.css?v=vibrant-map-responsive-1&blue=20261210",
-  "assets/guide-tools.css?gia-guided-5&v=gia-guided-5",
+  "assets/guide-tools.css?gia-guided-5&v=gia-guided-5&blue=20261210",
   "assets/identity.css?v=official-mohw-3&blue=20261210",
-  "assets/gia-next.css?v=gia-v5-geometric-2",
-  "assets/manual-reader.css?v=3-responsive",
+  "assets/gia-next.css?v=gia-v5-geometric-2&blue=20261210",
+  "assets/manual-reader.css?v=3-responsive&blue=20261210",
   "assets/phase2.css?v=5-responsive&blue=20261210",
-  "assets/referrals-premium-v2.css?v=1",
-  "assets/accessibility-premium.css?v=2-landscape-fit",
+  "assets/referrals-premium-v2.css?v=1&blue=20261210",
+  "assets/accessibility-premium.css?v=2-landscape-fit&blue=20261210",
   "assets/vendor/leaflet/leaflet.css",
   "assets/approved-design.css?v=visible-bc-13&blue=20261210",
   "assets/clean-interiors.css?v=compact-mobile-menu-3&blue=20261210",
