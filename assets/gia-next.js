@@ -544,7 +544,7 @@
     const content=$("#gia2Content");if(!content?.querySelector)return;
     content.querySelector(".gia2-voice-choice")?.remove();content.querySelector(".gia2-spoken-controls")?.remove();
     const html=voiceControls();if(!html)return;
-    const form=content.querySelector("#gia2SearchForm");if(form)form.insertAdjacentHTML("afterend",html);else content.insertAdjacentHTML("afterbegin",html);
+    const form=content.querySelector("#gia2SearchForm");if(form&&(state.view==="home"||(voicePrompt&&spokenMode===null)))form.insertAdjacentHTML("afterend",html);else content.insertAdjacentHTML("afterbegin",html);
   }
   function dictate(){
     stopSpoken();stopDictation();window.MOHWAudio?.stop();
