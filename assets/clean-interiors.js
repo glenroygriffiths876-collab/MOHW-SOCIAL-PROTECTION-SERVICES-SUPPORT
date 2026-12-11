@@ -140,7 +140,7 @@ function routesFor(index){
 }
 function safetyMarkup(kinds){
  const routes=(guide?.emergencyRoutes||[]).filter(r=>fresh(r)&&kinds.includes(r.kind));
- return routes.map(r=>'<p><strong>'+E(r.label)+'</strong> <a href="tel:'+E(r.number.replace(/[^0-9+]/g,''))+'">'+E(r.number)+'</a> · <a href="'+E(r.sourceUrl)+'" target="_blank" rel="noopener">Source</a></p>').join('') || '<p>Contact local emergency services for immediate danger or a medical emergency.</p>';
+ return routes.map(r=>'<p><strong>'+E(r.label)+'</strong> <a href="tel:'+E(r.number.replace(/[^0-9+]/g,''))+'">'+E(r.number)+'</a><a data-hub-source="'+E(r.label)+'" href="'+E(r.sourceUrl)+'" target="_blank" rel="noopener">Reference</a></p>').join('') || '<p>Contact local emergency services for immediate danger or a medical emergency.</p>';
 }
 function buildDecision(){
  const v=$('#view-decision');if(!v)return;
@@ -189,7 +189,7 @@ function paintDecisionList(){
 }
 function paintDecisionResults(){
  const root=$('#dc-content');if(!root||!guide)return;
- $('#dc-safety-lines').innerHTML=safetyMarkup(['emergency','child-report']);
+ $('#dc-safety-lines').innerHTML=safetyMarkup(['emergency','child-report']);window.MOHWSources?.consolidate($('#dc-safety-lines'));
  const next='<button data-dc-stage="2" type="button">View support options →</button>';
  if(dcStage===1){
   const parishes=[...new Set((guide.parishOffices||[]).flatMap(o=>o.parishes))].sort();
@@ -203,12 +203,13 @@ function paintDecisionResults(){
    return '<section><h4>'+E(topics[i][0])+'</h4>'+help+(routes.length?'<div class="dc-routes">'+routes.map(p=>'<button type="button" data-dc-route="'+E(p.name)+'">'+E(p.name)+'</button>').join('')+'</div>':'<p>A programme match with current published evidence is still under review. Use the directory to ask the provider about options.</p>')+'</section>';
   }).join(''))+'<div class="dc-actions"><button id="dc-services" type="button">Find offices'+(dcParish?' serving '+E(dcParish):' by parish')+'</button><button id="dc-directory" type="button">Browse all profiles</button></div>';
  }else if(dcRoute){
-  const items=currentClaims(dcRoute.name);root.innerHTML='<h3 id="dc-heading" tabindex="-1">'+E(dcRoute.name)+'</h3>'+items.map(c=>'<p>'+E(c.value)+' · <a href="'+E(c.sourceUrl)+'" target="_blank" rel="noopener">Published source</a></p>').join('')+'<p>The agency confirms eligibility, current intake and local availability.</p>';
+  const items=currentClaims(dcRoute.name);root.innerHTML='<h3 id="dc-heading" tabindex="-1">'+E(dcRoute.name)+'</h3>'+items.map(c=>'<p>'+E(c.value)+'<a data-hub-source="'+E(dcRoute.name+' — '+c.field)+'" href="'+E(c.sourceUrl)+'" target="_blank" rel="noopener">Reference</a></p>').join('')+'<p>The agency confirms eligibility, current intake and local availability.</p>';
  }
  if(dcStage>1){
   const advice={'Transport':'Ask whether telephone intake or a closer office is available before travelling.','Missing documents':'Ask which alternative documents the provider accepts.','Accessible communication':'Ask the provider which communication support it can arrange.'};
   root.insertAdjacentHTML('beforeend',[...barriers].map(v=>'<p>'+E(advice[v])+'</p>').join('')+'<div class="dc-actions">'+(dcStage===3?'<button id="dc-services" type="button">Find parish offices</button><button id="dc-referral" type="button">Prepare a referral</button>':'')+'<button id="dc-reset" type="button">Start again</button></div>');
  }
+ window.MOHWSources?.consolidate(root);
  updateStages();
 }
 function moveNode(selector,where){
