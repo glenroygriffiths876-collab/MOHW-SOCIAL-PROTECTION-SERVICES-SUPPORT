@@ -53,7 +53,7 @@ function mountHome(){
  '<button type="button" class="ad-home-tile ad-blue" data-ad-nav="decision">'+threeD.decision+'<strong>Help me choose</strong></button>'+
  '<button type="button" class="ad-home-tile ad-rose" data-ad-nav="manual">'+threeD.manual+'<strong>Read the manual</strong></button>'+
  '</div><div class="ad-more"><button type="button" data-ad-nav="programmes">Programme directory ↗</button><button type="button" data-ad-nav="categories">Categories ↗</button><button type="button" data-ad-nav="contacts">Agency contacts ↗</button></div>'+
- '<p class="ad-home-note">Stakeholder design preview. Agency information and eligibility requirements must be confirmed before use.</p></div>';
+ '<p class="ad-home-note">Contact the relevant agency for current eligibility requirements.</p></div>';
  v.prepend(el);
 }
 function mountDock(){

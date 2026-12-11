@@ -332,7 +332,7 @@
       choices.push('<article class="gia2-service"><h4>'+esc(v.name)+'</h4>'+callCard(c.agency,number,c.officialUrl||c.sourceUrl,"Ask whether this service can help with the original need.")+ '<button type="button" class="gia2-choose" data-service="'+esc(v.id)+'">Check this option</button></article>');
       if(choices.length===2)break;
     }
-    return choices.length?'<section class="gia2-local-panel"><h4>Other contacts to try</h4><p>These are possible alternatives from the directory, not confirmed substitutes.</p>'+choices.join("")+'</section>':"";
+    return choices.length?'<section class="gia2-local-panel"><h4>Other contacts to try</h4><p>Contact these agencies to ask about other options.</p>'+choices.join("")+'</section>':"";
   }
   function viewBarrier(){
     const b=barrierById(state.barrier);
@@ -507,7 +507,7 @@
     return "<div class=\"gia2-actions\">"+pill("start","New request")+pill("services","Browse services")+pill("documents","Documents")+pill("follow","Follow up")+"</div>";
   }
   function guidesource(){
-    return "<small class=\"gia2-source\">Directory suggestions · Ask the agency about current intake</small>";
+    return "<small class=\"gia2-source\">Contact the agency to confirm availability.</small>";
   }
 
   const voiceAvailable=()=>!!(window.SpeechRecognition||window.webkitSpeechRecognition);
@@ -585,7 +585,7 @@
     const parishPrompt=roleIsProvider()?"Which parish is the person you’re helping in?":"Which parish are you in?";
     const parishPicker='<div class="gia2-parish-first"><label for="gia2HomeParish">Parish</label><select id="gia2HomeParish"><option value="">Choose a parish</option>'+PARISHES.slice(1).map(p=>'<option value="'+esc(p)+'" '+(state.parish===p?'selected':'')+'>'+esc(p)+'</option>').join("")+'</select></div>';
     return '<div class="gia2-simple-welcome"><h3>Hi, I’m Gia.</h3><p>'+ (!parishChosen()?parishPrompt:("You’re looking for support in "+esc(state.parish)+". "+(prompt || (roleIsProvider()?"What does the person need help with?":"How can I help you today?"))))+'</p></div>'+parishPicker+searchForm()+
-      '<p class="gia2-simple-privacy">English or Jamaican Patwa · Please leave out identifying details.</p>'+
+      '<p class="gia2-simple-privacy">Speak or type in English or Jamaican Patwa. Please avoid sharing personal details.</p>'+
       pill("urgent-menu","Urgent help and crisis numbers","gia2-primary gia2-urgent-home")+'<details class="gia2-simple-more"><summary>Directory and referral tools</summary><div class="gia2-simple-tools">'+pill("refer","Prepare a referral")+pill("documents","Documents")+pill("follow","Next steps")+
       '</div></details>'+privacyPanel();
   }
@@ -695,7 +695,7 @@
     return email?'<p><a class="gia2-small-link" href="mailto:'+esc(email.mail[0])+'">Email '+esc(email.c.agency)+'</a> '+linkTo(email.c.officialUrl||email.c.sourceUrl,email.c.agency+" — contact details")+'</p>':"";
   }
   function contactFirst(s){
-    return contactActions(s,2)||caption("I do not have a current source-backed phone number for this service. Use the official link or ask a medical social worker for a confirmed contact.");
+    return contactActions(s,2)||caption("I don’t have a current phone number for this service. You can visit the agency’s website or ask a medical social worker for help.");
   }
   function viewService(){
     const s=state.selected;

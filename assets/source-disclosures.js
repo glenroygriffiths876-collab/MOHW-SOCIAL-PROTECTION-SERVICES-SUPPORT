@@ -7,7 +7,7 @@
   for(const item of items||[]){const url=safe(item?.url||item?.sourceUrl||item?.officialUrl);if(!url)continue;
    const label=String(item.label||item.field||'Reference').trim();if(!groups.has(url))groups.set(url,new Set());groups.get(url).add(label);}
   if(!groups.size)return '';
-  return '<details class="hub-sources"><summary>Sources &amp; references <span aria-hidden="true">('+groups.size+')</span></summary><ul>'+[...groups].map(([url,labels])=>'<li><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc([...labels].join(' · '))+'</a></li>').join('')+'</ul></details>';
+  return '<details class="hub-sources"><summary>Official information <span aria-hidden="true">('+groups.size+')</span></summary><ul>'+[...groups].map(([url,labels])=>'<li><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc([...labels].join(' · '))+'</a></li>').join('')+'</ul></details>';
  }
  function consolidate(root){
   if(!root)return;

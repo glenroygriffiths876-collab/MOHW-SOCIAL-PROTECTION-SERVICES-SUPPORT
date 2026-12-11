@@ -258,7 +258,7 @@
       fallbackSearch=!query&&record&&parish.value?mapsQuery(el('agency').value,parish.value,'Jamaica'):'';
       autoMapNeedsCheck=!!(query&&(!office.address||office.locationVerified===false||['Montego Bay','Spanish Town','Mandeville','Drax Hall, St. Ann','Portland'].includes(office.address)));
       el('maplink').value=query||fallbackSearch;generatedMap=el('maplink').value;
-      mapNote.textContent=query?(autoMapNeedsCheck?'Published office location search; confirm its exact address and intake before travelling.':'Map link generated from the published receiving office. Confirm the result before travelling.'):fallbackSearch?'Agency search only: a local intake office is not confirmed. Verify the search result with the provider before travel.':'Select a parish and programme, or enter a confirmed public office map link.';
+      mapNote.textContent=query?(autoMapNeedsCheck?'Published office location search; confirm its exact address and intake before travelling.':'Map link generated from the published receiving office. Confirm the result before travelling.'):fallbackSearch?'Contact the agency to confirm the nearest office before travelling.':'Select a parish and programme, or enter a confirmed public office map link.';
       el('maplink').setCustomValidity('');
       officeSource=office?.sourceUrl || (enquiry && !contact && directoryContact?.officialUrl) || '';
       source=(claims.find(c=>['existence','scope'].includes(c.field))||claims[0])?.sourceUrl||'';
