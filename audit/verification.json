@@ -15349,7 +15349,11 @@
     "status": "partially-verified",
     "sourceIds": [
       "legal-20261205-14",
-      "legal-20261205-15"
+      "legal-20261205-15",
+      "national-family-jurisdiction-20261210",
+      "national-family-directory-20261210",
+      "national-family-stann-20261210",
+      "national-family-parish-20261210"
     ],
     "publishedClaims": [
       {
@@ -15386,10 +15390,10 @@
       },
       {
         "field": "referral",
-        "value": "Use the Family Court directory to find the relevant parish office; Kingston/St Andrew, St James, Hanover and Westmoreland telephone listings are included.",
-        "sourceUrl": "https://cad.gov.jm/family-courts/",
+        "value": "All 14 parishes have a published court enquiry route. Contact the designated Family Court where listed; otherwise ask the Parish Court registry about family matters and the appropriate hearing venue. St. Ann Family Court direct contact needs confirmation.",
+        "sourceUrl": "https://supremecourt.gov.jm/sites/default/files/2023_2024%20Fiscal%20Year%20The%20Chief%20Justice%27s%20Specialised%20Family%20Courts%20Statistics%20Report.pdf",
         "locator": "Provider or official government service information",
-        "reviewedOn": "2026-12-05",
+        "reviewedOn": "2026-12-10",
         "expiresOn": "2027-03-05"
       }
     ],
@@ -15406,7 +15410,7 @@
       "accessibility",
       "currentIntake"
     ],
-    "reviewedOn": "2026-12-05",
+    "reviewedOn": "2026-12-10",
     "reviewDueOn": "2027-03-05",
     "recordType": "service-pathway",
     "reason": "Published evidence only; no operational confirmation."
