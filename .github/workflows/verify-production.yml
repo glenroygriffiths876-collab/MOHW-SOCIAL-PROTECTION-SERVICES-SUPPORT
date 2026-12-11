@@ -5,6 +5,12 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/verify-production.yml'
+      - 'index.html'
+      - 'assets/referral-documents-enhanced.js'
+      - 'assets/adaptive-experiences.js'
+      - 'data/guide-content.json'
+      - 'data/referral-offices.json'
+      - 'assets/manual/**'
 permissions:
   contents: read
 jobs:
