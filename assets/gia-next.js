@@ -409,7 +409,7 @@
       (local.length?local.map(c=>line("Published parish information",c.value)+linkTo(c.sourceUrl,s.name+" — parish information")).join(""):
         '<p>Current intake and an office serving '+esc(parish)+' need agency confirmation. Ask which office serves your community before travelling.</p>')+
       (office?line("Published agency location for enquiries",[office.name,office.address].filter(Boolean).join(" · "))+linkTo(office.sourceUrl,office.name+" — office listing")+
-        caption("Confirm that this location handles the specific service before visiting."):"")+'</section>';
+        caption(office.sourceNote||"Confirm that this location handles the specific service before visiting.")+linkTo(office.accessSourceUrl,"Family matters jurisdiction")+linkTo(office.enquirySourceUrl,"Parish Court registry contact"):"")+'</section>';
   }
   // Only generic (non-case) context is retained on the device, for this tab.
   // Never persist questions, numbers, documents, case details or messages.
@@ -608,7 +608,7 @@
     for(const group of candidates){
       for(const entry of group.results.slice(0,4)){
         const v=entry.service;if(!serviceInParish(v))continue;
-        const local=publishedOffice(v);if(local?.phone){const n=publicNumbers(local.phone)[0];if(n&&!seen.has(n)){seen.add(n);links.push(callCard(local.name,n,local.sourceUrl,group.label+" · Confirm local intake."));continue;}}
+        const local=publishedOffice(v);if(local?.phone||local?.enquiryPhone){const n=publicNumbers(local.phone||local.enquiryPhone)[0];if(n&&!seen.has(n)){seen.add(n);links.push(callCard(local.enquiryPhone&&!local.phone?"Parish Court registry enquiry":local.name,n,local.enquirySourceUrl||local.sourceUrl,local.sourceNote||group.label+" · Confirm local intake."));continue;}}
         const c=(v.contacts||[]).filter(currentContact).find(c=>publicNumbers(c.details).length);
         if(!c)continue;
         const n=publicNumbers(c.details)[0],dedup=n.replace(/^1(?=\d{10}$)/,"");
@@ -682,7 +682,7 @@
     if(!s)return "";
     const seen=new Set(),cards=[];
     const local=publishedOffice(s);
-    if(local?.phone){const number=publicNumbers(local.phone)[0];if(number){seen.add(number);cards.push(callCard(local.name,number,local.sourceUrl,"Published parish office; confirm before visiting."));}}
+    if(local?.phone||local?.enquiryPhone){const number=publicNumbers(local.phone||local.enquiryPhone)[0];if(number){seen.add(number);cards.push(callCard(local.enquiryPhone&&!local.phone?"Parish Court registry enquiry":local.name,number,local.enquirySourceUrl||local.sourceUrl,local.sourceNote||"Published parish office; confirm before visiting."));}}
     for(const c of (s.contacts||[]).filter(currentContact)){
       for(const number of publicNumbers(c.details)){
         if(seen.has(number)||seen.has("1"+number)||seen.has(number.replace(/^1(?=\d{10}$)/,"")))continue;
@@ -925,7 +925,7 @@
   }
   function needContacts(){
     const ids=state.topicIds||[];
-    if(ids.includes("legal")){const seen=new Set();const routes=legalRouteNames(contextualText(state.originalQuestion||state.question));const cards=[];for(const name of routes){const service=catalog.find(v=>v.name===name);if(!service)continue;const office=publishedOffice(service);if(office?.phone){const n=publicNumbers(office.phone)[0];if(n&&!seen.has(n)){seen.add(n);cards.push(callCard(office.name,n,office.sourceUrl,"Published parish office; confirm current arrangements."));if(cards.length>=3)break;continue;}}const c=service.contacts.filter(currentContact).find(c=>publicNumbers(c.details).some(n=>!seen.has(n)));if(!c)continue;const n=publicNumbers(c.details).find(n=>!seen.has(n));seen.add(n);cards.push(callCard(c.agency,n,c.officialUrl||c.sourceUrl,"Published contact; confirm current intake, eligibility and fees."));if(cards.length>=3)break;}if(cards.length)return '<section class="gia2-local-panel"><h4>Legal help — who to call now</h4>'+cards.join("")+'<p>Gia is a service navigator, not an attorney. Free advice does not guarantee free representation.</p></section>';}
+    if(ids.includes("legal")){const seen=new Set();const routes=legalRouteNames(contextualText(state.originalQuestion||state.question));const cards=[];for(const name of routes){const service=catalog.find(v=>v.name===name);if(!service)continue;const office=publishedOffice(service);if(office?.phone||office?.enquiryPhone){const n=publicNumbers(office.phone||office.enquiryPhone)[0];if(n&&!seen.has(n)){seen.add(n);cards.push(callCard(office.enquiryPhone&&!office.phone?"Parish Court registry enquiry":office.name,n,office.enquirySourceUrl||office.sourceUrl,office.sourceNote||"Published parish office; confirm current arrangements."));if(cards.length>=3)break;continue;}}const c=service.contacts.filter(currentContact).find(c=>publicNumbers(c.details).some(n=>!seen.has(n)));if(!c)continue;const n=publicNumbers(c.details).find(n=>!seen.has(n));seen.add(n);cards.push(callCard(c.agency,n,c.officialUrl||c.sourceUrl,"Published contact; confirm current intake, eligibility and fees."));if(cards.length>=3)break;}if(cards.length)return '<section class="gia2-local-panel"><h4>Legal help — who to call now</h4>'+cards.join("")+'<p>Gia is a service navigator, not an attorney. Free advice does not guarantee free representation.</p></section>';}
     if(ids.includes("wellbeing")&&/\b(?:depress|hopeless|mental health|anxiet|counsel|panic|feel down|emotional support)\b/i.test(withPatwa(state.originalQuestion||state.question)))return crisisCall("mental","For confidential emotional support. If immediate danger, call 110 or go to an emergency department.");
     return "";
   }
