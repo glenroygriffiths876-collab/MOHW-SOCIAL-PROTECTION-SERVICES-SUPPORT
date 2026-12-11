@@ -4060,7 +4060,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-929-7145"
   },
   {
     "id": "mlss-st-catherine",
@@ -4076,7 +4077,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-984-2554"
   },
   {
     "id": "mlss-clarendon",
@@ -4092,7 +4094,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-986-2472"
   },
   {
     "id": "mlss-st-elizabeth",
@@ -4108,7 +4111,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-966-4096"
   },
   {
     "id": "mlss-hanover",
@@ -4124,7 +4128,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-956-3218"
   },
   {
     "id": "mlss-westmoreland",
@@ -4140,7 +4145,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-955-2532"
   },
   {
     "id": "mlss-trelawny",
@@ -4156,7 +4162,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-954-3312"
   },
   {
     "id": "mlss-st-mary",
@@ -4172,7 +4179,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-994-2314"
   },
   {
     "id": "mlss-st-thomas",
@@ -4188,7 +4196,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-982-9569"
   },
   {
     "id": "mlss-portland",
@@ -4204,7 +4213,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-993-2259"
   },
   {
     "id": "mlss-st-james",
@@ -4220,7 +4230,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-971-4193"
   },
   {
     "id": "mlss-st-ann",
@@ -4236,7 +4247,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-972-0472"
   },
   {
     "id": "mlss-manchester",
@@ -4252,7 +4264,8 @@
     "operationallyConfirmed": false,
     "locationVerified": false,
     "sourceNote": "MLSS lists parish offices as access points for PATH and Rehabilitation Programme. The listed address is the NIS office; verify whether Public Assistance intake uses the same location before travelling.",
-    "accessSourceUrl": "https://www.mlss.gov.jm/departments/"
+    "accessSourceUrl": "https://www.mlss.gov.jm/departments/",
+    "phone": "876-625-8592"
   },
   {
     "kind": "disability",
