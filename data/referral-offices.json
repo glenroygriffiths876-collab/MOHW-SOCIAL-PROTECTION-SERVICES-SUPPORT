@@ -1038,5 +1038,32 @@
     "address": "Mandeville",
     "phone": "",
     "sourceUrl": "https://past.jamaica-gleaner.com/article/news/20260120/national-council-drug-abuse-opens-regional-office-drax-hall"
+  },
+  {
+    "kind": "SDC",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-05",
+    "locationVerified": false,
+    "name": "SDC Parish Office – Manchester",
+    "parishes": [
+      "Manchester"
+    ],
+    "address": "Mandeville, Manchester",
+    "phone": "876-962-3263",
+    "sourceNote": "The official directory displays two different street addresses (11 Ward Avenue and Lot 15–16 Nashville Subdivision). Call to confirm the current office before travelling."
+  },
+  {
+    "kind": "SDC",
+    "sourceUrl": "https://sdc.gov.jm/contact-us/",
+    "reviewedOn": "2026-12-10",
+    "expiresOn": "2027-03-05",
+    "locationVerified": false,
+    "name": "SDC Portmore Office",
+    "parishes": [
+      "St. Catherine"
+    ],
+    "address": "Shop 4, Kingston Bookshop Plaza, East Trade Way, Portmore",
+    "phone": "876-612-6563"
   }
 ]
