@@ -211,8 +211,41 @@ async def exercise(browser, base, size, axe):
     async def gia():
         await click("#gia-floating-global")
         await visible("#gia2Dialog[open]")
+        assert await loc(".gia2-privacy-disclosure").get_attribute("open") is None
+        assert not await loc(".gia2-privacy-disclosure p").is_visible()
+        assert not await loc(".gia2-voice-choice").count()
+        await page.evaluate("""() => {
+            window.__giaSpeech = {reads:[],stops:0};
+            window.__giaOriginalAudio = window.MOHWAudio;
+            window.MOHWAudio = {...window.MOHWAudio,read:(text,owner)=>{window.__giaSpeech.reads.push({text,owner});return Promise.resolve(true)},stop:()=>{window.__giaSpeech.stops++}};
+            window.SpeechRecognition = class {
+                start(){setTimeout(()=>{this.onresult?.({results:[[{transcript:'What documents do I need for PATH?'}]]});this.onend?.()},10)}
+                abort(){}
+            };
+        }""")
+        # Reopen to render microphone affordance even when the headless browser lacks recognition.
+        await page.keyboard.press("Escape")
+        await click("#gia-floating-global")
+        await visible("#gia2Dialog[open]")
+        await click(".gia2-voice")
+        await visible(".gia2-voice-choice")
+        assert "PATH" in await loc("#gia2Question").input_value()
+        assert await page.evaluate("window.__giaSpeech.reads.length") == 0
+        await click('[data-action="spoken:yes"]')
+        await loc("#gia2Question").press("Enter")
+        await visible(".gia2-spoken-controls")
+        await page.wait_for_function("window.__giaSpeech.reads.length > 0")
+        assert await page.evaluate("window.__giaSpeech.reads[0].owner") == "gia"
+        assert "What documents do I need for PATH?" not in await page.evaluate("window.__giaSpeech.reads[0].text")
+        before = await page.evaluate("window.__giaSpeech.reads.length")
+        await click('[data-action="spoken:replay"]')
+        assert await page.evaluate("window.__giaSpeech.reads.length") == before+1
+        await click('[data-action="spoken:toggle"]')
+        assert "Voice replies off" in await loc('[data-action="spoken:toggle"]').inner_text()
         await page.keyboard.press("Escape")
         assert not await loc("#gia2Dialog").is_visible()
+        assert await page.evaluate("window.__giaSpeech.stops") > 0
+        await page.evaluate("window.MOHWAudio = window.__giaOriginalAudio")
     async def access():
         await click("#ad-header .ad-access")
         await visible("#p2-access-dialog[open]")
