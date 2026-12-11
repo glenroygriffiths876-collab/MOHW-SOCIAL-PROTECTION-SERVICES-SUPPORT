@@ -21,7 +21,7 @@ function stop(owner){if(owner&&current?.owner!==owner)return;clearReading();toke
 function speakNext(state){
  if(current!==state||state.paused)return;
  if(!state.chunk)state.chunk=state.chunks.shift();
- if(!state.chunk){clearReading();current=null;status('Reading finished');audioControls();state.resolve(true);return}
+ if(!state.chunk){clearReading();current=null;status('Reading finished');audioControls();if(state.owner==='gia'&&$('#p2-audio-bar'))$('#p2-audio-bar').hidden=true;state.resolve(true);return}
  const chunk=state.chunk, id=++token, u=new SpeechSynthesisUtterance(chunk.text);
  state.utterance=u;
  u.onstart=()=>{if(id===token&&prefs.highlight)markReading(chunk.element)};
@@ -33,13 +33,18 @@ function speakNext(state){
 }
 function pauseReading(){if(!current||current.paused)return;current.paused=true;token++;synth.cancel();status('Paused · Resume restarts this sentence');audioControls()}
 function resumeReading(){if(!current||!current.paused)return;current.paused=false;if(synth.paused)synth.resume();status('Reading aloud');audioControls();speakNext(current)}
-function read(text,owner='guide'){stop();document.querySelectorAll('video,audio').forEach(m=>m.pause());if(!supported()){status('Audio unavailable in this browser. Use the written text.');const bar=$('#p2-audio-bar');if(bar)bar.hidden=false;return Promise.resolve(false)}const blocks=Array.isArray(text)?text:[{text:speechClean(text),element:null}];const chunks=blocks.flatMap(b=>(b.text.match(/[^.!?]+[.!?]*/g)||[]).map(t=>({text:t.trim(),element:b.element}))).filter(b=>b.text);if(!chunks.length)return Promise.resolve(false);return new Promise(resolve=>{const state={owner,resolve,chunks,chunk:null,paused:false,utterance:null};current=state;$('#p2-audio-bar').hidden=false;status('Reading aloud');audioControls();speakNext(state)})}
+function read(text,owner='guide'){stop();document.querySelectorAll('video,audio').forEach(m=>m.pause());if(!supported()){status('Audio unavailable in this browser. Use the written text.');const bar=$('#p2-audio-bar');if(bar)bar.hidden=false;return Promise.resolve(false)}const blocks=Array.isArray(text)?text:[{text:speechClean(text),element:null}];const chunks=blocks.flatMap(b=>(b.text.match(/[^.!?]+[.!?]*/g)||[]).map(t=>({text:t.trim(),element:b.element}))).filter(b=>b.text);if(!chunks.length)return Promise.resolve(false);return new Promise(resolve=>{const state={owner,resolve,chunks,chunk:null,paused:false,utterance:null};current=state;$('#p2-audio-bar').hidden=owner==='gia';status('Reading aloud');audioControls();speakNext(state)})}
 window.MOHWAudio={read,stop,pause:pauseReading,resume:resumeReading,readPage:node=>read(visibleText(node),'guide'),active:()=>!!current};
 function apply(){motion();for(const k of ['contrast','links','spacing'])root.classList.toggle('p2-'+k,!!prefs[k]);root.classList.toggle('p2-large',prefs.size==='large');root.classList.toggle('p2-xlarge',prefs.size==='xlarge');try{localStorage.setItem('mohw-access-v1',JSON.stringify(prefs))}catch(_){}}
 apply();
 const welcome='Welcome to MOHW Social Support, your guide to accessing social protection and support services in Jamaica. Whether you are looking for assistance for yourself, helping a family member, or supporting a client as a healthcare professional, this platform is here to help. Choose Find Services to explore programmes and parishes. Choose Referral Procedures to learn the steps. Use the Digital Manual to read or listen to the booklet. Ask GIA for help finding a starting point. Always confirm current requirements with the responsible agency.';
 function speechClean(t){return String(t||'').replace(/[\u2190-\u21ff\u25a0-\u27bf\u{1f300}-\u{1faff}\ufe0f\u200d]/gu,' ').replace(/\s+/g,' ').trim()}
 let readingElement=null;
+function followRange(range,element){
+ const scroller=element?.closest('#gia2Content');if(!scroller)return;
+ const bounds=scroller.getBoundingClientRect(),r=range?.getBoundingClientRect()||element.getBoundingClientRect();
+ if(r.bottom>bounds.bottom-36||r.top<bounds.top+12)scroller.scrollTop+=r.top-bounds.top-24;
+}
 function markWord(element,utterance,event){
  if(!element||!window.CSS?.highlights||typeof Highlight!=='function'||event.name!=='word')return;
  const nodes=document.createTreeWalker(element,NodeFilter.SHOW_TEXT);
@@ -52,14 +57,14 @@ function markWord(element,utterance,event){
    const length=event.charLength||node.data.slice(at).match(/^\S+/)?.[0].length||0;
    if(!length||at<start||at>=node.length)return;
    const range=new Range();range.setStart(node,at);range.setEnd(node,Math.min(node.length,at+length));
-   CSS.highlights.set('hub-reading-word',new Highlight(range));
+   CSS.highlights.set('hub-reading-word',new Highlight(range));followRange(range,element);
    return;
  }
 }
 function clearReading(){window.CSS?.highlights?.delete('hub-reading-word');if(readingElement)readingElement.classList.remove('p2-reading-now');readingElement=null}
-function markReading(e){clearReading();if(!e?.isConnected)return;readingElement=e;e.classList.add('p2-reading-now');const r=e.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)e.scrollIntoView({block:'center',behavior:'instant'})}
+function markReading(e){clearReading();if(!e?.isConnected)return;readingElement=e;e.classList.add('p2-reading-now');const r=e.getBoundingClientRect();if(e.closest('#gia2Content'))followRange(null,e);else if(r.top<0||r.bottom>innerHeight)e.scrollIntoView({block:'center',behavior:'instant'})}
 function visibleText(node){const selector='h1,h2,h3,h4,h5,h6,p,li,dt,dd,figcaption,button,a,label,summary';return [...node.querySelectorAll(selector)].filter(e=>!e.closest('[hidden],[aria-hidden="true"],.p2-manual,.p2-welcome,#p2-audio-bar')&&e.getClientRects().length&&getComputedStyle(e).visibility==='visible'&&!e.parentElement.closest(selector)).map(e=>{const walker=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);const words=[];while(walker.nextNode()){const parent=walker.currentNode.parentElement;if(parent.getClientRects().length&&!parent.closest('[aria-hidden=true],[hidden],svg,.icon')&&getComputedStyle(parent).visibility==='visible')words.push(walker.currentNode.textContent)}return {element:e,text:speechClean(e.getAttribute('aria-label')||words.join(' '))}}).filter(x=>x.text)}
-const readingStyle=document.createElement('style');readingStyle.textContent='.p2-reading-now{outline:3px solid #b77900!important;outline-offset:3px!important;background:#fff0a6!important;color:#172348!important}.p2-reading-now *{color:#172348!important}';document.head.append(readingStyle);
+const readingStyle=document.createElement('style');readingStyle.textContent='::highlight(hub-reading-word){background:#ffc74f;color:#172348} #gia2Dialog .p2-reading-now{outline:none!important;background:#fff3ca!important;border-radius:4px} .p2-reading-now{outline:3px solid #b77900!important;outline-offset:3px!important;background:#fff0a6!important;color:#172348!important}.p2-reading-now *{color:#172348!important}';document.head.append(readingStyle);
 window.addEventListener('hashchange',()=>stop());document.addEventListener('play',e=>{if(e.target instanceof HTMLMediaElement){if(current)stop();document.querySelectorAll('video,audio').forEach(m=>{if(m!==e.target)m.pause()});}},true);
 function mount(){if($('#p2-access-dialog'))return;
 const header=document.createElement('button');header.type='button';header.className='p2-access-trigger';header.dataset.p2='access';header.textContent='Accessibility & listening';document.querySelector('.site-header')?.append(header);
