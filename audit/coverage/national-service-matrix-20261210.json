@@ -1,0 +1,2721 @@
+{
+  "asOf": "2026-12-10",
+  "scope": "Coverage inventory across all currently listed service location categories and all 14 parishes. Counts are raw source records before UI deduplication; not operational confirmation or evidence that all existing providers are listed. National routes do not imply a local facility.",
+  "programmeProfiles": 279,
+  "parishes": [
+    "Clarendon",
+    "Hanover",
+    "Kingston",
+    "Manchester",
+    "Portland",
+    "St. Andrew",
+    "St. Ann",
+    "St. Catherine",
+    "St. Elizabeth",
+    "St. James",
+    "St. Mary",
+    "St. Thomas",
+    "Trelawny",
+    "Westmoreland"
+  ],
+  "matrix": [
+    {
+      "kind": "CPFSA",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "RADA",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "SDC",
+      "records": 14,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "Victim Services",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "charity",
+      "records": 1,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Manchester": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Portland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Andrew": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Ann": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        }
+      }
+    },
+    {
+      "kind": "childMentalHealth",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "court",
+      "records": 59,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 5,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 5,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 8,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 6,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 3,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 3,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 3,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 3,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "deaf",
+      "records": 3,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Manchester": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Portland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Andrew": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Catherine": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        }
+      }
+    },
+    {
+      "kind": "disability",
+      "records": 3,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Manchester": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Portland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Andrew": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Catherine": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        }
+      }
+    },
+    {
+      "kind": "drugServ",
+      "records": 14,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "earlyStimulation",
+      "records": 0,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Manchester": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Portland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Andrew": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Ann": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Catherine": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        }
+      }
+    },
+    {
+      "kind": "familyCourt",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "fire",
+      "records": 33,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 5,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 3,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 5,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 3,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "healthCentre",
+      "records": 233,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 32,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 19,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 18,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 9,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 17,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 28,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 7,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 21,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 20,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 16,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 18,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 20,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "healthDept",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "heart",
+      "records": 57,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 4,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 9,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 4,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 6,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 4,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 6,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 4,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 5,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 6,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "hivTreatment",
+      "records": 43,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 12,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 12,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 5,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 5,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "homeless",
+      "records": 16,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "hospital",
+      "records": 24,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 3,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 4,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "jbdc",
+      "records": 7,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Andrew": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "justice",
+      "records": 21,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 3,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 6,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "legal",
+      "records": 5,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "St. Andrew": {
+          "locationRecords": 3,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "St. Catherine": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        },
+        "Westmoreland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 0,
+          "status": "no-listed-route"
+        }
+      }
+    },
+    {
+      "kind": "mentalHealth",
+      "records": 13,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "mlss",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "municipal",
+      "records": 14,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 2,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "ncdaClinic",
+      "records": 6,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Manchester": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        }
+      }
+    },
+    {
+      "kind": "ncdaOffice",
+      "records": 5,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        }
+      }
+    },
+    {
+      "kind": "nhfCard",
+      "records": 14,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "nht",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "nira",
+      "records": 9,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "police",
+      "records": 176,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 12,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 7,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 19,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 11,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 9,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 20,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 11,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 22,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 11,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 14,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 11,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 9,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 9,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 11,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "poorRelief",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "publicAssistance",
+      "records": 13,
+      "remote": 0,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Kingston": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 0,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    },
+    {
+      "kind": "senior",
+      "records": 0,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Manchester": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Portland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Andrew": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Ann": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Catherine": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. James": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        }
+      }
+    },
+    {
+      "kind": "womensCentre",
+      "records": 11,
+      "remote": 1,
+      "parishes": {
+        "Clarendon": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Hanover": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Kingston": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Manchester": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Portland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Andrew": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Ann": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Catherine": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Elizabeth": {
+          "locationRecords": 2,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. James": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "St. Mary": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "St. Thomas": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        },
+        "Trelawny": {
+          "locationRecords": 0,
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
+        },
+        "Westmoreland": {
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
+        }
+      }
+    }
+  ],
+  "unresolved": [
+    "Provider confirmation of actual intake, hours and accessibility; comprehensive civil-society provider inventory; reconcile outdated health clinic schedules with RHAs; confirm ambiguous Lucea Reproductive Health Clinic and West Jamaica Conference addresses; expand remaining programme-level pathways and verify existing facility directory records."
+  ]
+}
