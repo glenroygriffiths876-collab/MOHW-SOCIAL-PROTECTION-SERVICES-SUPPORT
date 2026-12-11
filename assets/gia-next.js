@@ -514,22 +514,18 @@
   function stopDictation(){const r=activeRecorder;activeRecorder=null;$(".gia2-voice")?.removeAttribute?.("aria-busy");if(r){r.onresult=null;r.onerror=null;r.onend=null;try{r.abort()}catch{}}}
   function replyText(){
     const content=$("#gia2Content");
-    if(!content||!content.querySelectorAll)return "";
-    const exclude='.gia2-user-bubble,.gia2-inputbar,.gia2-form,.gia2-context,.gia2-chat-follow,.hub-sources,.gia2-expand,.gia2-privacy-disclosure,.gia2-voice-choice,.gia2-spoken-controls,.gia2-actions,.gia2-primary-actions,.gia2-subtools,details,pre,textarea,input,select,[hidden],[aria-hidden=true]';
-    const parts=[];
-    for(const e of content.querySelectorAll('.gia2-bubble>strong,.gia2-bubble>p,.gia2-bubble>div,h3,h4,p,li,dt,dd,.gia2-call-card>strong,.gia2-call-card>a[href^="tel:"],.gia2-checklist .gia2-check-head,.gia2-checklist label span')){
-      if(e.closest(exclude)||!e.getClientRects().length||e.parentElement.closest('p,li,dt,dd,.gia2-bubble>div'))continue;
-      if(e.closest('.gia2-checklist')&&!e.matches('.gia2-check-head,label span'))continue;
-      let text=(e.innerText||e.textContent||"").trim();
-      if(e.matches('a[href^="tel:"]'))text="Call "+e.getAttribute("href").slice(4).replace(/\D/g,"").split("").join(" ");
-      text=text.replace(/https?:\/\/\S+/g,"").replace(/[\u2190-\u21ff\u25a0-\u27bf]/g," ").replace(/\s+/g," ").trim();
-      if(text&&!parts.includes(text))parts.push(text);
-    }
-    return parts.join(". ").slice(0,12000);
+    if(!content?.querySelector)return "";
+    // Only the assistant's conversation bubble is spoken; no directory cards or interface labels.
+    const bubbles=content.querySelectorAll(".gia2-assistant .gia2-bubble");
+    const bubble=state.view==="urgent"&&state.safetyKind==="abuse"&&state.safetyStep!=="initial"?bubbles[bubbles.length-1]:bubbles[0];
+    if(!bubble)return "";
+    const copy=bubble.cloneNode(true);
+    copy.querySelectorAll("button,a,details,svg,input,select,textarea,[aria-hidden=true],[hidden]").forEach(e=>e.remove());
+    return [...copy.children].map(e=>e.textContent.trim()).filter(Boolean).join(" ").replace(/https?:\/\/\S+/g,"").replace(/\s+/g," ").trim()||copy.textContent.trim();
   }
   function speakReply(force=false){
     if(!spokenAvailable()||!$("#gia2Dialog")?.open||document.hidden||activeRecorder||state.view==="home")return;
-    if(!force&&(spokenMode!==true||state.view==="urgent"&&["abuse","policeMisconduct","child"].includes(state.safetyKind)))return;
+    if(!force&&spokenMode!==true)return;
     const text=replyText();if(!text||(!force&&text===lastSpoken))return;
     lastSpoken=text;const run=++speechRun;
     window.MOHWAudio.read(text,"gia").then(ok=>{if(run===speechRun&&!ok&&$("#gia2Dialog")?.open)message("Audio stopped or unavailable. You can use the written response or replay it.");}).catch(()=>{if(run===speechRun)message("Audio unavailable. Please use the written response.");});
@@ -538,7 +534,7 @@
     if(!spokenAvailable())return "";
     if(voicePrompt&&spokenMode===null)return '<div class="gia2-voice-choice" role="group" aria-label="Spoken replies"><strong>Would you like me to speak my responses?</strong><small>Choose voice only if it is safe for others nearby to hear.</small><div>'+pill("spoken:yes","Yes, speak to me")+pill("spoken:no","Text only")+'</div></div>';
     if(spokenMode===null)return "";
-    return '<div class="gia2-spoken-controls" role="group" aria-label="GIA audio controls">'+pill("spoken:toggle",spokenMode?"Voice replies on · Mute":"Voice replies off · Enable")+(state.view!=="home"?pill("spoken:replay","Listen to reply")+pill("spoken:stop","Stop audio"):"")+'</div>';
+    return '<div class="gia2-spoken-controls" role="group" aria-label="GIA audio controls">'+pill("spoken:toggle",spokenMode?"Mute GIA":"Enable voice replies")+(state.view!=="home"?pill("spoken:replay","Replay"):"")+'</div>';
   }
   function updateVoiceControls(){
     const content=$("#gia2Content");if(!content?.querySelector)return;
@@ -981,7 +977,7 @@
     render();
     $("#gia2Close")?.focus();
   }
-  function show(view){stopDictation();stopSpoken();state.view=view;render();if(spokenMode===true)speakReply();}
+  function show(view){stopDictation();stopSpoken();state.view=view;render();if(spokenMode===true){lastSpoken="";speakReply();}}
   function chooseService(id){
     aiEpoch++;
     const s=catalog.find(c=>c.id===id);
@@ -1234,7 +1230,7 @@
     try{window.print();}finally{document.body.classList.remove("gia2-print");pre.remove();}
   }
   function act(action){
-    if(action.startsWith("spoken:")){const mode=action.slice(7);if(mode==="stop"){stopSpoken();return;}if(mode==="replay"){speakReply(true);return;}spokenMode=mode==="yes"||(mode==="toggle"&&spokenMode!==true);voicePrompt=false;if(!spokenMode)stopSpoken();updateVoiceControls();if(spokenMode&&state.view!=="home")speakReply(true);return;}
+    if(action.startsWith("spoken:")){const mode=action.slice(7);if(mode==="stop"){stopSpoken();return;}if(mode==="replay"){speakReply(true);return;}spokenMode=mode==="yes"||(mode==="toggle"&&spokenMode!==true);voicePrompt=false;if(!spokenMode)stopSpoken();updateVoiceControls();if(spokenMode&&state.view!=="home"&&!$("#gia2Question")?.value.trim())speakReply(true);return;}
     aiEpoch++;
     preserveInputs();
     if(action.startsWith("safety:")){const step=action.slice(7);if(step==="exit"){ $("#gia2Dialog").close();return;}if(["safe","unsafe","unsure"].includes(step)){state.safetyStep=step;show("urgent");}return;}
