@@ -644,6 +644,7 @@
   }
   function viewResults(){
     if(parishMismatch){const s=parishMismatch;return say("<strong>"+esc(s.name)+" is not listed as a local facility for "+esc(state.parish)+".</strong><p>"+(s.meta.parish?"Its listed location is "+esc(s.meta.parish)+". ":"")+"It may still accept enquiries or referrals from other parishes. Let’s confirm the appropriate route rather than assume a local office. Tell me what kind of support you need.</p>")+searchForm()+pill("start","Start a new request");}
+    if(state.results.length===0&&state.topicIds.includes("jobs")){return say("<strong>I can help you prepare for work.</strong><p>Use the free career preparation tools to create your résumé, application letter or practise an interview. You can also browse local employment and training services.</p>")+careerTools()+options();}
     if(state.results.length===0){
       return say("<strong>I need a little more information to find the right help.</strong><p>Is this about safety, health, food, housing, money, or another need? You can explain in Patwa or English. If you are in immediate danger, use the emergency options below.</p>")+
       '<details class="gia2-expand"><summary>Urgent help and crisis numbers</summary>'+crisisCall("police")+crisisCall("ambulance")+crisisCall("mental")+crisisCall("abuse")+crisisCall("child")+'</details>'+
@@ -662,7 +663,7 @@
       pill("focus:all","All needs",!state.focusTopic?"gia2-focus-active":"")+"</div><div class=\"gia2-plan-row\">"+pill("roadmap","Organise all needs into a plan","gia2-primary")+"</div></div>":"";
     return "<div class=\"gia2-user-bubble\">"+esc(state.originalQuestion||state.question)+"</div>"+
       say("<strong>"+narrative+"</strong><p>These are options to explore, not a determination of eligibility. I’ll help you prepare once you choose one.</p>")+
-      needContacts()+quickConnections()+firstSteps()+chips+
+      needContacts()+quickConnections()+firstSteps()+chips+(state.topicIds.includes("jobs")?careerTools():"")+
       "<div class=\"gia2-parish-results\">"+(parishChosen()?"📍 Showing guidance for "+esc(state.parish)+". Check each service for local offices and contacts.":"📍 Choose a parish above to see relevant local office listings; the options below are national or guide-based.")+"</div>"+
       "<div class=\"gia2-service-list\">"+shown.map(({service:v})=>{
         const status=v.claims.find(c=>c.field==="status");
@@ -672,6 +673,7 @@
       (state.results.length>3&&!state.page?pill("more","Show more options"):"")+
       "<div class=\"gia2-subtools\">"+pill("ask","Explain a different need")+pill("refer","Prepare a referral")+"</div>"+privacyPanel()+guidesource();
   }
+    function careerTools(){return '<article class="gia2-service"><div><span class="gia2-tag">Free career preparation</span><h4>Employment &amp; career support</h4><p>Build a résumé, write an application letter or practise an interview. Your documents are prepared on your device.</p></div><div class="gia2-actions">'+pill("career:builder","Create résumé")+pill("career:cover","Application letter")+pill("career:interview","Interview coach")+'</div></article>';}
   function callCard(label,number,source,detail=""){
     const dial=String(number).replace(/\D/g,"");
     if(!/^(?:110|119|211|(?:1)?(?:876|658|888|800)\d{7})$/.test(dial))return "";
@@ -1096,6 +1098,7 @@
       if(state.selected){show("service");return;}
       state.results=scoreServices(state.originalQuestion||state.question);state.page=0;show("results");return;
     }
+    if(/\b(?:resume|résumé|curriculum vitae|cv|cover letter|application letter|interview practice|interview coach|prepare for (?:a |my )?(?:job )?interview)\b/i.test(question)&&!topicMatches(question).some(t=>["safety","health","legal","food","housing"].includes(typeof t==="string"?t:t.id))){state.selected=null;state.originalQuestion=question;state.question=question;state.topicIds=["jobs"];state.results=scoreServices("employment job skills training");state.page=0;state.focusTopic="";show("results");return;}
     const numberInText=question.match(/(?:\+?1[\s().-]*)?(?:876|658)[\s().-]*\d{3}[\s().-]*\d{4}/);
     if(numberInText)state.phone=numberInText[0];
     const named=explicitService(question,true);
@@ -1253,6 +1256,7 @@
     try{window.print();}finally{document.body.classList.remove("gia2-print");pre.remove();}
   }
   function act(action){
+    if(action.startsWith("career:")){const page=action.slice(7);if(["builder","cover","interview"].includes(page)){stopDictation();stopSpoken();location.href="career/#"+page;}return;}
     if(action.startsWith("spoken:")){const mode=action.slice(7);if(mode==="stop"){stopSpoken();return;}if(mode==="replay"){speakReply(true);return;}spokenMode=mode==="yes"||(mode==="toggle"&&spokenMode!==true);voicePrompt=false;if(!spokenMode)stopSpoken();updateVoiceControls();if(spokenMode&&!$("#gia2Question")?.value.trim())speakReply(true);return;}
     aiEpoch++;
     preserveInputs();
