@@ -8,7 +8,7 @@
   "display": "standalone",
   "orientation": "any",
   "background_color": "#ffffff",
-  "theme_color": "#123c4b",
+  "theme_color": "#153a70",
   "icons": [
     {
       "src": "assets/social-support-install-192-v2.png",

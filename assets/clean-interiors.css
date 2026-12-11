@@ -44,7 +44,7 @@ html.ad-preview .cr-disclosure{background:#fff!important;border:1px solid #dbd9f
 html.ad-preview .cr-disclosure summary{list-style:none;display:flex;gap:12px;align-items:center;cursor:pointer;padding:16px 17px;color:#121643!important;font-weight:850!important;font-size:16px!important}
 html.ad-preview .cr-disclosure summary::-webkit-details-marker{display:none}
 html.ad-preview .cr-disclosure summary>b{margin-left:auto;color:#27245e}
-html.ad-preview .cr-detail-icon{display:grid;place-items:center;width:42px;height:42px;min-width:42px;border-radius:11px;background:#dff7ff;color:#121a57}
+html.ad-preview .cr-detail-icon{display:grid;place-items:center;width:42px;height:42px;min-width:42px;border-radius:11px;background:#dfecff;color:#121a57}
 html.ad-preview .cr-detail-icon svg{width:26px;height:26px}
 html.ad-preview .cr-disclosure[open] summary{border-bottom:1px solid var(--cr-line)}
 html.ad-preview #cr-ref-full{padding:15px 19px;color:#333b63;line-height:1.65;font-size:15px}
@@ -233,7 +233,7 @@ html.ad-preview #view-manual .manual-welcome .manual-book-cover p{
  text-shadow:none!important;
 }
 html.ad-preview #view-manual .manual-welcome .manual-book-cover small{
- color:#83f1f9!important;-webkit-text-fill-color:#83f1f9!important;
+ color:#83b4f9!important;-webkit-text-fill-color:#83b4f9!important;
 }
 html.ad-preview #view-manual .manual-welcome .manual-book-cover span{
  color:#ffdc32!important;-webkit-text-fill-color:#ffdc32!important;

@@ -1,7 +1,7 @@
 /* Approved final GIA artwork is the visual standard: WHITE, clear navy type, yellow underline,
    soft lavender / warm cream / sky / blush, dimensional icons and unobstructed actions.
    The 34 earlier mockups guide page sequence and content. Only staged branch loads this CSS. */
-html.ad-preview{--ad-navy:#0b1146;--ad-purple:#3a2384;--ad-blue:#173a71;--ad-yellow:#ffca04;--ad-accent:#ffcf0a;--ad-lav:#e6e4ff;--ad-cream:#fff1d9;--ad-sky:#dff8ff;--ad-blush:#ffe3ee;--ad-white:#ffffff;--ad-muted:#6d718c;--ad-border:#e0e2f1;--ad-shadow:0 11px 28px rgba(11,16,65,.09);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif!important;background:#fff!important;scroll-behavior:smooth!important}
+html.ad-preview{--ad-navy:#0b1146;--ad-purple:#3a2384;--ad-blue:#173a71;--ad-yellow:#ffca04;--ad-accent:#ffcf0a;--ad-lav:#e6e4ff;--ad-cream:#fff1d9;--ad-sky:#dfecff;--ad-blush:#ffe3ee;--ad-white:#ffffff;--ad-muted:#6d718c;--ad-border:#e0e2f1;--ad-shadow:0 11px 28px rgba(11,16,65,.09);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif!important;background:#fff!important;scroll-behavior:smooth!important}
 html.ad-preview body{font-family:inherit!important;margin:0!important;background:white!important;color:var(--ad-navy)!important;overflow-x:hidden!important;padding-bottom:92px!important}
 html.ad-preview *,html.ad-preview *::before,html.ad-preview *::after{box-sizing:border-box}
 html.ad-preview button,html.ad-preview select,html.ad-preview input{font-family:inherit!important;touch-action:manipulation}
@@ -61,7 +61,7 @@ html.ad-preview .ad-home-tile:hover{transform:translateY(-3px);box-shadow:0 15px
 html.ad-preview .ad-home-tile:active{transform:translateY(1px)}
 html.ad-preview .ad-lavender{background:linear-gradient(150deg,#e9eaff,#dedbff)!important}
 html.ad-preview .ad-cream{background:linear-gradient(150deg,#fff9ec,#ffefd3)!important}
-html.ad-preview .ad-blue{background:linear-gradient(150deg,#e8faff,#d6f5ff)!important}
+html.ad-preview .ad-blue{background:linear-gradient(150deg,#e8f2ff,#d6e7ff)!important}
 html.ad-preview .ad-rose{background:linear-gradient(150deg,#ffedf5,#ffdfec)!important}
 html.ad-preview .ad-3d-icon{display:block;width:min(62%,202px);height:auto;max-height:195px;filter:drop-shadow(0 7px 5px rgba(30,25,70,.11))}
 html.ad-preview .ad-home-tile strong{font-size:clamp(21px,3.2vw,34px)!important;color:#090d3d!important;line-height:1.1!important;font-weight:1000!important;letter-spacing:-.037em!important;text-align:center!important;margin:4px 0 0!important}
@@ -178,8 +178,8 @@ html.ad-preview .ad-filters select{display:block!important;width:100%!important;
 html.ad-preview .ad-filter-search{display:flex;align-items:center;gap:11px;border:2px solid #e3e5f1;border-radius:13px;padding:0 15px;margin:12px 0 15px;height:53px;background:#fff}
 html.ad-preview .ad-filter-search svg{width:23px;height:23px;color:#5a538c}
 html.ad-preview .ad-filter-search input{width:100%;min-width:0;height:100%;border:0;background:transparent;color:#141850!important;font-size:14px!important;outline:none!important}
-html.ad-preview #ad-map-panel{border:1px solid #d9e3f1;border-radius:23px;overflow:hidden;background:#b9ebf5;box-shadow:var(--ad-shadow)}
-html.ad-preview #ad-map{width:100%;height:clamp(350px,46vw,545px);z-index:1;background:#b4e8ee}
+html.ad-preview #ad-map-panel{border:1px solid #d9e3f1;border-radius:23px;overflow:hidden;background:#b9d2f5;box-shadow:var(--ad-shadow)}
+html.ad-preview #ad-map{width:100%;height:clamp(350px,46vw,545px);z-index:1;background:#b4ccee}
 html.ad-preview #ad-map-panel>p{background:#f6fbff;color:#4c6480;font-size:11px;line-height:1.5;padding:13px 15px;margin:0}
 html.ad-preview #ad-map-fallback{padding:20px;color:#141c55}
 html.ad-preview #ad-map-fallback a{font-weight:900;text-decoration:underline}
