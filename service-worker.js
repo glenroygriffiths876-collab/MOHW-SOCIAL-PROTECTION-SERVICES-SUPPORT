@@ -1,10 +1,10 @@
-const CACHE="mohw-social-support-wellbeing-v14";
+const CACHE="mohw-social-support-wellbeing-v15";
 const shell=[
   "./",
   "index.html",
   "assets/hub-icons.svg",
   "assets/take-a-break.css?v=1",
-  "assets/take-a-break.js?v=7",
+  "assets/take-a-break.js?v=8",
   "support-plan.html",
   "manifest.webmanifest",
   "manifest.webmanifest?v=blue-v3",
