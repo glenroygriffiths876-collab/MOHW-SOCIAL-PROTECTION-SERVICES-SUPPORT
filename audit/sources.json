@@ -1707,5 +1707,29 @@
     "publicationDate": null,
     "archivedOn": null,
     "accessStatus": "search-excerpt-reviewed"
+  },
+  {
+    "id": "national-family-jurisdiction-20261210",
+    "url": "https://supremecourt.gov.jm/sites/default/files/2023_2024%20Fiscal%20Year%20The%20Chief%20Justice%27s%20Specialised%20Family%20Courts%20Statistics%20Report.pdf",
+    "reviewedOn": "2026-12-10",
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "national-family-directory-20261210",
+    "url": "https://www.parishcourt.gov.jm/content/family-courts",
+    "reviewedOn": "2026-12-10",
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "national-family-stann-20261210",
+    "url": "https://jis.gov.jm/justice-ministry-hands-over-family-court-in-st-anns-bay/",
+    "reviewedOn": "2026-12-10",
+    "accessStatus": "content-inspected"
+  },
+  {
+    "id": "national-family-parish-20261210",
+    "url": "https://cad.gov.jm/parish-courts/",
+    "reviewedOn": "2026-12-10",
+    "accessStatus": "content-inspected"
   }
 ]
