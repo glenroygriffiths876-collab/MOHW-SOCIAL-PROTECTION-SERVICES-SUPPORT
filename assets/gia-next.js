@@ -267,8 +267,9 @@
       q.includes(" "+normal(s.name)+" "));
     return named.length===1?named[0]:null;
   }
+  const parishWords=value=>normal(value).replace(/\bsaint\b/g,"st");
   function extractParish(query){
-    const q=" "+normal(query)+" ";
+    const q=" "+parishWords(query)+" ";
     const choices=PARISHES.slice(1);
     return choices.find(p=>q.includes(" in "+normal(p)+" "))||choices.find(p=>q.includes(" "+normal(p)+" "))||null;
   }
@@ -1087,11 +1088,11 @@
       if(state.selected&&!serviceInParish(state.selected)){state.selected=null;state.destination="";state.mapsProvided="";state.consent=false;}
       if(state.results.length)state.results=scoreServices(state.originalQuestion||state.question);
     }
-    const parishOnly=parish&&normal(question).replace(/^(?:(?:i am|i m|mi deh|mi live|i live|i reside|i am from|i m from|in|from|a|inna) )?/,"").replace(/^(?:in|a|inna) /,"")===normal(parish);
+    const parishOnly=parish&&parishWords(question).replace(/^(?:(?:i am|i m|mi deh|mi live|i live|i reside|i am from|i m from|in|from|a|inna) )?/,"").replace(/^(?:in|a|inna) /,"")===normal(parish);
     if(parishOnly&&pendingParishQuestion){const pending=pendingParishQuestion;pendingParishQuestion="";handleAsk(pending);return;}
     if(parishOnly&&pendingParishView){const pending=pendingParishView;pendingParishView="";show(pending);return;}
     if(parishOnly&&state.view==="home"){state.question="";show("home");return;}
-    if(parish&&(state.results.length||state.selected)&&normal(question).replace(/^(?:(?:i am|i m|mi deh|mi live|i live|i reside|i am from|i m from|in|from|a|inna) )?/,"").replace(/^(?:in|a|inna) /,"")===normal(parish)){
+    if(parish&&(state.results.length||state.selected)&&parishWords(question).replace(/^(?:(?:i am|i m|mi deh|mi live|i live|i reside|i am from|i m from|in|from|a|inna) )?/,"").replace(/^(?:in|a|inna) /,"")===normal(parish)){
       if(state.selected){show("service");return;}
       state.results=scoreServices(state.originalQuestion||state.question);state.page=0;show("results");return;
     }
@@ -1326,7 +1327,7 @@
     document.body.append(button,dialog);
     button.addEventListener("click",()=>open());
     $("#gia2Close").addEventListener("click",()=>dialog.close());
-    dialog.addEventListener("close",()=>{stopDictation();stopSpoken();spokenMode=null;voicePrompt=false;lastSpoken="";pendingParishQuestion="";pendingParishView="";aiEpoch++;act("start");document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");(document.getElementById("gia-floating-global")||button).focus();});
+    dialog.addEventListener("close",()=>{stopDictation();stopSpoken();spokenMode=null;voicePrompt=false;lastSpoken="";pendingParishQuestion="";pendingParishView="";aiEpoch++;act("start");window.MOHWParish?.prefill?.();document.body.classList.remove("gia2-open");button.setAttribute("aria-expanded","false");(document.getElementById("gia-floating-global")||button).focus();});
     document.addEventListener("visibilitychange",()=>{if(document.hidden){stopDictation();stopSpoken();}});
     window.addEventListener("pagehide",()=>{stopDictation();stopSpoken();});
     dialog.addEventListener("submit",e=>{
