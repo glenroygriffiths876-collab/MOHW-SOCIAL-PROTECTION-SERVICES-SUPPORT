@@ -66,7 +66,7 @@ async def exercise(browser, base, size, axe):
             detail = await fun()
             checks.append(dict(check=name, passed=True, detail=detail))
         except Exception as e:
-            checks.append(dict(check=name, passed=False, error=str(e).split('Call log:')[0][:400]))
+            checks.append(dict(check=name, passed=False, error=str(e)[:1200]))
     async def home():
         resp = await page.goto(base, wait_until="commit", timeout=100000)
         assert resp.status == 200, resp.status
@@ -154,7 +154,7 @@ async def exercise(browser, base, size, axe):
         await page.get_by_role("button",name="Start assessment",exact=True).click()
         await visible("#dc-parish")
         assert await loc("#dc-parish").input_value() == "Hanover"
-        await click("#dc-list button")
+        await click("#dc-list [data-dc-situation='1']")
         await click("#dc-content [data-dc-stage='2']")
         await visible("#dc-content [data-dc-route]")
         await click("#dc-content [data-dc-route]")
