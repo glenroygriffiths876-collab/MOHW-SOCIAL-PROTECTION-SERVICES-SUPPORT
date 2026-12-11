@@ -241,7 +241,21 @@ async def exercise(browser, base, size, axe):
         await click('[data-action="spoken:replay"]')
         assert await page.evaluate("window.__giaSpeech.reads.length") == before+1
         await click('[data-action="spoken:toggle"]')
-        assert "Voice replies off" in await loc('[data-action="spoken:toggle"]').inner_text()
+        assert "Enable voice replies" in await loc('[data-action="spoken:toggle"]').inner_text()
+        await click('[data-action="spoken:toggle"]')
+        await loc("#gia2Question").fill("My husband hit me")
+        before = await page.evaluate("window.__giaSpeech.reads.length")
+        await loc("#gia2Question").press("Enter")
+        await visible(".gia2-urgent")
+        await page.wait_for_function("n=>window.__giaSpeech.reads.length>n",arg=before)
+        spoken = await page.evaluate("window.__giaSpeech.reads.at(-1).text")
+        assert "safe" in spoken.lower()
+        assert "119" not in spoken and "876-553-0372" not in spoken
+        assert "Police emergency" not in spoken and "Mute GIA" not in spoken
+        assert await loc(".gia2-call-card a[href='tel:119']").is_visible()
+        await click('[data-action="safety:safe"]')
+        followup = await page.evaluate("window.__giaSpeech.reads.at(-1).text")
+        assert followup != spoken and "safety" in followup.lower()
         await page.keyboard.press("Escape")
         assert not await loc("#gia2Dialog").is_visible()
         assert await page.evaluate("window.__giaSpeech.stops") > 0
