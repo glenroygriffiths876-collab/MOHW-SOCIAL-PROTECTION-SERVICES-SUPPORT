@@ -198,11 +198,26 @@
     const mapsQuery=(...parts)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([...new Set(parts.filter(Boolean))].join(', '));
     function findOffice(name,meta,selectedParish=parish.value){
       if(!selectedParish||!serves(name,meta,selectedParish))return null;
-      const local=offices.filter(o=>o.parishes.includes(selectedParish));
+      const serving=offices.filter(o=>o.parishes.includes(selectedParish)); const local=serving.filter(o=>!o.accessOnly); const central=kind=>serving.find(o=>o.kind===kind&&o.accessOnly); const route=kind=>local.find(o=>o.kind===kind&&o.phone)||local.find(o=>o.kind===kind)||central(kind);
       const places=locations.filter(o=>o.parishes.includes(selectedParish));
       const aliases={'St. James Care Centre':'St. James Care Centre / Open Heart','Refuge of Hope':'Refuge of Hope Transitional Facility','Desmond McKenzie Transitional Centre':'Desmond McKenzie Transitional Facility','Candle in the Dark':'Candle in the Dark Drop-in Centre'};
       const exact=[...local,...places].find(o=>o.name===name || o.name===aliases[name]);
       if(exact)return exact;
+      const agency=String(meta.agency||'');
+      if(/^Early Stimulation Programme$/i.test(name))return route('earlyStimulation');
+      if(/National Council for Senior Citizens/i.test(agency))return route('senior');
+      if(/^PATH\b|^(?:Rehabilitation|Compassionate|Emergency|Education and Social Intervention) Assistance Grant$|^Education and Social Intervention Grant$|^Social Pension Programme$|^Steps to Work$|^Social Intervention Programme$/i.test(name))return route('publicAssistance');
+      if(/HEART\/NSTA|HEART \/ NSTA/i.test(agency+' '+name)||/^(?:Career Advancement Programme|High School Diploma Equivalency|NVQJ Certification)$/i.test(name))return route('heart');
+      if(/National Identification and Registration Authority/i.test(agency+' '+name))return route('nira');
+      if(/JBDC|Jamaica Business Development Corporation/i.test(agency)&&!/RADA/.test(agency))return route('jbdc');
+      if(/^JCPD\b|Jamaica Council for Persons with Disabilities/i.test(agency+' '+name))return route('disability');
+      if(/^JAD\b|Jamaica Association for the Deaf/i.test(agency+' '+name)){const match=/hearing/i.test(name)?/Hearing Services/:/sign language/i.test(name)?/JSL Training/:/Social Services/;return local.find(o=>o.kind==='deaf'&&match.test(o.name))||central('deaf');}
+      if(/Women.s Centre of Jamaica Foundation/i.test(agency))return local.find(o=>o.kind==='womensCentre'&&o.phone)||central('womensCentre')||route('womensCentre');
+      if(/^Community Mental Health Clinics$/i.test(name))return route('mentalHealth');
+      if(/^Child and Adolescent Mental Health Services$/i.test(name))return route('childMentalHealth');
+      if(/^HIV treatment site directory$/i.test(name))return central('hivTreatment')||route('hivTreatment');
+      if(/^Restorative Justice$|^National Child Diversion Programme$|^Justice centres – legal advice referral$/i.test(name))return route('justice');
+      if(/Food For The Poor/i.test(agency+' '+name))return route('charity');
       if(/^PATH(?:$| )|^(?:Rehabilitation|Compassionate|Emergency) Assistance Grant$|^Social Pension Programme$|^Steps to Work$/.test(name) || meta.agency==='National Council for Senior Citizens'){
         if(['Kingston','St. Andrew'].includes(selectedParish))return {name:'MLSS Public Assistance Division',address:'108 Harbour Street, Kingston',phone:'876-967-0889',sourceUrl:'https://www.mlss.gov.jm/contact-us-3/'};
         const o=local.find(o=>o.kind==='mlss');
@@ -211,7 +226,7 @@
       if(/\bCPFSA\b/.test(meta.agency))return local.find(o=>o.kind==='CPFSA');
       if(/^NCDA(?: |$)/i.test(name)||/national council on drug abuse/i.test(meta.agency||'')){
         const clinic=/^NCDA (?:Support|Drug Counselling)$/i.test(name)&&local.find(o=>o.kind==='ncdaClinic');
-        return local.find(o=>o.kind==='ncdaOffice')||clinic||undefined;
+        return local.find(o=>o.kind==='ncdaOffice')||clinic||central('ncdaOffice');
       }
       if(/^Victim Services (Branch|Unit)/.test(name))return local.find(o=>o.kind==='Victim Services');
       if(/^(?:NHF(?: |$)|JADEP$)/.test(name))return local.find(o=>o.kind==='nhfCard');
@@ -224,7 +239,7 @@
       if(name==='Tuberculosis exposure assessment referral')return local.find(o=>o.kind==='healthDept');
       if(name==='Rent Services Unit / Rent Assessment Board')return local.find(o=>o.name==='Rent Assessment Board');
       if(name==='Homeless drop-in services'){
-        return places.find(o=>o.kind==='homeless' && /drop.in/i.test(o.name)) || places.find(o=>o.kind==='poorRelief');
+        return places.find(o=>o.kind==='homeless' && /drop.in/i.test(o.name)) || places.find(o=>o.kind==='poorRelief') || central('homeless');
       }
       if(name.startsWith('Family Court –'))return local.find(o=>o.kind==='familyCourt');
       if(name.startsWith('INDECOM –'))return local.find(o=>o.name.startsWith('INDECOM '));
@@ -250,22 +265,22 @@
       el('officerPhone').required=Boolean(followup);
       el('officerPhone').placeholder=followup?'Callback number for the client':'Optional';
       el('agency').value=record?(claim('agency')||record.agency||name):'';
-      location.value=office?[office.name,office.address,office.phone,office.enquiryPhone?'Parish Court registry enquiry: '+office.enquiryPhone:'',office.sourceNote].filter(Boolean).join('\n'):enquiry?'Central intake — '+parish.value+' enquiry\n'+remote:followup?'Receiving office for '+parish.value+' awaits confirmation.':'';
-      el('instructions').value=claim('referral')||claim('application')||(record?(office?'Call the published local contact to confirm that '+name+' is currently offered, how to arrange intake and whether a referral or appointment is needed.':enquiry?'Contact the provider to identify the receiving service for '+parish.value+'. Confirm intake, documents and appointment before travelling.':'Referring officer: confirm the receiving service and intake arrangements for '+parish.value+' before travel.'):'');
+      location.value=office?[office.name,office.address,office.phone,office.enquiryPhone?'Enquiry: '+office.enquiryPhone:'',office.sourceNote].filter(Boolean).join('\n'):enquiry?'Central intake — '+parish.value+' enquiry\n'+remote:followup?'Receiving office for '+parish.value+' awaits confirmation.':'';
+      el('instructions').value=claim('referral')||claim('application')||(record?(office?'Call the published contact to confirm that '+name+' is currently offered, how to arrange intake and whether a referral or appointment is needed.':enquiry?'Contact the provider to identify the receiving service for '+parish.value+'. Confirm intake, documents and appointment before travelling.':'Referring officer: confirm the receiving service and intake arrangements for '+parish.value+' before travel.'):'');
       el('bring').value=claim('documents')||(record?'No document list is verified for this service. Ask the receiving provider what, if anything, is required before attending.':'');
       el('nextstep').value=office?'Contact '+office.name+' about '+name+' before travelling. Confirm intake, documents and appointment arrangements.':enquiry?'Ask '+el('agency').value+' how to access '+name+' from '+parish.value+'. Confirm local intake before travelling.':followup?'Call your referring officer at the number below. Ask which office handles '+name+' for '+parish.value+' and what you need before travelling.':'';
-      const query=office?.name?mapsQuery(office.name,office.address,parish.value,'Jamaica'):'';
-      fallbackSearch=!query&&record&&parish.value?mapsQuery(el('agency').value,parish.value,'Jamaica'):'';
+      const query=office?.name&&!office.accessOnly?mapsQuery(office.name,office.address,parish.value,'Jamaica'):'';
+      fallbackSearch=!query&&!office?.accessOnly&&record&&parish.value?mapsQuery(el('agency').value,parish.value,'Jamaica'):'';
       autoMapNeedsCheck=!!(query&&(!office.address||office.locationVerified===false||['Montego Bay','Spanish Town','Mandeville','Drax Hall, St. Ann','Portland'].includes(office.address)));
       el('maplink').value=query||fallbackSearch;generatedMap=el('maplink').value;
-      mapNote.textContent=query?(autoMapNeedsCheck?'Published office location search; confirm its exact address and intake before travelling.':'Map link generated from the published receiving office. Confirm the result before travelling.'):fallbackSearch?'Contact the agency to confirm the nearest office before travelling.':'Select a parish and programme, or enter a confirmed public office map link.';
+      mapNote.textContent=office?.accessOnly?'Telephone enquiry route — no local office or directions verified.':query?(autoMapNeedsCheck?'Published office location search; confirm its exact address and intake before travelling.':'Map link generated from the published receiving office. Confirm the result before travelling.'):fallbackSearch?'Contact the agency to confirm the nearest office before travelling.':'Select a parish and programme, or enter a confirmed public office map link.';
       el('maplink').setCustomValidity('');
       officeSource=office?.sourceUrl || (enquiry && !contact && directoryContact?.officialUrl) || '';
       source=(claims.find(c=>['existence','scope'].includes(c.field))||claims[0])?.sourceUrl||'';
       contactActions.replaceChildren();
-      if(office?.phone||office?.enquiryPhone||remote){const numbers=(office?.phone||office?.enquiryPhone||remote).match(/(?:\+?1[- ]?)?876[- .]\d{3}[- .]\d{4}/g)||[];for(const number of [...new Set(numbers)])contactLink('Call '+number,'tel:'+number.replace(/[^0-9+]/g,''));}
+      if(office?.phone||office?.enquiryPhone||remote){const numbers=(office?.phone||office?.enquiryPhone||remote).match(/(?:\+?1[- ]?)?(?:876|658|888|800)[- .]\d{3}[- .]\d{4}/g)||[];for(const number of [...new Set(numbers)])contactLink('Call '+number,'tel:'+number.replace(/[^0-9+]/g,''));}
       if(query||fallbackSearch)contactLink(query&&!autoMapNeedsCheck?'Find office on Google Maps':'Search office on Google Maps — confirm first',el('maplink').value);
-      references.innerHTML=window.MOHWSources?.markup([...(claims||[]).map(c=>({url:c.sourceUrl,label:name+' — '+c.field})),{url:officeSource,label:office?.name||'Agency contact details'},{url:office?.accessSourceUrl,label:'Family matters jurisdiction'},{url:office?.enquirySourceUrl,label:'Parish Court registry enquiry'},{url:source,label:name+' — programme information'}])||'';
+      references.innerHTML=window.MOHWSources?.markup([...(claims||[]).map(c=>({url:c.sourceUrl,label:name+' — '+c.field})),{url:officeSource,label:office?.name||'Agency contact details'},{url:office?.accessSourceUrl,label:'Service access information'},{url:office?.enquirySourceUrl,label:'Enquiry contact'},{url:source,label:name+' — programme information'}])||'';
       note.textContent=!parish.value?'Select the client’s parish first.':office?(office.kind==='ncdaClinic'?'NCDA publishes this community clinic in '+parish.value+'. Call to confirm current drug counselling intake before travel.':(office.sourceNote||'Published office for '+parish.value+'. Confirm intake before travel.')):enquiry?'The provider publishes a central contact. Use it to confirm the receiving service for '+parish.value+'.':record?'Local intake for '+parish.value+' needs confirmation. Add a confirmed contact here, or share the follow-up instructions with the client.':'Choose a programme or enter a confirmed receiving organisation for '+parish.value+'.';
 
     }
