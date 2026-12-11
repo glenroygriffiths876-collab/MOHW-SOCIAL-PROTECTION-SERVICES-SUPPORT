@@ -60,7 +60,7 @@
       const lastStatus=(meta.publishedClaims||[]).filter(c=>c.field==='status' && c.reviewedOn<=today()).sort((a,b)=>b.reviewedOn.localeCompare(a.reviewedOn))[0];
       return !/closed|suspended|discontinued/i.test(lastStatus?.value||'') && serves(name,meta,parish) && liveClaims(meta).some(c=>['existence','scope'].includes(c.field));
     }
-    window.MOHWReferralDirectory={acceptsReferral};
+    window.MOHWReferralDirectory={acceptsReferral,serves};
   function fields(d) {
     const rows=[
       ['Client', d.client], ['Parish', d.parish], ['Date of referral', d.referralDate],
@@ -196,16 +196,17 @@
     const mapNote=document.querySelector('#refgen-map-note');
     const normalize=s=>String(s||'').toLowerCase().replace(/\([^)]*\)/g,'').replace(/[^a-z0-9]+/g,' ').trim();
     const mapsQuery=(...parts)=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([...new Set(parts.filter(Boolean))].join(', '));
-    function findOffice(name,meta){
-      const local=offices.filter(o=>o.parishes.includes(parish.value));
-      const places=locations.filter(o=>o.parishes.includes(parish.value));
+    function findOffice(name,meta,selectedParish=parish.value){
+      if(!selectedParish||!serves(name,meta,selectedParish))return null;
+      const local=offices.filter(o=>o.parishes.includes(selectedParish));
+      const places=locations.filter(o=>o.parishes.includes(selectedParish));
       const aliases={'St. James Care Centre':'St. James Care Centre / Open Heart','Refuge of Hope':'Refuge of Hope Transitional Facility','Desmond McKenzie Transitional Centre':'Desmond McKenzie Transitional Facility','Candle in the Dark':'Candle in the Dark Drop-in Centre'};
       const exact=[...local,...places].find(o=>o.name===name || o.name===aliases[name]);
       if(exact)return exact;
       if(/^PATH(?:$| )|^(?:Rehabilitation|Compassionate|Emergency) Assistance Grant$|^Social Pension Programme$|^Steps to Work$/.test(name) || meta.agency==='National Council for Senior Citizens'){
-        if(['Kingston','St. Andrew'].includes(parish.value))return {name:'MLSS Public Assistance Division',address:'108 Harbour Street, Kingston',phone:'876-967-0889',sourceUrl:'https://www.mlss.gov.jm/contact-us-3/'};
+        if(['Kingston','St. Andrew'].includes(selectedParish))return {name:'MLSS Public Assistance Division',address:'108 Harbour Street, Kingston',phone:'876-967-0889',sourceUrl:'https://www.mlss.gov.jm/contact-us-3/'};
         const o=local.find(o=>o.kind==='mlss');
-        if(o)return {...o,name:'MLSS '+parish.value+' Parish Office',phone:parish.value==='St. James'?'876-971-4193':o.phone};
+        if(o)return {...o,name:'MLSS '+selectedParish+' Parish Office',phone:selectedParish==='St. James'?'876-971-4193':o.phone};
       }
       if(/\bCPFSA\b/.test(meta.agency))return local.find(o=>o.kind==='CPFSA');
       if(/^NCDA(?: |$)/i.test(name)||/national council on drug abuse/i.test(meta.agency||'')){
@@ -216,7 +217,7 @@
       if(/^(?:NHF(?: |$)|JADEP$)/.test(name))return local.find(o=>o.kind==='nhfCard');
       if(/\bRADA\b/.test(meta.agency))return local.find(o=>o.kind==='RADA');
       if(['SDC','Social Development Commission'].includes(meta.agency))return local.find(o=>o.kind==='SDC');
-      if(meta.agency==='Municipal corporations' || meta.agency===parish.value+' Municipal Corporation')return places.find(o=>o.kind==='municipal');
+      if(meta.agency==='Municipal corporations' || meta.agency===selectedParish+' Municipal Corporation')return places.find(o=>o.kind==='municipal');
       if(/^NIS(?: |$)/.test(name))return local.find(o=>o.kind==='mlss');
       if(/\bNHT\b/.test(name))return local.find(o=>o.kind==='nht');
       if(/Poor Relief|^Local Government Assistance$/.test(name))return places.find(o=>o.kind==='poorRelief');
@@ -234,6 +235,7 @@
       if(named)return named;
       if(meta.parish && meta.recordType==='facility')return {name,sourceUrl:meta.officialUrl};
     }
+    window.MOHWReferralDirectory.findOffice=(name,meta,selectedParish)=>findOffice(name,meta,selectedParish);
     function selectProgramme(){
       invalidate();source='';officeSource='';fallbackSearch='';autoMapNeedsCheck=false;generatedMap='';
       const name=program.value,record=byName.get(name),claims=liveClaims(record);
