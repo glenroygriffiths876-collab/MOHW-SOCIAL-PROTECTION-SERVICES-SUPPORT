@@ -15,10 +15,10 @@
     "CC BY 3.0",
     "licenses/by/3.0/",
     [
-      "f/f1/Oceanwavescrushing.ogg",
-      "Luftrum",
-      "CC BY 3.0",
-      "licenses/by/3.0/"
+      "d/d3/NausetBeach.ogg",
+      "Groov3 · waves recorded at Nauset Beach",
+      "CC BY-SA 4.0",
+      "licenses/by-sa/4.0/"
     ],
     900,
     1710
@@ -29,10 +29,10 @@
     "CC BY 3.0",
     "licenses/by/3.0/",
     [
-      "f/f1/Oceanwavescrushing.ogg",
-      "Luftrum",
-      "CC BY 3.0",
-      "licenses/by/3.0/"
+      "d/d3/NausetBeach.ogg",
+      "Groov3 · waves recorded at Nauset Beach",
+      "CC BY-SA 4.0",
+      "licenses/by-sa/4.0/"
     ],
     45,
     275
@@ -43,10 +43,10 @@
     "CC BY 3.0",
     "licenses/by/3.0/",
     [
-      "e/ec/Relaxing_Iguaza_Falls_Waterfall_ASMR_-_JD_Savanyu.webm",
-      "JD Savanyu",
-      "CC BY-SA 4.0",
-      "licenses/by-sa/4.0/"
+      "9/9e/Forest_lawn_creek.ogg",
+      "Dsw4 · unedited creek recording",
+      "Public domain",
+      null
     ],
     45,
     330
@@ -92,11 +92,11 @@
  function display(){const t=Math.max(0,Math.ceil(remaining));clock.textContent=Number(duration.value)?Math.floor(t/60)+':'+String(t%60).padStart(2,'0'):'No timer';}
  function resetClock(){remaining=Number(duration.value);completed=false;display();}
  function stopTimer(){clearInterval(timer);timer=null;}
- function credit(){const m=current(),a=$('sphNatureCredit'),l=$('sphNatureLicence');a.textContent=m[1]+' (source; excerpt)';a.href=source(m[0]);l.textContent=m[2];l.href='https://creativecommons.org/'+m[3];const ac=$('sphNatureAudioCredit');ac.hidden=!m[4];if(m[4]){const [p,author,lic,licPath]=m[4],as=$('sphNatureAudioSource'),al=$('sphNatureAudioLicence');as.textContent=author;as.href=source(p);al.textContent=lic;al.href='https://creativecommons.org/'+licPath;}}
+ function credit(){const m=current(),a=$('sphNatureCredit'),l=$('sphNatureLicence');a.textContent=m[1]+' (source; opening and closing portions omitted)';a.href=source(m[0]);l.textContent=m[2];l.href='https://creativecommons.org/'+m[3];const ac=$('sphNatureAudioCredit');ac.hidden=!m[4];if(m[4]){const [p,author,lic,licPath]=m[4],as=$('sphNatureAudioSource'),al=$('sphNatureAudioLicence');as.textContent=author;as.href=source(p);al.textContent=lic;al.href=licPath?'https://creativecommons.org/'+licPath:source(p)+'#Licensing';}}
  function showPlay(){play.textContent=v.paused?'Play':'Pause';}
- function release(){requestId++;stopTimer();v.pause();ambience.pause();ambience.removeAttribute('src');ambience.load();v.removeAttribute('src');v.load();loaded=-1;v.hidden=true;placeholder.hidden=false;showPlay();}
+ function release(){requestId++;stopTimer();loaded=-1;v.pause();ambience.pause();ambience.removeAttribute('src');ambience.load();v.removeAttribute('src');v.load();loaded=-1;v.hidden=true;placeholder.hidden=false;showPlay();}
  function tick(){const now=performance.now();if(!v.paused&&v.readyState>=3&&inSegment()&&Number(duration.value)){remaining-=Math.min((now-last)/1000,1);display();if(remaining<=0){completed=true;v.pause();stopTimer();status.textContent='Your break is complete. Take your time.';}}last=now;}
- function loadScene(){const i=Number(scene.value);if(loaded===i)return;const m=current();loaded=i;v.controls=false;v.loop=false;conceal();v.src=url(m[0])+'#t='+m[5];if(m[4]){ambience.src=url(m[4][0]);ambience.volume=0;}syncSound();credit();}
+ function loadScene(){const i=Number(scene.value);if(loaded===i)return;const m=current();loaded=i;v.controls=false;v.loop=false;conceal();v.src=url(m[0])+'#t='+m[5]+(m[6]?','+m[6]:'');if(m[4]){ambience.src=url(m[4][0]);ambience.volume=0;}syncSound();credit();}
  function begin(){if(!d.open)return;if(completed)resetClock();const id=++requestId;loadScene();document.querySelectorAll('audio,video').forEach(x=>{if(x!==v&&!x.paused)x.pause()});if(window.speechSynthesis)window.speechSynthesis.cancel();status.textContent='Loading your scene…';if(current()[4]){ambience.volume=0;ambience.play().catch(()=>{});}v.play().catch(()=>{if(d.open&&id===requestId){ambience.pause();status.textContent='Unable to play. Try another scene or open the source link below.';showPlay();}});}
  function selectScene(i){const wasPlaying=!v.paused;release();scene.value=String((i+media.length)%media.length);credit();resetClock();status.textContent='Ready when you are.';if(wasPlaying)begin();}
  $('sphChooseNature').onclick=()=>{menu.close();release();resetClock();credit();v.volume=0.35;v.defaultMuted=false;soundEnabled=true;syncSound();status.textContent='Ready when you are.';d.showModal();$('sphNaturePlay').focus();};
@@ -117,7 +117,7 @@
  v.addEventListener('seeked',()=>{enforceSegment();if(!v.paused)playAmbience();});
  v.addEventListener('ended',()=>{if(d.open&&!completed&&loaded!==-1){conceal();v.currentTime=current()[5];begin();}});
  v.addEventListener('playing',()=>{if(!d.open){v.pause();return;}if(completed)resetClock();last=performance.now();if(!timer)timer=setInterval(tick,250);enforceSegment();status.textContent='Enjoy your moment of calm.';playAmbience();showPlay();});
- v.addEventListener('pause',()=>{ambience.pause();stopTimer();showPlay();if(d.open&&!completed)status.textContent='Paused. Continue when you are ready.';});
+ v.addEventListener('pause',()=>{if(d.open&&!completed&&loaded===Number(scene.value)&&Number.isFinite(v.duration)&&v.currentTime>=segmentEnd()-0.3){conceal();v.currentTime=current()[5];begin();return;}ambience.pause();stopTimer();showPlay();if(d.open&&!completed)status.textContent='Paused. Continue when you are ready.';});
  v.addEventListener('waiting',()=>{v.muted=true;ambience.volume=0;if(d.open&&!v.paused)status.textContent='Buffering your scene…';});
  v.addEventListener('error',()=>{if(d.open&&loaded!==-1){ambience.pause();stopTimer();status.textContent='This scene could not load. Try another scene or open the source below.';showPlay();}});
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&d.open){v.pause();stopTimer();status.textContent='Paused while you were away.';}});
