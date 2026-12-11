@@ -99,76 +99,76 @@
     {
       "kind": "RADA",
       "records": 13,
-      "remote": 0,
+      "remote": 1,
       "parishes": {
         "Clarendon": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "Hanover": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "Kingston": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "Manchester": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "Portland": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. Andrew": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. Ann": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. Catherine": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. Elizabeth": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. James": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. Mary": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. Thomas": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "Trelawny": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "Westmoreland": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         }
       }
@@ -1638,78 +1638,78 @@
     },
     {
       "kind": "legal",
-      "records": 5,
-      "remote": 0,
+      "records": 6,
+      "remote": 1,
       "parishes": {
         "Clarendon": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "Hanover": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "Kingston": {
-          "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "locationRecords": 1,
+          "telephoneRoutes": 1,
+          "status": "published-location-not-operationally-confirmed"
         },
         "Manchester": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "Portland": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "St. Andrew": {
           "locationRecords": 3,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. Ann": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "St. Catherine": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "St. Elizabeth": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "St. James": {
           "locationRecords": 1,
-          "telephoneRoutes": 0,
+          "telephoneRoutes": 1,
           "status": "published-location-not-operationally-confirmed"
         },
         "St. Mary": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "St. Thomas": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "Trelawny": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         },
         "Westmoreland": {
           "locationRecords": 0,
-          "telephoneRoutes": 0,
-          "status": "no-listed-route"
+          "telephoneRoutes": 1,
+          "status": "telephone-route-only"
         }
       }
     },
@@ -2717,5 +2717,13 @@
   ],
   "unresolved": [
     "Provider confirmation of actual intake, hours and accessibility; comprehensive civil-society provider inventory; reconcile outdated health clinic schedules with RHAs; confirm ambiguous Lucea Reproductive Health Clinic and West Jamaica Conference addresses; expand remaining programme-level pathways and verify existing facility directory records."
-  ]
+  ],
+  "totals": {
+    "programmeProfiles": 279,
+    "sourceLocationRecords": 912,
+    "telephoneRoutes": 17,
+    "categories": 35,
+    "parishCategoryPairs": 490,
+    "missingPairs": 0
+  }
 }
