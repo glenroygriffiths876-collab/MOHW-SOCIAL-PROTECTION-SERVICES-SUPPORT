@@ -66,7 +66,7 @@
       ['Client', d.client], ['Parish', d.parish], ['Date of referral', d.referralDate],
       ['Programme or service', d.programme], ['Support area', d.category],
       ['Receiving organisation', d.agency], ['Public intake contact or office', d.location],
-      ['Office listing', d.officeSource], ['Official source', d.source], ['Referral instructions', d.instructions],
+      ['Referral instructions', d.instructions],
       ['Documents to bring', d.bring], ['Public office directions', d.maplink], ['Office search (confirm before travelling)', d.mapSearch],
       ['Reason for referral', d.reason],
       ['What we discussed', d.discussed], ['Next step', d.nextstep], ['Appointment', d.appointment],
@@ -188,6 +188,7 @@
       <label>Confirmed appointment (optional)<input name="appointment" maxlength="140"></label>`;
     form.querySelector('.refgen-consent').before(extra);
     const program=el('programme'), note=document.querySelector('#refgen-directory-note');
+    const references=document.createElement('div');references.id='refgen-sources';form.append(references);
     const byName=new Map();
     let draft=null, source='', officeSource='', pending=null, offices=[], locations=[], contacts=[], incoming='';
     const invalidate=()=>{draft=null;panel.hidden=true;preview.textContent='';status.textContent='';};
@@ -262,9 +263,9 @@
       contactActions.replaceChildren();
       if(office?.phone||remote){const numbers=(office?.phone||remote).match(/(?:\+?1[- ]?)?876[- .]\d{3}[- .]\d{4}/g)||[];for(const number of [...new Set(numbers)])contactLink('Call '+number,'tel:'+number.replace(/[^0-9+]/g,''));}
       if(query||fallbackSearch)contactLink(query&&!autoMapNeedsCheck?'Find office on Google Maps':'Search office on Google Maps — confirm first',el('maplink').value);
-      if(safeUrl(officeSource||source))contactLink('Official source',officeSource||source);
+      references.innerHTML=window.MOHWSources?.markup([...(claims||[]).map(c=>({url:c.sourceUrl,label:name+' — '+c.field})),{url:officeSource,label:office?.name||'Agency contact details'},{url:source,label:name+' — programme information'}])||'';
       note.textContent=!parish.value?'Select the client’s parish first.':office?(office.kind==='ncdaClinic'?'NCDA publishes this community clinic in '+parish.value+'. Call to confirm current drug counselling intake before travel.':'Published office for '+parish.value+'. Confirm intake before travel.'):enquiry?'The provider publishes a central contact. Use it to confirm the receiving service for '+parish.value+'.':record?'Local intake for '+parish.value+' needs confirmation. Add a confirmed contact here, or share the follow-up instructions with the client.':'Choose a programme or enter a confirmed receiving organisation for '+parish.value+'.';
-      if(record && !office && source){const a=document.createElement('a');a.href=source;a.target='_blank';a.rel='noopener noreferrer';a.textContent=' Open provider listing';note.append(a);}
+
     }
     function refreshProgrammes(){
       const preferred=incoming||program.value;
@@ -286,7 +287,7 @@
       refreshProgrammes();parish.focus();
     });
     location.addEventListener('input',()=>{
-      el('maplink').value='';el('maplink').setCustomValidity('');officeSource='';el('officerPhone').required=false;contactActions.replaceChildren();
+      el('maplink').value='';el('maplink').setCustomValidity('');officeSource='';el('officerPhone').required=false;contactActions.replaceChildren();references.innerHTML=window.MOHWSources?.markup([{url:source,label:'Programme information'}])||'';
       fallbackSearch='';autoMapNeedsCheck=false;mapNote.textContent='Receiving office changed. Enter the confirmed office map link.';
       el('nextstep').value='Confirm the receiving contact, documents and any appointment before travelling.';
     });
