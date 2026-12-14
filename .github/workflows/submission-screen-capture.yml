@@ -1,0 +1,86 @@
+name: Submission screen captures
+on:
+  push:
+    branches: [submission-screen-capture-20261214]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright reportlab pillow
+      - run: python -m playwright install --with-deps chromium
+      - name: Capture actual application
+        shell: bash
+        run: |
+          python -m http.server 8765 > /tmp/mohw-server.log 2>&1 &
+          python - <<'PY'
+          import pathlib, time, json
+          from playwright.sync_api import sync_playwright
+          from reportlab.pdfgen import canvas
+          from reportlab.lib.pagesizes import A3, landscape
+          from reportlab.lib.colors import HexColor
+          from reportlab.lib.utils import ImageReader
+          from PIL import Image
+          out=pathlib.Path('capture-output'); out.mkdir(exist_ok=True)
+          url='http://127.0.0.1:8765/'
+          sections=[('01','Home and welcome','about'),('02','Referral procedures','referrals'),('03','Decision Guide','decision'),('04','Find Services','services'),('05','Digital Manual','manual'),('06','GIA assistant','gia'),('07','More quick actions','more')]
+          completed=[]; errors=[]
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              for num,title,section in sections:
+                  pair=[]
+                  for kind,w,h in [('Web',1440,1000),('Mobile',430,930)]:
+                      ctx=browser.new_context(viewport={'width':w,'height':h},device_scale_factor=2, is_mobile=kind=='Mobile',has_touch=kind=='Mobile',reduced_motion='reduce')
+                      page=ctx.new_page()
+                      try:
+                          page.goto(url,wait_until='domcontentloaded',timeout=30000)
+                          page.wait_for_timeout(1100)
+                          if section in ('gia','more'):
+                              page.locator('#gia-floating-global' if section=='gia' else '#hub-more-toggle').click(timeout=6000)
+                          elif section!='about':
+                              page.evaluate('(s)=>{ const e=[...document.querySelectorAll("[data-nav]")].find(e=>e.dataset.nav===s); if(e)e.click(); }',section)
+                              page.wait_for_timeout(900)
+                              if not page.locator('#view-'+section).is_visible(): raise Exception('Requested view not visible')
+                          if section=='manual':
+                              try: page.locator('#manual-stage').wait_for(state='visible',timeout=25000)
+                              except: pass
+                          page.wait_for_timeout(1300)
+                          page.evaluate('document.fonts.ready')
+                          logos=page.locator('img[src*="mohw-eehcsd-lockup"]')
+                          if not logos.count(): raise Exception('Combined logo not found')
+                          file=out/f'{num}-{kind.lower()}.png'
+                          page.screenshot(path=str(file), animations='disabled',timeout=20000)
+                          pair.append(file)
+                      except Exception as e:
+                          errors.append({'section':title,'device':kind,'error':str(e)})
+                      finally: ctx.close()
+                  if len(pair)==2: completed.append((num,title,pair))
+              browser.close()
+          if not completed: raise RuntimeError(str(errors))
+          W,H=landscape(A3)
+          c=canvas.Canvas(str(out/'05_Application_Design_Screens_Current.pdf'),pagesize=(W,H))
+          for num,title,pair in completed:
+              c.setFillColor(HexColor('#173453')); c.setFont('Helvetica-Bold',25); c.drawString(30,H-40,title)
+              c.setFillColor(HexColor('#566579')); c.setFont('Helvetica',11); c.drawString(30,H-59,'Social Protection Services Support Hub  |  Current repository build - 14 December 2026')
+              slots=[(30,60,770,H-150,'Web / desktop'),(820,60,W-850,H-150,'Mobile')]
+              for f,(x,y,sw,sh,label) in zip(pair,slots):
+                  c.setFillColor(HexColor('#173453')); c.setFont('Helvetica-Bold',14); c.drawString(x,y+sh+12,label)
+                  im=Image.open(f); iw,ih=im.size; s=min(sw/iw,sh/ih); dw,dh=iw*s,ih*s
+                  c.drawImage(ImageReader(im),x+(sw-dw)/2,y+sh-dh,width=dw,height=dh,mask='auto')
+              c.setFont('Helvetica',10); c.setFillColor(HexColor('#566579')); c.drawString(30,28,'Screens captured from the actual application source in a local browser preview; not a live-site verification.')
+              c.drawRightString(W-30,28,num)
+              c.showPage()
+          c.save()
+          (out/'capture-report.json').write_text(json.dumps({'completed':[x[1] for x in completed],'errors':errors},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: current-application-design-screens
+          path: capture-output/
+          retention-days: 7
