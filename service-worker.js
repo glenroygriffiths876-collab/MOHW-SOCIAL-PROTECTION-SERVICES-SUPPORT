@@ -1,4 +1,4 @@
-const CACHE="mohw-social-support-wellbeing-v15";
+const CACHE="mohw-social-support-passport-v16";
 const shell=[
   "./",
   "index.html",
@@ -53,15 +53,16 @@ const shell=[
   "assets/accessibility-premium.js?v=hub-1",
   "assets/app.js?v=national-coverage-20261210b",
   "assets/guide-tools.js?v=install-20261210",
-  "assets/gia-next.js?v=national-coverage-20261210b",
+  "assets/passport.js?v=1",
+  "assets/gia-next.js?v=passport-20261214",
   "assets/manual-reader.js?v=hub-1",
   "assets/vendor/leaflet/leaflet.js",
   "assets/approved-design.js?v=national-coverage-20261210b&palette=3",
   "assets/clean-interiors.js?v=national-coverage-20261210b",
-  "assets/referral-generator-preview.js?v=parish-referrals-20261210b",
-  "assets/referral-documents-enhanced.js?v=national-coverage-20261210b",
+  "assets/referral-generator-preview.js?v=passport-20261214",
+  "assets/referral-documents-enhanced.js?v=passport-20261214",
   "assets/deaf-access-preview.js?v=compact-support-12",
-  "assets/adaptive-experiences.js?v=worker-journey-20261210c",
+  "assets/adaptive-experiences.js?v=passport-20261214",
   "assets/hub.css?v=locator-blue-1&blue=20261210&palette=3",
   "assets/hub-shell.js?v=access-20261210"
 ];

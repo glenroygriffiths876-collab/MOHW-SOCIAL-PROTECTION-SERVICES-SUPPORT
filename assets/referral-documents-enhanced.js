@@ -4,7 +4,7 @@
   const SITE = 'https://socialsupport.beginningconcepts.org/';
   const LOGO = 'assets/mohw-eehcsd-lockup.png';
   const NOTICE = 'Demonstration draft. Confirm the receiving agency, documents and appointment before use.';
-  const TITLES = { referral: 'Client Support Referral', summary: 'Your Visit Summary & Next Steps' };
+  const TITLES = { referral: 'Confidential Professional Referral', summary: 'Client Support Passport' };
   const libraries = new Map();
   function loadLibrary(file) {
     if (!libraries.has(file)) {
@@ -62,29 +62,34 @@
     }
     window.MOHWReferralDirectory={acceptsReferral,serves};
   function fields(d) {
+    if(d.kind==='summary'){
+      if(d.discreet)return [['Please assist me','I would like to speak with someone in private. Please give me time to explain or let me write down what I need.']];
+      return [
+        ['Why I am here',d.purpose],['How you can help me',d.help],
+        ['Where I need to go',d.agency],['Parish',d.parish],['Office and contact',d.location],
+        ['Programme or service',d.programme],['Next step',d.nextstep],
+        ['Documents to bring',d.bring],['Appointment',d.appointment],
+        ['Public office directions',d.maplink],['Office search (confirm before travelling)',d.mapSearch]
+      ].filter(([,v])=>typeof v==='string' && v.trim());
+    }
     const rows=[
       ['Client', d.client], ['Parish', d.parish], ['Date of referral', d.referralDate],
       ['Programme or service', d.programme], ['Support area', d.category],
       ['Receiving organisation', d.agency], ['Public intake contact or office', d.location],
       ['Referral instructions', d.instructions],
       ['Documents to bring', d.bring], ['Public office directions', d.maplink], ['Office search (confirm before travelling)', d.mapSearch],
-      ['Reason for referral', d.reason],
+      ['Reason for referral', d.reason],['Client’s request',d.purpose],['How to help',d.help],
       ['What we discussed', d.discussed], ['Next step', d.nextstep], ['Appointment', d.appointment],
       ['Communication preference', d.communicationPreference], ['Accessibility arrangements', d.communicationSupport],
       ['Assistance requested', d.support], ['Referring officer', d.officer],
       ['Referring organisation', d.organisation], ['Officer telephone', d.officerPhone]
     ].filter(([,v]) => typeof v === 'string' && v.trim());
-    if(d.kind==='summary'){
-      const first=['Client','Programme or service','Parish','Next step','Public intake contact or office','Public office directions','Office search (confirm before travelling)','Documents to bring','Appointment','What we discussed'];
-      const rank=label=>first.includes(label)?first.indexOf(label):first.length;
-      rows.sort(([a],[b])=>rank(a)-rank(b));
-    }
     return rows;
   }
   function save(blob, d, extension) {
     const a = document.createElement('a');
     const url = URL.createObjectURL(blob); a.href = url;
-    a.download = 'Social_Support_' + (d.kind === 'referral' ? 'Referral' : 'Visit_Summary') + '_DRAFT.' + extension;
+    a.download = 'Social_Support_' + (d.kind === 'referral' ? 'Referral' : 'Client_Passport') + '_DRAFT.' + extension;
     document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 5000);
   }
@@ -183,7 +188,10 @@
     
     controls.querySelector('#refgen-directory-note').after(el('agency').closest('label'),location.closest('label'),contactActions);
     const extra=document.createElement('div');extra.className='refgen-grid refgen-extra';
-    extra.innerHTML=`<label class="full">Client summary / what was discussed<textarea name="discussed" maxlength="800"></textarea></label>
+    extra.innerHTML=`<label class="full">What was discussed (private)<textarea name="discussed" maxlength="800"></textarea></label>
+      <div class="full"><h3>Client Support Passport</h3><p>Write this with the client. Include only what they want to show at the office. Leave out names, diagnoses and case history. The passport also shows the office, parish, programme, directions and documents above.</p></div>
+      <label class="full">Why I am here<textarea name="purpose" required maxlength="400" placeholder="I need help applying for food assistance."></textarea></label>
+      <label class="full">How you can help me<textarea name="help" maxlength="350" placeholder="Please help me fill out the form."></textarea></label>
       <label class="full">Next step<textarea name="nextstep" maxlength="600"></textarea></label>
       <label>Confirmed appointment (optional)<input name="appointment" maxlength="140"></label>`;
     form.querySelector('.refgen-consent').before(extra);
@@ -191,7 +199,9 @@
     const references=document.createElement('div');references.id='refgen-sources';form.append(references);
     const byName=new Map();
     let draft=null, source='', officeSource='', pending=null, offices=[], locations=[], contacts=[], incoming='';
-    const invalidate=()=>{draft=null;panel.hidden=true;preview.textContent='';status.textContent='';};
+    const byId=id=>document.getElementById(id);
+    const phone=byId('passport-phone'), mode=byId('passport-mode');
+    const invalidate=()=>{panel.querySelectorAll('iframe').forEach(f=>f.remove());if(draft)window.HubPassport.close();phone.value='';mode.value='full';draft=null;panel.hidden=true;preview.textContent='';status.textContent='';};
     let fallbackSearch='',autoMapNeedsCheck=false,generatedMap='';
     const mapNote=document.querySelector('#refgen-map-note');
     const normalize=s=>String(s||'').toLowerCase().replace(/\([^)]*\)/g,'').replace(/[^a-z0-9]+/g,' ').trim();
@@ -330,21 +340,33 @@
     el('referralDate').defaultValue=today();refreshProgrammes();
     form.addEventListener('input',invalidate);form.addEventListener('change',invalidate);
     function reset(){
-      incoming='';form.reset();refreshProgrammes();
+      incoming='';invalidate();form.reset();refreshProgrammes();
     }
     document.querySelector('#refgen-clear').addEventListener('click',()=>{reset();parish.focus();});
     function render(kind){
-      draft={...Object.fromEntries(new FormData(form)),kind,source,officeSource};
+      const client=kind==='summary';
+      const values=Object.fromEntries(new FormData(form));
+      if(!values.purpose?.trim()){el('purpose').focus();return;}
+      const discreet=client&&mode.value==='discreet';
+      draft={...values,kind,source,officeSource,discreet};
+      if(client&&!discreet&&!draft.help?.trim())draft.help='Please explain the next steps in simple words and give me time to respond.';
+      panel.dataset.kind=kind;
+      for(const id of ['passport-tools','passport-print','refgen-share','refgen-copy']){
+        byId(id).hidden=!client;byId(id).style.display=client?'':'none';
+      }
+      if(!client)phone.value='';
+      byId('refgen-word').textContent=client?'Passport Word':'Confidential Word';
+      byId('refgen-pdf').textContent=client?'Passport PDF':'Confidential PDF';
       draft.maplink=safeUrl(draft.maplink,true);
       if(draft.maplink&&(draft.maplink===fallbackSearch||(autoMapNeedsCheck&&draft.maplink===generatedMap))){draft.mapSearch=draft.maplink;draft.maplink='';}
       preview.textContent=[TITLES[kind],...fields(draft).map(([key,val])=>key+'\n'+val),NOTICE].join('\n\n');
       panel.querySelector('h3').textContent=TITLES[kind];
-      document.querySelector('#refgen-summary').textContent=kind==='referral'?'Client summary':'View referral';
+      document.querySelector('#refgen-summary').textContent=kind==='referral'?'View client passport':'View professional referral';
       panel.hidden=false;panel.tabIndex=-1;panel.focus();
-      status.textContent='Review before downloading or sharing.';
+      status.textContent=client?'Check this passport with the client. Printed and downloaded copies remain outside the Hub.':'Private details included. Use approved channels only. Downloads stay on this device.';
     }
     form.addEventListener('submit',event=>{
-      event.preventDefault();if(form.reportValidity())render('referral');
+      event.preventDefault();if(form.reportValidity())render('summary');
     });
     document.querySelector('#refgen-summary').addEventListener('click',()=>{if(draft)render(draft.kind==='referral'?'summary':'referral');});
     const exportDocument=async extension=>{
@@ -360,14 +382,36 @@
     };
     document.querySelector('#refgen-word').addEventListener('click',()=>exportDocument('docx'));
     document.querySelector('#refgen-pdf').addEventListener('click',()=>exportDocument('pdf'));
-    document.querySelector('#refgen-share').addEventListener('click',()=>{
-      if(draft)window.open('https://wa.me/?text='+encodeURIComponent(preview.textContent),'_blank','noopener,noreferrer');
-    });
-    document.querySelector('#refgen-copy').addEventListener('click',async()=>{
-      if(!draft)return;
-      try{await navigator.clipboard.writeText(preview.textContent);status.textContent='Referral text copied.';}
-      catch{const range=document.createRange();range.selectNodeContents(preview);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent='Text selected. Use Copy on your device.';}
-    });
+    mode.onchange=()=>{if(draft?.kind==='summary'){render('summary');mode.focus();}};
+    function review(){
+      if(draft?.kind!=='summary')return;
+      let digits=phone.value.replace(/[^0-9]/g,'');
+      if(/^(876|658)[0-9]{7}$/.test(digits))digits='1'+digits;
+      if(phone.value.trim()&&(!/^[1-9][0-9]{7,14}$/.test(digits)||!/^[+0-9 ().-]+$/.test(phone.value.trim()))){
+        status.textContent='Check the number, including area code, or leave it blank to choose a chat.';phone.focus();return;
+      }
+      window.HubPassport.review(preview.textContent,digits);
+    }
+    byId('refgen-share').onclick=review;
+    byId('refgen-copy').onclick=review;
+    byId('passport-print').onclick=()=>{
+      if(draft?.kind!=='summary')return;
+      const frame=document.createElement('iframe');
+      frame.title='Print client passport';frame.style.cssText='position:fixed;left:-9999px;width:760px;height:1px;border:none';
+      panel.append(frame);
+      const doc=frame.contentDocument;
+      doc.title=TITLES.summary;
+      doc.body.style.cssText='font:14pt/1.45 Arial,sans-serif;color:#132f54;overflow-wrap:anywhere';
+      const add=(tag,text)=>{const node=doc.createElement(tag);node.textContent=text;doc.body.append(node);return node;};
+      add('h1',TITLES.summary);add('p',NOTICE);
+      for(const [label,value] of fields(draft)){
+        add('strong',label).style.cssText='display:block;break-after:avoid;color:#164e82';
+        add('p',value).style.cssText='white-space:pre-wrap;margin:0 0 14pt';
+      }
+      frame.contentWindow.onafterprint=()=>frame.remove();
+      frame.contentWindow.print();
+      setTimeout(()=>frame.remove(),60000);
+    };
     window.addEventListener('pagehide',reset);
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);

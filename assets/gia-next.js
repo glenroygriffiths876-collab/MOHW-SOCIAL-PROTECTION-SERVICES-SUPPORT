@@ -776,8 +776,8 @@
       ].filter(Boolean).join("\n");
     }
     return [
-      "YOUR SOCIAL SUPPORT VISIT INFORMATION",
-      "Hello. Here is the information to help you prepare.",
+      "CLIENT SUPPORT PASSPORT",
+      "Please help me access the service below and explain what I need to do next.",
       "",
       "Service: "+(s?.kind==="custom"?name:(s?.name||"Service to confirm")),
       "Office or destination: "+name,
@@ -843,7 +843,7 @@
     const displayName=s.kind==="custom"?(state.destination||"your destination"):s.name;
     return say("<strong>"+(roleIsProvider()?"Let’s prepare a clear referral.":"Let’s prepare your visit information.")+"</strong><p>"+(roleIsProvider()?"Choose who will receive the message, confirm the parish office and review the details before sharing.":"I’ll help you find the right office and prepare a message with directions and documents.")+"</p>")+
       "<div class=\"gia2-form\">"+
-      "<label for=\"gia2To\">Recipient’s WhatsApp number</label><input id=\"gia2To\" type=\"tel\" inputmode=\"tel\" autocomplete=\"off\" placeholder=\"876 555 1234\" value=\""+esc(state.phone)+"\">"+
+      "<label for=\"gia2To\">Recipient’s WhatsApp number (optional)</label><input id=\"gia2To\" type=\"tel\" inputmode=\"tel\" autocomplete=\"off\" placeholder=\"876 555 1234\" value=\""+esc(state.phone)+"\">"+
       "<label for=\"gia2Parish\">Destination parish (required)</label><select id=\"gia2Parish\">"+PARISHES.map(p=>"<option "+(p===state.parish?"selected":"")+">"+esc(p)+"</option>").join("")+"</select>"+
       "<label for=\"gia2Destination\">Exact office, clinic or destination</label><input id=\"gia2Destination\" maxlength=\"160\" placeholder=\"e.g. Lucea PATH Office, Hanover\" value=\""+esc(state.destination||"")+"\">"+
       "<details class=\"gia2-expand gia2-optional\"><summary>Location link and document options <span>optional</span></summary>"+
@@ -860,11 +860,10 @@
         "</div></details>"
         :"<p class=\"gia2-muted\">No programme-specific checklist is available here; ask the receiving agency before travel.</p>")+
       "<details class=\"gia2-expand gia2-parish-referral\"><summary>Local office guidance for "+esc(state.parish==="Not selected"?"your parish":state.parish)+"</summary>"+parishHelp(s)+"</details>"+
-      "<label class=\"gia2-consent\"><input id=\"gia2Consent\" type=\"checkbox\" "+(state.consent?"checked":"")+"><span>The recipient agrees to receive this information on WhatsApp, and I have reviewed it for confidential details.</span></label>"+
       "<details class=\"gia2-expand\"><summary>Read the WhatsApp message before sharing</summary><pre id=\"gia2Preview\">"+esc(referralText())+"</pre></details>"+
       "<p class=\"gia2-error\" id=\"gia2Validation\" role=\"status\"></p>"+
-      "<div class=\"gia2-primary-actions\">"+pill("openWhatsApp","Open WhatsApp to review","gia2-primary")+pill("copyReferral","Copy message")+pill("map","Check destination on Maps")+"</div>"+
-      "<p class=\"gia2-muted\">The message opens inside WhatsApp for you to review and send. GIA does not send it automatically.</p>"+
+      "<div class=\"gia2-primary-actions\">"+pill("openWhatsApp","Review and share","gia2-primary")+pill("map","Check destination on Maps")+"</div>"+
+      "<p class=\"gia2-muted\">Choose WhatsApp in the share menu or copy and paste into the verified chat. Nothing is sent automatically.</p>"+
       "</div><div class=\"gia2-actions\">"+pill("checklist","View full document guidance")+(s.kind==="custom"?"":pill("service","Back to service"))+pill("start","New request")+"</div>";
   }
   function followText(){
@@ -1218,7 +1217,6 @@
       state.destination=get("gia2Destination");
     }
     if(get("gia2Map")!==undefined)state.mapsProvided=get("gia2Map");
-    if($("#gia2Consent"))state.consent=$("#gia2Consent").checked;
     if(get("gia2Outcome")!==undefined)state.outcome=get("gia2Outcome");
     if(get("gia2Next")!==undefined)state.next=get("gia2Next");
     if(get("gia2Date")!==undefined)state.followDate=get("gia2Date");
@@ -1237,7 +1235,7 @@
     preserveInputs();
     if(protectedRoute(state.selected)){message("Use a confidential agency intake channel.",true);return;}
     const digits=phone(state.phone);
-    if(!digits){message("Enter a valid phone number, including the area or country code.",true);$("#gia2To")?.focus();return;}
+    if(state.phone.trim()&&!digits){message("Enter a valid phone number, including the area or country code.",true);$("#gia2To")?.focus();return;}
     if(!parishChosen()){message("Please choose the destination parish first, so the referral does not point to the wrong place.",true);$("#gia2Parish")?.focus();return;}
     if(!state.destination.trim()){message("Enter the office or facility you want the recipient to find.",true);$("#gia2Destination")?.focus();return;}
     if(state.recipientMode==="client"&&genericDestination()){
@@ -1245,10 +1243,7 @@
       $("#gia2Destination")?.focus();return;
     }
     if(state.mapsProvided.trim()&&!validMapsLink(state.mapsProvided)){message("That is not a supported Google Maps link. Correct the link or leave it blank to use a Maps search.",true);$("#gia2Map")?.focus();return;}
-    if(!state.consent){message("Please confirm the recipient agrees to receive this information and that you have reviewed its contents.",true);$("#gia2Consent")?.focus();return;}
-    const url="https://wa.me/"+digits+"?text="+encodeURIComponent(referralText());
-    const opened=window.open(url,"_blank","noopener,noreferrer");
-    message("WhatsApp should open with the prepared message. Review it there and tap Send yourself. If it did not open, use Copy message.");
+    window.HubPassport.review(referralText(),digits,state.recipientMode==="agency");
   }
   function doPrint(){
     const pre=document.createElement("pre");pre.id="gia2Print";pre.textContent=followText();
@@ -1314,7 +1309,7 @@
       if(state.recipientMode==="client"&&genericDestination()){message("Please confirm the exact local office before sharing visit directions. Agency enquiries can be prepared without one.",true);return;}
       if(!parishChosen()){message("Choose a parish to create parish-specific referral directions.",true);return;}
       if(state.mapsProvided.trim()&&!validMapsLink(state.mapsProvided)){message("Correct or remove the invalid Google Maps link first.",true);return;}
-      copy(referralText());return;
+      launchWhatsApp();return;
     }
     if(action==="copyFollow"){copy(followText());return;}
     if(action==="printFollow"){doPrint();return;}
