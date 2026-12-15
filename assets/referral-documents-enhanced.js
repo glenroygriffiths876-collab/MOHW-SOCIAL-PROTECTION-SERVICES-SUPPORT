@@ -201,7 +201,7 @@
     let draft=null, source='', officeSource='', pending=null, offices=[], locations=[], contacts=[], incoming='';
     const byId=id=>document.getElementById(id);
     const phone=byId('passport-phone'), mode=byId('passport-mode');
-    const invalidate=()=>{panel.querySelectorAll('iframe').forEach(f=>f.remove());if(draft)window.HubPassport.close();phone.value='';mode.value='full';draft=null;panel.hidden=true;preview.textContent='';status.textContent='';};
+    const invalidate=()=>{panel.querySelectorAll('iframe').forEach(f=>f.remove());if(draft)window.HubPassport.close();phone.value='';phone.setCustomValidity('');mode.value='full';draft=null;panel.hidden=true;preview.textContent='';status.textContent='';};
     let fallbackSearch='',autoMapNeedsCheck=false,generatedMap='';
     const mapNote=document.querySelector('#refgen-map-note');
     const normalize=s=>String(s||'').toLowerCase().replace(/\([^)]*\)/g,'').replace(/[^a-z0-9]+/g,' ').trim();
@@ -274,13 +274,13 @@
       const remote=contact || directoryContact?.details || claim('forms');
       const enquiry=record && !office && remote;
       const followup=record && !office && !remote;
-      el('officerPhone').required=Boolean(followup);
-      el('officerPhone').placeholder=followup?'Callback number for the client':'Optional';
+      el('officerPhone').required=false;
+      el('officerPhone').placeholder='Optional · professional referral only';
       el('agency').value=record?(claim('agency')||record.agency||name):'';
       location.value=office?[office.name,office.address,office.phone,office.enquiryPhone?'Enquiry: '+office.enquiryPhone:'',office.sourceNote].filter(Boolean).join('\n'):enquiry?'Central intake — '+parish.value+' enquiry\n'+remote:followup?'Receiving office for '+parish.value+' awaits confirmation.':'';
       el('instructions').value=claim('referral')||claim('application')||(record?(office?'Call the published contact to confirm that '+name+' is currently offered, how to arrange intake and whether a referral or appointment is needed.':enquiry?'Contact the provider to identify the receiving service for '+parish.value+'. Confirm intake, documents and appointment before travelling.':'Referring officer: confirm the receiving service and intake arrangements for '+parish.value+' before travel.'):'');
       el('bring').value=claim('documents')||(record?'No document list is verified for this service. Ask the receiving provider what, if anything, is required before attending.':'');
-      el('nextstep').value=office?'Contact '+office.name+' about '+name+' before travelling. Confirm intake, documents and appointment arrangements.':enquiry?'Ask '+el('agency').value+' how to access '+name+' from '+parish.value+'. Confirm local intake before travelling.':followup?'Call your referring officer at the number below. Ask which office handles '+name+' for '+parish.value+' and what you need before travelling.':'';
+      el('nextstep').value=office?'Contact '+office.name+' about '+name+' before travelling. Confirm intake, documents and appointment arrangements.':enquiry?'Ask '+el('agency').value+' how to access '+name+' from '+parish.value+'. Confirm local intake before travelling.':followup?'Ask the person who referred you which office handles '+name+' for '+parish.value+' and what you need before travelling.':'';
       const query=office?.name&&!office.accessOnly?mapsQuery(office.name,office.address,parish.value,'Jamaica'):'';
       fallbackSearch=!query&&!office?.accessOnly&&record&&parish.value?mapsQuery(el('agency').value,parish.value,'Jamaica'):'';
       autoMapNeedsCheck=!!(query&&(!office.address||office.locationVerified===false||['Montego Bay','Spanish Town','Mandeville','Drax Hall, St. Ann','Portland'].includes(office.address)));
@@ -346,7 +346,7 @@
     function render(kind){
       const client=kind==='summary';
       const values=Object.fromEntries(new FormData(form));
-      if(!values.purpose?.trim()){el('purpose').focus();return;}
+      if(!values.purpose?.trim()){el('purpose').value='';el('purpose').reportValidity();return;}
       const discreet=client&&mode.value==='discreet';
       draft={...values,kind,source,officeSource,discreet};
       if(client&&!discreet&&!draft.help?.trim())draft.help='Please explain the next steps in simple words and give me time to respond.';
@@ -354,7 +354,7 @@
       for(const id of ['passport-tools','passport-print','refgen-share','refgen-copy']){
         byId(id).hidden=!client;byId(id).style.display=client?'':'none';
       }
-      if(!client)phone.value='';
+      if(!client){phone.value='';phone.setCustomValidity('');}
       byId('refgen-word').textContent=client?'Passport Word':'Confidential Word';
       byId('refgen-pdf').textContent=client?'Passport PDF':'Confidential PDF';
       draft.maplink=safeUrl(draft.maplink,true);
@@ -362,7 +362,7 @@
       preview.textContent=[TITLES[kind],...fields(draft).map(([key,val])=>key+'\n'+val),NOTICE].join('\n\n');
       panel.querySelector('h3').textContent=TITLES[kind];
       document.querySelector('#refgen-summary').textContent=kind==='referral'?'View client passport':'View professional referral';
-      panel.hidden=false;panel.tabIndex=-1;panel.focus();
+      panel.hidden=false;panel.tabIndex=-1;panel.focus({preventScroll:true});panel.style.scrollMarginTop='90px';panel.scrollIntoView({block:'start'});
       status.textContent=client?'Check this passport with the client. Printed and downloaded copies remain outside the Hub.':'Private details included. Use approved channels only. Downloads stay on this device.';
     }
     form.addEventListener('submit',event=>{
@@ -383,17 +383,23 @@
     document.querySelector('#refgen-word').addEventListener('click',()=>exportDocument('docx'));
     document.querySelector('#refgen-pdf').addEventListener('click',()=>exportDocument('pdf'));
     mode.onchange=()=>{if(draft?.kind==='summary'){render('summary');mode.focus();}};
-    function review(){
+    function review(copyOnly=false){
       if(draft?.kind!=='summary')return;
-      let digits=phone.value.replace(/[^0-9]/g,'');
-      if(/^(876|658)[0-9]{7}$/.test(digits))digits='1'+digits;
-      if(phone.value.trim()&&(!/^[1-9][0-9]{7,14}$/.test(digits)||!/^[+0-9 ().-]+$/.test(phone.value.trim()))){
-        status.textContent='Check the number, including area code, or leave it blank to choose a chat.';phone.focus();return;
+      const digits=copyOnly?'':window.HubPassport.phone(phone.value);
+      if(!copyOnly&&phone.value.trim()&&!digits){
+        phone.setCustomValidity('Use 10 digits for Jamaica or + and the international number. Leave blank to choose a chat.');
+        phone.reportValidity();phone.focus();return;
       }
-      window.HubPassport.review(preview.textContent,digits);
+      window.HubPassport.review(preview.textContent,digits,false,copyOnly);
     }
-    byId('refgen-share').onclick=review;
-    byId('refgen-copy').onclick=review;
+    phone.oninput=()=>phone.setCustomValidity('');
+    byId('refgen-share').onclick=()=>review();
+    byId('refgen-copy').onclick=()=>review(true);
+    byId('passport-new').onclick=()=>{
+      if(confirm('Clear this referral and start another? Saved files and copied text will remain on the device.')){
+        reset();parish.focus();parish.scrollIntoView({block:'center'});
+      }
+    };
     byId('passport-print').onclick=()=>{
       if(draft?.kind!=='summary')return;
       const frame=document.createElement('iframe');

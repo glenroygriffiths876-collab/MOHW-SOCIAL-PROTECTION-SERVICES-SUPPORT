@@ -14,9 +14,9 @@
 </div><label class="refgen-consent"><input type="checkbox" name="fiction" required><span>I confirm this preview contains fictional information only, and I will review the generated document before sharing.</span></label>
 <div class="refgen-actions"><button type="submit">Preview client passport</button><button type="button" class="secondary" id="refgen-clear">Clear referral</button></div></form>
 <div id="refgen-preview" class="refgen-preview" hidden><h3>Referral preview</h3><pre id="refgen-text"></pre><div class="refgen-grid" id="passport-tools">
-<label class="full">Client’s WhatsApp number (optional)<input type="tel" autocomplete="off" id="passport-phone" placeholder="876 555 1234"></label>
+<label class="full">WhatsApp number (optional)<input type="tel" autocomplete="off" aria-describedby="refgen-status" id="passport-phone" placeholder="876 555 1234 or +country code"></label>
 <label class="full">What to show<select id="passport-mode"><option value="full">Visit details</option><option value="discreet">Discreet card · no service or visit details</option></select></label></div>
-<div class="refgen-actions"><button type="button" id="passport-print">Print passport</button><button id="refgen-word" type="button">Download Word (.docx)</button><button id="refgen-pdf" type="button">Download PDF</button><button id="refgen-summary" type="button">View professional referral</button><button id="refgen-copy" type="button" class="secondary">Copy passport</button><button id="refgen-share" type="button" class="secondary">WhatsApp / Share</button></div><p class="refgen-status" id="refgen-status" role="status"></p></div>`;
+<div class="refgen-actions"><button id="refgen-share" type="button">WhatsApp / Share</button><button type="button" id="passport-print">Print passport</button><button id="refgen-word" type="button">Download Word (.docx)</button><button id="refgen-pdf" type="button">Download PDF</button><button class="secondary" id="refgen-summary" type="button">View professional referral</button><button id="refgen-copy" type="button" class="secondary">Copy passport</button><button id="passport-new" class="secondary" type="button">Start new referral</button></div><p class="refgen-status" id="refgen-status" role="status"></p></div>`;
 if(target.id==='cr-referral'){
   const guide=document.createElement('details');
   guide.className='cr-disclosure';

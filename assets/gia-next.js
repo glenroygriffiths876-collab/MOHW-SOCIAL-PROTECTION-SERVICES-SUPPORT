@@ -118,11 +118,7 @@
     return [withPatwa(raw),...extra].join(". ");
   }
   const words = value => normal(value).split(" ").filter(t=>t.length>2 && !["the","and","for","with","from","who","how","can","are","this","that","need","help","someone","please","about","support","have","would","like","want"].includes(t));
-  const phone = value => {
-    let p=String(value||"").replace(/[^\d]/g,"");
-    if(p.length===10 && /^(876|658)/.test(p))p="1"+p;
-    return p.length>=8 && p.length<=15 && p[0]!=="0" ? p : "";
-  };
+  const phone = value => window.HubPassport.phone(value);
   // Only genuine Google Maps hosts/paths are accepted as confirmed destination links.
   // A general Google Maps SEARCH is generated when no verified pin is provided.
   const validMapsLink = value => {
@@ -862,7 +858,7 @@
       "<details class=\"gia2-expand gia2-parish-referral\"><summary>Local office guidance for "+esc(state.parish==="Not selected"?"your parish":state.parish)+"</summary>"+parishHelp(s)+"</details>"+
       "<details class=\"gia2-expand\"><summary>Read the WhatsApp message before sharing</summary><pre id=\"gia2Preview\">"+esc(referralText())+"</pre></details>"+
       "<p class=\"gia2-error\" id=\"gia2Validation\" role=\"status\"></p>"+
-      "<div class=\"gia2-primary-actions\">"+pill("openWhatsApp","Review and share","gia2-primary")+pill("map","Check destination on Maps")+"</div>"+
+      "<div class=\"gia2-primary-actions\">"+pill("openWhatsApp","WhatsApp / Share","gia2-primary")+pill("map","Check destination on Maps")+"</div>"+
       "<p class=\"gia2-muted\">Choose WhatsApp in the share menu or copy and paste into the verified chat. Nothing is sent automatically.</p>"+
       "</div><div class=\"gia2-actions\">"+pill("checklist","View full document guidance")+(s.kind==="custom"?"":pill("service","Back to service"))+pill("start","New request")+"</div>";
   }
@@ -1099,7 +1095,7 @@
     }
     if(/\b(?:resume|résumé|curriculum vitae|cv|cover letter|application letter|interview practice|interview coach|prepare for (?:a |my )?(?:job )?interview)\b/i.test(question)&&!topicMatches(question).some(t=>["safety","health","legal","food","housing"].includes(typeof t==="string"?t:t.id))){state.selected=null;state.originalQuestion=question;state.question=question;state.topicIds=["jobs"];state.results=scoreServices("employment job skills training");state.page=0;state.focusTopic="";show("results");return;}
     const numberInText=question.match(/(?:\+?1[\s().-]*)?(?:876|658)[\s().-]*\d{3}[\s().-]*\d{4}/);
-    if(numberInText)state.phone=numberInText[0];
+    state.phone=numberInText?.[0]||"";
     const named=explicitService(question,true);
     if(named&&!serviceInParish(named)){parishMismatch=named;state.selected=null;state.results=[];state.destination="";state.mapsProvided="";state.question="";state.consent=false;show("results");return;}
     const direct=explicitService(question);
@@ -1222,7 +1218,11 @@
     if(get("gia2Date")!==undefined)state.followDate=get("gia2Date");
     if(get("gia2CaseRef")!==undefined)state.sessionRef=get("gia2CaseRef");
     if(get("gia2CustomDocs")!==undefined)state.customDocs=get("gia2CustomDocs");
-    if(get("gia2RecipientMode")!==undefined)state.recipientMode=get("gia2RecipientMode");
+    if(get("gia2RecipientMode")!==undefined&&state.recipientMode!==get("gia2RecipientMode")){
+      state.recipientMode=get("gia2RecipientMode");
+      state.phone="";
+      if($("#gia2To"))$("#gia2To").value="";
+    }
     if(get("gia2Question")!==undefined && get("gia2Question").trim())state.question=get("gia2Question");
   }
   function updatePreview(){
@@ -1235,7 +1235,7 @@
     preserveInputs();
     if(protectedRoute(state.selected)){message("Use a confidential agency intake channel.",true);return;}
     const digits=phone(state.phone);
-    if(state.phone.trim()&&!digits){message("Enter a valid phone number, including the area or country code.",true);$("#gia2To")?.focus();return;}
+    if(state.phone.trim()&&!digits){message("Enter 10 digits for Jamaica or + and the international number. Leave blank to choose a chat.",true);$("#gia2To")?.focus();return;}
     if(!parishChosen()){message("Please choose the destination parish first, so the referral does not point to the wrong place.",true);$("#gia2Parish")?.focus();return;}
     if(!state.destination.trim()){message("Enter the office or facility you want the recipient to find.",true);$("#gia2Destination")?.focus();return;}
     if(state.recipientMode==="client"&&genericDestination()){
